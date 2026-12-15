@@ -6,5 +6,5 @@
   "predicate": "alternative_to",
   "object_kind": "statement",
   "object_id": "f7ba231d-7705-46df-8c1b-8f57de1bfe3f",
-  "note": "The denial: `TruthCore.Floor.noContingentExistenceFact_iff`. `TruthCore.Floor.Models.noContingentExistence_has_model` shows that the vocabulary does not refute it."
+  "note": "The denial: `TruthCore.Floor.noContingentExistenceFact_iff`. `TruthCore.Floor.Models.noContingentExistence_has_model` shows that the vocabulary does not refute it. Registered: result 3365119e checks `TruthCore.Results.Floor.VocabularyChecks.noContingentExistenceFact_iff`, `TruthCore.Results.Floor.VocabularyChecks.noContingentExistence_has_model`, each a restatement proved by the theorem named here."
 }

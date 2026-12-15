@@ -77,5 +77,6 @@
       "definition_id": "4cb662c4-152e-4ca7-a64a-9b6e67c8fbe3",
       "lean_declaration": "TruthCore.Floor.Vocabulary.concrete"
     }
-  ]
+  ],
+  "note": "Senses added with the floor vocabulary (2026-12-14). The resolution text predates them and does not mention them. CONCRETE_AND_ABSTRACT_10 is the concrete as fixed by paradigms, a primitive of the floor vocabulary (`TruthCore.Floor.Vocabulary.concrete`). It adopts no criterion, and the vocabulary has no predicate for the abstract. That the concrete is what meets the criterion of CONCRETE_AND_ABSTRACT_5, CONCRETE_AND_ABSTRACT_6 or CONCRETE_AND_ABSTRACT_7 is in each case a premise relating that sense to this one."
 }

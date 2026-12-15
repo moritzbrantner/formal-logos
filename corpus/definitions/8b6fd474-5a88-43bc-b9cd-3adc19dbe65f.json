@@ -1,8 +1,8 @@
 {
   "id": "8b6fd474-5a88-43bc-b9cd-3adc19dbe65f",
-  "label": "FAVOURS_1: V.favours a p, in the floor vocabulary: what a has counts in support of a believing p",
+  "label": "FAVOURS_1: V.favours a p, in the floor vocabulary: what a has counts in favour of a believing p",
   "term": "favours (floor vocabulary)",
-  "definition": "`V.favours a p`: what a has counts in support of a believing p. FAVOURS_1 is a primitive of the floor vocabulary. That anything stands in this relation to any belief, and whether the relation can be reduced to descriptive facts, is not assumed.",
+  "definition": "`V.favours a p`: what a has counts in favour of a believing p. FAVOURS_1 is a primitive of the floor vocabulary. That anything stands in this relation to any belief, and whether the relation can be reduced to descriptive facts, is not assumed. It is not the older ordinary sense (EXISTENCE_OF_EPISTEMIC_REASONS_THIN_ENCODING_2, 58ca78b4), which adds a bearing on answering correctly or on warrant: FAVOURS_1 does not assume that what makes a belief more likely counts in favour of it, and one who holds the error theory about reasons can grant that bearing and deny that anything is FAVOURS_1. It is not REASON_2 either, which says that a fact is admitted as a reason to accept a claim and not that it counts in favour of accepting it. No Lean relation to either is stated.",
   "basis": "stipulative",
   "note": "Stipulated for the floor vocabulary (owner direction, 2026-12-14). The meaning sentence, examples, exclusions and what is not assumed are those of the doc comment of the field in TruthCore/Floor/Vocabulary.lean.",
   "lean_declaration": "TruthCore.Floor.Vocabulary.favours",

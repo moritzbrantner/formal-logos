@@ -6,5 +6,5 @@
   "predicate": "logically_equivalent_to",
   "object_kind": "statement",
   "object_id": "fbc516c1-a6cb-5495-9d31-6e2bb45e8e67",
-  "note": "Over a floor vocabulary V, with the older statement's free predicate taken to be V.movedIn: `TruthCore.Floor.Adapters.somethingIsMoved_iff`, by unfolding. Two presentations of one statement, not independent evidence."
+  "note": "With the older statement's free predicate filled by V.movedIn, the older statement is this one: `TruthCore.Floor.Adapters.somethingIsMoved_iff`, by unfolding. The record of the new sense states its meaning to be that of the older one, so these are two presentations of one statement, not independent evidence. Registered: result 3365119e checks `TruthCore.Results.Floor.VocabularyChecks.adapter_somethingIsMoved_iff`, each a restatement proved by the theorem named here."
 }

@@ -1,0 +1,37 @@
+{
+  "id": "bb5b7aae-297a-4be3-8a8e-a8a17d6ff3b3",
+  "label": "Some REASON_5, from some REASON_6 (floor vocabulary)",
+  "premise_statement_ids": [
+    "c5289e4a-5a12-49dc-afce-b5a915df7fe8"
+  ],
+  "conclusion_statement_id": "74648dc0-95bc-4bcb-97a7-76ba2c6afcee",
+  "inference_ids": [
+    "b3fba079-9165-41be-99cd-a304f1c9922f"
+  ],
+  "meaning": "A REASON_6 is defined as a REASON_5 that is not reducible, so a witness of the premise is a witness of the conclusion. A projection from the stronger statement to the weaker; it supports neither.",
+  "definition_ids": [
+    "115ca31b-be99-4fd3-a948-fdd89a2a6cdf",
+    "2cbd4deb-1c38-49db-8031-b07c33b4962a",
+    "570e376c-2d32-4c4c-ac87-e240c25357c3",
+    "8b6fd474-5a88-43bc-b9cd-3adc19dbe65f",
+    "f2282d15-a171-41f1-91f3-5977567528e2"
+  ],
+  "disambiguation_ids": [
+    "339c6bf8-37f1-5d5e-9f26-3258957443cc",
+    "a61d3807-50e9-595e-9011-9123fd606a4b"
+  ],
+  "sense_bridges": [
+    {
+      "term": "REASON",
+      "from": "34bca527-c666-421c-ba65-6c46de354897",
+      "to": "90a6e0a9-6ee8-4bf8-82b4-1610868b1ead",
+      "statement_id": "c5289e4a-5a12-49dc-afce-b5a915df7fe8"
+    },
+    {
+      "term": "EXISTENCE_OF_EPISTEMIC_REASONS_THIN_ENCODING",
+      "from": "7586aa46-d1b0-4663-853d-adc4f2dd5daa",
+      "to": "dec49ebd-07c5-4e73-8528-7d753222c6ec",
+      "statement_id": "c5289e4a-5a12-49dc-afce-b5a915df7fe8"
+    }
+  ]
+}

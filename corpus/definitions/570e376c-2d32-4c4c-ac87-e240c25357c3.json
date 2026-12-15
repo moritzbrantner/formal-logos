@@ -1,8 +1,8 @@
 {
   "id": "570e376c-2d32-4c4c-ac87-e240c25357c3",
-  "label": "Not reducible, of favouring, in the floor vocabulary: V.irreducible a p, no descriptive fact",
+  "label": "FAVOURS_1 not reducible to descriptive facts, in the floor vocabulary: V.irreducible a p",
   "term": "not reducible, of favouring (floor vocabulary)",
-  "definition": "`V.irreducible a p`: that what a has counts in support of a believing p (FAVOURS_1) is not identical with and not made up of descriptive facts, such as facts about reliability or probability. A primitive of the floor vocabulary. That any such support is of this kind, or that none is, is not assumed.",
+  "definition": "`V.irreducible a p`: that what a has counts in favour of a believing p (FAVOURS_1) is not identical with and not made up of descriptive facts, such as facts about reliability or probability. A primitive of the floor vocabulary. That any FAVOURS_1 is of this kind, or that none is, is not assumed. What a descriptive fact is has no record of its own; the examples are all that fixes it.",
   "basis": "stipulative",
   "note": "Stipulated for the floor vocabulary (owner direction, 2026-12-14). The meaning sentence, examples, exclusions and what is not assumed are those of the doc comment of the field in TruthCore/Floor/Vocabulary.lean.",
   "lean_declaration": "TruthCore.Floor.Vocabulary.irreducible",

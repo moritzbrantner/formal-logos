@@ -6,5 +6,5 @@
   "predicate": "alternative_to",
   "object_kind": "statement",
   "object_id": "be437d2f-7b9a-427a-a9b3-c6bbf769b470",
-  "note": "Not the denial. Where some content has a negation, triviality gives a content that is both true and false; the dialetheist holds the latter and denies the former, and `TruthCore.Floor.Models.dialetheism_has_nontrivial_model` shows the two apart."
+  "note": "Not the denial. Every content has a negation in the vocabulary, so if some content exists, triviality gives a content that is true together with its negation; no theorem states this step. The dialetheist holds the latter and denies the former, and `TruthCore.Floor.Models.dialetheism_has_nontrivial_model` shows the two apart. Registered: result 3365119e checks `TruthCore.Results.Floor.VocabularyChecks.dialetheism_has_nontrivial_model`, each a restatement proved by the theorem named here."
 }

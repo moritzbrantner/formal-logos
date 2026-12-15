@@ -6,5 +6,5 @@
   "predicate": "alternative_to",
   "object_kind": "statement",
   "object_id": "cd80b3b7-e5c9-44de-ae21-9e3ab40a60d6",
-  "note": "The denial: `TruthCore.Floor.someGap_iff_not_bivalence`, classical in one direction. `TruthCore.Floor.Models.gap_has_model` shows that the vocabulary does not refute it."
+  "note": "The denial: `TruthCore.Floor.someGap_iff_not_bivalence`, classical in one direction. `TruthCore.Floor.Models.gap_has_model` shows that the vocabulary does not refute it. Registered: result 152b004d checks `TruthCore.Results.Floor.VocabularyChecks.someGap_iff_not_bivalence`; result 3365119e checks `TruthCore.Results.Floor.VocabularyChecks.gap_has_model`, each a restatement proved by the theorem named here."
 }

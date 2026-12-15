@@ -1,0 +1,12 @@
+{
+  "id": "d460c964-6608-405a-b424-cec4b03934de",
+  "label": "Some REASON_6 strengthens some REASON_5 (floor vocabulary)",
+  "subject_kind": "statement",
+  "subject_id": "c5289e4a-5a12-49dc-afce-b5a915df7fe8",
+  "predicate": "strengthens",
+  "object_kind": "statement",
+  "object_id": "74648dc0-95bc-4bcb-97a7-76ba2c6afcee",
+  "verification_result_id": "6ba710dd-f7f8-4849-94cc-1b17b91cadc7",
+  "strictness_result_id": "3365119e-c071-479b-9343-1f9b9781d73e",
+  "note": "Same vocabulary. A REASON_6 is a REASON_5 that is not reducible. The converse fails in one model: `TruthCore.Results.Floor.VocabularyChecks.reducibleFavouring_has_model` has a REASON_5 and no REASON_6; it is checked in the strictness result."
+}

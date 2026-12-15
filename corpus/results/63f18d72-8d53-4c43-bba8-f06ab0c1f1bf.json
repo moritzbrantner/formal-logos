@@ -1,0 +1,11 @@
+{
+  "id": "63f18d72-8d53-4c43-bba8-f06ab0c1f1bf",
+  "label": "No REASON_6, from no REASON_5 (floor vocabulary)",
+  "argument_id": "96eb6e24-6bec-4504-973d-e40bf4570899",
+  "challenge_module": "TruthCore.Results.Floor.VocabularyChecks.Challenge",
+  "solution_module": "TruthCore.Results.Floor.VocabularyChecks.Solution",
+  "theorem": "TruthCore.Results.Floor.VocabularyChecks.noNormativeReasons_of_noFavouringReasons",
+  "comparator_config": "results/63f18d72-8d53-4c43-bba8-f06ab0c1f1bf/comparator.json",
+  "status": "solution-present",
+  "description": "Strength order in the floor vocabulary: the premise is the stronger statement and the conclusion the weaker. No axiom is used. It establishes neither statement."
+}

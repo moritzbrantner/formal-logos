@@ -12,8 +12,8 @@
     "f71f07d2-95ba-4228-847b-ae0997e1c4bb"
   ],
   "connection_plan": {
-    "target_statement_id": "ee4ab504-c8fe-59bc-bc96-7cbeefed6410",
-    "missing_bridge": "Bivalence in the floor vocabulary covers only MEANINGFUL_4 contents, so it covers the NEGATION_3 of such a content only if meaning is closed under negation. With that and the rule between p and 'p is TRUE_8' for those contents, the question bears on excluded middle for the negated proposition. The older statements of closure are about a truth-conditional language (MEANINGFUL_3) with classical connectives; no adapter to them is proved.",
-    "blocker": "No record states the rule for the floor vocabulary, and the older statements of closure and the arguments on the verification principle that use them are themselves outside the root's typed component."
+    "target_statement_id": "12527c0e-3a83-5639-91e4-3eab30b2ec23",
+    "missing_bridge": "The target, the verification principle, is offered as a criterion of the meaning that MEANINGFUL_4 names. Closure of meaning under negation is the hypothesis under which the older results show packages of the principle to fail (7a6a60f5 for the first, b533a399 for the third). Two links are missing. First, an adapter from this statement to that hypothesis: the older hypothesis is about the sentences of a truth-conditional language whose negation is true exactly where the sentence is not; NEGATION_3 carries only the law on double negation. The adapter needs a language built from a vocabulary, and that needs the classical law as a premise. Second, those results are stated for packages of the principle and are themselves outside the root's typed component, so their bearing on the target is not recorded either.",
+    "blocker": "No such adapter is proved (TruthCore/Floor/Adapters.lean says so), and the vocabulary does not assume the classical law."
   }
 }

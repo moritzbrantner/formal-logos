@@ -19,5 +19,5 @@
   "disambiguation_ids": [
     "dba7b1de-f3a0-57af-9af9-b2a4da3136fa"
   ],
-  "note": "Two families of senses: in act (having a perfection, ACT and IN_ACT) and, in the modal profiles, existing at the selected world (world-relative ExistsAt, ActualAt, EXISTS_2). A record fixes which one it uses by its sense link."
+  "note": "Two families of senses: in act (having a perfection, ACT and IN_ACT) and, in the modal profiles, existing at the selected world (world-relative ExistsAt, ActualAt, EXISTS_2). A record fixes which one it uses by its sense link. A third use is the actual world of the floor vocabulary (ACTUAL_WORLD_1), the designated world of that vocabulary and not a property of a thing."
 }

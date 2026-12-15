@@ -6,5 +6,5 @@
   "predicate": "alternative_to",
   "object_kind": "statement",
   "object_id": "bf8435f3-3375-497a-8853-7bfae79429b0",
-  "note": "The denial: `TruthCore.Floor.someMeaningfulNegationNotMeaningful_iff`, classical in one direction. `TruthCore.Floor.Models.meaning_not_closed_has_model` shows that the vocabulary does not refute it."
+  "note": "The denial: `TruthCore.Floor.someMeaningfulNegationNotMeaningful_iff`, classical in one direction. `TruthCore.Floor.Models.meaning_not_closed_has_model` shows that the vocabulary does not refute it. Registered: result 152b004d checks `TruthCore.Results.Floor.VocabularyChecks.someMeaningfulNegationNotMeaningful_iff`; result 3365119e checks `TruthCore.Results.Floor.VocabularyChecks.meaning_not_closed_has_model`, each a restatement proved by the theorem named here."
 }

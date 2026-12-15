@@ -1,0 +1,12 @@
+{
+  "id": "3a3fcffd-1f91-41ec-a73f-d869da2a6db9",
+  "label": "No REASON_4 strengthens no REASON_5 (floor vocabulary)",
+  "subject_kind": "statement",
+  "subject_id": "84a42b9e-a99b-44a5-9483-e45298620a41",
+  "predicate": "strengthens",
+  "object_kind": "statement",
+  "object_id": "6cb32aa4-ce24-4da9-a13c-33e9ddbbad89",
+  "verification_result_id": "1b716555-7af1-4cb1-bf6a-d65a75c65574",
+  "strictness_result_id": "3365119e-c071-479b-9343-1f9b9781d73e",
+  "note": "Same vocabulary. The converse fails in one model: `TruthCore.Results.Floor.VocabularyChecks.noFavouringReasons_has_model` has no REASON_5 and some REASON_4; it is checked in the strictness result. So an argument against the denial of every REASON_4 does not reach the denial of every REASON_5."
+}

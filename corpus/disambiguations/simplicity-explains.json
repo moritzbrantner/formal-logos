@@ -29,5 +29,6 @@
       "definition_id": "c4da15f4-d46d-42e5-946d-3a212354888f",
       "lean_declaration": "TruthCore.Floor.Vocabulary.explains"
     }
-  ]
+  ],
+  "note": "Senses added with the floor vocabulary (2026-12-14). The resolution text predates them and does not mention them. EXPLAINS_3 is the admitted reason relation as a primitive of the floor vocabulary (`TruthCore.Floor.Vocabulary.explains`). It has the meaning of the relation from which EXPLAINS_1 is defined, and `TruthCore.Floor.Adapters.arena` fills that older relation with it; that filling is the only passage. It assumes no necessitation, so no statement passes from it to EXPLAINS_2."
 }

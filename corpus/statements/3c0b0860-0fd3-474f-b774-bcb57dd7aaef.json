@@ -1,7 +1,7 @@
 {
   "id": "3c0b0860-0fd3-474f-b774-bcb57dd7aaef",
   "label": "Every content is TRUE_8 at the actual world of the floor vocabulary",
-  "paraphrase": "Triviality: every content is TRUE_8 at the actual world. The dialetheist denies it. Stated in the floor vocabulary. Analyst formulation, not attributed.",
+  "paraphrase": "Every content is TRUE_8 at the actual world. One who holds that some content is both TRUE_8 and false denies it. Stated in the floor vocabulary. Analyst formulation, not attributed.",
   "lean_declaration": "TruthCore.Floor.Triviality",
   "definition_ids": [
     "14151ca5-e5aa-496a-8dba-e80035549b80",
@@ -13,7 +13,7 @@
   ],
   "connection_plan": {
     "target_statement_id": "c425f0c5-6c3f-5115-ba04-3e61bd049e3b",
-    "missing_bridge": "A premise that carries a statement about the truth of contents to Lean's own propositions: for the contents concerned, the rule from 'p is TRUE_8' to p, and the reading of NEGATION_3 as NEGATION_1 on them. With it this statement bears on non-contradiction as c425f0c5 states it.",
-    "blocker": "No record states that rule for the floor vocabulary. Whoever holds that no content is TRUE_8 denies its converse, and the question of non-contradiction is queued on the board (docs/investigation.json)."
+    "missing_bridge": "A map from each content concerned to the Lean proposition it expresses, with the rule from 'the content is TRUE_8' to that proposition and with NEGATION_3 read as NEGATION_1 under the map. With these, and given some content, this statement gives a proposition that holds and fails, so the bridge decides against it.",
+    "blocker": "The vocabulary has no term for what a content says, so the rule cannot be stated in it; the map would be a further primitive or premise. It is recorded because the dialetheist denies it; it has no other use on a root route."
   }
 }

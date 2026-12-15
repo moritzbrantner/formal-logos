@@ -1,0 +1,21 @@
+{
+  "id": "4a3ecdb3-b0f4-41a8-b262-be3d0c49c79a",
+  "label": "Floor vocabulary: four rivals are the denials of their statements, classically in one direction",
+  "paraphrase": "In the floor vocabulary four rivals are exactly the denials of the statements they oppose: that some content is both TRUE_8 and false, that some MEANINGFUL_4 content is neither, that some MEANINGFUL_4 content has a NEGATION_3 that is not MEANINGFUL_4, and that some existence fact that is contingent in the sense of FACT_VERSUS_BEARER_CONTINGENCY_3 has no ancestor by EXPLAINS_3 of the two named kinds, the existence fact of a thing that is CONCRETE_AND_ABSTRACT_10 or a contingent existence fact. One direction of each part uses classical logic, so this is a theorem of classical logic and no evidence where excluded middle is itself in question. Analyst formulation.",
+  "lean_declaration": "TruthCore.Floor.ClassicalDenials",
+  "definition_ids": [
+    "14151ca5-e5aa-496a-8dba-e80035549b80",
+    "a89e8369-53bb-4bf2-b7f2-00c55e5ba232",
+    "4fcde320-7d7d-4cc7-bd58-03795b5e6bfc",
+    "33ac209a-4c9a-41a8-b7fd-a5783c007f83",
+    "2f754bd5-4f83-4933-92c0-e94419d9caea",
+    "b0899a74-8995-4714-82f8-ba87e2cb4157",
+    "75eb609f-7f4a-4d1d-aeef-269667b69187",
+    "2cf2fe1c-6b6e-4f27-83ad-463b00c4cff9",
+    "c4da15f4-d46d-42e5-946d-3a212354888f",
+    "3ed3ddd8-4317-4181-bf4a-43aaddef3377",
+    "a7a55ac5-6f04-4528-972a-1bcba98207d3",
+    "4cb662c4-152e-4ca7-a64a-9b6e67c8fbe3",
+    "60d480ce-9ba5-4f0e-ac71-da30cacd58dd"
+  ]
+}

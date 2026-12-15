@@ -1,0 +1,11 @@
+{
+  "id": "3365119e-c071-479b-9343-1f9b9781d73e",
+  "label": "Floor vocabulary controls: one model satisfies the first answers together",
+  "argument_id": "d9ec6f9a-eaf6-4e54-b8cf-009aaf67730f",
+  "challenge_module": "TruthCore.Results.Floor.VocabularyChecks.Challenge",
+  "solution_module": "TruthCore.Results.Floor.VocabularyChecks.Solution",
+  "theorem": "TruthCore.Results.Floor.VocabularyChecks.controls",
+  "comparator_config": "results/3365119e-c071-479b-9343-1f9b9781d73e/comparator.json",
+  "status": "solution-present",
+  "description": "Controls of the floor vocabulary. The main theorem is joint satisfiability of the floor's first answers. The Comparator configuration also checks, as companions, a model for each rival (the two laws of the vocabulary refute none of them), the denial theorems that need no axiom, and the adapters that prove an older floor statement, with its open predicate filled from the vocabulary, the same as the vocabulary's statement. No axiom is used. A model is a fact about one formal interpretation and establishes no premise."
+}

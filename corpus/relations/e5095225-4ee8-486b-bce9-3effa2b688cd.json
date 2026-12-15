@@ -6,5 +6,5 @@
   "predicate": "alternative_to",
   "object_kind": "statement",
   "object_id": "0bfa281e-c810-419a-8b2f-47e093680c3f",
-  "note": "The denial: `TruthCore.Floor.nothingIsTrue_iff`. `TruthCore.Floor.Models.nothingIsTrue_has_model` shows that the vocabulary does not refute it, in a model where something exists."
+  "note": "The denial: `TruthCore.Floor.nothingIsTrue_iff`. `TruthCore.Floor.Models.nothingIsTrue_has_model` shows that the vocabulary does not refute it, in a model where something exists. Registered: result 3365119e checks `TruthCore.Results.Floor.VocabularyChecks.nothingIsTrue_iff`, `TruthCore.Results.Floor.VocabularyChecks.nothingIsTrue_has_model`, each a restatement proved by the theorem named here."
 }

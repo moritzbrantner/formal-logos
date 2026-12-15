@@ -1,0 +1,18 @@
+{
+  "id": "ffd9bf73-ceb6-42ae-a2a8-1f98d9c58b91",
+  "label": "No REASON_6 covers exactly two positions: no REASON_5, or some REASON_5 and each reducible (floor)",
+  "paraphrase": "In the floor vocabulary the statement that no thing has a REASON_6 covers exactly two positions: no thing has a REASON_5, or some thing has a REASON_5 and none has a REASON_6. From the two positions to the statement the proof is direct; the other direction uses classical logic, so this is a theorem of classical logic and no evidence where excluded middle is itself in question. Analyst formulation.",
+  "lean_declaration": "TruthCore.Floor.NormativeDenialCoversTwo",
+  "definition_ids": [
+    "f2282d15-a171-41f1-91f3-5977567528e2",
+    "115ca31b-be99-4fd3-a948-fdd89a2a6cdf",
+    "2cbd4deb-1c38-49db-8031-b07c33b4962a",
+    "8b6fd474-5a88-43bc-b9cd-3adc19dbe65f",
+    "570e376c-2d32-4c4c-ac87-e240c25357c3"
+  ],
+  "connection_plan": {
+    "target_statement_id": "f56b2ee7-c69e-5e3b-85b0-e671d907ba58",
+    "missing_bridge": "A record that f56b2ee7, as the root path uses it, needs a reason in the sense of REASON_6. Then the denial of that reading is the statement that no thing has a REASON_6, and this statement divides that denial into its two positions.",
+    "blocker": "Whether the case needs REASON_6, REASON_5 or only REASON_4 is the queued question irreducibly-normative-reasons on the board; nothing is recorded on it yet."
+  }
+}

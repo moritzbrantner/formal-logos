@@ -1,0 +1,30 @@
+{
+  "id": "db6f99ae-54e4-4b5b-955d-02af97606d3e",
+  "label": "Controls of the floor vocabulary: its first answers hold together in one model",
+  "paraphrase": "One model of the floor vocabulary satisfies together the fourteen statements that the questions of the floor take as their first answers, with the premise that the existence fact of a thing is TRUE_8 where the thing EXISTS_4. This is a fact about one formal model: it shows that those statements are consistent with each other and with the two laws of the vocabulary, and is no evidence that any of them holds. Analyst formulation.",
+  "lean_declaration": "TruthCore.Floor.Models.JointlySatisfiable",
+  "definition_ids": [
+    "05c2f94c-8445-407b-908c-f38933ad3e6f",
+    "33ac209a-4c9a-41a8-b7fd-a5783c007f83",
+    "a7a55ac5-6f04-4528-972a-1bcba98207d3",
+    "14151ca5-e5aa-496a-8dba-e80035549b80",
+    "b0899a74-8995-4714-82f8-ba87e2cb4157",
+    "a89e8369-53bb-4bf2-b7f2-00c55e5ba232",
+    "4fcde320-7d7d-4cc7-bd58-03795b5e6bfc",
+    "2f754bd5-4f83-4933-92c0-e94419d9caea",
+    "75eb609f-7f4a-4d1d-aeef-269667b69187",
+    "3e7aa438-d334-4234-81f5-84a379d5d93b",
+    "3ed3ddd8-4317-4181-bf4a-43aaddef3377",
+    "60d480ce-9ba5-4f0e-ac71-da30cacd58dd",
+    "66670a6a-4db6-447c-80b8-ed5a747303c2",
+    "580ff397-cb66-4f73-b57d-29151bb91047",
+    "4cb662c4-152e-4ca7-a64a-9b6e67c8fbe3",
+    "2cbd4deb-1c38-49db-8031-b07c33b4962a",
+    "115ca31b-be99-4fd3-a948-fdd89a2a6cdf",
+    "8b6fd474-5a88-43bc-b9cd-3adc19dbe65f",
+    "f2282d15-a171-41f1-91f3-5977567528e2",
+    "570e376c-2d32-4c4c-ac87-e240c25357c3",
+    "2cf2fe1c-6b6e-4f27-83ad-463b00c4cff9",
+    "c4da15f4-d46d-42e5-946d-3a212354888f"
+  ]
+}

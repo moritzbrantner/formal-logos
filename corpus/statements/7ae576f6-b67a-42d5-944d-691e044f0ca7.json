@@ -1,7 +1,7 @@
 {
   "id": "7ae576f6-b67a-42d5-944d-691e044f0ca7",
   "label": "Some content is both TRUE_8 and false, falsity being truth of the NEGATION_3 (floor vocabulary)",
-  "paraphrase": "Dialetheism: some content is both TRUE_8 and false at the actual world, that is, TRUE_8 together with its NEGATION_3. The rival of non-contradiction. It does not say that every content is true. Stated in the floor vocabulary. Analyst formulation, not attributed.",
+  "paraphrase": "Some content is both TRUE_8 and false at the actual world, that is, TRUE_8 together with its NEGATION_3. The rival of non-contradiction, held by one who says that some contradictions are true. It does not say that every content is true. What the translation loses of that position is listed in the record of NEGATION_3. Stated in the floor vocabulary. Analyst formulation, not attributed.",
   "lean_declaration": "TruthCore.Floor.Dialetheism",
   "definition_ids": [
     "14151ca5-e5aa-496a-8dba-e80035549b80",
@@ -17,7 +17,7 @@
   ],
   "connection_plan": {
     "target_statement_id": "c425f0c5-6c3f-5115-ba04-3e61bd049e3b",
-    "missing_bridge": "A premise that carries a statement about the truth of contents to Lean's own propositions: for the contents concerned, the rule from 'p is TRUE_8' to p, and the reading of NEGATION_3 as NEGATION_1 on them. With it this statement bears on non-contradiction as c425f0c5 states it.",
-    "blocker": "No record states that rule for the floor vocabulary. Whoever holds that no content is TRUE_8 denies its converse, and the question of non-contradiction is queued on the board (docs/investigation.json)."
+    "missing_bridge": "A map from each content concerned to the Lean proposition it expresses, with the rule from 'the content is TRUE_8' to that proposition and with NEGATION_3 read as NEGATION_1 under the map. With these this statement gives a proposition that holds and fails, which Lean's logic excludes, as the target states for the predicates of the case; so the bridge decides against this statement, and whoever holds it rejects the bridge.",
+    "blocker": "The vocabulary has no term for what a content says, so the rule cannot be stated in it; the map would be a further primitive or premise. It is the rival of non-contradiction in the floor vocabulary; the question is queued on the board (docs/investigation.json)."
   }
 }

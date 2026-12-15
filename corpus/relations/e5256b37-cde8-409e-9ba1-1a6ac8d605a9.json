@@ -6,5 +6,5 @@
   "predicate": "alternative_to",
   "object_kind": "statement",
   "object_id": "49086609-0fb3-4ce3-bac2-c19ee5b6acf8",
-  "note": "The denial together with the claim that something exists: `TruthCore.Floor.onlyNonConcreteExist_iff`. `TruthCore.Floor.Models.onlyNonConcreteExist_has_model` shows that the vocabulary does not refute it. It is held only by one who denies that any paradigm of the concrete exists."
+  "note": "The denial together with the claim that something exists: `TruthCore.Floor.onlyNonConcreteExist_iff`. `TruthCore.Floor.Models.onlyNonConcreteExist_has_model` shows that the vocabulary does not refute it. It is held only by one who denies that any paradigm of the concrete exists; no defender is recorded for it. Registered: result 3365119e checks `TruthCore.Results.Floor.VocabularyChecks.onlyNonConcreteExist_iff`, `TruthCore.Results.Floor.VocabularyChecks.onlyNonConcreteExist_has_model`, each a restatement proved by the theorem named here."
 }

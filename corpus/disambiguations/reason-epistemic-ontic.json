@@ -50,5 +50,6 @@
       "definition_id": "f2282d15-a171-41f1-91f3-5977567528e2",
       "lean_declaration": "TruthCore.Floor.NormativeReason"
     }
-  ]
+  ],
+  "note": "Senses added with the floor vocabulary (2026-12-14). The resolution text predates them and does not mention them. REASON_3 is the floor vocabulary's primitive of a reason why (`TruthCore.Floor.Vocabulary.explains`), with the meaning of the relation from which REASON_1 is defined. REASON_4, REASON_5 and REASON_6 are three layers of an epistemic reason in that vocabulary: being said to have a reason (`TruthCore.Floor.Vocabulary.reason`, a primitive), a REASON_4 that counts in favour of belief, FAVOURS_1 (`TruthCore.Floor.FavouringReason`), and a REASON_5 that is not reducible to descriptive facts (`TruthCore.Floor.NormativeReason`). Each is defined from the one before, so the later implies the earlier and nothing passes the other way without a premise. None of the three is REASON_1, REASON_2 or REASON_3, and no Lean relation between REASON_2 and the three is stated."
 }

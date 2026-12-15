@@ -29,5 +29,6 @@
       "definition_id": "33ac209a-4c9a-41a8-b7fd-a5783c007f83",
       "lean_declaration": "TruthCore.Floor.Vocabulary.trueAt"
     }
-  ]
+  ],
+  "note": "Senses added with the floor vocabulary (2026-12-14). The resolution text predates them and does not mention them. TRUE_8 is truth of a content at a world without relation to a subject, a primitive of the floor vocabulary (`TruthCore.Floor.Vocabulary.trueAt`). It has the meaning of TRUE_1 with a world index, and `TruthCore.Floor.Adapters.somethingIsTrue_iff` and `nothingIsTrue_iff` are the passage between the two. TRUE_2 has no counterpart in that vocabulary."
 }

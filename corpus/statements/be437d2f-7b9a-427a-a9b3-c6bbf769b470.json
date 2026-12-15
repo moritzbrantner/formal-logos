@@ -17,7 +17,7 @@
   ],
   "connection_plan": {
     "target_statement_id": "c425f0c5-6c3f-5115-ba04-3e61bd049e3b",
-    "missing_bridge": "A premise that carries a statement about the truth of contents to Lean's own propositions: for the contents concerned, the rule from 'p is TRUE_8' to p, and the reading of NEGATION_3 as NEGATION_1 on them. With it this statement bears on non-contradiction as c425f0c5 states it.",
-    "blocker": "No record states that rule for the floor vocabulary. Whoever holds that no content is TRUE_8 denies its converse, and the question of non-contradiction is queued on the board (docs/investigation.json)."
+    "missing_bridge": "A map from each content concerned to the Lean proposition it expresses, with the rule from 'the content is TRUE_8' to that proposition and with NEGATION_3 read as NEGATION_1 under the map. With these a content that is TRUE_8 together with its NEGATION_3 would be a proposition that holds and fails, which Lean's logic excludes, as the target states for the predicates of the case; so this statement follows from the bridge, and the bridge carries the weight, not the target.",
+    "blocker": "The vocabulary has no term for what a content says, so the rule cannot be stated in it; the map would be a further primitive or premise. The dialetheist rejects the reading of NEGATION_3 as NEGATION_1, and the question of non-contradiction is queued on the board (docs/investigation.json)."
   }
 }

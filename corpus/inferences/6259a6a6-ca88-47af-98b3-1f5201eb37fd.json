@@ -1,0 +1,10 @@
+{
+  "id": "6259a6a6-ca88-47af-98b3-1f5201eb37fd",
+  "label": "Floor vocabulary: four rivals are denials of their statements, by classical logic (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "4a3ecdb3-b0f4-41a8-b262-be3d0c49c79a",
+  "rule": "Prove each equivalence; the direction from the denial to the rival is by contradiction",
+  "meaning": "From a rival to the denial of its statement the proof is direct. From the denial to the rival it is by contradiction, which uses classical logic. So the rival relations of these four pairs are exact only classically.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

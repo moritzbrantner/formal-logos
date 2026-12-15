@@ -1,7 +1,7 @@
 {
   "id": "39510f84-a0e5-4dc5-8efe-010545174d7a",
-  "label": "Some agent has a REASON_5 and no agent has a REASON_6 (floor vocabulary)",
-  "paraphrase": "There are reasons in the sense of REASON_5 and the support each gives is reducible to descriptive facts: some agent has a REASON_5 to believe some content, and no agent has a REASON_6 to believe any. Stated in the floor vocabulary. Analyst formulation, not attributed.",
+  "label": "Some thing has a REASON_5 and no thing has a REASON_6 (floor vocabulary)",
+  "paraphrase": "There are reasons in the sense of REASON_5, and each is reducible to descriptive facts: some thing has a REASON_5 to believe some content, and no thing has a REASON_6 to believe any. Stated in the floor vocabulary. Analyst formulation, not attributed.",
   "lean_declaration": "TruthCore.Floor.ReducibleFavouring",
   "definition_ids": [
     "f2282d15-a171-41f1-91f3-5977567528e2",
@@ -11,11 +11,12 @@
     "570e376c-2d32-4c4c-ac87-e240c25357c3"
   ],
   "disambiguation_ids": [
-    "a61d3807-50e9-595e-9011-9123fd606a4b"
+    "a61d3807-50e9-595e-9011-9123fd606a4b",
+    "339c6bf8-37f1-5d5e-9f26-3258957443cc"
   ],
   "connection_plan": {
     "target_statement_id": "f56b2ee7-c69e-5e3b-85b0-e671d907ba58",
-    "missing_bridge": "The implications from REASON_6 to REASON_5 and from REASON_5 to REASON_4 (`TruthCore.Floor.thereAreFavouringReasons_of_normative`, `thereAreReasons_of_favouring`, `noFavouringReasons_of_noReasons`, `noNormativeReasons_of_noFavouringReasons`), registered as arguments that relate this statement to the statements in the thin sense.",
-    "blocker": "The theorems are proved in TruthCore/Floor/Vocabulary.lean and are not yet registered as results with a frozen Challenge."
+    "missing_bridge": "Its first part is that some thing has a REASON_5, and its second part is the denial that any thing has a REASON_6. Two steps are missing. First, a registered projection from this statement to its first part; from there result 5663c813 leads to the floor's statement that some thing has a REASON_4. Second, the step from there to f56b2ee7: an argument on the root path that uses f56b2ee7 with its unconstrained relation filled by REASON_4. `TruthCore.Results.Floor.VocabularyChecks.adapter_thereAreReasons_iff` (result 3365119e) shows that f56b2ee7, so filled, is the floor's statement that some thing has a REASON_4; f56b2ee7 itself leaves the relation open, so the adapter alone does not make that statement the one the root path uses.",
+    "blocker": "The arguments on the root path that conclude or use f56b2ee7 each fix their own relation, and none is stated with the vocabulary's. The questions of the floor are moved to the vocabulary one at a time; this one has not been moved. The projection is not yet a registered argument."
   }
 }

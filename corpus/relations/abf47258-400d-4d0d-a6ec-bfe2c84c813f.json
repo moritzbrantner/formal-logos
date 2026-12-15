@@ -6,5 +6,5 @@
   "predicate": "alternative_to",
   "object_kind": "statement",
   "object_id": "c5289e4a-5a12-49dc-afce-b5a915df7fe8",
-  "note": "The denial: `TruthCore.Floor.noNormativeReasons_iff_not`. It covers exactly two positions, `TruthCore.Floor.noNormativeReasons_iff`: that nothing called a reason favours, or that there are favouring reasons and none is irreducibly normative."
+  "note": "The denial: `TruthCore.Floor.noNormativeReasons_iff_not`. It covers exactly two positions, `TruthCore.Floor.noNormativeReasons_iff`: that nothing called a reason favours, or that there are favouring reasons and none is irreducibly normative. Registered: result 3365119e checks `TruthCore.Results.Floor.VocabularyChecks.noNormativeReasons_iff_not`; result b9728994 checks `TruthCore.Results.Floor.VocabularyChecks.noNormativeReasons_iff`, each a restatement proved by the theorem named here."
 }

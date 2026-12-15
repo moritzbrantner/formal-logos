@@ -1,0 +1,18 @@
+{
+  "challenge_module": "TruthCore.Results.Floor.VocabularyChecks.Challenge",
+  "solution_module": "TruthCore.Results.Floor.VocabularyChecks.Solution",
+  "theorem_names": [
+    "TruthCore.Results.Floor.VocabularyChecks.classicalDenials",
+    "TruthCore.Results.Floor.VocabularyChecks.dialetheism_iff_not_nonContradiction",
+    "TruthCore.Results.Floor.VocabularyChecks.someGap_iff_not_bivalence",
+    "TruthCore.Results.Floor.VocabularyChecks.noContingentExistence_iff",
+    "TruthCore.Results.Floor.VocabularyChecks.someMeaningfulNegationNotMeaningful_iff",
+    "TruthCore.Results.Floor.VocabularyChecks.ancestryGap_iff"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}

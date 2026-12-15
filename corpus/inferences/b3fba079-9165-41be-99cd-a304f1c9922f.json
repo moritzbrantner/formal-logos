@@ -1,0 +1,12 @@
+{
+  "id": "b3fba079-9165-41be-99cd-a304f1c9922f",
+  "label": "Some REASON_5, from some REASON_6 (floor vocabulary) (inference)",
+  "input_statement_ids": [
+    "c5289e4a-5a12-49dc-afce-b5a915df7fe8"
+  ],
+  "output_statement_id": "74648dc0-95bc-4bcb-97a7-76ba2c6afcee",
+  "rule": "Project from the stronger statement to the weaker",
+  "meaning": "A REASON_6 is defined as a REASON_5 that is not reducible, so a witness of the premise is a witness of the conclusion. A projection from the stronger statement to the weaker; it supports neither.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

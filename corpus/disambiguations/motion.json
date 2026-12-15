@@ -36,5 +36,6 @@
       "definition_id": "580ff397-cb66-4f73-b57d-29151bb91047",
       "lean_declaration": "TruthCore.Floor.Vocabulary.movedIn"
     }
-  ]
+  ],
+  "note": "Senses added with the floor vocabulary (2026-12-14). The resolution text predates them and does not mention them. MOTION_4 is the broad sense of MOTION_1 as a primitive of the floor vocabulary (`TruthCore.Floor.Vocabulary.movedIn`); `TruthCore.Floor.Adapters.somethingIsMoved_iff` is the passage between the two. It is neither MOTION_2 nor MOTION_3."
 }

@@ -1,7 +1,7 @@
 {
   "id": "6cb32aa4-ce24-4da9-a13c-33e9ddbbad89",
-  "label": "No agent has a REASON_5 to believe any content (floor vocabulary)",
-  "paraphrase": "No agent has a REASON_5 to believe any content: nothing that is called a reason counts in support of any belief. The error theory about reasons says more, that nothing counts in support of any belief at all; this is the part of it about what is called a reason. Stated in the floor vocabulary. Analyst formulation, not attributed.",
+  "label": "No thing has a REASON_5 to believe any content (floor vocabulary)",
+  "paraphrase": "No thing has a REASON_5 to believe any content: nothing that is called a reason counts in favour of any belief (FAVOURS_1). The error theory about reasons says more, that nothing counts in favour of any belief at all; this is the part of it about what is called a reason. Stated in the floor vocabulary. Analyst formulation, not attributed.",
   "lean_declaration": "TruthCore.Floor.NoFavouringReasons",
   "definition_ids": [
     "115ca31b-be99-4fd3-a948-fdd89a2a6cdf",
@@ -9,11 +9,12 @@
     "8b6fd474-5a88-43bc-b9cd-3adc19dbe65f"
   ],
   "disambiguation_ids": [
-    "a61d3807-50e9-595e-9011-9123fd606a4b"
+    "a61d3807-50e9-595e-9011-9123fd606a4b",
+    "339c6bf8-37f1-5d5e-9f26-3258957443cc"
   ],
   "connection_plan": {
     "target_statement_id": "f56b2ee7-c69e-5e3b-85b0-e671d907ba58",
-    "missing_bridge": "The implications from REASON_6 to REASON_5 and from REASON_5 to REASON_4 (`TruthCore.Floor.thereAreFavouringReasons_of_normative`, `thereAreReasons_of_favouring`, `noFavouringReasons_of_noReasons`, `noNormativeReasons_of_noFavouringReasons`), registered as arguments that relate this statement to the statements in the thin sense.",
-    "blocker": "The theorems are proved in TruthCore/Floor/Vocabulary.lean and are not yet registered as results with a frozen Challenge."
+    "missing_bridge": "A record that f56b2ee7, as the root path uses it, is meant with its relation filled by REASON_5. With that filling this statement is its denial (`TruthCore.Results.Floor.VocabularyChecks.noFavouringReasons_iff`, result 3365119e), and `TruthCore.Results.Floor.VocabularyChecks.adapter_noFavouringReasons_iff` (the same result) shows that the older rival record 38f44eff, so filled, is this statement. Then it can be recorded as an alternative to f56b2ee7. Without the filling it is no rival of f56b2ee7: `TruthCore.Results.Floor.VocabularyChecks.noFavouringReasons_has_model` has a REASON_4 and no REASON_5.",
+    "blocker": "The record of 38f44eff links the thin sense (dcbd9590) and names the error theory. Which filling that record and the root path's f56b2ee7 mean has to be settled on those records first, and no older record is relinked in this step. Whether the case needs REASON_6, REASON_5 or only REASON_4 is the queued question irreducibly-normative-reasons on the board; nothing is recorded on it yet."
   }
 }

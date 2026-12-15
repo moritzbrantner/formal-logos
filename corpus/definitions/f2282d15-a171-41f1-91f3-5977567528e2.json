@@ -1,8 +1,8 @@
 {
   "id": "f2282d15-a171-41f1-91f3-5977567528e2",
-  "label": "REASON_6: NormativeReason V a p, in the floor vocabulary: a REASON_5 that favours irreducibly",
+  "label": "REASON_6: NormativeReason V a p, in the floor vocabulary: a REASON_5 not reducible",
   "term": "epistemic reason (floor vocabulary: irreducibly normative sense)",
-  "definition": "`NormativeReason V a p`: a has a REASON_5 to believe p, and that support is not reducible to descriptive facts. REASON_6 is defined in Lean as `FavouringReason V a p ∧ V.irreducible a p`.",
+  "definition": "`NormativeReason V a p`: a has a REASON_5 to believe p, and that FAVOURS_1 is not reducible to descriptive facts. REASON_6, also EXISTENCE_OF_EPISTEMIC_REASONS_THIN_ENCODING_7, is defined in Lean as `FavouringReason V a p ∧ V.irreducible a p`. It is not the older sense that is independent of the subject's preferences (EXISTENCE_OF_EPISTEMIC_REASONS_THIN_ENCODING_3, 603ba4fa): that record says that such independence does not entail that the relation is not reducible, and no Lean relation between the two is stated.",
   "basis": "stipulative",
   "note": "Stipulated for the floor vocabulary (owner direction, 2026-12-14). Defined in Lean from the primitives of TruthCore/Floor/Vocabulary.lean.",
   "lean_declaration": "TruthCore.Floor.NormativeReason"

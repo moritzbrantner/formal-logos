@@ -1,0 +1,12 @@
+{
+  "id": "1abb109d-bd5d-4a04-975b-d69fcb7ac0ee",
+  "label": "An ancestry gap, from an existence fact that nothing EXPLAINS_3 (floor vocabulary) (inference)",
+  "input_statement_ids": [
+    "a2da89b1-b958-461e-a2f3-c6fb9f28ef5d"
+  ],
+  "output_statement_id": "af7ea293-eae5-46fe-9658-081294249f3c",
+  "rule": "Project from the stronger statement to the weaker",
+  "meaning": "An existence fact that nothing EXPLAINS_3 has no ancestor at all, so it has none of the two named kinds. A projection from the stronger statement to the weaker; it supports neither.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

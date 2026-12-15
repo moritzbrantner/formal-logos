@@ -6,5 +6,5 @@
   "predicate": "logically_equivalent_to",
   "object_kind": "statement",
   "object_id": "ef6ba28b-9f42-4798-b939-69429cb34216",
-  "note": "Over a floor vocabulary V, with the older statement taken at the arena built from V and at V's actual world: `TruthCore.Floor.Adapters.someContingentExistence_iff`, by unfolding. Two presentations of one statement, not independent evidence."
+  "note": "With the older statement taken at the arena built from V and at V's actual world, the older statement is this one: `TruthCore.Floor.Adapters.someContingentExistence_iff`, by unfolding. The record of the new sense states its meaning to be that of the older one, so these are two presentations of one statement, not independent evidence. Registered: result 3365119e checks `TruthCore.Results.Floor.VocabularyChecks.adapter_someContingentExistence_iff`, each a restatement proved by the theorem named here."
 }

@@ -1,0 +1,12 @@
+{
+  "id": "a1843d50-0622-4e30-82eb-c633d49c3e6d",
+  "label": "No REASON_6, from no REASON_5 (floor vocabulary) (inference)",
+  "input_statement_ids": [
+    "6cb32aa4-ce24-4da9-a13c-33e9ddbbad89"
+  ],
+  "output_statement_id": "ad5c865a-27a2-48c0-b167-d850231e42ad",
+  "rule": "Project from the stronger statement to the weaker",
+  "meaning": "A REASON_6 is defined as a REASON_5 that is not reducible, so where no thing has a REASON_5 none has a REASON_6. A projection from the stronger statement to the weaker; it supports neither.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

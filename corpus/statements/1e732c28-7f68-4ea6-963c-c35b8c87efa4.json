@@ -11,5 +11,10 @@
   ],
   "disambiguation_ids": [
     "620f1cde-0f67-5ecd-a96c-2851588725d5"
-  ]
+  ],
+  "connection_plan": {
+    "target_statement_id": "ef6ba28b-9f42-4798-b939-69429cb34216",
+    "missing_bridge": "The premise that existence facts are true (the floor's statement `TruthCore.Floor.ExistenceFactsTrue`). Under it `TruthCore.Floor.noContingentExistence_iff` makes this statement the denial of the floor's statement that some existence fact is contingent, which `TruthCore.Floor.Adapters.someContingentExistence_iff` relates to ef6ba28b. Without it both can hold: `TruthCore.Floor.Models.contingent_fact_without_contingent_thing`.",
+    "blocker": "The premise is an open statement of the floor: it is an instance of the rule from p to 'p is true', which a recorded rival denies. Until it is granted this statement is about things and opposes no statement about contents, so no rival relation is recorded for it."
+  }
 }

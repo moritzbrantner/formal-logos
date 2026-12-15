@@ -1,12 +1,13 @@
 {
   "id": "84a42b9e-a99b-44a5-9483-e45298620a41",
-  "label": "No agent has a REASON_4 to believe any content (floor vocabulary)",
-  "paraphrase": "No agent has a REASON_4 to believe any content: no one stands to any content in a relation called having a reason. The rival of the statement that there are reasons in the thin sense. Stated in the floor vocabulary. Analyst formulation, not attributed.",
+  "label": "No thing has a REASON_4 to believe any content (floor vocabulary)",
+  "paraphrase": "No thing has a REASON_4 to believe any content: no thing is in a situation in which ordinary talk says that it has a reason to believe a content. The rival of the statement that there are reasons in the thin sense. Stated in the floor vocabulary. Analyst formulation, not attributed.",
   "lean_declaration": "TruthCore.Floor.NoReasons",
   "definition_ids": [
     "2cbd4deb-1c38-49db-8031-b07c33b4962a"
   ],
   "disambiguation_ids": [
-    "a61d3807-50e9-595e-9011-9123fd606a4b"
+    "a61d3807-50e9-595e-9011-9123fd606a4b",
+    "339c6bf8-37f1-5d5e-9f26-3258957443cc"
   ]
 }

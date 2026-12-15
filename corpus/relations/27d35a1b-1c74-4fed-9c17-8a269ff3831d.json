@@ -6,5 +6,5 @@
   "predicate": "logically_equivalent_to",
   "object_kind": "statement",
   "object_id": "f625ad83-909e-52e2-b74a-92b0725c1629",
-  "note": "Over a floor vocabulary V, with the older statement taken at a truth semantics whose unindexed truth is truth at V's actual world, whatever its truth for an agent: `TruthCore.Floor.Adapters.somethingIsTrue_iff`, by unfolding. Two presentations of one statement, not independent evidence."
+  "note": "With the older statement taken at a truth semantics whose unindexed truth is truth at V's actual world, whatever its truth for an agent, the older statement is this one: `TruthCore.Floor.Adapters.somethingIsTrue_iff`, by unfolding. The record of the new sense states its meaning to be that of the older one, so these are two presentations of one statement, not independent evidence. Registered: result 3365119e checks `TruthCore.Results.Floor.VocabularyChecks.adapter_somethingIsTrue_iff`, each a restatement proved by the theorem named here."
 }

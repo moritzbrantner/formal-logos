@@ -6,5 +6,5 @@
   "predicate": "logically_equivalent_to",
   "object_kind": "statement",
   "object_id": "f56b2ee7-c69e-5e3b-85b0-e671d907ba58",
-  "note": "Over a floor vocabulary V, with the older statement's free relation taken to be V.reason, the thin sense the older record states: `TruthCore.Floor.Adapters.thereAreReasons_iff`, by unfolding. Two presentations of one statement, not independent evidence."
+  "note": "With the older statement's unconstrained relation filled by V.reason, the older statement is this one: `TruthCore.Floor.Adapters.thereAreReasons_iff`, by unfolding. V.reason is one filling of that relation, not the sense of the older record, which gives the relation no meaning sentence (dcbd9590); `TruthCore.Floor.Adapters.thereAreFavouringReasons_iff` fills the same parameter with the favouring sense. The relation holds for this filling only. The adapter shows that the older statement with this filling is the floor's statement. It does not show that the older record meant this sense. Registered: result 3365119e checks `TruthCore.Results.Floor.VocabularyChecks.adapter_thereAreReasons_iff`, `TruthCore.Results.Floor.VocabularyChecks.adapter_thereAreFavouringReasons_iff`, each a restatement proved by the theorem named here."
 }

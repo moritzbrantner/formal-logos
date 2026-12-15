@@ -6,5 +6,5 @@
   "predicate": "alternative_to",
   "object_kind": "statement",
   "object_id": "c5289e4a-5a12-49dc-afce-b5a915df7fe8",
-  "note": "One of the two positions that deny it (`TruthCore.Floor.noNormativeReasons_iff`): favouring reduces to descriptive facts. `TruthCore.Floor.Models.reducibleFavouring_has_model` shows that the vocabulary does not refute it."
+  "note": "One of the two positions that deny it (`TruthCore.Floor.noNormativeReasons_iff`): favouring reduces to descriptive facts. `TruthCore.Floor.Models.reducibleFavouring_has_model` shows that the vocabulary does not refute it. Registered: result b9728994 checks `TruthCore.Results.Floor.VocabularyChecks.noNormativeReasons_iff`; result 3365119e checks `TruthCore.Results.Floor.VocabularyChecks.reducibleFavouring_has_model`, each a restatement proved by the theorem named here."
 }

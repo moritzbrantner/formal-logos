@@ -6,5 +6,5 @@
   "predicate": "alternative_to",
   "object_kind": "statement",
   "object_id": "fb8104e1-cd52-4b3c-a474-00c8c19d5b06",
-  "note": "The denial: `TruthCore.Floor.noReasons_iff`. `TruthCore.Floor.Models.noReasons_has_model` shows that the vocabulary does not refute it. A bare denial; no defender is recorded for it."
+  "note": "The denial: `TruthCore.Floor.noReasons_iff`. `TruthCore.Floor.Models.noReasons_has_model` shows that the vocabulary does not refute it. No defender is recorded for the thin denial. The older record 38f44eff names Streumer's error theory; by the header of TruthCore/Floor/Adapters.lean that record is the error theory's statement only with its open relation filled by the favouring sense (`TruthCore.Floor.Adapters.noFavouringReasons_iff`), so no equivalence between this statement and 38f44eff is recorded. Registered: result 3365119e checks `TruthCore.Results.Floor.VocabularyChecks.noReasons_iff`, `TruthCore.Results.Floor.VocabularyChecks.noReasons_has_model`, `TruthCore.Results.Floor.VocabularyChecks.adapter_noFavouringReasons_iff`, each a restatement proved by the theorem named here."
 }

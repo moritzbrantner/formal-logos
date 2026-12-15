@@ -1,7 +1,7 @@
 {
   "id": "74648dc0-95bc-4bcb-97a7-76ba2c6afcee",
-  "label": "Some agent has a REASON_5 to believe some content (floor vocabulary)",
-  "paraphrase": "There are epistemic reasons in the sense of REASON_5: some agent has something called a reason to believe some content that counts in support of believing it. Stated in the floor vocabulary. Analyst formulation.",
+  "label": "Some thing has a REASON_5 to believe some content (floor vocabulary)",
+  "paraphrase": "There are epistemic reasons in the sense of REASON_5: some thing has something called a reason to believe some content, and what it has counts in favour of its believing that content (FAVOURS_1). Stated in the floor vocabulary. Analyst formulation.",
   "lean_declaration": "TruthCore.Floor.ThereAreFavouringReasons",
   "definition_ids": [
     "115ca31b-be99-4fd3-a948-fdd89a2a6cdf",
@@ -9,11 +9,12 @@
     "8b6fd474-5a88-43bc-b9cd-3adc19dbe65f"
   ],
   "disambiguation_ids": [
-    "a61d3807-50e9-595e-9011-9123fd606a4b"
+    "a61d3807-50e9-595e-9011-9123fd606a4b",
+    "339c6bf8-37f1-5d5e-9f26-3258957443cc"
   ],
   "connection_plan": {
     "target_statement_id": "f56b2ee7-c69e-5e3b-85b0-e671d907ba58",
-    "missing_bridge": "The implications from REASON_6 to REASON_5 and from REASON_5 to REASON_4 (`TruthCore.Floor.thereAreFavouringReasons_of_normative`, `thereAreReasons_of_favouring`, `noFavouringReasons_of_noReasons`, `noNormativeReasons_of_noFavouringReasons`), registered as arguments that relate this statement to the statements in the thin sense.",
-    "blocker": "The theorems are proved in TruthCore/Floor/Vocabulary.lean and are not yet registered as results with a frozen Challenge."
+    "missing_bridge": "Result 5663c813 carries this statement to the floor's statement that some thing has a REASON_4. What is missing is the step from there to f56b2ee7: an argument on the root path that uses f56b2ee7 with its unconstrained relation filled by REASON_4. `TruthCore.Results.Floor.VocabularyChecks.adapter_thereAreReasons_iff` (result 3365119e) shows that f56b2ee7, so filled, is the floor's statement that some thing has a REASON_4; f56b2ee7 itself leaves the relation open, so the adapter alone does not make that statement the one the root path uses.",
+    "blocker": "The arguments on the root path that conclude or use f56b2ee7 each fix their own relation, and none is stated with the vocabulary's. The questions of the floor are moved to the vocabulary one at a time; this one has not been moved."
   }
 }

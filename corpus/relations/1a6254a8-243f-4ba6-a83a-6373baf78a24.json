@@ -6,5 +6,5 @@
   "predicate": "alternative_to",
   "object_kind": "statement",
   "object_id": "18b2e824-539a-42f5-a788-18ba2a53f2dd",
-  "note": "The denial: `TruthCore.Floor.nothingExists_iff`. `TruthCore.Floor.Models.nothingExists_has_model` shows that the vocabulary does not refute it. A bare denial; no defender is recorded for it."
+  "note": "The denial: `TruthCore.Floor.nothingExists_iff`. `TruthCore.Floor.Models.nothingExists_has_model` shows that the vocabulary does not refute it. The board records the older statement 82441670, to which `TruthCore.Floor.Adapters.nothingExists_iff` relates this one, as the answer 'Turner: there is structure without things' (docs/investigation.json, question some-thing-exists); attribution is deferred. Registered: result 3365119e checks `TruthCore.Results.Floor.VocabularyChecks.nothingExists_iff`, `TruthCore.Results.Floor.VocabularyChecks.nothingExists_has_model`, `TruthCore.Results.Floor.VocabularyChecks.adapter_nothingExists_iff`, each a restatement proved by the theorem named here."
 }

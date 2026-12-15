@@ -14,8 +14,8 @@
     "620f1cde-0f67-5ecd-a96c-2851588725d5"
   ],
   "connection_plan": {
-    "target_statement_id": "56f68b40-9737-59a0-8cac-5610980a1547",
-    "missing_bridge": "A premise that whatever is CONCRETE_AND_ABSTRACT_10 has its own act of existence (CONCRETE_AND_ABSTRACT_6). Under it `TruthCore.Floor.Adapters.somethingConcreteExists_iff` and `onlyNonConcreteExist_iff` carry this statement to the older statements.",
-    "blocker": "Two earlier reviews (issues #1524 and #2418) hold that whether the older statement's open predicate has the reading CONCRETE_AND_ABSTRACT_6 is itself an open question; no record supplies the premise."
+    "target_statement_id": "041d5260-f45c-4a20-bee6-1fcabdf727cb",
+    "missing_bridge": "A premise that whatever has its own act of existence (CONCRETE_AND_ABSTRACT_6) is CONCRETE_AND_ABSTRACT_10. Under it this statement gives that nothing that EXISTS_4 has its own act of existence, which is the older rival 041d5260 in the sense its record gives. 2d9807a5 states that direction for the older profile's open predicate, which `TruthCore.Floor.Adapters.profile` fills with CONCRETE_AND_ABSTRACT_10. `TruthCore.Floor.Adapters.onlyNonConcreteExist_iff` already gives the older rival's Lean form at the vocabulary's own predicate, without the sense.",
+    "blocker": "No argument composes 2d9807a5 with this statement, and two earlier reviews (issues #1524 and #2418) hold that the reading of the older statement's open predicate is itself an open question."
   }
 }

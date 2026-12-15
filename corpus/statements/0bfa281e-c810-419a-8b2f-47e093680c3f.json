@@ -13,7 +13,7 @@
   ],
   "connection_plan": {
     "target_statement_id": "c425f0c5-6c3f-5115-ba04-3e61bd049e3b",
-    "missing_bridge": "A premise that carries a statement about the truth of contents to Lean's own propositions: for the contents concerned, the rule from 'p is TRUE_8' to p, and the reading of NEGATION_3 as NEGATION_1 on them. With it this statement bears on non-contradiction as c425f0c5 states it.",
-    "blocker": "No record states that rule for the floor vocabulary. Whoever holds that no content is TRUE_8 denies its converse, and the question of non-contradiction is queued on the board (docs/investigation.json)."
+    "missing_bridge": "A map from each content concerned to the Lean proposition it expresses, with the rule from that proposition to 'the content is TRUE_8'. With these this statement follows from any proposition that holds and has a content, for instance the target, which Lean proves. The older equivalent f625ad83 is itself outside the root's typed component.",
+    "blocker": "The vocabulary has no term for what a content says, so the rule cannot be stated in it; the map would be a further primitive or premise. The rival, that no content is TRUE_8, rejects exactly this rule."
   }
 }

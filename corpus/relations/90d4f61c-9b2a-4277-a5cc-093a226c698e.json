@@ -6,5 +6,5 @@
   "predicate": "alternative_to",
   "object_kind": "statement",
   "object_id": "e8ef7ff4-95dd-479e-a21b-1da6673c1b62",
-  "note": "The denial: `TruthCore.Floor.ancestryGap_iff`, classical in one direction. `TruthCore.Floor.Models.bruteContingentExistence_has_model` gives a model of the stronger brute case."
+  "note": "The denial: `TruthCore.Floor.ancestryGap_iff`, classical in one direction. `TruthCore.Floor.Models.bruteContingentExistence_has_model` gives a model of the stronger brute case. Registered: result 152b004d checks `TruthCore.Results.Floor.VocabularyChecks.ancestryGap_iff`; result 3365119e checks `TruthCore.Results.Floor.VocabularyChecks.bruteContingentExistence_has_model`, each a restatement proved by the theorem named here."
 }

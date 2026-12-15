@@ -2,7 +2,7 @@
   "id": "a7a55ac5-6f04-4528-972a-1bcba98207d3",
   "label": "Existence fact in the floor vocabulary: V.existence x, the content that x exists",
   "term": "existence fact (floor vocabulary)",
-  "definition": "`V.existence x`: the content that x exists. A primitive of the floor vocabulary with one law: where the existence fact of x is TRUE_8, x EXISTS_4. The converse is a separate premise, recorded as a statement of the floor.",
+  "definition": "`V.existence x`: the content that x exists. A primitive of the floor vocabulary with one law: where the existence fact of x is TRUE_8, x EXISTS_4. The converse is a separate premise, recorded as a statement of the floor. It has the meaning of the older existence fact of an individual (c83201a5), and `TruthCore.Floor.Adapters.arena` passes it in as that field. It supposes that 'x exists' is a content for each thing; the view that existence is no predicate of a named individual is not represented, a named loss of the translation.",
   "basis": "stipulative",
   "note": "Stipulated for the floor vocabulary (owner direction, 2026-12-14). The meaning sentence, examples, exclusions and what is not assumed are those of the doc comment of the field in TruthCore/Floor/Vocabulary.lean.",
   "lean_declaration": "TruthCore.Floor.Vocabulary.existence",

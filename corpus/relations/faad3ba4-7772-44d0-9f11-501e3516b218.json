@@ -6,5 +6,5 @@
   "predicate": "alternative_to",
   "object_kind": "statement",
   "object_id": "74648dc0-95bc-4bcb-97a7-76ba2c6afcee",
-  "note": "The denial: `TruthCore.Floor.noFavouringReasons_iff`. `TruthCore.Floor.Models.noFavouringReasons_has_model` shows that the vocabulary does not refute it."
+  "note": "The denial: `TruthCore.Floor.noFavouringReasons_iff`. `TruthCore.Floor.Models.noFavouringReasons_has_model` shows that the vocabulary does not refute it. Registered: result 3365119e checks `TruthCore.Results.Floor.VocabularyChecks.noFavouringReasons_iff`, `TruthCore.Results.Floor.VocabularyChecks.noFavouringReasons_has_model`, each a restatement proved by the theorem named here."
 }

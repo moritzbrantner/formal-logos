@@ -6,5 +6,5 @@
   "predicate": "logically_equivalent_to",
   "object_kind": "statement",
   "object_id": "dfee0762-9fc0-401b-bdec-11e74a3763d6",
-  "note": "Over a floor vocabulary V, with the older premise taken at the arena built from V: `TruthCore.Floor.Adapters.coherent_iff`. The older premise has two halves; the half from the truth of an existence fact to existence is a law of the vocabulary, so only this half remains a premise. Two presentations of one statement, not independent evidence."
+  "note": "With the older premise taken at the arena built from V: `TruthCore.Floor.Adapters.coherent_iff`. The older premise has two halves; the half from the truth of an existence fact to existence is a law of the vocabulary, so over a vocabulary the older premise and this statement are equivalent. Apart from that law this statement is one half of the older premise and weaker than it. Registered: result 3365119e checks `TruthCore.Results.Floor.VocabularyChecks.adapter_coherent_iff`, each a restatement proved by the theorem named here."
 }

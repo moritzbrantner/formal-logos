@@ -2,7 +2,7 @@ import { expect, test } from "bun:test";
 import { readdirSync, readFileSync } from "node:fs";
 import path from "node:path";
 import {
-  LEVEL_NAMES, meaningReport, nextQuestions, problems, resolveRecord, restatedReport, tally, testsProved,
+  LEVEL_NAMES, meaningReport, nextQuestions, problems, resolveRecord, tally, testsProved, vocabularyReport,
   type Facts, type Investigation, type RecordIndex,
 } from "./investigation";
 import { getFacts, getInvestigation, getMethodText, getRecordIndex } from "./investigation-data";
@@ -35,7 +35,39 @@ const facts: Facts = {
   ],
   hasLean: (name) => ["T.Field", "T.Wrapper"].includes(name),
   uses: (declaration) => ({ "T.UsesField": ["T.Field"], "T.OpenPredicate": [], "T.Unrelated": ["T.Other"] } as Record<string, string[]>)[declaration],
+  equivalents: () => [],
 };
+
+test("a floor statement counts as restated only through a recorded equivalence to a statement of the vocabulary", () => {
+  const V = "TruthCore.Floor.Vocabulary.term";
+  const own: Facts = {
+    ...facts,
+    definitions: [{ id: "dddd5555-0000", lean_declaration: V }, { id: "dddd1111-0000", lean_declaration: "T.Field" }],
+    statements: [
+      { id: "aaaa1111-0000", definition_ids: ["dddd1111-0000"], lean_declaration: "T.UsesField" },
+      { id: "aaaa2222-0000", definition_ids: ["dddd1111-0000"], lean_declaration: "T.OpenPredicate" },
+      { id: "bbbb1111-0000", definition_ids: ["dddd5555-0000"], lean_declaration: "TruthCore.Floor.New" },
+      { id: "bbbb2222-0000", definition_ids: [], lean_declaration: "TruthCore.Floor.Unlinked" },
+      { id: "bbbb3333-0000", definition_ids: ["dddd5555-0000"], lean_declaration: "TruthCore.Floor.Other" },
+    ],
+    senses: [{ definition_id: "dddd5555-0000", label: "TERM_5", lean_declaration: V, tagged: [] }],
+    uses: (declaration) => ({ "TruthCore.Floor.New": [V], "TruthCore.Floor.Unlinked": [V], "TruthCore.Floor.Other": [], "T.UsesField": ["T.Field"] } as Record<string, string[]>)[declaration],
+    equivalents: (id) => ({ "aaaa1111-0000": ["bbbb1111-0000"], "aaaa2222-0000": ["aaaa1111-0000"] } as Record<string, string[]>)[id] ?? [],
+  };
+  const row = { term: "t", uses: [{ sense: "dddd1111", statements: ["aaaa1111", "aaaa2222"] }], vocabulary: [V], challenged: false, note: "" };
+  expect(vocabularyReport({ ...row, vocabulary: undefined }, own)).toBeUndefined();
+  expect(vocabularyReport(row, own)).toEqual({
+    statements: ["bbbb1111", "bbbb2222"],
+    // The records and Lean's report must agree in both directions.
+    missing: [
+      `statement bbbb2222 uses ${V} and does not link its definition`,
+      `statement bbbb3333 links the definition of ${V}, which its Lean type does not use`,
+    ],
+    restated: ["aaaa1111"],
+    // An equivalence to a statement outside the vocabulary restates nothing.
+    notRestated: ["aaaa2222"],
+  });
+});
 
 test("a term's state is read from what the Lean statements use", () => {
   const row = { term: "t", uses: [{ sense: "dddd1111", statements: ["aaaa1111"] }], challenged: false, note: "" };
@@ -115,11 +147,17 @@ test("the recorded investigation is coherent with the corpus and the method", ()
   expect(counts.meaningInLean).toBe(states.filter((state) => state === "in Lean").length);
   expect(counts.meaningInLean + counts.meaningByTag).toBeLessThanOrEqual(counts.meaningTotal);
   expect(counts.accepted + counts.blocked + counts.tied + counts.assumed + counts.queued).toBe(data.questions.length);
-  // A term with declarations in the floor vocabulary is restated there, and Lean's
-  // report bears the restatement out: each listed statement uses the sense's declaration.
+  // What the floor vocabulary has for a term is read off the corpus: every statement of
+  // the vocabulary links exactly the terms its Lean type uses, and a statement of the
+  // floor counts as restated only where a recorded equivalence ties it to one of them.
   for (const row of data.meaning) {
-    if (row.vocabulary?.length) expect([row.term, restatedReport(row, corpusFacts)]).toEqual([row.term, { state: "in Lean", missing: [], byTag: [] }]);
+    const report = vocabularyReport(row, corpusFacts);
+    if (!row.vocabulary?.length) continue;
+    expect([row.term, report?.missing]).toEqual([row.term, []]);
+    expect(report?.statements.length).toBeGreaterThan(0);
+    expect([...(report?.restated ?? []), ...(report?.notRestated ?? [])].sort()).toEqual([...new Set(row.uses.flatMap((use) => use.statements))].sort());
   }
+  expect(counts.restated).toBeLessThanOrEqual(counts.inVocabulary);
   // The level names shown on the pages are the ones the binding method defines.
   const method = parseMarkdown(getMethodText());
   const levels = method.find((block) => block.kind === "table" && plainText(block.head[0]) === "Level");
