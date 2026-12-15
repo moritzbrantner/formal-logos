@@ -182,7 +182,8 @@ const FLOOR = "TruthCore.Floor.";
  *   uses one of those declarations.
  * - `missing`: where the records and Lean's report disagree about them.
  * - `stated`: the term's own statements, the ones the verdicts rest on, that
- *   are themselves among `statements`. The question has been moved for these.
+ *   are themselves among `statements`. Whether the question's answers name
+ *   them is computed apart (`vocabularyStanding`); nothing here ties the two.
  * - `restated` and `notRestated`: the rest of the term's own statements, by
  *   whether a recorded equivalence ties each to one of `statements`. Without
  *   one, the vocabulary's statements are new statements in a new sense and
@@ -238,8 +239,10 @@ export function vocabularyReport(row: MeaningRow, facts: Facts) {
 
 /**
  * Whether a question is stated in the floor vocabulary: every answer names at
- * least one statement, and each statement an answer names is declared in
- * `TruthCore.Floor`. Computed from the records; `missing` says what is not.
+ * least one statement, and each statement an answer names is declared under
+ * `TruthCore.Floor` (the vocabulary, its models and its adapters; that an
+ * answer names a statement of the vocabulary itself is for the reviewer).
+ * Computed from the records; `missing` says what is not.
  * It says where the answers are stated. It is no finding that a verdict holds.
  */
 export function vocabularyStanding(question: Question, facts: Facts): { moved: boolean; missing: string[] } {
@@ -259,36 +262,45 @@ export function vocabularyStanding(question: Question, facts: Facts): { moved: b
 export const CHECK_NAMES = ["Contradiction", "Cannot be held", "Self-undermining", "Arbitrary exception", "Explains less", "Costs more"] as const;
 
 /**
- * Where the recorded check results separate two answers, read in the order of
- * the checks (`docs/method.md`, Verdict).
+ * Where the recorded check results separate two answers, by the rule of
+ * `docs/method.md` (Verdict): stop at the first check where they differ.
  *
- * - `conditional`: the first check the loser fails only with bridges while
- *   the winner passes it. Whoever grants those bridges has the pair decided
- *   there.
- * - `unconditional`: the first check the loser fails with no bridge while the
- *   winner passes it, every earlier check being tested on both. The pair is
- *   decided there at the latest, whatever becomes of the bridges before it.
- * - `problem`: why the results do not give that reading (an untested check
- *   first, or a check the winner fails).
+ * - `check`: the first check the loser fails and the winner passes. A check
+ *   that is untested on the loser and that the winner passes does not stop
+ *   the reading, because it cannot reverse the comparison once the loser
+ *   fails a later check the winner passes (method, Verdict).
+ * - `bridges`: the further premises that failure needs. The method lists
+ *   them as conditions of the verdict.
+ * - `withoutBridges`: the first check the loser fails with no bridge and the
+ *   winner passes. This is information for the reader and no rule of the
+ *   method: the method does not say what a failure is worth to someone who
+ *   does not grant its bridges.
+ * - `problem`: why the results give no decision (a check untested on the
+ *   winner first, a check the winner fails, or no difference).
  *
  * It reads what the board records. Whether a recorded fail is a real one is
  * the judgment of the worker and the reviewer.
  */
-export function decision(winner: Answer, loser: Answer): { conditional?: number; unconditional?: number; problem?: string } {
+export function decision(winner: Answer, loser: Answer): { check?: number; bridges?: string[]; withoutBridges?: number; problem?: string } {
   const at = (answer: Answer, check: number) => (answer.checks ?? []).find((entry) => entry.check === check);
-  let conditional: number | undefined;
+  let first: { check: number; bridges: string[] } | undefined;
   for (let check = 1; check <= CHECK_NAMES.length; check += 1) {
     const won = at(winner, check)?.result ?? "untested";
     const lost = at(loser, check);
-    const lostResult = lost?.result ?? "untested";
-    if (won === "fail") return { conditional, problem: `the preferred answer fails check ${check}` };
-    if (won === "untested" || lostResult === "untested") return { conditional, problem: `check ${check} is untested before any failure without bridges` };
-    if (lostResult === "fail") {
-      if (!lost?.bridges?.length) return { conditional, unconditional: check };
-      conditional ??= check;
+    if (won === "fail") {
+      if (!first) return { problem: `the preferred answer fails check ${check}` };
+      break;
+    }
+    if (won === "untested") {
+      if (!first) return { problem: `check ${check} is untested on the preferred answer before any difference` };
+      break;
+    }
+    if (lost?.result === "fail") {
+      first ??= { check, bridges: lost.bridges ?? [] };
+      if (!lost.bridges?.length) return { ...first, withoutBridges: check };
     }
   }
-  return { conditional, problem: conditional ? undefined : "no check separates the two answers" };
+  return first ?? { problem: "no check separates the two answers" };
 }
 
 /** The tests of a queue item that a Lean theorem settles. */
@@ -351,19 +363,28 @@ export function problems(data: Investigation, index: RecordIndex, facts: Facts):
         for (const theorem of check.theorems ?? []) if (!facts.hasLean(theorem)) found.push(`${question.id}: Lean has no theorem ${theorem}`);
       }
     }
+    const decided = question.status === "accepted";
+    if (decided && vocabularyStanding(question, facts).moved && question.answers.some((answer) => !answer.checks?.length)) {
+      found.push(`${question.id} is stated in the floor vocabulary with a verdict, and an answer carries no check results`);
+    }
     for (const loser of question.answers.filter((answer) => answer.verdict === "rejected" && answer.checks)) {
       const winner = accepted.length === 1 ? accepted[0] : undefined;
       if (!winner?.checks) continue;
       const read = decision(winner, loser);
-      const where = read.unconditional ?? read.conditional;
-      if (where === undefined) found.push(`${question.id}: "${loser.text}" is rejected and ${read.problem}`);
-      else {
-        for (const answer of [winner, loser]) {
-          if (!answer.decided?.startsWith(`check ${where}`)) found.push(`${question.id}: the checks of "${answer.text}" decide at check ${where}; the row says ${answer.decided ?? "nothing"}`);
-        }
-        if (read.unconditional === undefined && !winner.conditions?.length) {
-          found.push(`${question.id}: every recorded failure of "${loser.text}" needs a bridge, and the accepted answer lists no condition`);
-        }
+      if (read.check === undefined) {
+        found.push(`${question.id}: "${loser.text}" is rejected and ${read.problem}`);
+        continue;
+      }
+      for (const answer of [winner, loser]) {
+        if (!answer.decided?.startsWith(`check ${read.check}`)) found.push(`${question.id}: the checks of "${answer.text}" first differ at check ${read.check}; the row says ${answer.decided ?? "nothing"}`);
+      }
+      for (const bridge of read.bridges ?? []) {
+        if (!winner.conditions?.includes(bridge)) found.push(`${question.id}: the failure at check ${read.check} needs a bridge that the accepted answer does not list as a condition: ${bridge}`);
+      }
+      // Level 1 is "ran every check" (method, The bar), and the price is read from the later checks.
+      for (const answer of [winner, loser]) {
+        const tested = (answer.checks ?? []).filter((check) => check.result !== "untested").length;
+        if (answer.level >= 1 && tested < CHECK_NAMES.length) found.push(`${question.id}: "${answer.text}" is at level ${answer.level} with ${tested} of ${CHECK_NAMES.length} checks run`);
       }
     }
   }

@@ -61,7 +61,7 @@ function AnswerRow({ answer, resolve }: { answer: Answer; resolve: Resolve }) {
     {answer.conditions?.length ? <p className="mt-1 text-sm"><span className="font-medium">On the condition:</span> {answer.conditions.join(" ")}</p> : null}
     {answer.price && !answer.price.startsWith("none") ? <p className="mt-1 text-sm"><span className="font-medium">Price:</span> {answer.price}</p> : null}
     {answer.checks?.length ? <ul className="mt-2 text-sm">{answer.checks.map((check) => <li className="mt-2" key={check.check}>
-      <span className="font-medium">Check {check.check}, {CHECK_NAMES[check.check - 1].toLowerCase()}: {check.result}{check.bridges?.length ? " for whoever grants the bridge" : ""}.</span>{" "}
+      <span className="font-medium">Check {check.check}{CHECK_NAMES[check.check - 1] ? `, ${CHECK_NAMES[check.check - 1].toLowerCase()}` : ""}: {check.result}{check.bridges?.length ? ", given the bridges below" : ""}.</span>{" "}
       {check.account} <Records refs={resolve(check.records ?? [])} />
       {check.theorems?.map((theorem) => <span className="font-mono text-xs text-[var(--muted)]" key={theorem}> {theorem}</span>)}
       {check.bridges?.length ? <ul className="mt-1 list-disc pl-5">{check.bridges.map((bridge) => <li key={bridge}><span className="font-medium">Bridge:</span> {bridge}</li>)}</ul> : null}

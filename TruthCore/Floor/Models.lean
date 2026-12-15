@@ -329,10 +329,12 @@ theorem noReasons_has_model :
 
 /-- The thin denial of reasons leaves favouring open: there is a model in
 which no thing has a reason in the thin sense and something still counts in
-favour of a belief. So what the thin denial removes is every reason, in each
-of the three senses, and not whatever favours a belief without being called a
-reason, such as a reliable faculty with no evidence the subject can point
-to. -/
+favour of a belief. So the thin denial does not entail that nothing favours a
+belief. That it leaves no reason in any of the three senses is
+`noFavouringReasons_of_noReasons` with
+`noNormativeReasons_of_noFavouringReasons`. The reliable faculty named in the
+header of the vocabulary is the intended reading of such favouring; the model
+does not represent it. -/
 theorem noReasons_with_favouring_has_model :
     ∃ V : Vocabulary Bool Bool (Bool → Bool) Unit, NoReasons V ∧ ∃ a p, V.favours a p :=
   ⟨{ base with reason := fun _ _ => False }, fun _ _ h => h, true, fun _ => true, rfl⟩

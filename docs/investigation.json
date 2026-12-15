@@ -91,7 +91,7 @@
     {
       "id": "irreducibly-normative-reasons",
       "question": "Is some epistemic reason irreducibly normative?",
-      "why": "The accepted verdict on epistemic reasons reaches the thin reading only: some agent has something called a reason. Whether anything counts in favour of a belief, and whether such favouring reduces to descriptive facts, has not been compared. The error theory denies the first; its denial is weaker than the one already rejected.",
+      "why": "The accepted verdict on epistemic reasons reaches the thin reading only: some thing has what ordinary talk calls a reason. Whether anything counts in favour of a belief, and whether such favouring reduces to descriptive facts, has not been compared. The error theory denies the first. The part of its denial that the vocabulary states, that nothing called a reason favours, is weaker than the thin denial already rejected; the thin denial does not entail that nothing favours at all.",
       "unblocks": [],
       "source": "docs/reviews/pr-2465.md"
     },
@@ -237,7 +237,7 @@
             {
               "check": 1,
               "result": "pass",
-              "account": "No argument is recorded that it contradicts itself or an accepted proposition. It holds in one model together with the other first answers of the vocabulary, so the vocabulary's law does not refute it.",
+              "account": "It does not contradict itself: it holds in one model together with the other first answers of the vocabulary, so the vocabulary's laws do not refute it. Read for this: the recorded assessment of the older statement f56b2ee7, attempt 7a269548 (eight global epistemic challenges against it) and the labels of the other attempts that name these statements. None argues that it contradicts an accepted proposition.",
               "records": [
                 "3365119e"
               ]
@@ -245,20 +245,40 @@
             {
               "check": 2,
               "result": "pass",
-              "account": "No argument is recorded that it cannot be asserted or believed."
+              "account": "Read as for check 1. No recorded argument says that it cannot be coherently asserted or believed."
             },
             {
               "check": 3,
               "result": "pass",
-              "account": "No argument is recorded that it removes the reasons for holding it. It says that some thing has one."
+              "account": "Read as for check 1. No recorded argument says that it removes the reasons for holding it or the reliability of what produced it. It says that some thing has a reason."
+            },
+            {
+              "check": 4,
+              "result": "pass",
+              "account": "It states no general principle from which a case is exempted."
+            },
+            {
+              "check": 5,
+              "result": "pass",
+              "account": "Read as for check 1. No recorded argument says that it leaves unexplained something the rival explains."
+            },
+            {
+              "check": 6,
+              "result": "pass",
+              "account": "The one recorded argument of cost was made for the earlier wording. It charges the commitment to irreducibly normative reasons, which the error theory does without. The thin answer does not carry that commitment: its sense does not assume that what is called a reason favours belief or that favouring is irreducible. So the argument does not reach it. No other argument of cost is recorded."
             }
           ],
           "verdict": "accepted",
-          "decided": "check 3, by failure",
+          "decided": "check 2, by failure",
           "level": 1,
-          "price": "Not evaluated for the thin sense: checks 4 to 6 were not consulted. For the earlier wording, about irreducibly normative reasons, check 6 was recorded as favouring the rival.",
-          "conditions": [],
-          "note": "Moved to the floor vocabulary on 2026-12-15. Both answers are statements of the vocabulary, and the term is its primitive for the thin sense. The earlier row was decided at check 2 on one condition, about belief. That condition is now a bridge of the failure at check 2. The rival fails check 3 with no bridge, so the verdict does not rest on it. The comparison in this wording has been run by one worker; its level is that of the review recorded for this row. The arguments on the root path still use the older statement with relations of their own; none is stated with the vocabulary's."
+          "price": "None: no check after the second favours the rival. The price of the earlier row, that check 6 favours the rival, was recorded for the wording about irreducibly normative reasons and does not reach the thin answer; see check 6.",
+          "conditions": [
+            "Whoever believes that no thing has a reason in the thin sense believes that this entails that he has no evidence, indication or argument for that belief.",
+            "Nobody fails to believe what he believes to be entailed by his own beliefs.",
+            "Nobody can coherently believe a content while believing that he has no evidence, indication or argument for it. Möller and Lillehammer (2015, section 2) dispute the stronger form, that nobody can believe it at all, and grant a version about rational belief.",
+            "Nobody can coherently assert a content that he cannot coherently believe."
+          ],
+          "note": "Moved to the floor vocabulary on 2026-12-15: both answers are statements of the vocabulary, and the term is its primitive for the thin sense. The verdict is decided at check 2, as before. The one condition of the earlier row is now the four bridges of that failure. The rival also fails check 3, with no bridge on the reading stated there. Whether the verdict then holds for someone who grants none of the bridges of check 2 the method does not say: it does not say what a failure is worth to whoever rejects its bridges. That is a question about the method's rule, for the owner. The two answers exhaust the question given excluded middle for the first, which is a working assumption. The comparison in this wording is at level 1. Its challenge is committed; the reviewer read Möller and Lillehammer in full and Streumer only as they quote him, and level 2 needs a reviewer who read the primary source of the strongest opposing argument. The arguments on the root path still use the older statement with relations of their own; none is stated with the vocabulary's."
         },
         {
           "text": "No thing has an epistemic reason in the thin sense: no thing has evidence, an indication or an argument for any content. A bare denial, recorded so that the answers cover the question; no defender is recorded.",
@@ -268,41 +288,57 @@
           "checks": [
             {
               "check": 1,
-              "result": "fail",
-              "account": "It does not contradict itself or the vocabulary's law: it has a model. For whoever grants the bridge it contradicts the accepted answer \"Some belief has evidential support\". That step is not in Lean, because the vocabulary has no term for belief or for support.",
-              "bridges": [
-                "A belief that has evidential support is held by a thing that has evidence for its content."
-              ],
+              "result": "pass",
+              "account": "It does not contradict itself or the vocabulary's laws: it has a model. One lead is not used here. For whoever grants that a belief with evidential support is held by a thing that has evidence for its content, it contradicts the accepted answer \"Some belief has evidential support\". A verdict of the floor uses nothing accepted beforehand, and that accepted answer has no statement record and no linked sense, so the bridge would also have to fix what evidential support means. The corpus has a named premise from evidence to a thin reason, stated for a logic of justification and not for beliefs with support.",
               "theorems": [
-                "TruthCore.Floor.Models.noReasons_has_model"
+                "TruthCore.Floor.Models.noReasons_has_model",
+                "TruthCore.Logic.JustificationLogic.EvidenceReasonBridge"
               ]
             },
             {
               "check": 2,
               "result": "fail",
-              "account": "Whoever believed it would, by the first bridge, believe that he has no evidence, indication or argument for it. By the second he could not then believe it. So nobody can believe it. That does not show it false. The step is not in Lean, because the vocabulary has no term for belief.",
+              "account": "Whoever believed it would, by the first two bridges, believe that he has no evidence, indication or argument for it. By the third he could not then coherently believe it, and by the fourth he could not coherently assert it. So nobody can coherently assert or believe it. That does not show it false. The steps are not in Lean, because the vocabulary has no term for belief or assertion.",
               "bridges": [
-                "Whoever believes that no thing has a reason in the thin sense believes that he has none for that belief.",
-                "Nobody can believe a content while believing that he has no evidence, indication or argument for it. The earlier row recorded this condition for the wider wording, as disputed by Lillehammer and Möller."
+                "Whoever believes that no thing has a reason in the thin sense believes that this entails that he has no evidence, indication or argument for that belief.",
+                "Nobody fails to believe what he believes to be entailed by his own beliefs.",
+                "Nobody can coherently believe a content while believing that he has no evidence, indication or argument for it. Möller and Lillehammer (2015, section 2) dispute the stronger form, that nobody can believe it at all, and grant a version about rational belief.",
+                "Nobody can coherently assert a content that he cannot coherently believe."
               ]
             },
             {
               "check": 3,
               "result": "fail",
-              "account": "If it is so, then no thing has a reason to believe any content: none in the thin sense, none that favours and none that is irreducibly normative. That covers any content that states the answer. So it leaves no reason for holding it in any of the three recorded senses. The first is what the answer says; the other two follow by verified results. It does not remove whatever favours a belief without being called a reason, such as a reliable faculty with no evidence the subject can point to: a model has no reason in the thin sense and something that favours a belief. Check 3 is read as failing an answer that removes every reason for it, whatever other support remains.",
+              "account": "If it is so, then no thing has a reason to believe any content in any of the three senses of the floor vocabulary, each of which includes being called a reason: none in the thin sense, none that favours and none that is irreducibly normative. The first is what the answer says; the other two follow by verified results. That covers any content that states the answer. An older result says the same step for a free relation, and a relation on it calls the step an objection that does not count against truth; here it counts as a failure of check 3, which is about what can be supported and claims nothing about falsity. The reading: check 3 fails an answer that removes every reason for it, whatever other support remains, and a reason is taken in a sense of the floor vocabulary. On that reading the failure needs no bridge. For whoever counts as a reason whatever favours a belief, it needs the bridge that whatever favours a belief is evidence, an indication or an argument: one model has no reason in the thin sense and something that favours a belief.",
               "records": [
                 "1b716555",
-                "63f18d72"
+                "63f18d72",
+                "ec80b13d"
               ],
               "theorems": [
                 "TruthCore.Floor.Models.noReasons_with_favouring_has_model"
               ]
+            },
+            {
+              "check": 4,
+              "result": "pass",
+              "account": "It denies a reason to every thing alike and exempts no case. No defender is recorded whose practice could show an exemption."
+            },
+            {
+              "check": 5,
+              "result": "pass",
+              "account": "No recorded argument says that it leaves unexplained something the first answer explains."
+            },
+            {
+              "check": 6,
+              "result": "pass",
+              "account": "No recorded argument says that it needs a commitment without independent support that the first answer does not need."
             }
           ],
           "verdict": "rejected",
-          "decided": "check 3",
+          "decided": "check 2",
           "level": 1,
-          "note": "The rejection does not show the answer false. It says more than Streumer's error theory, which denies reasons that favour or that are irreducibly normative and grants that people have what is called a reason. His position belongs to the queued question about irreducibly normative reasons. The older record 38f44eff names his theory; no equivalence between it and this statement is recorded, so it is not listed here."
+          "note": "The rejection does not show the answer false. It says more than the error theory about reasons, which denies that anything counts in favour of a belief and does not deny that people are in the situations in which ordinary talk says they have a reason. Attribution to Streumer is not pinned. The older record 38f44eff names him and links the thin sense; it is owed a correction, and no equivalence between it and this statement is recorded, so it is not listed here. This question and the question whether any belief has evidential support are near neighbours: with the thin sense read as having evidence, an indication or an argument, the bridge named at check 1 is one half of what relates them."
         }
       ]
     },
@@ -777,8 +813,8 @@
         "TruthCore.Floor.FavouringReason",
         "TruthCore.Floor.NormativeReason"
       ],
-      "challenged": false,
-      "note": "The thin sense, a primitive of the floor vocabulary: having evidence, an indication or an argument, which ordinary talk calls having a reason to believe. Whether that counts in favour of believing is not said. The favouring sense and the irreducibly normative sense are definitions from it and belong to the queued question, where Streumer's position is stated in them. The older statements f56b2ee7 and 38f44eff take an unconstrained relation; a recorded equivalence ties the first to the vocabulary's statement at this filling."
+      "challenged": true,
+      "note": "The thin sense, a primitive of the floor vocabulary: having evidence, an indication or an argument, which ordinary talk calls having a reason to believe. Whether that counts in favour of believing is not said. The favouring sense and the irreducibly normative sense are definitions from it and belong to the queued question, where the error theory is to be stated; the vocabulary has the part of it about what is called a reason and no statement that nothing favours at all. Two caveats of the earlier row were removed. One said that the linked sense was thin and Streumer's position not stated in his own sense: this question no longer puts his position forward as an answer. The other said that the Lean declaration of the definition was a thesis about the term: the sense now linked names the primitive itself. The older statements f56b2ee7 and 38f44eff take an unconstrained relation; a recorded equivalence ties the first to the vocabulary's statement at this filling."
     },
     {
       "term": "negation",
@@ -933,7 +969,7 @@
       "used_by": "normative-reasons"
     },
     {
-      "text": "The two answers about reasons in the thin sense are each other's denial: no thing has such a reason exactly when it is not the case that some thing has one. No axiom is used.",
+      "text": "The two answers about reasons in the thin sense are each other's denial: no thing has such a reason exactly when it is not the case that some thing has one. No axiom is used. That the two exhaust the question needs excluded middle for the first answer, which is a working assumption.",
       "records": [],
       "theorems": [
         "TruthCore.Floor.noReasons_iff"
@@ -949,7 +985,7 @@
       "used_by": "normative-reasons"
     },
     {
-      "text": "The thin denial of reasons leaves favouring open: one model has no reason in the thin sense and something that favours a belief. A model shows consistency in one formal interpretation and is no evidence for or against a statement.",
+      "text": "The thin denial of reasons does not entail that nothing favours a belief: one model has no reason in the thin sense and something that favours. A model shows consistency in one formal interpretation and is no evidence for or against a statement.",
       "records": [],
       "theorems": [
         "TruthCore.Floor.Models.noReasons_with_favouring_has_model"
@@ -1021,8 +1057,8 @@
     {
       "date": "2026-12-15",
       "title": "The first question stated in the floor vocabulary",
-      "change": "The question about epistemic reasons in the thin sense now has both answers as statements of the floor vocabulary, and the board computes that. Each answer carries its check results with the bridges each failure needs. Read in order they decide at check 3 with no bridge, so the earlier condition about belief became a bridge of the failure at check 2. The comparison in this wording was run by one worker, so the row is at level 1 until its challenge is recorded. The arguments on the root path still use the older statement.",
-      "source": "docs/investigation.json"
+      "change": "The question about epistemic reasons in the thin sense now has both answers as statements of the floor vocabulary, and the board computes that. Each answer carries the results of the six checks with the bridges each failure needs. The verdict is decided at check 2, as before, and its one earlier condition is now four named bridges. The rival also fails check 3, with no bridge on one stated reading of that check. The comparison in this wording is at level 1: its reviewer read one of the two primary sources. The arguments on the root path still use the older statement.",
+      "source": "docs/reviews/pr-0000.md"
     }
   ]
 }
