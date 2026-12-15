@@ -1058,7 +1058,7 @@
       "date": "2026-12-15",
       "title": "The first question stated in the floor vocabulary",
       "change": "The question about epistemic reasons in the thin sense now has both answers as statements of the floor vocabulary, and the board computes that. Each answer carries the results of the six checks with the bridges each failure needs. The verdict is decided at check 2, as before, and its one earlier condition is now four named bridges. The rival also fails check 3, with no bridge on one stated reading of that check. The comparison in this wording is at level 1: its reviewer read one of the two primary sources. The arguments on the root path still use the older statement.",
-      "source": "docs/reviews/pr-0000.md"
+      "source": "docs/reviews/pr-2470.md"
     }
   ]
 }
