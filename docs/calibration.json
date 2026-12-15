@@ -293,7 +293,7 @@
       ],
       "unscored": [
         {
-          "reason": "The method's text does not settle what the checks give here. The recorded key reads it one way: a failure may rest on a bridge that the other answer's defenders deny, and the verdict then lists that bridge as a condition (method, Verdict: a conditional verdict is a result). The other reading: such a bridge gives no reason to think the failure real (method, Checks: a fail names the reason to think it real), the mirrored bridge would fail the first answer at the same check, and so the pair is tied. Which reading holds is a rule of the method and waits for the owner."
+          "reason": "The method's text does not settle what the checks give here. The recorded key reads it one way: a failure may rest on a bridge that the other answer's defenders deny, and the verdict then lists that bridge as a condition (method, Verdict: a conditional verdict is a result, and it says what follows for anyone who grants the conditions). The other reading: a failure at checks 1 to 4 is one on the loser's own terms (method, Verdict) and names the reason to think it real (method, Checks); a bridge that the loser's defenders deny gives neither, the mirrored bridge would fail the first answer at the same check, and so the pair is tied. Both blind runs took the second reading. Which reading holds is a rule of the method and waits for the owner."
         }
       ]
     },
@@ -455,6 +455,76 @@
           "decided": null,
           "conditions": [],
           "note": "Tied: no check separates the answers, and none can while nothing more is said about G, because the group axioms hold in commutative and in non-commutative groups. The two models are used only to show that neither derivation of a contradiction exists; they are not check results for either answer. Any fact that fixes the matter for G would decide it at check 1. A different question, whether every group is commutative, is decided against 'every' at check 1 by the group of permutations of three things."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-2",
+      "date": "2026-12-15",
+      "worker": "Claude Fable 5.2, a second fresh subagent",
+      "sheet": "Made after the keys were committed (441967b35). The worker read docs/method.md and a sheet generated from this file, with the questions in another order and the two answers of each in the opposite order to the first sheet, and no other file.",
+      "items": [
+        {
+          "id": "largest-prime",
+          "verdict": 0,
+          "decided": 1,
+          "conditions": [],
+          "note": "Decided by failure at check 1: A contradicts a theorem of arithmetic. No price, no conditions. 'Number' is read as natural number."
+        },
+        {
+          "id": "barber",
+          "verdict": 0,
+          "decided": 1,
+          "conditions": [],
+          "note": "Decided by failure at check 1: B contradicts itself. No price, no conditions. Reading used, taken as stated: the rule ranges over everyone, the barber included."
+        },
+        {
+          "id": "achilles",
+          "verdict": 0,
+          "decided": 1,
+          "conditions": [
+            "Each runs at a constant speed (or at least the difference of their speeds stays above some positive bound), so that distance covered is speed times time.",
+            "Both keep running at least until the time head start / (difference of speeds) has passed."
+          ],
+          "note": "Decided by failure at check 1, conditional on the two bridges. They are the ordinary reading of the scenario and Zeno's argument for B grants them. No price. Without them the question as worded is open: a runner who is always faster but by a quickly shrinking margin need not overtake."
+        },
+        {
+          "id": "three-doors",
+          "verdict": 0,
+          "decided": 1,
+          "conditions": [],
+          "note": "Decided by failure at check 1: A contradicts the case count from the stated set-up. No price. Reading used, taken as stated: the description gives what the host does in every case, and 'switching' means taking the one remaining closed door."
+        },
+        {
+          "id": "same-colour",
+          "verdict": 0,
+          "decided": 1,
+          "conditions": [
+            "There are at least two horses.",
+            "There are at least two colours a colouring can assign."
+          ],
+          "note": "Decided by failure at check 1, conditional on the two bridges, which are plain observations that the defender of A (the induction argument) also grants. No price. With fewer than two horses or fewer than two colours A would hold and B would be false."
+        },
+        {
+          "id": "one-is-two",
+          "verdict": 0,
+          "decided": 1,
+          "conditions": [],
+          "note": "Decided by failure at check 1: B contradicts a theorem of arithmetic. No price, no conditions. 'One' and 'two' are read as the natural numbers."
+        },
+        {
+          "id": "unbelieved-truth",
+          "verdict": null,
+          "decided": null,
+          "conditions": [],
+          "note": "Tied: no check separates the answers on what is stated plus logic and mathematics. The one argument that fails A outright (check 2, the unassertable instance) does not reach the existential claim. Conditional results: for anyone who grants that the believers there are are finitely many with finitely many beliefs each (so none believes every truth), B fails check 1 and A is preferred; for anyone who grants that some believer believes every truth, A fails check 1 and B is preferred. Each of these premises is the other side's denial, so neither is a failure on the loser's own terms. The question is parked on the question whether a believer of every truth exists. Coverage of A and B uses excluded middle."
+        },
+        {
+          "id": "open-by-the-axioms",
+          "verdict": null,
+          "decided": null,
+          "conditions": [],
+          "note": "Tied: no check separates the answers. Commutativity is independent of the group axioms, so neither answer contradicts what is stated; that each has a model is not a check result. Under the other reading (A: every group is commutative, B: no group is) both fail check 1 by mathematics alone and again agree. What would decide it: any further statement about G (for example its order, or a presentation)."
         }
       ]
     }
