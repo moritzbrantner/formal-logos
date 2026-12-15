@@ -56,6 +56,19 @@ generated from [investigation.json](investigation.json).
   `corpus/floor-amendments.json` lists it with the committed review. It
   compares text; changes that enter through older modules the adapters
   fill from are not seen.
+- [PR #2470](https://github.com/moritzbrantner/formal-logos/pull/2470),
+  [challenged](reviews/pr-2470.md), moves the first question to the
+  vocabulary: epistemic reasons in the thin sense. Both answers are
+  statements of the vocabulary and carry the result of each of the six
+  checks. The denial fails check 1 given one bridge, check 2 for full
+  belief given four, and check 3 with none on one stated reading; the
+  verdict is decided at check 1, at level 1. The board computes which
+  questions are stated in
+  the vocabulary and where the recorded checks first differ. The
+  procedure is in
+  [agent operations](agent-operations.md#moving-a-question-to-the-floor-vocabulary).
+  The arguments on the root path still use the older statement. The
+  doc comment of `NoReasons` was corrected by the first amendment.
 
 The floor page counts a term as fixed only when the Lean type of each
 listed statement uses the sense's declaration. The open terms and their
@@ -66,11 +79,12 @@ ties to a statement of the vocabulary.
 
 Next, in order:
 
-1. Move the questions of the floor to the vocabulary's statements, one
-   question at a time. Each move needs a record that the root path's
-   statement is used with the vocabulary's filling; the connection plans
-   of #2468 name that record for each statement. Each loss of a
-   translation then becomes a condition of the verdict that uses it.
+1. Move the remaining questions of the floor to the vocabulary's
+   statements, one question at a time, by the procedure above. Each
+   move still needs a record that the root path's statement is used
+   with the vocabulary's filling; the connection plans of #2468 name
+   that record for each statement. Each loss of a translation then
+   becomes a condition of the verdict that uses it.
 2. Verdicts for the premises the five tests name, on the first and
    second target of the board.
 3. A fixed set of puzzles with known answers as a calibration of the
@@ -88,6 +102,13 @@ the direct half of each of the six classical equivalences could be
 registered on its own without axioms; the sense bridges on the strength
 results record projections that hold by definition, which the bridge
 rule in the corpus model does not provide for.
+
+Owed from #2470 ([review and re-check](reviews/pr-2470.md)): a check
+of the corrections made after the re-check, for level 2 (the second
+reviewer read Streumer's paper of 2013); `evidential-support` run again
+with recorded checks; the correction of `38f44eff`; registration of
+`noReasons_with_favouring_has_model`; the checks the board does not yet
+make, listed at the end of the review.
 
 Owed from #2465 ([review and re-check](reviews/pr-2465.md)): the
 queued question on irreducibly normative reasons; "by tag" restricted
@@ -334,6 +355,12 @@ what can discriminate the alternatives at the proposed beginning.
 ## Waiting for the owner
 
 - Which #2145 lane follows lane 1.
+- A rule of the method ([review of #2470](reviews/pr-2470.md), D1):
+  when the first failure of a rejected answer needs bridges and a later
+  check fails with none, is the verdict conditional on those bridges, as
+  the text now reads, or does it also hold for someone who grants none
+  of them? The board records the first reading; the row's note names
+  the later failures.
 
 ## Current conclusion on rational assent
 

@@ -2,14 +2,15 @@ import type { Metadata } from "next";
 
 import { InvestigationNav, Mark, QuestionCard, Records } from "@/components/investigation";
 import Link from "@/components/link";
-import { testsProved } from "@/lib/investigation";
-import { getInvestigation, getRecordIndex, resolveAll } from "@/lib/investigation-data";
+import { testsProved, vocabularyStanding } from "@/lib/investigation";
+import { getFacts, getInvestigation, getRecordIndex, resolveAll } from "@/lib/investigation-data";
 
 export const metadata: Metadata = { title: "The board — Formal Logos" };
 
 export default function BoardPage() {
   const data = getInvestigation();
   const index = getRecordIndex();
+  const facts = getFacts();
   const resolve = (prefixes: string[]) => resolveAll(index, prefixes);
   const byId = new Map(data.questions.map((question) => [question.id, question]));
   const targets = data.questions.filter((question) => question.group.startsWith("target"));
@@ -38,13 +39,13 @@ export default function BoardPage() {
     <section className="record-section">
       <h2 className="font-serif text-2xl">The targets</h2>
       <p className="mt-3 max-w-3xl">The questions the queue is currently aimed at. <Mark value="blocked" /> and <Mark value="tied" /> questions are parked with a note on what would reopen them; work continues elsewhere.</p>
-      {targets.map((question) => <QuestionCard key={question.id} question={question} resolve={resolve} />)}
+      {targets.map((question) => <QuestionCard key={question.id} moved={vocabularyStanding(question, facts).moved} question={question} resolve={resolve} />)}
     </section>
 
     <section className="record-section">
       <h2 className="font-serif text-2xl">Floor and assumptions</h2>
       <p className="mt-3 max-w-3xl">Explained on the <Link className="link-quiet" href="/investigation/floor">floor page</Link>; listed here so the board is complete.</p>
-      {floor.map((question) => <QuestionCard key={question.id} question={question} resolve={resolve} />)}
+      {floor.map((question) => <QuestionCard key={question.id} moved={vocabularyStanding(question, facts).moved} question={question} resolve={resolve} />)}
     </section>
 
     <section className="record-section">

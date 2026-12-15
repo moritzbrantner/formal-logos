@@ -456,8 +456,8 @@ Three questions, one for each sense. -/
 def ThereAreReasons (V : Vocabulary World Thing Content Respect) : Prop :=
   ∃ a p, V.reason a p
 
-/-- Rival in the thin sense: no one stands to any content in a relation called
-having a reason. -/
+/-- Rival in the thin sense: no thing is in a situation in which ordinary talk
+says that it has a reason to believe a content. -/
 def NoReasons (V : Vocabulary World Thing Content Respect) : Prop :=
   ∀ a p, ¬ V.reason a p
 
