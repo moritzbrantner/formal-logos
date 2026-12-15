@@ -175,6 +175,16 @@ Owner direction (2026-11-07): an argument's words may have several meanings, and
 - **Display and naming.** `truth dossier` and `context` show sense labels next to statements, definitions and arguments. `scripts/sense_labels.py` (`record_sense_labels`) returns any record's term → sense-label map, for naming and label checks.
 - **Opaque ids for new records.** Validators that required a readable prefix (`DEF-`, `DISAMB-`, `MODEL-`, `ATTEMPT-`, `CONFIG-`, `scaffold_result.py --id`) also accept a lowercase uuid4, in Python and in `truth check`.
 
+## Freeze of the floor vocabulary
+
+The floor vocabulary (`TruthCore/Floor`) is what later work is stated in, so what it already says is frozen (owner decision, 2026-12-15). `python3 scripts/floor_freeze.py check --base <REV>` compares the base revision with the working tree and fails when an entry frozen at the base has changed or is gone. Preflight and CI run it on every PR.
+
+- **Frozen in Lean:** every declaration in `TruthCore/Floor/*.lean` that is not a theorem (structure, definition, inductive type, instance and the like), as source text with its doc comment and attributes, read after the `variable`, `universe` and `set_option` lines above it. The doc comment is part of the entry because a primitive's meaning is given there. A structure is one entry, so a new field of `Vocabulary`, whether a primitive or a law, is a change.
+- **Frozen in records:** for every definition and statement record whose `lean_declaration` is under `TruthCore.Floor.`, the fields `label`, `lean_declaration`, and `term`, `definition` and `basis` (definition) or `paraphrase` (statement). Notes, links and connection plans stay free.
+- **Free:** new declarations, new files and new records; theorems and their proofs. A theorem that a result restates is held by that result's frozen Challenge.
+- **A change is made by an amendment.** Append an entry to `corpus/floor-amendments.json` with `target`, `from`, `to` (the digests the failing check prints; `to` is `null` for a removal), `date`, `reason` and `review`, the committed review file (`docs/reviews/pr-NNNN.md`) of the PR that makes the change. The list only grows: an earlier entry is never edited or removed, and a new entry must match a change in the same PR. A new sense is a new declaration and a new record, and needs no amendment; changing what an existing sense says does.
+- **What the check does not see.** It compares text. A change of meaning that enters from outside `TruthCore/Floor` (an older module that an adapter fills from, an `open` line, Mathlib) is not caught, and a declaration renamed without other change shows as a removal. A passing check is no finding that a declaration means what its doc comment says; that is the reviewer's judgment. The check fails on a top-level construct it does not know instead of skipping it.
+
 ## Lexicon
 
 `corpus/lexicon/<uuid>.json` holds one record per lemma (#1652). The lexicon
