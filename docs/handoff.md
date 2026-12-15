@@ -14,7 +14,9 @@ The existence of God and the explicit bridges to divine attributes ([AGENTS.md, 
 
 The [method of investigation](method.md) is binding. Its pages are
 `/investigation`, `/investigation/floor` and `/investigation/board`,
-generated from [investigation.json](investigation.json).
+generated from [investigation.json](investigation.json), and
+`/investigation/calibration`, generated from
+[calibration.json](calibration.json).
 
 - [PR #2464](https://github.com/moritzbrantner/formal-logos/pull/2464)
   (method, coherence proof, pages) merged as `4c1c86f79`.
@@ -69,6 +71,18 @@ generated from [investigation.json](investigation.json).
   [agent operations](agent-operations.md#moving-a-question-to-the-floor-vocabulary).
   The arguments on the root path still use the older statement. The
   doc comment of `NoReasons` was corrected by the first amendment.
+  Merged as `e05c21a9f`.
+- [PR #2471](https://github.com/moritzbrantner/formal-logos/pull/2471),
+  [challenged and re-checked](reviews/pr-2471.md), adds the
+  [calibration set](agent-operations.md#the-calibration-set): eight
+  questions settled in `TruthCore/Logic/Calibration.lean`, the check
+  results the author takes the method to give, and three runs by fresh
+  workers without the key. It tests how a worker applies the method to
+  well-known puzzles; it cannot show the method wrong. The first run
+  showed three keys that left out premises their theorems take, and the
+  challenge showed a fourth key wrong; the page says which questions
+  count for which run. The corrections made after the re-check are not
+  re-checked. Every run is by one model.
 
 The floor page counts a term as fixed only when the Lean type of each
 listed statement uses the sense's declaration. The open terms and their
@@ -87,8 +101,7 @@ Next, in order:
    becomes a condition of the verdict that uses it.
 2. Verdicts for the premises the five tests name, on the first and
    second target of the board.
-3. A fixed set of puzzles with known answers as a calibration of the
-   method, then wider floor work.
+3. Wider floor work.
 4. Three small repairs to the tooling, in one PR: `truth check` reports
    every error in one run; a record names the spec that generates it;
    page-only changes skip the long verification.
@@ -102,6 +115,14 @@ the direct half of each of the six classical equivalences could be
 registered on its own without axioms; the sense bridges on the strength
 results record projections that hold by definition, which the bridge
 rule in the corpus model does not provide for.
+
+Owed from #2471 ([review and re-check](reviews/pr-2471.md)): a run by
+another model, with the sheet as the only file the worker can reach; a
+comparison of the conditions a run lists with the bridges of the key;
+coverage of the answers in Lean. The rule its procedure states for a
+failure that needs a bridge (a reason to think the bridge holds, and
+the same test for the mirrored derivation) is the method's text applied
+to the set; the rows of the board have not been read against it.
 
 Owed from #2470 ([review and re-check](reviews/pr-2470.md)): a check
 of the corrections made after the re-check, for level 2 (the second
