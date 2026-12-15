@@ -47,7 +47,9 @@ def base : Vocabulary Bool Bool (Bool → Bool) Unit where
   existsAt := fun w x => ex w x = true
   trueAt := fun w p => p w = true
   neg := fun p w => !p w
-  trueAt_neg_neg := by intro w p; simp
+  trueAt_neg_neg := fun w p => by
+    show (!!p w) = true ↔ p w = true
+    cases p w <;> exact Iff.rfl
   existence := fun x w => ex w x
   existsAt_of_trueAt_existence := fun _ _ h => h
   explains := fun _ r f => r = (fun w => ex w false) ∧ f = (fun w => ex w true)
@@ -142,25 +144,34 @@ theorem base_contingentExistenceHasAncestor : ContingentExistenceHasAncestor bas
 theorem base_bivalence : Bivalence base := by
   intro p _
   show p true = true ∨ (!p true) = true
-  cases p true <;> simp
+  cases p true
+  · exact Or.inr rfl
+  · exact Or.inl rfl
 
 theorem base_meaningClosedUnderNegation : MeaningClosedUnderNegation base := by
   intro p h h'
   apply h
   have h'' : (!p true) = (!p false) := h'
-  cases hp : p true <;> cases hq : p false <;> simp_all
+  revert h''
+  cases p true <;> cases p false <;> intro h'' <;> first | rfl | exact Bool.noConfusion h''
 
 /-- The first answer to each question holds in one model, together with the
-premise from existence to truth. In that model no predicate is constant: some
-thing is concrete and some is not, some content is meaningful and some is
-not, and so on. -/
-theorem paired_statements_jointly_satisfiable :
-    ∃ V : Vocabulary Bool Bool (Bool → Bool) Unit,
-      ExistenceFactsTrue V ∧ SomethingIsTrue V ∧ NonContradiction V ∧ Bivalence V ∧
-      SomethingExists V ∧ SomeContingentExistence V ∧ SomethingChanges V ∧
-      SomethingIsMoved V ∧ SomethingConcreteExists V ∧ ThereAreReasons V ∧
-      ThereAreFavouringReasons V ∧ ThereAreNormativeReasons V ∧
-      MeaningClosedUnderNegation V ∧ ContingentExistenceHasAncestor V := by
+premise from existence to truth. A fact about one formal model: the statements
+are consistent with each other and with the laws of the vocabulary. It is no
+evidence that any of them is true. -/
+def JointlySatisfiable : Prop :=
+  ∃ V : Vocabulary Bool Bool (Bool → Bool) Unit,
+    ExistenceFactsTrue V ∧ SomethingIsTrue V ∧ NonContradiction V ∧ Bivalence V ∧
+    SomethingExists V ∧ SomeContingentExistence V ∧ SomethingChanges V ∧
+    SomethingIsMoved V ∧ SomethingConcreteExists V ∧ ThereAreReasons V ∧
+    ThereAreFavouringReasons V ∧ ThereAreNormativeReasons V ∧
+    MeaningClosedUnderNegation V ∧ ContingentExistenceHasAncestor V
+
+/-- The base model satisfies all of them. In that model no predicate is
+constant: some thing is concrete and some is not, some content is meaningful
+and some is not, and so on. -/
+theorem paired_statements_jointly_satisfiable : JointlySatisfiable := by
+  unfold JointlySatisfiable
   refine ⟨base, base_existenceFactsTrue, ⟨fun _ => true, rfl⟩, ?_, base_bivalence,
     ⟨true, rfl⟩, base_someContingentExistence, ⟨true, rfl⟩, ⟨true, (), rfl⟩,
     ⟨false, rfl, rfl⟩, ⟨true, fun _ => true, rfl⟩, ⟨true, fun _ => true, rfl, rfl⟩,
@@ -169,7 +180,8 @@ theorem paired_statements_jointly_satisfiable :
   rintro p ⟨ht, hf⟩
   have ht' : p true = true := ht
   have hf' : (!p true) = true := hf
-  simp [ht'] at hf'
+  rw [ht'] at hf'
+  exact Bool.noConfusion hf'
 
 /-- The base model is not degenerate in the terms the statements use. -/
 theorem base_not_constant :
@@ -348,6 +360,6 @@ theorem bruteContingentExistence_has_model :
     ⟨true, ⟨rfl, false, trivial, Bool.false_ne_true⟩, fun r h => ?_⟩,
     fun _ => true, fun w => !w, rfl, rfl⟩
   have h' : ex true true = !true := congrFun h.2 true
-  exact absurd h' (by decide)
+  exact Bool.noConfusion h'
 
 end TruthCore.Floor.Models

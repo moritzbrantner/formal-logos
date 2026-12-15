@@ -1,0 +1,18 @@
+{
+  "id": "fb8104e1-cd52-4b3c-a474-00c8c19d5b06",
+  "label": "Some thing has a REASON_4 to believe some content (floor vocabulary)",
+  "paraphrase": "There are epistemic reasons in the thin sense: some thing has a REASON_4 to believe some content. Stated in the floor vocabulary. Analyst formulation.",
+  "lean_declaration": "TruthCore.Floor.ThereAreReasons",
+  "definition_ids": [
+    "2cbd4deb-1c38-49db-8031-b07c33b4962a"
+  ],
+  "disambiguation_ids": [
+    "a61d3807-50e9-595e-9011-9123fd606a4b",
+    "339c6bf8-37f1-5d5e-9f26-3258957443cc"
+  ],
+  "connection_plan": {
+    "target_statement_id": "f56b2ee7-c69e-5e3b-85b0-e671d907ba58",
+    "missing_bridge": "An argument on the root path that uses f56b2ee7 with its unconstrained relation filled by REASON_4. `TruthCore.Results.Floor.VocabularyChecks.adapter_thereAreReasons_iff` (result 3365119e) shows that f56b2ee7, so filled, is the floor's statement that some thing has a REASON_4; f56b2ee7 itself leaves the relation open, so the adapter alone does not make that statement the one the root path uses.",
+    "blocker": "The arguments on the root path that conclude or use f56b2ee7 each fix their own relation, and none is stated with the vocabulary's. The questions of the floor are moved to the vocabulary one at a time; this one has not been moved."
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "id": "da09c2da-3e90-4946-95f5-23060d6b1c97",
+  "label": "An ancestry gap, from an existence fact that nothing EXPLAINS_3 (floor vocabulary)",
+  "argument_id": "2edec564-7dda-4adb-90ae-9acf82cf0094",
+  "challenge_module": "TruthCore.Results.Floor.VocabularyChecks.Challenge",
+  "solution_module": "TruthCore.Results.Floor.VocabularyChecks.Solution",
+  "theorem": "TruthCore.Results.Floor.VocabularyChecks.ancestryGap_of_brute",
+  "comparator_config": "results/da09c2da-3e90-4946-95f5-23060d6b1c97/comparator.json",
+  "status": "solution-present",
+  "description": "Strength order in the floor vocabulary: the premise is the stronger statement and the conclusion the weaker. No axiom is used. It establishes neither statement."
+}

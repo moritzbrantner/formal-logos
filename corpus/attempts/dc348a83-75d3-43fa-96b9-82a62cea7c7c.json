@@ -1,0 +1,26 @@
+{
+  "id": "dc348a83-75d3-43fa-96b9-82a62cea7c7c",
+  "label": "Two relations of the floor vocabulary withdrawn after the challenge",
+  "date": "2026-12-15",
+  "kind": "reading",
+  "outcome": "rejected",
+  "statement_ids": [
+    "84a42b9e-a99b-44a5-9483-e45298620a41",
+    "38f44eff-5a6b-5e0d-a332-353af432ba1a",
+    "1e732c28-7f68-4ea6-963c-c35b8c87efa4",
+    "f7ba231d-7705-46df-8c1b-8f57de1bfe3f"
+  ],
+  "summary": "Two relations recorded with the first version of the vocabulary's records were withdrawn. First, the relation that called the floor's thin denial of reasons logically equivalent to 38f44eff: the adapters prove 38f44eff the same as the thin denial with one filling of its open relation and the same as the denial in the sense of REASON_5 with another, a model separates the two denials, and 38f44eff names the error theory only with the second filling. Second, the relation that recorded the statement that no thing that EXISTS_4 could have failed to exist as an alternative to the statement that some existence fact is contingent: a model satisfies both together, so the first denies a different sense and is not a rival of the second. Its relation to that statement under the premise that existence facts are TRUE_8 is recorded in its connection plan.",
+  "evidence": [
+    "PR-2468"
+  ],
+  "workers": [
+    {
+      "role": "author",
+      "provider": "anthropic",
+      "model": "claude-fable-5-2",
+      "date": "2026-12-15",
+      "pr": "PR-2468"
+    }
+  ]
+}

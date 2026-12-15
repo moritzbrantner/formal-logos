@@ -1,0 +1,12 @@
+{
+  "id": "b551b3f5-b7ee-4164-9cfd-87380a79f53f",
+  "label": "Something changes, in the sense of CHANGE_4 of the floor vocabulary",
+  "paraphrase": "Something changes in the sense of CHANGE_4: some thing varies in some characteristic, quality or relation. Stated in the floor vocabulary. Analyst formulation.",
+  "lean_declaration": "TruthCore.Floor.SomethingChanges",
+  "definition_ids": [
+    "66670a6a-4db6-447c-80b8-ed5a747303c2"
+  ],
+  "disambiguation_ids": [
+    "784f3293-6601-5730-a89a-c0b84d8d8b57"
+  ]
+}

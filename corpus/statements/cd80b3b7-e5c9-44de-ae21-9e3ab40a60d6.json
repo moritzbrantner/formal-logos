@@ -1,0 +1,25 @@
+{
+  "id": "cd80b3b7-e5c9-44de-ae21-9e3ab40a60d6",
+  "label": "Every MEANINGFUL_4 content is TRUE_8 or false, falsity being truth of the NEGATION_3 (floor)",
+  "paraphrase": "Every MEANINGFUL_4 content is TRUE_8 or false at the actual world, where a content is false when its NEGATION_3 is TRUE_8. A content need not be MEANINGFUL_4, and this says nothing about the rest. It is not excluded middle, which is about Lean's own propositions. Stated in the floor vocabulary. Analyst formulation.",
+  "lean_declaration": "TruthCore.Floor.Bivalence",
+  "definition_ids": [
+    "75eb609f-7f4a-4d1d-aeef-269667b69187",
+    "14151ca5-e5aa-496a-8dba-e80035549b80",
+    "a89e8369-53bb-4bf2-b7f2-00c55e5ba232",
+    "4fcde320-7d7d-4cc7-bd58-03795b5e6bfc",
+    "33ac209a-4c9a-41a8-b7fd-a5783c007f83",
+    "2f754bd5-4f83-4933-92c0-e94419d9caea",
+    "b0899a74-8995-4714-82f8-ba87e2cb4157"
+  ],
+  "disambiguation_ids": [
+    "21cdb9e0-d4f0-5a57-8277-3345ec8c0fde",
+    "d62cd674-9ae4-564a-8016-13d11ba0c407",
+    "f71f07d2-95ba-4228-847b-ae0997e1c4bb"
+  ],
+  "connection_plan": {
+    "target_statement_id": "ee4ab504-c8fe-59bc-bc96-7cbeefed6410",
+    "missing_bridge": "A map from each content concerned to the Lean proposition it expresses, with the rule between that proposition and 'the content is TRUE_8' and with NEGATION_3 read as NEGATION_1 under the map. With these, this statement, for a content, is excluded middle for the proposition the content expresses.",
+    "blocker": "The vocabulary has no term for what a content says, so the rule cannot be stated in it; the map would be a further primitive or premise. The intuitionist rival of excluded middle is recorded in another sense, an assertion policy."
+  }
+}

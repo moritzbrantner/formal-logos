@@ -224,16 +224,15 @@ structure Vocabulary (World Thing Content Respect : Type) where
   changes : Thing → Prop
   /-- **Moved.** `movedIn x r`: at the actual world, `x` is being brought from
   potency to act in respect `r`. The broad sense of motion, not only change
-  of place.
+  of place. Change includes change of relation and motion does not, so a
+  premise from change to motion can say at most that where something changes,
+  something is moved, and not that each thing that changes is itself moved.
   Examples: water being heated, in respect of temperature.
   Excludes: being hot, which is being in act and not being brought to it;
   becoming shorter than a growing child, which is no motion of the one who
   stays the same height.
   Not assumed: that whatever is moved is moved by another; that whatever
-  changes is moved. Since change includes change of relation and motion does
-  not, a premise from change to motion can say at most that where something
-  changes, something is moved; it cannot say that each thing that changes is
-  itself moved. -/
+  changes is moved. -/
   movedIn : Thing → Respect → Prop
   /-- **Concrete.** `concrete x`: `x` is a particular thing as opposed to an
   abstract object. Fixed by paradigms, not by a criterion.
@@ -538,7 +537,8 @@ def Ancestor (V : Vocabulary World Thing Content Respect) (r f : Content) : Prop
   Relation.TransGen (V.explains V.actual) r f
 
 /-- Every contingent existence fact has, among its ancestors, the existence
-fact of a concrete thing or another contingent existence fact. -/
+fact of a concrete thing or a contingent existence fact, which may be the same
+one: nothing here says that no fact explains itself. -/
 def ContingentExistenceHasAncestor (V : Vocabulary World Thing Content Respect) : Prop :=
   ∀ x, Contingent V V.actual (V.existence x) →
     ∃ y, Ancestor V (V.existence y) (V.existence x) ∧
@@ -627,8 +627,8 @@ theorem nothingChanges_iff (V : Vocabulary World Thing Content Respect) :
   not_exists.symm
 
 theorem nothingIsMoved_iff (V : Vocabulary World Thing Content Respect) :
-    NothingIsMoved V ↔ ¬ SomethingIsMoved V := by
-  simp only [NothingIsMoved, SomethingIsMoved, not_exists]
+    NothingIsMoved V ↔ ¬ SomethingIsMoved V :=
+  ⟨fun h ⟨x, r, hx⟩ => h x r hx, fun h x r hx => h ⟨x, r, hx⟩⟩
 
 /-- The rival is the denial together with the claim that something exists. -/
 theorem onlyNonConcreteExist_iff (V : Vocabulary World Thing Content Respect) :
@@ -637,16 +637,16 @@ theorem onlyNonConcreteExist_iff (V : Vocabulary World Thing Content Respect) :
     fun ⟨he, h⟩ => ⟨he, fun x hx hc => h ⟨x, hc, hx⟩⟩⟩
 
 theorem noReasons_iff (V : Vocabulary World Thing Content Respect) :
-    NoReasons V ↔ ¬ ThereAreReasons V := by
-  simp only [NoReasons, ThereAreReasons, not_exists]
+    NoReasons V ↔ ¬ ThereAreReasons V :=
+  ⟨fun h ⟨a, p, hr⟩ => h a p hr, fun h a p hr => h ⟨a, p, hr⟩⟩
 
 theorem noFavouringReasons_iff (V : Vocabulary World Thing Content Respect) :
-    NoFavouringReasons V ↔ ¬ ThereAreFavouringReasons V := by
-  simp only [NoFavouringReasons, ThereAreFavouringReasons, not_exists]
+    NoFavouringReasons V ↔ ¬ ThereAreFavouringReasons V :=
+  ⟨fun h ⟨a, p, hr⟩ => h a p hr, fun h a p hr => h ⟨a, p, hr⟩⟩
 
 theorem noNormativeReasons_iff_not (V : Vocabulary World Thing Content Respect) :
-    NoNormativeReasons V ↔ ¬ ThereAreNormativeReasons V := by
-  simp only [NoNormativeReasons, ThereAreNormativeReasons, not_exists]
+    NoNormativeReasons V ↔ ¬ ThereAreNormativeReasons V :=
+  ⟨fun h ⟨a, p, hr⟩ => h a p hr, fun h a p hr => h ⟨a, p, hr⟩⟩
 
 /-- Classical reasoning in one direction. -/
 theorem someMeaningfulNegationNotMeaningful_iff (V : Vocabulary World Thing Content Respect) :
@@ -670,5 +670,27 @@ theorem ancestryGap_iff (V : Vocabulary World Thing Content Respect) :
       Classical.byContradiction fun hno =>
         hg ⟨x, hx, fun y hy =>
           ⟨fun hc => hno ⟨y, hy, Or.inl hc⟩, fun hc => hno ⟨y, hy, Or.inr hc⟩⟩⟩
+
+/-- Four rivals are exactly the denials of their statements. Each part uses
+classical reasoning in one direction, so this is a theorem of classical logic
+and no evidence where excluded middle is itself in question. -/
+def ClassicalDenials (V : Vocabulary World Thing Content Respect) : Prop :=
+  (Dialetheism V ↔ ¬ NonContradiction V) ∧ (SomeGap V ↔ ¬ Bivalence V) ∧
+  (SomeMeaningfulNegationNotMeaningful V ↔ ¬ MeaningClosedUnderNegation V) ∧
+  (AncestryGap V ↔ ¬ ContingentExistenceHasAncestor V)
+
+theorem classicalDenials (V : Vocabulary World Thing Content Respect) : ClassicalDenials V :=
+  ⟨dialetheism_iff_not_nonContradiction V, someGap_iff_not_bivalence V,
+    someMeaningfulNegationNotMeaningful_iff V, ancestryGap_iff V⟩
+
+/-- The denial that any reason is irreducibly normative covers exactly two
+positions: nothing called a reason favours, or some such thing favours and
+none does so irreducibly. Classical reasoning in one direction. -/
+def NormativeDenialCoversTwo (V : Vocabulary World Thing Content Respect) : Prop :=
+  NoNormativeReasons V ↔ NoFavouringReasons V ∨ ReducibleFavouring V
+
+theorem normativeDenialCoversTwo (V : Vocabulary World Thing Content Respect) :
+    NormativeDenialCoversTwo V :=
+  noNormativeReasons_iff V
 
 end TruthCore.Floor

@@ -1,0 +1,9 @@
+{
+  "id": "14151ca5-e5aa-496a-8dba-e80035549b80",
+  "label": "Truth simply, in the floor vocabulary: IsTrue V p, p is TRUE_8 at the actual world",
+  "term": "true simply (floor vocabulary)",
+  "definition": "`IsTrue V p`: the content p is TRUE_8 at the actual world (ACTUAL_WORLD_1). Defined in Lean as `V.trueAt V.actual p`.",
+  "basis": "stipulative",
+  "note": "Stipulated for the floor vocabulary (owner direction, 2026-12-14). Defined in Lean from the primitives of TruthCore/Floor/Vocabulary.lean.",
+  "lean_declaration": "TruthCore.Floor.IsTrue"
+}

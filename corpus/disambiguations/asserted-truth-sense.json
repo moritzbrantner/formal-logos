@@ -5,7 +5,8 @@
   "term": "true (asserted sense: absolute or relative)",
   "sense_definition_ids": [
     "cbb0ffe9-46e6-5bc4-aa8b-e705635ce0e7",
-    "c137a1e2-6b0f-5413-b6c9-e13918c61b6b"
+    "c137a1e2-6b0f-5413-b6c9-e13918c61b6b",
+    "33ac209a-4c9a-41a8-b7fd-a5783c007f83"
   ],
   "resolution": "Each retorsion result fixes one sense. Horn 1 results (STMT-NO-ABSOLUTE-TRUTH-THESIS-NOT-ABSOLUTELY-TRUE, STMT-PROTAGOREAN-UNQUALIFIED-ALL-OPINIONS-TRUE-FAILS, STMT-EXEMPTION-REGRESS) use only absolute truth. Horn 2 results (STMT-PERITROPE-RELATIVE-HORN-OUTCOME, STMT-MEASURE-DOCTRINE-FAILS) use only truth-for-an-agent; their negation bridge is per agent (STMT-RELATIVE-NEGATION-RESPECTED). No result passes from one sense to the other: the models (STMT-NO-ABSOLUTE-TRUTH-MODELS, STMT-PERITROPE-MODELS) show the relative horn consistent even when nothing is absolutely true. The two readings of Theaetetus 171a-c are separate claims for exactly this reason. Absolute truth here is unindexed truth, not attitude-independence (DEF-OBJECTIVE-TRUTH) and not the truth of things; see DISAMB-TRUE.",
   "term_label": "TRUE",
@@ -21,6 +22,13 @@
       "label": "TRUE_2",
       "definition_id": "c137a1e2-6b0f-5413-b6c9-e13918c61b6b",
       "lean_declaration": "TruthCore.Logic.SelfApplication.TruthSemantics.trueIn"
+    },
+    {
+      "id": "3bbbfc0d-1897-41e8-a398-fdb93266a2e4",
+      "label": "TRUE_8",
+      "definition_id": "33ac209a-4c9a-41a8-b7fd-a5783c007f83",
+      "lean_declaration": "TruthCore.Floor.Vocabulary.trueAt"
     }
-  ]
+  ],
+  "note": "Senses added with the floor vocabulary (2026-12-14). The resolution text predates them and does not mention them. TRUE_8 is truth of a content at a world without relation to a subject, a primitive of the floor vocabulary (`TruthCore.Floor.Vocabulary.trueAt`). It has the meaning of TRUE_1 with a world index, and `TruthCore.Floor.Adapters.somethingIsTrue_iff` and `nothingIsTrue_iff` are the passage between the two. TRUE_2 has no counterpart in that vocabulary."
 }

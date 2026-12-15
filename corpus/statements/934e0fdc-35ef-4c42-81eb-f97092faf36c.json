@@ -1,0 +1,12 @@
+{
+  "id": "934e0fdc-35ef-4c42-81eb-f97092faf36c",
+  "label": "Nothing changes, in the sense of CHANGE_4 of the floor vocabulary",
+  "paraphrase": "Nothing changes in the sense of CHANGE_4: no thing varies in any characteristic, quality or relation. The rival of the statement that something changes. Stated in the floor vocabulary. Analyst formulation, not attributed.",
+  "lean_declaration": "TruthCore.Floor.NothingChanges",
+  "definition_ids": [
+    "66670a6a-4db6-447c-80b8-ed5a747303c2"
+  ],
+  "disambiguation_ids": [
+    "784f3293-6601-5730-a89a-c0b84d8d8b57"
+  ]
+}

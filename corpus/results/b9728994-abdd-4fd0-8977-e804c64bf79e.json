@@ -1,0 +1,11 @@
+{
+  "id": "b9728994-abdd-4fd0-8977-e804c64bf79e",
+  "label": "No REASON_6 covers exactly two positions, by classical logic (floor vocabulary)",
+  "argument_id": "c90c353e-c2e1-4c66-bf61-12e8df6bb511",
+  "challenge_module": "TruthCore.Results.Floor.VocabularyChecks.Challenge",
+  "solution_module": "TruthCore.Results.Floor.VocabularyChecks.Solution",
+  "theorem": "TruthCore.Results.Floor.VocabularyChecks.normativeDenialCoversTwo",
+  "comparator_config": "results/b9728994-abdd-4fd0-8977-e804c64bf79e/comparator.json",
+  "status": "solution-present",
+  "description": "The statement that no thing has a REASON_6 covers exactly two positions in the floor vocabulary. The three standard axioms are permitted, for one direction. It establishes neither position."
+}

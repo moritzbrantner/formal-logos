@@ -1,0 +1,20 @@
+{
+  "id": "a2da89b1-b958-461e-a2f3-c6fb9f28ef5d",
+  "label": "Some existence fact that could have failed has no reason at all by EXPLAINS_3 (floor vocabulary)",
+  "paraphrase": "Some existence fact that is contingent at the actual world, in the sense of FACT_VERSUS_BEARER_CONTINGENCY_3, has no reason at all: nothing EXPLAINS_3 it. Stronger than the gap in ancestry. Stated in the floor vocabulary. Analyst formulation, not attributed.",
+  "lean_declaration": "TruthCore.Floor.SomeBruteContingentExistence",
+  "definition_ids": [
+    "3ed3ddd8-4317-4181-bf4a-43aaddef3377",
+    "a7a55ac5-6f04-4528-972a-1bcba98207d3",
+    "c4da15f4-d46d-42e5-946d-3a212354888f",
+    "33ac209a-4c9a-41a8-b7fd-a5783c007f83",
+    "60d480ce-9ba5-4f0e-ac71-da30cacd58dd",
+    "b0899a74-8995-4714-82f8-ba87e2cb4157"
+  ],
+  "disambiguation_ids": [
+    "aeac9815-e863-4c42-b7be-89602a40ef61",
+    "463466e2-a5cc-556c-bbb0-025eb24e4cf1",
+    "a61d3807-50e9-595e-9011-9123fd606a4b",
+    "d62cd674-9ae4-564a-8016-13d11ba0c407"
+  ]
+}

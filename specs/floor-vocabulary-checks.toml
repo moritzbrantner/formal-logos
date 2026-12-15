@@ -1,0 +1,297 @@
+[batch]
+vocab = "TruthCore.Floor"
+results = "TruthCore.Results.Floor.VocabularyChecks"
+
+[[statement]]
+id = "Controls of the floor vocabulary: its first answers hold together in one model"
+label = "Controls of the floor vocabulary: its first answers hold together in one model"
+lean = "Models.JointlySatisfiable"
+definitions = ["05c2f94c-8445-407b-908c-f38933ad3e6f", "33ac209a-4c9a-41a8-b7fd-a5783c007f83", "a7a55ac5-6f04-4528-972a-1bcba98207d3", "14151ca5-e5aa-496a-8dba-e80035549b80", "b0899a74-8995-4714-82f8-ba87e2cb4157", "a89e8369-53bb-4bf2-b7f2-00c55e5ba232", "4fcde320-7d7d-4cc7-bd58-03795b5e6bfc", "2f754bd5-4f83-4933-92c0-e94419d9caea", "75eb609f-7f4a-4d1d-aeef-269667b69187", "3e7aa438-d334-4234-81f5-84a379d5d93b", "3ed3ddd8-4317-4181-bf4a-43aaddef3377", "60d480ce-9ba5-4f0e-ac71-da30cacd58dd", "66670a6a-4db6-447c-80b8-ed5a747303c2", "580ff397-cb66-4f73-b57d-29151bb91047", "4cb662c4-152e-4ca7-a64a-9b6e67c8fbe3", "2cbd4deb-1c38-49db-8031-b07c33b4962a", "115ca31b-be99-4fd3-a948-fdd89a2a6cdf", "8b6fd474-5a88-43bc-b9cd-3adc19dbe65f", "f2282d15-a171-41f1-91f3-5977567528e2", "570e376c-2d32-4c4c-ac87-e240c25357c3", "2cf2fe1c-6b6e-4f27-83ad-463b00c4cff9", "c4da15f4-d46d-42e5-946d-3a212354888f"]
+disambiguations = ["620f1cde-0f67-5ecd-a96c-2851588725d5", "d62cd674-9ae4-564a-8016-13d11ba0c407", "f71f07d2-95ba-4228-847b-ae0997e1c4bb", "21cdb9e0-d4f0-5a57-8277-3345ec8c0fde", "aeac9815-e863-4c42-b7be-89602a40ef61", "784f3293-6601-5730-a89a-c0b84d8d8b57", "a59fd0ac-f276-528d-8dc3-c3eddd331ac7", "623ddbf6-9683-5361-bae4-e348a00ec680", "a61d3807-50e9-595e-9011-9123fd606a4b", "339c6bf8-37f1-5d5e-9f26-3258957443cc", "463466e2-a5cc-556c-bbb0-025eb24e4cf1"]
+paraphrase = "One model of the floor vocabulary satisfies together the thirteen statements of the floor vocabulary to which a rival is recorded, and the premise that the existence fact of a thing is TRUE_8 where the thing EXISTS_4. This is a fact about one formal model: it shows that those statements are consistent with each other and with the two laws of the vocabulary, and is no evidence that any of them holds. Analyst formulation."
+
+[[statement]]
+id = "Floor vocabulary: four rivals are the denials of their statements, classically in one direction"
+label = "Floor vocabulary: four rivals are the denials of their statements, classically in one direction"
+lean = "ClassicalDenials"
+definitions = ["14151ca5-e5aa-496a-8dba-e80035549b80", "a89e8369-53bb-4bf2-b7f2-00c55e5ba232", "4fcde320-7d7d-4cc7-bd58-03795b5e6bfc", "33ac209a-4c9a-41a8-b7fd-a5783c007f83", "2f754bd5-4f83-4933-92c0-e94419d9caea", "b0899a74-8995-4714-82f8-ba87e2cb4157", "75eb609f-7f4a-4d1d-aeef-269667b69187", "2cf2fe1c-6b6e-4f27-83ad-463b00c4cff9", "c4da15f4-d46d-42e5-946d-3a212354888f", "3ed3ddd8-4317-4181-bf4a-43aaddef3377", "a7a55ac5-6f04-4528-972a-1bcba98207d3", "4cb662c4-152e-4ca7-a64a-9b6e67c8fbe3", "60d480ce-9ba5-4f0e-ac71-da30cacd58dd"]
+disambiguations = ["d62cd674-9ae4-564a-8016-13d11ba0c407", "f71f07d2-95ba-4228-847b-ae0997e1c4bb", "21cdb9e0-d4f0-5a57-8277-3345ec8c0fde", "463466e2-a5cc-556c-bbb0-025eb24e4cf1", "a61d3807-50e9-595e-9011-9123fd606a4b", "aeac9815-e863-4c42-b7be-89602a40ef61", "623ddbf6-9683-5361-bae4-e348a00ec680"]
+paraphrase = "In the floor vocabulary four rivals are exactly the denials of the statements they oppose: that some content is both TRUE_8 and false, that some MEANINGFUL_4 content is neither, that some MEANINGFUL_4 content has a NEGATION_3 that is not MEANINGFUL_4, and that some existence fact that is contingent in the sense of FACT_VERSUS_BEARER_CONTINGENCY_3 has no ancestor by EXPLAINS_3 of the two named kinds, the existence fact of a thing that is CONCRETE_AND_ABSTRACT_10 or a contingent existence fact. One direction of each part uses classical logic, so this is a theorem of classical logic and no evidence where excluded middle is itself in question. Analyst formulation."
+
+[[statement]]
+id = "No REASON_6 covers exactly two positions: no REASON_5, or some REASON_5 and each reducible (floor)"
+label = "No REASON_6 covers exactly two positions: no REASON_5, or some REASON_5 and each reducible (floor)"
+lean = "NormativeDenialCoversTwo"
+definitions = ["f2282d15-a171-41f1-91f3-5977567528e2", "115ca31b-be99-4fd3-a948-fdd89a2a6cdf", "2cbd4deb-1c38-49db-8031-b07c33b4962a", "8b6fd474-5a88-43bc-b9cd-3adc19dbe65f", "570e376c-2d32-4c4c-ac87-e240c25357c3"]
+disambiguations = ["a61d3807-50e9-595e-9011-9123fd606a4b", "339c6bf8-37f1-5d5e-9f26-3258957443cc"]
+paraphrase = "In the floor vocabulary the statement that no thing has a REASON_6 covers exactly two positions: no thing has a REASON_5, or some thing has a REASON_5 and none has a REASON_6. From the two positions to the statement the proof is direct; the other direction uses classical logic, so this is a theorem of classical logic and no evidence where excluded middle is itself in question. Analyst formulation."
+
+[statement.connection_plan]
+target_statement_id = "f56b2ee7-c69e-5e3b-85b0-e671d907ba58"
+missing_bridge = "A record that f56b2ee7, as the root path uses it, needs a reason in the sense of REASON_6. Then the denial of that reading is the statement that no thing has a REASON_6, and this statement divides that denial into its two positions. No adapter yet relates f56b2ee7 to the floor's statements with a REASON_6 filling."
+blocker = "Whether the case needs REASON_6, REASON_5 or only REASON_4 is the queued question irreducibly-normative-reasons on the board; nothing is recorded on it yet."
+
+[[argument]]
+id = "Floor vocabulary controls: one model satisfies the first answers together"
+label = "Floor vocabulary controls: one model satisfies the first answers together"
+theorem = "controls"
+comparator_theorems = ["contingent_existence_iff", "trueAt_of_existsAt", "nothingIsTrue_iff", "nothingExists_iff", "noContingentExistenceFact_iff", "nothingChanges_iff", "nothingIsMoved_iff", "onlyNonConcreteExist_iff", "noReasons_iff", "noFavouringReasons_iff", "noNormativeReasons_iff_not", "base_not_constant", "nothingIsTrue_has_model", "dialetheism_has_nontrivial_model", "gap_has_model", "bivalence_with_meaningless_content", "nothingExists_has_model", "noContingentExistence_has_model", "contingent_fact_without_contingent_thing", "nothingChanges_has_model", "nothingIsMoved_has_model", "onlyNonConcreteExist_has_model", "noReasons_has_model", "noFavouringReasons_has_model", "reducibleFavouring_has_model", "meaning_not_closed_has_model", "bruteContingentExistence_has_model", "adapter_somethingChanges_iff", "adapter_nothingChanges_iff", "adapter_somethingIsMoved_iff", "adapter_somethingExists_iff", "adapter_nothingExists_iff", "adapter_somethingIsTrue_iff", "adapter_nothingIsTrue_iff", "adapter_nonContradiction_iff", "adapter_bivalence_of_negationExhaustive", "adapter_thereAreReasons_iff", "adapter_noReasons_iff", "adapter_thereAreFavouringReasons_iff", "adapter_noFavouringReasons_iff", "adapter_somethingConcreteExists_iff", "adapter_onlyNonConcreteExist_iff", "adapter_coherent_iff", "adapter_contingent_iff", "adapter_someContingentExistence_iff", "adapter_contingentExistenceHasAncestor_iff"]
+premises = []
+conclusion = "Controls of the floor vocabulary: its first answers hold together in one model"
+axioms = []
+sense_mixing_control = true
+rule = "Exhibit the base model and check each statement in it"
+meaning = "The base model has two worlds and two things. Each of the thirteen statements and the premise from EXISTS_4 to the TRUE_8 of the existence fact is checked in it by computation. A fact about one formal model, not about the world."
+description = "Controls of the floor vocabulary. The main theorem is that one model satisfies the thirteen statements of the vocabulary to which a rival is recorded, with the premise from EXISTS_4 to TRUE_8. The Comparator configuration also checks, as companions, a model for each rival but two (the two laws of the vocabulary refute none of those; for the ancestry gap only the stronger case of an existence fact that nothing EXPLAINS_3 has a model here, and for the rival that every content is TRUE_8 no model is proved), the denial theorems that need no axiom, and the adapters that prove an older floor statement, with its open predicate filled from the vocabulary, the same as the vocabulary's statement. No axiom is used. A model is a fact about one formal interpretation and establishes no premise. The argument is marked as a control that mixes senses because its statements use several senses of one term side by side, for instance REASON_4, REASON_5 and REASON_6; it passes from none of them to another."
+
+[[argument]]
+id = "Floor vocabulary: four rivals are denials of their statements, by classical logic"
+label = "Floor vocabulary: four rivals are denials of their statements, by classical logic"
+theorem = "classicalDenials"
+comparator_theorems = ["dialetheism_iff_not_nonContradiction", "someGap_iff_not_bivalence", "noContingentExistence_iff", "someMeaningfulNegationNotMeaningful_iff", "ancestryGap_iff"]
+premises = []
+conclusion = "Floor vocabulary: four rivals are the denials of their statements, classically in one direction"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Prove each equivalence; the direction from the denial to the rival is by contradiction"
+meaning = "From a rival to the denial of its statement the proof is direct. From the denial to the rival it is by contradiction, which uses classical logic. So the rival relations of these four pairs are exact only classically."
+description = "The denial theorems of the floor vocabulary that use classical logic in one direction, with the single theorems as companions; one companion holds only under the premise that existence facts are TRUE_8. The three standard axioms are permitted. It must not count as evidence where excluded middle is itself in question."
+
+[[argument]]
+id = "No REASON_6 covers exactly two positions, by classical logic (floor vocabulary)"
+label = "No REASON_6 covers exactly two positions, by classical logic (floor vocabulary)"
+theorem = "normativeDenialCoversTwo"
+comparator_theorems = ["noNormativeReasons_iff"]
+premises = []
+conclusion = "No REASON_6 covers exactly two positions: no REASON_5, or some REASON_5 and each reducible (floor)"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+sense_bridges = [
+  { term = "REASON", from = "90a6e0a9-6ee8-4bf8-82b4-1610868b1ead", to = "34bca527-c666-421c-ba65-6c46de354897", statement_id = "No REASON_6 covers exactly two positions: no REASON_5, or some REASON_5 and each reducible (floor)", role = "conclusion" },
+  { term = "EXISTENCE_OF_EPISTEMIC_REASONS_THIN_ENCODING", from = "dec49ebd-07c5-4e73-8528-7d753222c6ec", to = "7586aa46-d1b0-4663-853d-adc4f2dd5daa", statement_id = "No REASON_6 covers exactly two positions: no REASON_5, or some REASON_5 and each reducible (floor)", role = "conclusion" },
+  { term = "REASON", from = "7b0d5ea5-bfae-4bce-b78c-12a1fef60113", to = "90a6e0a9-6ee8-4bf8-82b4-1610868b1ead", statement_id = "No REASON_6 covers exactly two positions: no REASON_5, or some REASON_5 and each reducible (floor)", role = "conclusion" },
+  { term = "EXISTENCE_OF_EPISTEMIC_REASONS_THIN_ENCODING", from = "a555fbb4-da5f-4e5e-a159-db1f45771a87", to = "dec49ebd-07c5-4e73-8528-7d753222c6ec", statement_id = "No REASON_6 covers exactly two positions: no REASON_5, or some REASON_5 and each reducible (floor)", role = "conclusion" },
+]
+rule = "Split on whether some thing has a REASON_5"
+meaning = "If no thing has a REASON_5, the first position holds; if some thing has one, the second holds, since none has a REASON_6. The split uses classical logic. The conclusion relates REASON_4, REASON_5 and REASON_6 by their definitions alone. The sense bridges listed on this argument record that and nothing more; they are no relation between the senses beyond the definitions."
+description = "The statement that no thing has a REASON_6 covers exactly two positions in the floor vocabulary. The three standard axioms are permitted, for one direction. It establishes neither position."
+
+[[argument]]
+id = "Some REASON_4, from some REASON_5 (floor vocabulary)"
+label = "Some REASON_4, from some REASON_5 (floor vocabulary)"
+theorem = "thereAreReasons_of_favouring"
+premises = ["74648dc0-95bc-4bcb-97a7-76ba2c6afcee"]
+conclusion = "fb8104e1-cd52-4b3c-a474-00c8c19d5b06"
+axioms = []
+rule = "Project from the stronger statement to the weaker"
+meaning = "REASON_5 is defined as REASON_4 together with FAVOURS_1, so a witness of the premise is a witness of the conclusion. A projection from the stronger statement to the weaker; it supports neither. Where a sense bridge is listed on this argument, it records this projection and nothing more: the projection holds by the definition and is no further relation between the senses."
+description = "Strength order in the floor vocabulary: the premise is the stronger statement and the conclusion the weaker. No axiom is used. It establishes neither statement."
+sense_bridges = [
+  { term = "REASON", from = "90a6e0a9-6ee8-4bf8-82b4-1610868b1ead", to = "7b0d5ea5-bfae-4bce-b78c-12a1fef60113", statement_id = "74648dc0-95bc-4bcb-97a7-76ba2c6afcee" },
+  { term = "EXISTENCE_OF_EPISTEMIC_REASONS_THIN_ENCODING", from = "dec49ebd-07c5-4e73-8528-7d753222c6ec", to = "a555fbb4-da5f-4e5e-a159-db1f45771a87", statement_id = "74648dc0-95bc-4bcb-97a7-76ba2c6afcee" },
+]
+
+[[argument]]
+id = "Some REASON_5, from some REASON_6 (floor vocabulary)"
+label = "Some REASON_5, from some REASON_6 (floor vocabulary)"
+theorem = "thereAreFavouringReasons_of_normative"
+premises = ["c5289e4a-5a12-49dc-afce-b5a915df7fe8"]
+conclusion = "74648dc0-95bc-4bcb-97a7-76ba2c6afcee"
+axioms = []
+rule = "Project from the stronger statement to the weaker"
+meaning = "A REASON_6 is defined as a REASON_5 that is not reducible, so a witness of the premise is a witness of the conclusion. A projection from the stronger statement to the weaker; it supports neither. Where a sense bridge is listed on this argument, it records this projection and nothing more: the projection holds by the definition and is no further relation between the senses."
+description = "Strength order in the floor vocabulary: the premise is the stronger statement and the conclusion the weaker. No axiom is used. It establishes neither statement."
+sense_bridges = [
+  { term = "REASON", from = "34bca527-c666-421c-ba65-6c46de354897", to = "90a6e0a9-6ee8-4bf8-82b4-1610868b1ead", statement_id = "c5289e4a-5a12-49dc-afce-b5a915df7fe8" },
+  { term = "EXISTENCE_OF_EPISTEMIC_REASONS_THIN_ENCODING", from = "7586aa46-d1b0-4663-853d-adc4f2dd5daa", to = "dec49ebd-07c5-4e73-8528-7d753222c6ec", statement_id = "c5289e4a-5a12-49dc-afce-b5a915df7fe8" },
+]
+
+[[argument]]
+id = "No REASON_5, from no REASON_4 (floor vocabulary)"
+label = "No REASON_5, from no REASON_4 (floor vocabulary)"
+theorem = "noFavouringReasons_of_noReasons"
+premises = ["84a42b9e-a99b-44a5-9483-e45298620a41"]
+conclusion = "6cb32aa4-ce24-4da9-a13c-33e9ddbbad89"
+axioms = []
+rule = "Project from the stronger statement to the weaker"
+meaning = "REASON_5 is defined as REASON_4 together with FAVOURS_1, so where no thing has a REASON_4 none has a REASON_5. A projection from the stronger statement to the weaker; it supports neither. Where a sense bridge is listed on this argument, it records this projection and nothing more: the projection holds by the definition and is no further relation between the senses."
+description = "Strength order in the floor vocabulary: the premise is the stronger statement and the conclusion the weaker. No axiom is used. It establishes neither statement."
+sense_bridges = [
+  { term = "REASON", from = "7b0d5ea5-bfae-4bce-b78c-12a1fef60113", to = "90a6e0a9-6ee8-4bf8-82b4-1610868b1ead", statement_id = "6cb32aa4-ce24-4da9-a13c-33e9ddbbad89", role = "conclusion" },
+  { term = "EXISTENCE_OF_EPISTEMIC_REASONS_THIN_ENCODING", from = "a555fbb4-da5f-4e5e-a159-db1f45771a87", to = "dec49ebd-07c5-4e73-8528-7d753222c6ec", statement_id = "6cb32aa4-ce24-4da9-a13c-33e9ddbbad89", role = "conclusion" },
+]
+
+[[argument]]
+id = "No REASON_6, from no REASON_5 (floor vocabulary)"
+label = "No REASON_6, from no REASON_5 (floor vocabulary)"
+theorem = "noNormativeReasons_of_noFavouringReasons"
+premises = ["6cb32aa4-ce24-4da9-a13c-33e9ddbbad89"]
+conclusion = "ad5c865a-27a2-48c0-b167-d850231e42ad"
+axioms = []
+rule = "Project from the stronger statement to the weaker"
+meaning = "A REASON_6 is defined as a REASON_5 that is not reducible, so where no thing has a REASON_5 none has a REASON_6. A projection from the stronger statement to the weaker; it supports neither. Where a sense bridge is listed on this argument, it records this projection and nothing more: the projection holds by the definition and is no further relation between the senses."
+description = "Strength order in the floor vocabulary: the premise is the stronger statement and the conclusion the weaker. No axiom is used. It establishes neither statement."
+sense_bridges = [
+  { term = "REASON", from = "90a6e0a9-6ee8-4bf8-82b4-1610868b1ead", to = "34bca527-c666-421c-ba65-6c46de354897", statement_id = "ad5c865a-27a2-48c0-b167-d850231e42ad", role = "conclusion" },
+  { term = "EXISTENCE_OF_EPISTEMIC_REASONS_THIN_ENCODING", from = "dec49ebd-07c5-4e73-8528-7d753222c6ec", to = "7586aa46-d1b0-4663-853d-adc4f2dd5daa", statement_id = "ad5c865a-27a2-48c0-b167-d850231e42ad", role = "conclusion" },
+  { term = "REASON", from = "7b0d5ea5-bfae-4bce-b78c-12a1fef60113", to = "90a6e0a9-6ee8-4bf8-82b4-1610868b1ead", statement_id = "6cb32aa4-ce24-4da9-a13c-33e9ddbbad89" },
+  { term = "EXISTENCE_OF_EPISTEMIC_REASONS_THIN_ENCODING", from = "a555fbb4-da5f-4e5e-a159-db1f45771a87", to = "dec49ebd-07c5-4e73-8528-7d753222c6ec", statement_id = "6cb32aa4-ce24-4da9-a13c-33e9ddbbad89" },
+]
+
+[[argument]]
+id = "An ancestry gap, from an existence fact that nothing EXPLAINS_3 (floor vocabulary)"
+label = "An ancestry gap, from an existence fact that nothing EXPLAINS_3 (floor vocabulary)"
+theorem = "ancestryGap_of_brute"
+premises = ["a2da89b1-b958-461e-a2f3-c6fb9f28ef5d"]
+conclusion = "af7ea293-eae5-46fe-9658-081294249f3c"
+axioms = []
+rule = "Project from the stronger statement to the weaker"
+meaning = "An existence fact that nothing EXPLAINS_3 has no ancestor at all, so it has none of the two named kinds. A projection from the stronger statement to the weaker; it supports neither. Where a sense bridge is listed on this argument, it records this projection and nothing more: the projection holds by the definition and is no further relation between the senses."
+description = "Strength order in the floor vocabulary: the premise is the stronger statement and the conclusion the weaker. No axiom is used. It establishes neither statement."
+
+[[relation]]
+id = "Some REASON_5 strengthens some REASON_4 (floor vocabulary)"
+label = "Some REASON_5 strengthens some REASON_4 (floor vocabulary)"
+subject_kind = "statement"
+subject_id = "74648dc0-95bc-4bcb-97a7-76ba2c6afcee"
+predicate = "strengthens"
+object_kind = "statement"
+object_id = "fb8104e1-cd52-4b3c-a474-00c8c19d5b06"
+verification_result_id = "Some REASON_4, from some REASON_5 (floor vocabulary)"
+strictness_result_id = "Floor vocabulary controls: one model satisfies the first answers together"
+note = "Same vocabulary. REASON_5 is REASON_4 together with FAVOURS_1. The converse fails in one model: `TruthCore.Results.Floor.VocabularyChecks.noFavouringReasons_has_model` has a REASON_4 and no REASON_5, read with `TruthCore.Results.Floor.VocabularyChecks.noFavouringReasons_iff`; both are checked in the strictness result."
+
+[[relation]]
+id = "Some REASON_6 strengthens some REASON_5 (floor vocabulary)"
+label = "Some REASON_6 strengthens some REASON_5 (floor vocabulary)"
+subject_kind = "statement"
+subject_id = "c5289e4a-5a12-49dc-afce-b5a915df7fe8"
+predicate = "strengthens"
+object_kind = "statement"
+object_id = "74648dc0-95bc-4bcb-97a7-76ba2c6afcee"
+verification_result_id = "Some REASON_5, from some REASON_6 (floor vocabulary)"
+strictness_result_id = "Floor vocabulary controls: one model satisfies the first answers together"
+note = "Same vocabulary. A REASON_6 is a REASON_5 that is not reducible. The converse fails in one model: `TruthCore.Results.Floor.VocabularyChecks.reducibleFavouring_has_model` has a REASON_5 and no REASON_6; it is checked in the strictness result."
+
+[[relation]]
+id = "No REASON_4 strengthens no REASON_5 (floor vocabulary)"
+label = "No REASON_4 strengthens no REASON_5 (floor vocabulary)"
+subject_kind = "statement"
+subject_id = "84a42b9e-a99b-44a5-9483-e45298620a41"
+predicate = "strengthens"
+object_kind = "statement"
+object_id = "6cb32aa4-ce24-4da9-a13c-33e9ddbbad89"
+verification_result_id = "No REASON_5, from no REASON_4 (floor vocabulary)"
+strictness_result_id = "Floor vocabulary controls: one model satisfies the first answers together"
+note = "Same vocabulary. The converse fails in one model: `TruthCore.Results.Floor.VocabularyChecks.noFavouringReasons_has_model` has no REASON_5 and some REASON_4; it is checked in the strictness result. So an argument against the denial of every REASON_4 does not reach the denial of every REASON_5."
+
+[[relation]]
+id = "No REASON_5 strengthens no REASON_6 (floor vocabulary)"
+label = "No REASON_5 strengthens no REASON_6 (floor vocabulary)"
+subject_kind = "statement"
+subject_id = "6cb32aa4-ce24-4da9-a13c-33e9ddbbad89"
+predicate = "strengthens"
+object_kind = "statement"
+object_id = "ad5c865a-27a2-48c0-b167-d850231e42ad"
+verification_result_id = "No REASON_6, from no REASON_5 (floor vocabulary)"
+strictness_result_id = "Floor vocabulary controls: one model satisfies the first answers together"
+note = "Same vocabulary. The converse fails in one model: `TruthCore.Results.Floor.VocabularyChecks.reducibleFavouring_has_model` has no REASON_6 and some REASON_5; it is checked in the strictness result."
+
+[[relation]]
+id = "An existence fact nothing EXPLAINS_3 strengthens an ancestry gap (floor vocabulary)"
+label = "An existence fact nothing EXPLAINS_3 strengthens an ancestry gap (floor vocabulary)"
+subject_kind = "statement"
+subject_id = "a2da89b1-b958-461e-a2f3-c6fb9f28ef5d"
+predicate = "strengthens"
+object_kind = "statement"
+object_id = "af7ea293-eae5-46fe-9658-081294249f3c"
+verification_result_id = "An ancestry gap, from an existence fact that nothing EXPLAINS_3 (floor vocabulary)"
+note = "Same vocabulary. A fact that nothing EXPLAINS_3 has no ancestor of either named kind. No model is recorded in which the converse fails, so strictness is open."
+
+[[relation]]
+id = "Consistency check by the floor vocabulary's base model (f56b2ee7)"
+label = "Consistency check by the floor vocabulary's base model (f56b2ee7)"
+subject_kind = "argument"
+subject_id = "Floor vocabulary controls: one model satisfies the first answers together"
+predicate = "tests"
+object_kind = "statement"
+object_id = "f56b2ee7-c69e-5e3b-85b0-e671d907ba58"
+note = "`TruthCore.Results.Floor.VocabularyChecks.adapter_thereAreReasons_iff` shows that this statement, with its unconstrained relation filled by the vocabulary's REASON_4, is the vocabulary's statement of the same content, and `TruthCore.Results.Floor.VocabularyChecks.controls` gives one model that satisfies that statement together with the thirteen others. A consistency check in one formal model: it shows that the older statement, so filled, can hold together with the other first answers of the floor, and is no evidence that it holds."
+
+[[relation]]
+id = "Consistency check by the floor vocabulary's base model (ef6ba28b)"
+label = "Consistency check by the floor vocabulary's base model (ef6ba28b)"
+subject_kind = "argument"
+subject_id = "Floor vocabulary controls: one model satisfies the first answers together"
+predicate = "tests"
+object_kind = "statement"
+object_id = "ef6ba28b-9f42-4798-b939-69429cb34216"
+note = "`TruthCore.Results.Floor.VocabularyChecks.adapter_someContingentExistence_iff` shows that this statement, taken at the arena built from the vocabulary and at its actual world, is the vocabulary's statement of the same content, and `TruthCore.Results.Floor.VocabularyChecks.controls` gives one model that satisfies that statement together with the thirteen others. A consistency check in one formal model: it shows that the older statement, so filled, can hold together with the other first answers of the floor, and is no evidence that it holds."
+
+[[relation]]
+id = "Consistency check by the floor vocabulary's base model (bef22027)"
+label = "Consistency check by the floor vocabulary's base model (bef22027)"
+subject_kind = "argument"
+subject_id = "Floor vocabulary controls: one model satisfies the first answers together"
+predicate = "tests"
+object_kind = "statement"
+object_id = "bef22027-4f6d-5722-9597-e4dec273ebdd"
+note = "`TruthCore.Results.Floor.VocabularyChecks.adapter_somethingChanges_iff` shows that this statement, with its free predicate filled by the vocabulary's primitive for change, is the vocabulary's statement of the same content, and `TruthCore.Results.Floor.VocabularyChecks.controls` gives one model that satisfies that statement together with the thirteen others. A consistency check in one formal model: it shows that the older statement, so filled, can hold together with the other first answers of the floor, and is no evidence that it holds."
+
+[[relation]]
+id = "Consistency check by the floor vocabulary's base model (fbc516c1)"
+label = "Consistency check by the floor vocabulary's base model (fbc516c1)"
+subject_kind = "argument"
+subject_id = "Floor vocabulary controls: one model satisfies the first answers together"
+predicate = "tests"
+object_kind = "statement"
+object_id = "fbc516c1-a6cb-5495-9d31-6e2bb45e8e67"
+note = "`TruthCore.Results.Floor.VocabularyChecks.adapter_somethingIsMoved_iff` shows that this statement, with its free predicate filled by the vocabulary's primitive for being moved in a respect, is the vocabulary's statement of the same content, and `TruthCore.Results.Floor.VocabularyChecks.controls` gives one model that satisfies that statement together with the thirteen others. A consistency check in one formal model: it shows that the older statement, so filled, can hold together with the other first answers of the floor, and is no evidence that it holds."
+
+[[relation]]
+id = "Consistency check by the floor vocabulary's base model (43253cd8)"
+label = "Consistency check by the floor vocabulary's base model (43253cd8)"
+subject_kind = "argument"
+subject_id = "Floor vocabulary controls: one model satisfies the first answers together"
+predicate = "tests"
+object_kind = "statement"
+object_id = "43253cd8-62be-4528-85e4-54806bd3fac0"
+note = "`TruthCore.Results.Floor.VocabularyChecks.adapter_somethingExists_iff` shows that this statement, with its supplied predicate filled by existence at the vocabulary's actual world, is the vocabulary's statement of the same content, and `TruthCore.Results.Floor.VocabularyChecks.controls` gives one model that satisfies that statement together with the thirteen others. A consistency check in one formal model: it shows that the older statement, so filled, can hold together with the other first answers of the floor, and is no evidence that it holds."
+
+[[relation]]
+id = "Consistency check by the floor vocabulary's base model (a96fb7a4)"
+label = "Consistency check by the floor vocabulary's base model (a96fb7a4)"
+subject_kind = "argument"
+subject_id = "Floor vocabulary controls: one model satisfies the first answers together"
+predicate = "tests"
+object_kind = "statement"
+object_id = "a96fb7a4-e612-4e87-9df9-aee60b13bb3d"
+note = "`TruthCore.Results.Floor.VocabularyChecks.adapter_contingentExistenceHasAncestor_iff` shows that this statement, taken at the profile built from the vocabulary and at its actual world, is the vocabulary's statement of the same content, and `TruthCore.Results.Floor.VocabularyChecks.controls` gives one model that satisfies that statement together with the thirteen others. A consistency check in one formal model: it shows that the older statement, so filled, can hold together with the other first answers of the floor, and is no evidence that it holds."
+
+[[relation]]
+id = "Consistency check by the floor vocabulary's base model (dfee0762)"
+label = "Consistency check by the floor vocabulary's base model (dfee0762)"
+subject_kind = "argument"
+subject_id = "Floor vocabulary controls: one model satisfies the first answers together"
+predicate = "tests"
+object_kind = "statement"
+object_id = "dfee0762-9fc0-401b-bdec-11e74a3763d6"
+note = "`TruthCore.Results.Floor.VocabularyChecks.adapter_coherent_iff` shows that this statement, taken at the arena built from the vocabulary, is given the vocabulary's law from the truth of an existence fact to existence, the vocabulary's premise that existence facts are TRUE_8, and `TruthCore.Results.Floor.VocabularyChecks.controls` gives one model that satisfies that statement together with the thirteen others. A consistency check in one formal model: it shows that the older statement, so filled, can hold together with the other first answers of the floor, and is no evidence that it holds."
+
+[[relation]]
+id = "What the denial amounts to in the floor vocabulary (a96fb7a4)"
+label = "What the denial amounts to in the floor vocabulary (a96fb7a4)"
+subject_kind = "argument"
+subject_id = "Floor vocabulary: four rivals are denials of their statements, by classical logic"
+predicate = "tests"
+object_kind = "statement"
+object_id = "a96fb7a4-e612-4e87-9df9-aee60b13bb3d"
+note = "With this statement taken at the profile built from a vocabulary (`TruthCore.Results.Floor.VocabularyChecks.adapter_contingentExistenceHasAncestor_iff`, checked in the controls result), its denial is exactly the rival that some contingent existence fact has no ancestor of either named kind: `TruthCore.Results.Floor.VocabularyChecks.ancestryGap_iff`, by classical logic in one direction. It says what the rival is and supports neither side."
+
+[[relation]]
+id = "Where the denial of every REASON_5 stands among denials (38f44eff)"
+label = "Where the denial of every REASON_5 stands among denials (38f44eff)"
+subject_kind = "argument"
+subject_id = "No REASON_6 covers exactly two positions, by classical logic (floor vocabulary)"
+predicate = "tests"
+object_kind = "statement"
+object_id = "38f44eff-5a6b-5e0d-a332-353af432ba1a"
+note = "With this statement's relation filled by the vocabulary's REASON_5 (`TruthCore.Results.Floor.VocabularyChecks.adapter_noFavouringReasons_iff`, checked in the controls result), it is one of exactly two positions that deny every REASON_6; the other grants some REASON_5 and holds that each is reducible. By classical logic in one direction. It locates the position and supports neither."

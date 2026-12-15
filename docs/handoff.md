@@ -1,6 +1,6 @@
 # Current handoff
 
-Updated 2026-12-14. It includes local work relative to `main` as of the commit that last changed this file (`git log -1 docs/handoff.md`); PRs it calls open may have merged since.
+Updated 2026-12-15. It includes local work relative to `main` as of the commit that last changed this file (`git log -1 docs/handoff.md`); PRs it calls open may have merged since.
 
 This file is the one current handoff ([AGENTS.md](../AGENTS.md#concise-reporting-and-persistence)). The coordinator alone edits it: in the PR that changes the state it describes, or in a short PR of its own at the end of a session. Workers return a delta to the coordinator and do not edit it. It links to the evidence and does not copy it. For the state of one statement, run `truth synthesis`, `truth brief` and `truth reviews`; this file does not track statements. A worker's target comes from the coordinator's brief. Work on a statement outside the programs below is in scope when the brief assigns it or when it is chosen under [Selecting work](../AGENTS.md#selecting-work-and-source-ingestion).
 
@@ -30,27 +30,39 @@ generated from [investigation.json](investigation.json).
   `TruthCore/Floor/Vocabulary.lean` states each basic term as a field of
   one structure or a definition from its fields, with the floor's
   statements and their rivals. `Models.lean` shows that the floor's
-  answers hold together and that each rival has a model. `Adapters.lean`
+  answers hold together and that each rival but two has a model (none is
+  proved for triviality, and for the ancestry gap only for its stronger
+  brute case). `Adapters.lean`
   proves the older statements, taken at a vocabulary, the same as the
   new ones. The rule from existence to truth is the premise
   `ExistenceFactsTrue`, not a law. Epistemic reasons have three layers:
   called a reason, favouring, irreducibly normative. The method now
   states the rule for rivals as translation into the common vocabulary.
+- [PR #2468](https://github.com/moritzbrantner/formal-logos/pull/2468),
+  [challenged and re-checked](reviews/pr-2468.md), records the
+  vocabulary in the corpus: one definition and one sense per term beside
+  the existing senses, the floor statements and their rivals, and the
+  relations between old and new statements. Its theorems are registered
+  as eight results with a frozen Challenge
+  (`TruthCore/Results/Floor/VocabularyChecks`, spec
+  `specs/floor-vocabulary-checks.toml`). None of them reaches the root:
+  two are placed as tests of older root-path statements and six carry a
+  connection plan. No older record is relinked and no verdict changes.
 
 The floor page counts a term as fixed only when the Lean type of each
 listed statement uses the sense's declaration. The open terms and their
 reasons are listed there. The vocabulary does not change those states:
-the recorded statements still take free predicates.
+the recorded statements still take free predicates. Beside each state
+the page computes which of the term's statements a recorded equivalence
+ties to a statement of the vocabulary.
 
 Next, in order:
 
-1. Corpus records for the vocabulary: one definition and one sense per
-   term, added beside the existing senses, and the floor statements
-   restated with them. Older statements stay and are reached through the
-   adapters. No older record is relinked. The record's meaning
-   sentence, examples and exclusions are then the content of the sense,
-   and each loss of a translation becomes a condition of the verdicts
-   that use it.
+1. Move the questions of the floor to the vocabulary's statements, one
+   question at a time. Each move needs a record that the root path's
+   statement is used with the vocabulary's filling; the connection plans
+   of #2468 name that record for each statement. Each loss of a
+   translation then becomes a condition of the verdict that uses it.
 2. Verdicts for the premises the five tests name, on the first and
    second target of the board.
 3. A fixed set of puzzles with known answers as a calibration of the
@@ -58,6 +70,16 @@ Next, in order:
 4. Three small repairs to the tooling, in one PR: `truth check` reports
    every error in one run; a record names the spec that generates it;
    page-only changes skip the long verification.
+
+Owed from #2468 ([review](reviews/pr-2468.md)): seven disambiguations
+keep a stale `resolution` text, with the paragraph on the new senses in
+a `note`; the four carrier types and "descriptive facts" have no
+definition record; the record of `38f44eff` links the thin sense while
+naming the error theory; the mirror test covers only `formal_gap`;
+the direct half of each of the six classical equivalences could be
+registered on its own without axioms; the sense bridges on the strength
+results record projections that hold by definition, which the bridge
+rule in the corpus model does not provide for.
 
 Owed from #2465 ([review and re-check](reviews/pr-2465.md)): the
 queued question on irreducibly normative reasons; "by tag" restricted

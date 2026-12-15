@@ -38,10 +38,14 @@ export type MeaningUse = { sense: string; statements: string[] };
  * where the records agree: what is written by hand can lower a state and never
  * raise it. `challenged` records an independent review of the row.
  * `vocabulary` names the term's declarations in the floor vocabulary
- * (`TruthCore.Floor`); it does not enter the state, which is about the recorded
- * statements.
+ * (`TruthCore.Floor`). It does not enter the state, which is about the
+ * statements the verdicts rest on; what the vocabulary has for the term is
+ * computed apart (`vocabularyReport`).
  */
-export type MeaningRow = { term: string; uses: MeaningUse[]; vocabulary?: string[]; caveats?: string[]; challenged: boolean; note: string };
+export type MeaningRow = {
+  term: string; uses: MeaningUse[]; vocabulary?: string[];
+  caveats?: string[]; challenged: boolean; note: string;
+};
 /** A proof a verdict relies on: verified results by record, or Lean theorems by qualified name. */
 export type Proved = { text: string; records: string[]; theorems?: string[]; used_by: string };
 export type LandscapeEntry = { date: string; title: string; change: string; source: string };
@@ -69,6 +73,8 @@ export type Facts = {
   hasLean: (name: string) => boolean;
   /** The declarations the type of a statement's declaration reaches or unfolds, as Lean reports them. */
   uses: (declaration: string) => string[] | undefined;
+  /** The statements a `logically_equivalent_to` relation ties to this one, in either direction. */
+  equivalents: (statementId: string) => string[];
 };
 
 export const LEVEL_NAMES = ["Assumed", "Checked", "Challenged", "Formal"] as const;
@@ -146,6 +152,67 @@ export function meaningReport(row: MeaningRow, facts: Facts): { state: MeaningSt
   return { state: missing.length ? "open" : byTag.length ? "by tag" : "in Lean", missing, byTag };
 }
 
+const FLOOR = "TruthCore.Floor.";
+
+/**
+ * What the floor vocabulary has for the term, read off the corpus and Lean's
+ * report. Nothing here is written by hand except which declarations are the
+ * term's (`vocabulary`).
+ *
+ * - `statements`: the statements declared in `TruthCore.Floor` whose Lean type
+ *   uses one of those declarations.
+ * - `missing`: where the records and Lean's report disagree about them.
+ * - `restated` and `notRestated`: the term's own statements, the ones the
+ *   verdicts rest on, by whether a recorded equivalence ties each to one of
+ *   `statements`. Without one, the vocabulary's statements are new statements
+ *   in a new sense and restate nothing.
+ *
+ * An equivalence is a record that names a theorem. That the theorem says what
+ * the record claims is a reviewer's judgment, and no verdict rests on the
+ * vocabulary's statements until its question is moved to them.
+ */
+export function vocabularyReport(row: MeaningRow, facts: Facts) {
+  if (!row.vocabulary?.length) return undefined;
+  const missing: string[] = [];
+  const definitionOf = new Map<string, string>();
+  for (const name of row.vocabulary) {
+    const definitions = facts.definitions.filter((definition) => definition.lean_declaration === name);
+    if (definitions.length !== 1) missing.push(`${name} has ${definitions.length} definition records`);
+    else definitionOf.set(name, definitions[0].id);
+    for (const sense of facts.senses.filter((entry) => entry.definition_id === definitions[0]?.id)) {
+      if (sense.lean_declaration !== name) missing.push(`${sense.label} names ${sense.lean_declaration ?? "no declaration"}, its definition names ${name}`);
+    }
+  }
+  const statements: string[] = [];
+  for (const statement of facts.statements) {
+    if (!statement.lean_declaration?.startsWith(FLOOR)) continue;
+    const used = facts.uses(statement.lean_declaration);
+    if (!used) {
+      missing.push(`no Lean report on ${statement.lean_declaration}`);
+      continue;
+    }
+    let usesTerm = false;
+    for (const [name, definition] of definitionOf) {
+      const inType = used.includes(name);
+      const linked = statement.definition_ids.includes(definition);
+      usesTerm ||= inType;
+      if (inType && !linked) missing.push(`statement ${statement.id.slice(0, 8)} uses ${name} and does not link its definition`);
+      if (linked && !inType) missing.push(`statement ${statement.id.slice(0, 8)} links the definition of ${name}, which its Lean type does not use`);
+    }
+    if (usesTerm) statements.push(statement.id);
+  }
+  const own = [...new Set(row.uses.flatMap((use) => use.statements))];
+  const tied = (prefix: string) => facts.statements
+    .filter((statement) => statement.id.startsWith(prefix))
+    .some((statement) => facts.equivalents(statement.id).some((other) => statements.includes(other)));
+  return {
+    statements: statements.map((id) => id.slice(0, 8)).sort(),
+    missing,
+    restated: own.filter(tied),
+    notRestated: own.filter((prefix) => !tied(prefix)),
+  };
+}
+
 /** The tests of a queue item that a Lean theorem settles. */
 export function testsProved(item: QueueItem) {
   return (item.tests ?? []).filter((test) => test.theorem).length;
@@ -218,6 +285,11 @@ export function tally(data: Investigation, facts: Facts) {
     meaningInLean: data.meaning.filter((row) => meaningReport(row, facts).state === "in Lean").length,
     meaningByTag: data.meaning.filter((row) => meaningReport(row, facts).state === "by tag").length,
     meaningTotal: data.meaning.length,
+    inVocabulary: data.meaning.filter((row) => vocabularyReport(row, facts)).length,
+    restated: data.meaning.filter((row) => {
+      const report = vocabularyReport(row, facts);
+      return report && !report.missing.length && report.restated.length > 0 && !report.notRestated.length;
+    }).length,
   };
 }
 

@@ -32,6 +32,12 @@ export function getFacts(): Facts {
   const corpus = getCorpus();
   const lean = leanIndex();
   const inclusions: Inclusions = JSON.parse(readFileSync(path.join(root, "corpus/sense-inclusions.json"), "utf8"));
+  const equivalents = new Map<string, string[]>();
+  for (const relation of corpus.relations) {
+    if (relation.predicate !== "logically_equivalent_to" || relation.subject_kind !== "statement" || relation.object_kind !== "statement") continue;
+    equivalents.set(relation.subject_id, [...(equivalents.get(relation.subject_id) ?? []), relation.object_id]);
+    equivalents.set(relation.object_id, [...(equivalents.get(relation.object_id) ?? []), relation.subject_id]);
+  }
   return {
     definitions: corpus.definitions.map((record) => ({ id: record.id, lean_declaration: record.lean_declaration })),
     statements: corpus.statements.map((record) => ({
@@ -50,6 +56,7 @@ export function getFacts(): Facts {
       const entry = inclusions.records[declaration];
       return entry && [...entry.reached, ...entry.unfolded];
     },
+    equivalents: (id) => equivalents.get(id) ?? [],
   };
 }
 

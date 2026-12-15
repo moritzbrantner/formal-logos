@@ -1,0 +1,19 @@
+{
+  "id": "bf8435f3-3375-497a-8853-7bfae79429b0",
+  "label": "The NEGATION_3 of every MEANINGFUL_4 content is MEANINGFUL_4 (floor vocabulary)",
+  "paraphrase": "Meaning is closed under negation: the NEGATION_3 of every MEANINGFUL_4 content is MEANINGFUL_4. Stated in the floor vocabulary. Analyst formulation.",
+  "lean_declaration": "TruthCore.Floor.MeaningClosedUnderNegation",
+  "definition_ids": [
+    "75eb609f-7f4a-4d1d-aeef-269667b69187",
+    "2f754bd5-4f83-4933-92c0-e94419d9caea"
+  ],
+  "disambiguation_ids": [
+    "21cdb9e0-d4f0-5a57-8277-3345ec8c0fde",
+    "f71f07d2-95ba-4228-847b-ae0997e1c4bb"
+  ],
+  "connection_plan": {
+    "target_statement_id": "12527c0e-3a83-5639-91e4-3eab30b2ec23",
+    "missing_bridge": "The target, the verification principle, is offered as a criterion of the meaning that MEANINGFUL_4 names. Closure of meaning under negation is the hypothesis under which packages of the principle are stated to fail (the older statements 7a6a60f5 for the first, b533a399 for the third). Two links are missing. First, an adapter from this statement to that hypothesis: the older hypothesis is about the sentences of a truth-conditional language whose negation is true exactly where the sentence is not; NEGATION_3 carries only the law on double negation. The adapter needs a language built from a vocabulary, and that needs the classical law as a premise. Second, those statements are about packages of the principle and are themselves outside the root's typed component, so their bearing on the target is not recorded either.",
+    "blocker": "No such adapter is proved (TruthCore/Floor/Adapters.lean says so), and the vocabulary does not assume the classical law."
+  }
+}

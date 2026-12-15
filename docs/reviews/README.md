@@ -440,4 +440,5 @@ warrant: build on it or say why you depart from it.
 | 2464 | summary | both pilots CORRECTED (challenge); meaning repairs and Lean module NOT CHALLENGED | Make the method of investigation binding, check it in Lean, and land the foundation-comparison branch |
 | 2465 | full | CORRECT BEFORE MERGE (challenge); CORRECT TWO WORDINGS BEFORE MERGE (re-check of 873301dc5); the wording corrections are NOT RE-CHECKED | Repair the basic terms, compute their state from Lean, and write the five self-undermining tests |
 | 2466 | full | CORRECT BEFORE MERGE (challenge of the first draft); ACCEPT WITH P2 CORRECTIONS (re-check of f4c268cac); the corrections in f45a6a7bd are NOT RE-CHECKED | Add the floor vocabulary in Lean and the rule for translating rivals |
+| 2468 | full | CORRECT BEFORE MERGE (challenge of fb6e99a22); CORRECT BEFORE MERGE (re-check of 34d1d0926: one P1, a wrong count, and ten P2); the corrections made after the re-check are NOT RE-CHECKED | Record the floor vocabulary in the corpus and register its theorems as results |
 <!-- END GENERATED -->

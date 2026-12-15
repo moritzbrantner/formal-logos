@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 
 import { InvestigationNav, Mark, QuestionCard, Records } from "@/components/investigation";
 import Link from "@/components/link";
-import { meaningReport, type MeaningState } from "@/lib/investigation";
+import { meaningReport, vocabularyReport, type MeaningState } from "@/lib/investigation";
 import { getFacts, getInvestigation, getRecordIndex, resolveAll } from "@/lib/investigation-data";
 import { sourceUrl } from "@/lib/site-state";
 
@@ -21,7 +21,7 @@ export default function FloorPage() {
   const resolve = (prefixes: string[]) => resolveAll(index, prefixes);
   const inGroup = (prefix: string) => data.questions.filter((question) => question.group.startsWith(prefix));
   const facts = getFacts();
-  const terms = data.meaning.map((row) => ({ row, ...meaningReport(row, facts) }));
+  const terms = data.meaning.map((row) => ({ row, vocabulary: vocabularyReport(row, facts), ...meaningReport(row, facts) }));
   const count = (state: MeaningState) => terms.filter((term) => term.state === state).length;
   return <article className="[overflow-wrap:anywhere]">
     <h1 className="font-serif text-4xl">The floor</h1>
@@ -32,6 +32,7 @@ export default function FloorPage() {
       <h2 className="font-serif text-2xl">Floor of meaning</h2>
       <p className="mt-3 max-w-3xl">A question is ready for the checks only when every load-bearing term in its answers has one sense with a definition. Where a Lean theorem leaves a predicate open, the definition record is the only thing that fixes what the theorem is about.</p>
       <p className="mt-3 max-w-3xl">Of {data.meaning.length} basic terms, <span className="font-medium">{count("in Lean")}</span> are fixed in Lean, <span className="font-medium">{count("by tag")}</span> by tag only, and <span className="font-medium">{count("open")}</span> are open. The state is computed from the records and from Lean&apos;s report of what each statement uses; a hand-written caveat can lower it and never raise it.</p>
+      <p className="mt-3 max-w-3xl">The <span className="font-medium">floor vocabulary</span> states the terms as Lean declarations of one structure. A statement counts as restated there when a recorded equivalence, naming its theorem, ties it to a statement of the vocabulary. The states below are about the older statements, because the verdicts still rest on those; no verdict rests on a restatement until its question is moved to it.</p>
       <ul className="mt-3 max-w-3xl list-disc pl-6 text-sm">
         <li><span className="font-medium">In Lean:</span> the term names one definition, and the Lean type of every listed statement uses that definition&apos;s declaration.</li>
         <li><span className="font-medium">By tag:</span> Lean leaves the predicate open in some statement, and an authored tag says which sense it has there.</li>
@@ -45,7 +46,7 @@ export default function FloorPage() {
           <th className="border-b border-[var(--line-strong)] py-2 pr-4 font-medium">What holds or is missing</th>
           <th className="border-b border-[var(--line-strong)] py-2 font-medium">Definition</th>
         </tr></thead>
-        <tbody>{MEANING_ORDER.flatMap((state) => terms.filter((term) => term.state === state)).map(({ row, missing, state }) => <tr key={row.term}>
+        <tbody>{MEANING_ORDER.flatMap((state) => terms.filter((term) => term.state === state)).map(({ row, missing, state, vocabulary }) => <tr key={row.term}>
           <td className="border-b border-[var(--line)] py-2 pr-4 align-top font-medium">{row.term}</td>
           <td className="border-b border-[var(--line)] py-2 pr-4 align-top">
             <span className="inline-flex items-center gap-2 whitespace-nowrap">
@@ -55,8 +56,13 @@ export default function FloorPage() {
           </td>
           <td className="border-b border-[var(--line)] py-2 pr-4 align-top">
             {row.note}
-            {row.vocabulary?.length ? <span className="mt-1 block text-xs text-[var(--muted)]">in the floor vocabulary: <span className="font-mono">{row.vocabulary.map((name) => name.replace("TruthCore.Floor.", "")).join(", ")}</span></span> : null}
             {missing.length ? <ul className="mt-1 list-disc pl-5">{missing.map((item) => <li key={item}>{item}</li>)}</ul> : null}
+            {vocabulary ? <span className="mt-1 block text-xs text-[var(--muted)]">
+              In the floor vocabulary: <span className="font-mono">{(row.vocabulary ?? []).map((name) => name.replace("TruthCore.Floor.", "")).join(", ")}</span>, used by <Records refs={resolve(vocabulary.statements)} />.{" "}
+              {vocabulary.restated.length ? <>Restated there: <Records refs={resolve(vocabulary.restated)} />. </> : null}
+              {vocabulary.notRestated.length ? <>Not restated: <Records refs={resolve(vocabulary.notRestated)} />; for these the vocabulary has new statements in a new sense. </> : null}
+              {vocabulary.missing.join("; ")}
+            </span> : null}
           </td>
           <td className="border-b border-[var(--line)] py-2 align-top">
             <Records refs={resolve(row.uses.map((use) => use.sense))} />

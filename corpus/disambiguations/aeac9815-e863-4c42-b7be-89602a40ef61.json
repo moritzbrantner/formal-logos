@@ -4,9 +4,10 @@
   "term": "contingency (of a fact; of a bearer)",
   "sense_definition_ids": [
     "0671e02a-85d8-4a82-b733-898e4addd3c7",
-    "97f37f5c-7f82-5077-9bb9-6cfc8673631d"
+    "97f37f5c-7f82-5077-9bb9-6cfc8673631d",
+    "3ed3ddd8-4317-4181-bf4a-43aaddef3377"
   ],
-  "resolution": "Fact contingency (FACT_VERSUS_BEARER_CONTINGENCY_1, `PSRStrength.Contingent`) applies to a fact of the arena: it holds at w and fails at some accessible world. Bearer contingency (FACT_VERSUS_BEARER_CONTINGENCY_2, `ContingentAt`) applies to an individual over `ExistsAt`: it is present at w and absent at some accessible world. Neither substitutes for the other. In this corpus bearer contingency yields contingency of the bearer's designated fact through the directional bridge of 1cd46e06 (clause 1, with `failure_transport`); the converse step uses the other direction of `Coherent`. No record passes between the senses otherwise.",
+  "resolution": "Fact contingency (FACT_VERSUS_BEARER_CONTINGENCY_1, `PSRStrength.Contingent`) applies to a fact of the arena: it holds at w and fails at some accessible world. Bearer contingency (FACT_VERSUS_BEARER_CONTINGENCY_2, `ContingentAt`) applies to an individual over `ExistsAt`: it is present at w and absent at some accessible world. Neither substitutes for the other. In this corpus bearer contingency yields contingency of the bearer's designated fact through the directional bridge of 1cd46e06 (clause 1, with `failure_transport`); the converse step uses the other direction of `Coherent`. No record passes between the senses otherwise. FACT_VERSUS_BEARER_CONTINGENCY_3 is contingency of a content in the floor vocabulary (`TruthCore.Floor.Contingent`), defined from TRUE_8 and the vocabulary's relation of possibility. `TruthCore.Floor.Adapters.contingent_iff` proves FACT_VERSUS_BEARER_CONTINGENCY_1, taken at the arena built from a vocabulary, the same as it.",
   "term_label": "FACT_VERSUS_BEARER_CONTINGENCY",
   "senses": [
     {
@@ -20,6 +21,12 @@
       "label": "FACT_VERSUS_BEARER_CONTINGENCY_2",
       "definition_id": "97f37f5c-7f82-5077-9bb9-6cfc8673631d",
       "lean_declaration": "TruthCore.German.Kant.CosmologicalInference.ContingentAt"
+    },
+    {
+      "id": "d2c3712d-50c1-433a-8d77-77c0b1095ed0",
+      "label": "FACT_VERSUS_BEARER_CONTINGENCY_3",
+      "definition_id": "3ed3ddd8-4317-4181-bf4a-43aaddef3377",
+      "lean_declaration": "TruthCore.Floor.Contingent"
     }
   ]
 }

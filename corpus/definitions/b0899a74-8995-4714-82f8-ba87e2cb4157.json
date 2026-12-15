@@ -1,0 +1,23 @@
+{
+  "id": "b0899a74-8995-4714-82f8-ba87e2cb4157",
+  "label": "ACTUAL_WORLD_1: V.actual, the actual world of the floor vocabulary: the way things are",
+  "term": "actual world (floor vocabulary)",
+  "definition": "`V.actual`: the way things are, complete in every respect. A primitive of the floor vocabulary: a model supplies one world as the actual one. It is a world and not a part of how things are.",
+  "basis": "stipulative",
+  "note": "Stipulated for the floor vocabulary (owner direction, 2026-12-14). The meaning sentence, examples, exclusions and what is not assumed are those of the doc comment of the field in TruthCore/Floor/Vocabulary.lean.",
+  "lean_declaration": "TruthCore.Floor.Vocabulary.actual",
+  "formal_gap": {
+    "kind": "primitive",
+    "meaning": "The way things are, complete in every respect.",
+    "examples": [
+      "The world in which the reader reads this."
+    ],
+    "exclusions": [
+      "A way things might have been and are not.",
+      "A part of how things are, such as the present moment or one region."
+    ],
+    "open_obligations": [
+      "Not assumed: that there is another world."
+    ]
+  }
+}

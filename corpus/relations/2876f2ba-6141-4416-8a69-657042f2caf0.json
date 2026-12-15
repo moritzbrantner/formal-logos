@@ -1,0 +1,11 @@
+{
+  "id": "2876f2ba-6141-4416-8a69-657042f2caf0",
+  "label": "An existence fact nothing EXPLAINS_3 strengthens an ancestry gap (floor vocabulary)",
+  "subject_kind": "statement",
+  "subject_id": "a2da89b1-b958-461e-a2f3-c6fb9f28ef5d",
+  "predicate": "strengthens",
+  "object_kind": "statement",
+  "object_id": "af7ea293-eae5-46fe-9658-081294249f3c",
+  "verification_result_id": "da09c2da-3e90-4946-95f5-23060d6b1c97",
+  "note": "Same vocabulary. A fact that nothing EXPLAINS_3 has no ancestor of either named kind. No model is recorded in which the converse fails, so strictness is open."
+}

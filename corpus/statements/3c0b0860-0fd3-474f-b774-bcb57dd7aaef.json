@@ -1,0 +1,19 @@
+{
+  "id": "3c0b0860-0fd3-474f-b774-bcb57dd7aaef",
+  "label": "Every content is TRUE_8 at the actual world of the floor vocabulary",
+  "paraphrase": "Every content is TRUE_8 at the actual world. The statement that some content is both TRUE_8 and false does not imply it: that statement has a model in which not every content is TRUE_8. The position recorded as the rival of non-contradiction holds that statement and denies this one. Stated in the floor vocabulary. Analyst formulation, not attributed.",
+  "lean_declaration": "TruthCore.Floor.Triviality",
+  "definition_ids": [
+    "14151ca5-e5aa-496a-8dba-e80035549b80",
+    "33ac209a-4c9a-41a8-b7fd-a5783c007f83",
+    "b0899a74-8995-4714-82f8-ba87e2cb4157"
+  ],
+  "disambiguation_ids": [
+    "d62cd674-9ae4-564a-8016-13d11ba0c407"
+  ],
+  "connection_plan": {
+    "target_statement_id": "c425f0c5-6c3f-5115-ba04-3e61bd049e3b",
+    "missing_bridge": "A map from each content concerned to the Lean proposition it expresses, with the rule from 'the content is TRUE_8' to that proposition and with NEGATION_3 read as NEGATION_1 under the map. With these, and given some content, this statement gives a proposition that holds and fails, so the bridge decides against it.",
+    "blocker": "The vocabulary has no term for what a content says, so the rule cannot be stated in it; the map would be a further primitive or premise. It is recorded because the dialetheist denies it; it has no other use on a root route."
+  }
+}

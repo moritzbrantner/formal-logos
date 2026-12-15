@@ -1,0 +1,9 @@
+{
+  "id": "2cf2fe1c-6b6e-4f27-83ad-463b00c4cff9",
+  "label": "Ancestor among reasons, in the floor vocabulary: Ancestor V r f, EXPLAINS_3 chains from r to f",
+  "term": "ancestor among reasons (floor vocabulary)",
+  "definition": "`Ancestor V r f`: a chain of one or more steps of EXPLAINS_3 at the actual world (ACTUAL_WORLD_1) leads from r to f. Defined in Lean as `Relation.TransGen (V.explains V.actual) r f`.",
+  "basis": "stipulative",
+  "note": "Stipulated for the floor vocabulary (owner direction, 2026-12-14). Defined in Lean from the primitives of TruthCore/Floor/Vocabulary.lean.",
+  "lean_declaration": "TruthCore.Floor.Ancestor"
+}

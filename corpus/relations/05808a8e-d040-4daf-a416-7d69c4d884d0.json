@@ -1,0 +1,10 @@
+{
+  "id": "05808a8e-d040-4daf-a416-7d69c4d884d0",
+  "label": "Consistency check by the floor vocabulary's base model (bef22027)",
+  "subject_kind": "argument",
+  "subject_id": "d9ec6f9a-eaf6-4e54-b8cf-009aaf67730f",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "bef22027-4f6d-5722-9597-e4dec273ebdd",
+  "note": "`TruthCore.Results.Floor.VocabularyChecks.adapter_somethingChanges_iff` shows that this statement, with its free predicate filled by the vocabulary's primitive for change, is the vocabulary's statement of the same content, and `TruthCore.Results.Floor.VocabularyChecks.controls` gives one model that satisfies that statement together with the thirteen others. A consistency check in one formal model: it shows that the older statement, so filled, can hold together with the other first answers of the floor, and is no evidence that it holds."
+}

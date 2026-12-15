@@ -1,0 +1,20 @@
+{
+  "id": "92f13c1e-70e9-4d40-9682-622d9f677be1",
+  "label": "favour (technical)",
+  "lemma": "favour",
+  "class": "technical",
+  "forms": [
+    "favours",
+    "favouring",
+    "favoured"
+  ],
+  "definition_ids": [
+    "17359485-fd4a-4c16-a88b-ac656c7bdede",
+    "58ca78b4-33a8-5c4f-a3ee-e206d193f52a",
+    "603ba4fa-53ac-5de1-b0de-393209fa8faf",
+    "8b6fd474-5a88-43bc-b9cd-3adc19dbe65f",
+    "abd8cfa4-1887-47d5-86cc-e0f6092e4ded",
+    "f2772e30-1d85-5063-8f4d-96fbd97a10a8"
+  ],
+  "note": "Senses listed: counting in favour of a belief in the floor vocabulary (FAVOURS_1), the favouring frame of the explanatory arena (a fact counts in favour of one outcome over another), the favouring determination of a source or an appetite, the older ordinary and preference-independent senses of epistemic favouring, and pro tanto favouring in the deontic sense. They are different relations with different relata, so a record fixes which one it uses by its sense link. The list is not exhaustive: the derived notions (favouring fixed by a feature, good-general favouring, standards of favouring) have their own definitions. The American spelling is not a form of this entry. sense review: 169 unchanged fields. Read 2026-12-15: nearly all older uses are the favouring determination or profile of a source, or the favouring of an outcome by a reason or content in the explanatory arena. About twenty are none of the listed senses and keep a finding until their record is linked or reworded: the idiom for a replacement (one thing dropped for another), evidence or a consideration that supports one account more than another, a selection factor that promotes an act in the debunking records, and one use for a pro-attitude. None of them is the sense FAVOURS_1."
+}

@@ -1,0 +1,13 @@
+{
+  "id": "2c31486c-b430-4a24-8316-27e7a6521935",
+  "label": "Something is MOTION_4 in some respect (floor vocabulary)",
+  "paraphrase": "Something is moved in the sense of MOTION_4: some thing is in the course of a reduction from potency to act in some respect. Stated in the floor vocabulary. Analyst formulation.",
+  "lean_declaration": "TruthCore.Floor.SomethingIsMoved",
+  "definition_ids": [
+    "580ff397-cb66-4f73-b57d-29151bb91047"
+  ],
+  "disambiguation_ids": [
+    "784f3293-6601-5730-a89a-c0b84d8d8b57",
+    "a59fd0ac-f276-528d-8dc3-c3eddd331ac7"
+  ]
+}

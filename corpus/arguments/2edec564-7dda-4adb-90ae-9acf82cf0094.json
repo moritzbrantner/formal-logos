@@ -1,0 +1,29 @@
+{
+  "id": "2edec564-7dda-4adb-90ae-9acf82cf0094",
+  "label": "An ancestry gap, from an existence fact that nothing EXPLAINS_3 (floor vocabulary)",
+  "premise_statement_ids": [
+    "a2da89b1-b958-461e-a2f3-c6fb9f28ef5d"
+  ],
+  "conclusion_statement_id": "af7ea293-eae5-46fe-9658-081294249f3c",
+  "inference_ids": [
+    "1abb109d-bd5d-4a04-975b-d69fcb7ac0ee"
+  ],
+  "meaning": "An existence fact that nothing EXPLAINS_3 has no ancestor at all, so it has none of the two named kinds. A projection from the stronger statement to the weaker; it supports neither. Where a sense bridge is listed on this argument, it records this projection and nothing more: the projection holds by the definition and is no further relation between the senses.",
+  "definition_ids": [
+    "2cf2fe1c-6b6e-4f27-83ad-463b00c4cff9",
+    "33ac209a-4c9a-41a8-b7fd-a5783c007f83",
+    "3ed3ddd8-4317-4181-bf4a-43aaddef3377",
+    "4cb662c4-152e-4ca7-a64a-9b6e67c8fbe3",
+    "60d480ce-9ba5-4f0e-ac71-da30cacd58dd",
+    "a7a55ac5-6f04-4528-972a-1bcba98207d3",
+    "b0899a74-8995-4714-82f8-ba87e2cb4157",
+    "c4da15f4-d46d-42e5-946d-3a212354888f"
+  ],
+  "disambiguation_ids": [
+    "d62cd674-9ae4-564a-8016-13d11ba0c407",
+    "623ddbf6-9683-5361-bae4-e348a00ec680",
+    "a61d3807-50e9-595e-9011-9123fd606a4b",
+    "463466e2-a5cc-556c-bbb0-025eb24e4cf1",
+    "aeac9815-e863-4c42-b7be-89602a40ef61"
+  ]
+}

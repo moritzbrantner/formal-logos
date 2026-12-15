@@ -6,7 +6,8 @@
   "sense_definition_ids": [
     "3b773947-a8cd-562d-91d9-952a9ce7cc58",
     "d3d9f3a5-7791-552c-8271-5cb1aeccfb15",
-    "cb0b59e9-7a00-5d8c-ba11-802974a42992"
+    "cb0b59e9-7a00-5d8c-ba11-802974a42992",
+    "75eb609f-7f4a-4d1d-aeef-269667b69187"
   ],
   "resolution": "Three senses are kept apart. (1) Meaningful by a criterion: a verdict defined from a frame (DEF-LITERAL-MEANINGFULNESS-1946); the trivialization results are about this sense. (2) Meaningful pre-theoretically: the literal significance a criterion is offered as an account of, a separate parameter in STMT-VERIFICATION-PRINCIPLE; only the self-application dilemma uses it, and if (2) were defined as (1) the principle would hold by definition and its formulation would trivially fail it. (3) Having truth conditions: every sentence of a truth-conditional language has them; STMT-CRITERION-VERDICT-SILENT-ON-TRUTH shows that failing (1) does not remove (3). The necessary-only condition is now ordered below full scoped Calibration by MEANING-CALIBRATION-TO-VERIFICATION-PRINCIPLE. DISAMB-MEANING-DEFINITION-CALIBRATIONS supplies independent V1/V2/V3/all-in-scope proposals, open named coverage and a genuine remaining extension; it preserves the older correctly calibrated V1/V3 packages and their generic closure premises. See docs/notes/meaning-definition-fork.md.",
   "term_label": "MEANINGFUL",
@@ -38,6 +39,13 @@
       "label": "MEANINGFUL_3",
       "definition_id": "cb0b59e9-7a00-5d8c-ba11-802974a42992",
       "lean_declaration": "TruthCore.Logic.Verificationism.Language"
+    },
+    {
+      "id": "6a65912c-a85e-4420-8b3e-05d7b26a3933",
+      "label": "MEANINGFUL_4",
+      "definition_id": "75eb609f-7f4a-4d1d-aeef-269667b69187",
+      "lean_declaration": "TruthCore.Floor.Vocabulary.meaningful"
     }
-  ]
+  ],
+  "note": "Senses added with the floor vocabulary (2026-12-14). The resolution text predates them and does not mention them. A fourth sense, MEANINGFUL_4, is the pre-theoretic sense (2) as a primitive predicate of the floor vocabulary (`TruthCore.Floor.Vocabulary.meaningful`), where the declaration of MEANINGFUL_2 is the verification principle, a thesis about that predicate. The floor's statements in that vocabulary use it. No adapter between them and the statements in MEANINGFUL_3 is proved."
 }

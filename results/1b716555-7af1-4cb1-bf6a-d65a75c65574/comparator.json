@@ -1,0 +1,9 @@
+{
+  "challenge_module": "TruthCore.Results.Floor.VocabularyChecks.Challenge",
+  "solution_module": "TruthCore.Results.Floor.VocabularyChecks.Solution",
+  "theorem_names": [
+    "TruthCore.Results.Floor.VocabularyChecks.noFavouringReasons_of_noReasons"
+  ],
+  "permitted_axioms": [],
+  "enable_nanoda": true
+}
