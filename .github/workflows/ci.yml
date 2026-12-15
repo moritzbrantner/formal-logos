@@ -139,6 +139,15 @@ jobs:
           if git rev-parse --verify HEAD^1 >/dev/null 2>&1; then
             python3 scripts/label_cleanup.py check --base HEAD^1
           fi
+      # Freeze of the floor vocabulary (docs/corpus-model.md): what the base declares
+      # under TruthCore/Floor, and what its records say of it, changes only with a
+      # new entry in corpus/floor-amendments.json that names the committed review.
+      - name: Check that the floor vocabulary is unchanged or amended
+        if: github.event_name == 'pull_request'
+        run: |
+          if git rev-parse --verify HEAD^1 >/dev/null 2>&1; then
+            python3 scripts/floor_freeze.py check --base HEAD^1
+          fi
       # Sense-index legacy allowlists may only shrink (#1233): a PR that adds an
       # entry fails; entries that no longer fail are listed for removal. A sense
       # retired since the base must cite an issue or decision entry (#1376); a

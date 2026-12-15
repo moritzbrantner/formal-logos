@@ -48,6 +48,14 @@ generated from [investigation.json](investigation.json).
   `specs/floor-vocabulary-checks.toml`). None of them reaches the root:
   two are placed as tests of older root-path statements and six carry a
   connection plan. No older record is relinked and no verdict changes.
+- The vocabulary is frozen
+  ([rule](corpus-model.md#freeze-of-the-floor-vocabulary), owner
+  decision 2026-12-15): `scripts/floor_freeze.py check --base` fails a
+  change to a non-theorem declaration under `TruthCore/Floor`, or to the
+  meaning fields of a record bound to one, unless
+  `corpus/floor-amendments.json` lists it with the committed review. It
+  compares text; changes that enter through older modules the adapters
+  fill from are not seen.
 
 The floor page counts a term as fixed only when the Lean type of each
 listed statement uses the sense's declaration. The open terms and their
