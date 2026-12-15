@@ -2,7 +2,7 @@ import { expect, test } from "bun:test";
 import { readdirSync, readFileSync } from "node:fs";
 import path from "node:path";
 import {
-  LEVEL_NAMES, meaningReport, nextQuestions, problems, resolveRecord, tally, testsProved, vocabularyReport,
+  LEVEL_NAMES, decision, meaningReport, nextQuestions, problems, resolveRecord, tally, testsProved, vocabularyReport, vocabularyStanding,
   type Facts, type Investigation, type RecordIndex,
 } from "./investigation";
 import { getFacts, getInvestigation, getMethodText, getRecordIndex } from "./investigation-data";
@@ -63,10 +63,81 @@ test("a floor statement counts as restated only through a recorded equivalence t
       `statement bbbb2222 uses ${V} and does not link its definition`,
       `statement bbbb3333 links the definition of ${V}, which its Lean type does not use`,
     ],
+    stated: [],
     restated: ["aaaa1111"],
     // An equivalence to a statement outside the vocabulary restates nothing.
     notRestated: ["aaaa2222"],
   });
+  // A row whose own statement is a statement of the vocabulary is stated there, not restated.
+  const moved = vocabularyReport({ ...row, uses: [{ sense: "dddd5555", statements: ["bbbb1111", "aaaa2222"] }] }, own);
+  expect([moved?.stated, moved?.restated, moved?.notRestated]).toEqual([["bbbb1111"], [], ["aaaa2222"]]);
+});
+
+test("a question is stated in the floor vocabulary only when every answer names statements declared there", () => {
+  const floor: Facts = {
+    ...facts,
+    statements: [
+      { id: "aaaa1111-0000", definition_ids: [], lean_declaration: "TruthCore.Floor.A" },
+      { id: "aaaa2222-0000", definition_ids: [], lean_declaration: "TruthCore.Floor.B" },
+      { id: "aaaa3333-0000", definition_ids: [], lean_declaration: "T.Older" },
+    ],
+  };
+  const answer = (records: string[]) => ({ text: records.join("+") || "none", records, verdict: "assumed" as const, level: 0 });
+  const question = (answers: ReturnType<typeof answer>[]) => ({ id: "q", group: "floor", question: "?", status: "assumed" as const, answers });
+  expect(vocabularyStanding(question([answer(["aaaa1111"]), answer(["aaaa2222"])]), floor)).toEqual({ moved: true, missing: [] });
+  expect(vocabularyStanding(question([answer(["aaaa1111"]), answer(["aaaa3333"])]), floor).missing).toEqual(["statement aaaa3333 is not declared in the floor vocabulary"]);
+  expect(vocabularyStanding(question([answer(["aaaa1111"]), answer([])]), floor).missing).toEqual(["\"none\" names no statement"]);
+  expect(vocabularyStanding(question([]), floor).moved).toBe(false);
+});
+
+test("the recorded check results are read in the order of the checks", () => {
+  const answer = (results: [number, "fail" | "pass" | "untested", string[]?][]) => ({
+    text: "a", records: [], verdict: "accepted" as const, level: 1,
+    checks: results.map(([check, result, bridges]) => ({ check, result, account: "x", bridges })),
+  });
+  const passes = answer([[1, "pass"], [2, "pass"], [3, "pass"]]);
+  // A failure that needs a bridge decides for whoever grants it; the first failure without one decides at the latest.
+  expect(decision(passes, answer([[1, "pass"], [2, "fail", ["b"]], [3, "fail"]]))).toEqual({ conditional: 2, unconditional: 3 });
+  expect(decision(passes, answer([[1, "fail"]]))).toEqual({ conditional: undefined, unconditional: 1 });
+  // Only failures with bridges: the verdict is conditional.
+  expect(decision(passes, answer([[1, "pass"], [2, "fail", ["b"]], [3, "pass"]])).unconditional).toBeUndefined();
+  expect(decision(answer([[1, "pass"], [2, "pass"], [3, "pass"], [4, "pass"], [5, "pass"], [6, "pass"]]),
+    answer([[1, "pass"], [2, "fail", ["b"]], [3, "pass"], [4, "pass"], [5, "pass"], [6, "pass"]]))).toEqual({ conditional: 2, problem: undefined });
+  // An untested check before any failure without bridges leaves the pair open; so does a missing entry.
+  expect(decision(passes, answer([[1, "pass"], [2, "untested"], [3, "fail"]])).problem).toBe("check 2 is untested before any failure without bridges");
+  expect(decision(answer([[1, "pass"]]), answer([[1, "pass"], [2, "fail"]])).problem).toBe("check 2 is untested before any failure without bridges");
+  expect(decision(answer([[1, "fail"]]), answer([[1, "fail"]])).problem).toBe("the preferred answer fails check 1");
+  expect(decision(answer([[1, "pass"], [2, "pass"], [3, "pass"], [4, "pass"], [5, "pass"], [6, "pass"]]),
+    answer([[1, "pass"], [2, "pass"], [3, "pass"], [4, "pass"], [5, "pass"], [6, "pass"]])).problem).toBe("no check separates the two answers");
+});
+
+test("a row's check results, older statements and verdict have to agree", () => {
+  const tied: Facts = { ...facts, equivalents: (id) => (id === "aaaa2222-0000" ? ["aaaa1111-0000"] : []) };
+  const winner = {
+    text: "w", records: ["aaaa1111"], older: ["aaaa2222", "aaaa3333"], verdict: "accepted" as const, level: 1, decided: "check 2, by failure",
+    checks: [{ check: 1, result: "pass" as const, account: "x", theorems: ["T.gone"] }, { check: 2, result: "pass" as const, account: " ", bridges: ["b"] }],
+  };
+  const loser = {
+    text: "l", records: [], verdict: "rejected" as const, level: 1, decided: "check 2",
+    checks: [{ check: 2, result: "fail" as const, account: "x", bridges: ["b"] }, { check: 1, result: "pass" as const, account: "x" }],
+  };
+  const data: Investigation = {
+    edition: { number: 1, date: "", bar: 1, note: "" }, targets: [], queue: [], meaning: [], proved: [], landscape: [],
+    questions: [{ id: "q", group: "floor", question: "?", status: "accepted", answers: [winner, loser] }],
+  };
+  expect(problems(data, index, tied)).toEqual([
+    "aaaa3333 names no record",
+    "q: no recorded equivalence ties the older statement aaaa3333 to a statement of \"w\"",
+    "q: Lean has no theorem T.gone",
+    "q: check 2 of \"w\" gives no account",
+    "q: check 2 of \"w\" lists bridges and is not a fail",
+    "q: the checks of \"l\" are not numbered 1 to 6 in order",
+    "q: every recorded failure of \"l\" needs a bridge, and the accepted answer lists no condition",
+  ]);
+  const fixed = { ...loser, decided: "check 3", checks: [{ check: 1, result: "pass" as const, account: "x" }, { check: 2, result: "pass" as const, account: "x" }, { check: 3, result: "fail" as const, account: "x" }] };
+  const passing = { ...winner, older: ["aaaa2222"], checks: [1, 2, 3].map((check) => ({ check, result: "pass" as const, account: "x" })) };
+  data.questions[0].answers = [passing, fixed];
+  expect(problems(data, index, tied)).toEqual(["q: the checks of \"w\" decide at check 3; the row says check 2, by failure"]);
 });
 
 test("a term's state is read from what the Lean statements use", () => {
@@ -155,9 +226,11 @@ test("the recorded investigation is coherent with the corpus and the method", ()
     if (!row.vocabulary?.length) continue;
     expect([row.term, report?.missing]).toEqual([row.term, []]);
     expect(report?.statements.length).toBeGreaterThan(0);
-    expect([...(report?.restated ?? []), ...(report?.notRestated ?? [])].sort()).toEqual([...new Set(row.uses.flatMap((use) => use.statements))].sort());
+    expect([...(report?.stated ?? []), ...(report?.restated ?? []), ...(report?.notRestated ?? [])].sort()).toEqual([...new Set(row.uses.flatMap((use) => use.statements))].sort());
   }
   expect(counts.restated).toBeLessThanOrEqual(counts.inVocabulary);
+  // Which questions are stated in the vocabulary is read off the records as well.
+  expect(counts.moved).toBe(data.questions.filter((question) => vocabularyStanding(question, corpusFacts).moved).length);
   // The level names shown on the pages are the ones the binding method defines.
   const method = parseMarkdown(getMethodText());
   const levels = method.find((block) => block.kind === "table" && plainText(block.head[0]) === "Level");
