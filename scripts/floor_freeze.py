@@ -10,8 +10,8 @@ listed in corpus/floor-amendments.json. Additions are free.
 
 Frozen entries:
 
-- `lean:<name>`: every declaration in TruthCore/Floor/*.lean that is not a
-  theorem (structure, def, abbrev, inductive, class, instance, opaque, axiom),
+- `lean:<name>`: every declaration in a Lean file under TruthCore/Floor (at any
+  depth) that is not a theorem (structure, def, abbrev, inductive, class, instance, opaque, axiom),
   as source text with its doc comment and attributes, after the `variable`,
   `universe` and `set_option` lines above it in the file. A structure is one
   entry, so a new field is a change.
@@ -205,10 +205,11 @@ class Tree:
         return done.stdout
 
     def files(self, directory: str, suffix: str) -> list[str]:
+        """Files below the directory, at any depth."""
         if self.rev is None:
             base = self.root / directory
-            return sorted(str(p.relative_to(self.root)) for p in base.glob(f"*{suffix}")) if base.is_dir() else []
-        listed = self._git("ls-tree", "--name-only", f"{self.rev}", f"{directory}/").splitlines()
+            return sorted(str(p.relative_to(self.root)) for p in base.rglob(f"*{suffix}")) if base.is_dir() else []
+        listed = self._git("ls-tree", "-r", "--name-only", f"{self.rev}", f"{directory}/").splitlines()
         return sorted(name for name in listed if name.endswith(suffix))
 
     def mentioning(self, directory: str, needle: str) -> list[str]:

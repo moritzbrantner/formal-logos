@@ -177,6 +177,13 @@ class FloorFreezeTest(unittest.TestCase):
         self.assertIn("definition:11111111-1111-4111-8111-111111111111 changed", text)
         self.assertIn("statement:22222222-2222-4222-8222-222222222222 was removed", text)
 
+    def test_subdirectories_are_frozen(self):
+        nested = "TruthCore/Floor/Deeper/More.lean"
+        self.write(nested, "module\n\nnamespace TruthCore.Floor.Deeper\n\ndef one : Nat := 1\n\nend TruthCore.Floor.Deeper\n")
+        self.commit()
+        self.write(nested, (self.root / nested).read_text().replace(":= 1", ":= 2"))
+        self.assertIn("lean:TruthCore.Floor.Deeper.one changed", self.run_check()[1])
+
     def test_deleted_record_fails(self):
         (self.root / "corpus/statements/s.json").unlink()
         self.assertIn("statement:22222222-2222-4222-8222-222222222222 was removed", self.run_check()[1])
