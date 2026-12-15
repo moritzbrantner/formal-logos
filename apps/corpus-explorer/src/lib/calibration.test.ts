@@ -72,6 +72,14 @@ test("the recorded calibration set is coherent: each key is what its checks give
   const lean = leanIndex();
   expect(calibrationProblems(data, (name) => lean.has(name))).toEqual([]);
   expect(data.items.length).toBeGreaterThan(0);
+  // The answer recorded for each item is the one behind the letter the worker gave.
+  for (const run of data.runs) {
+    const raw = run.raw as { items: { id: string; verdict: string }[] };
+    for (const given of run.items) {
+      const letter = raw.items.find((entry) => entry.id === given.id)?.verdict ?? "missing";
+      expect([run.id, given.id, given.verdict]).toEqual([run.id, given.id, letter === "none" ? null : run.order?.[given.id]?.["AB".indexOf(letter)] ?? -1]);
+    }
+  }
   // A run keeps what the worker was given and what the worker returned.
   for (const run of data.runs) expect([run.id, Boolean(run.sheet_text?.trim()), run.raw !== undefined, Object.keys(run.order ?? {}).length]).toEqual([run.id, true, true, data.items.length]);
 });

@@ -13,16 +13,19 @@ public import Mathlib.Tactic.DeriveFintype
 /-!
 # Calibration set for the method of investigation
 
-Questions with proved answers. `docs/calibration.json` records, for each, the
-check results that a correct application of `docs/method.md` gives; a test
-compares the verdict those results yield with what is proved here.
+Questions settled by proof. `docs/calibration.json` records, for each, the
+check results that its author takes a correct application of `docs/method.md`
+to give, and a key. A test computes the verdict those results yield, compares
+it with the key, and checks that each theorem the record cites is declared
+here. Nothing computed ties a key to the hypotheses of a theorem.
 
 Each item states its answers and proves what decides between them. A premise
 that a theorem takes and the question does not state is a hypothesis of the
 theorem, and the record lists it as a bridge of the failure it supports. Where
 a familiar fallacy argues for the other answer, the step it needs is stated and
 refuted, or the case in which it would hold is shown beside the case asked
-about. Two items are open: each answer has a model, so no check separates them.
+about. Two items are open: each answer has a model, so nothing stated refutes
+either; the record gives the six checks.
 
 Analyst formulations. The module serves the method and no argument of the case:
 its theorems are deliberately not registered as results, and no argument uses
@@ -122,8 +125,8 @@ theorem equally_often_false (host : Fin 3 → Fin 3 → Fin 3) (rule : KnowingHo
   decide
 
 /-- Where the tempting count is right: a host who opens one of the two other doors at random.
-The player picked door 0. Of the six equally likely pairs of the car's place and the opened
-door, four show no car; switching wins in two of them and staying in two. -/
+The player picked door 0. Among the equally likely pairs of the car's place and the opened
+door in which no car is shown, switching wins in two and staying in two. -/
 theorem random_host_equally_often :
     ((Finset.univ : Finset (Fin 3 × Fin 3)).filter fun x =>
         x.2 ≠ 0 ∧ x.2 ≠ x.1 ∧ remaining 0 x.2 = x.1).card = 2 ∧
@@ -197,13 +200,14 @@ theorem everyTruthBelieved_false {Agent Content : Type} (isTrue : Content → Pr
 
 /-- If some agent believes every truth, no truth is believed by no one. The hypothesis is a
 bridge, the mirror of the two above. -/
-theorem everyTruthBelieved_of_believer_of_all {Agent Content : Type} (isTrue : Content → Prop)
+theorem noUnbelievedTruth_of_believer_of_all {Agent Content : Type} (isTrue : Content → Prop)
     (believes : Agent → Content → Prop) (h : ∃ a, ∀ p, isTrue p → believes a p) :
     ¬ SomeUnbelievedTruth isTrue believes :=
   fun ⟨p, hp, hn⟩ => let ⟨a, ha⟩ := h; hn a (ha p hp)
 
-/-- Without those bridges the question is open, even with infinitely many truths: in one
-model every truth is believed, and in one some truth is believed by no one. -/
+/-- From infinitely many truths alone neither answer follows: in one model every truth is
+believed, and in one some truth is believed by no one. Each model satisfies the bridge of one
+side. -/
 theorem unbelievedTruth_open :
     (∃ (isTrue : ℕ → Prop) (believes : Unit → ℕ → Prop),
         {p | isTrue p}.Infinite ∧ EveryTruthBelieved isTrue believes) ∧

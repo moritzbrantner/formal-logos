@@ -13,13 +13,13 @@ export default function CalibrationPage() {
   const data = getCalibration();
   return <article className="[overflow-wrap:anywhere]">
     <h1 className="font-serif text-4xl">Calibration</h1>
-    <p className="mt-4 max-w-3xl text-xl">Questions with proved answers, used to test how a worker applies the method.</p>
+    <p className="mt-4 max-w-3xl text-xl">Questions settled in Lean, used to test how a worker applies the method.</p>
     <InvestigationNav current="/investigation/calibration" />
 
     <section className="record-section">
       <h2 className="font-serif text-2xl">What this shows</h2>
-      <p className="mt-3 max-w-3xl">Each question below is stated in <Link className="link-quiet" href={sourceUrl("TruthCore/Logic/Calibration.lean")}>Lean</Link>, which proves one answer, proves it from further premises that are listed as bridges, or shows that each answer has a model. The check results recorded for a question are what the author takes a correct application of the method to give, and the test fails unless they yield the proved answer. So the set cannot show the method wrong. A run is one worker&apos;s answers to the same questions, given without the key.</p>
-      <p className="mt-3 max-w-3xl">A run agrees on a question when it prefers the same answer, decides at the same check, and lists at least one condition exactly when the deciding failure has a bridge. Whether the conditions are the right ones is not computed; they are shown beside the bridges for comparison. Every decided question is decided at check 1, so checks 2 to 6 are not tested. The puzzles are well known and every run so far is by one model, so agreement says little about a verdict on an open question.</p>
+      <p className="mt-3 max-w-3xl">Each question below is stated in <Link className="link-quiet" href={sourceUrl("TruthCore/Logic/Calibration.lean")}>Lean</Link>, which proves one answer, proves it from further premises that are listed as bridges, or shows that each answer has a model. The check results recorded for a question are what the author takes a correct application of the method to give, and the test fails unless they yield the recorded key. So the set cannot show the method wrong. A run is one worker&apos;s answers to the same questions, given without the key.</p>
+      <p className="mt-3 max-w-3xl">A run agrees on a question when it prefers the same answer, decides at the same check, and lists at least one condition exactly when the deciding failure has a bridge. Whether the conditions are the right ones is not computed: a run&apos;s conditions are shown in its row, and the bridges with the question below. A tied question is not told from a blocked one. Every decided question is decided at check 1, so checks 2 to 6 are not tested. The puzzles are well known and every run so far is by one model, so agreement says little about a verdict on an open question.</p>
       <p className="mt-3 max-w-3xl">A run can show that a key is wrong or that a question&apos;s wording admits two readings. Such a question is corrected and is not counted for the runs made before, with the reason beside it.</p>
     </section>
 
