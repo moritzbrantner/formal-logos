@@ -1,1 +1,10 @@
-[]
+[
+  {
+    "target": "lean:TruthCore.Floor.NoReasons",
+    "from": "3c7dafa028e26dbeed6be1c8f3241193bf8c33b0b7d295369de75084431b9135",
+    "to": "868ed6e397a3353c63efe02545e9889665a9a5cd8f1a3e99f82d5aeeb679838b",
+    "date": "2026-12-15",
+    "reason": "Doc comment only; the definition is unchanged. The comment said 'no one stands to any content in a relation called having a reason', which can be read as the relation the talk refers to (for an error theorist, favouring). It now follows the record 84a42b9e and the meaning sentence of the primitive: no thing is in a situation in which ordinary talk says that it has a reason. The phrasing was found ambiguous for the primitive in the review of PR 2466 (N2b) and for the record 84a42b9e in the review of PR 2468 (P2-8); the record was corrected there and this comment left, as the re-check of PR 2468 and the review of PR 2470 (C3) note.",
+    "review": "docs/reviews/pr-2470.md"
+  }
+]

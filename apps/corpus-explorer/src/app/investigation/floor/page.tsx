@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 
 import { InvestigationNav, Mark, QuestionCard, Records } from "@/components/investigation";
 import Link from "@/components/link";
-import { meaningReport, vocabularyReport, type MeaningState } from "@/lib/investigation";
+import { meaningReport, vocabularyReport, vocabularyStanding, type MeaningState } from "@/lib/investigation";
 import { getFacts, getInvestigation, getRecordIndex, resolveAll } from "@/lib/investigation-data";
 import { sourceUrl } from "@/lib/site-state";
 
@@ -32,7 +32,7 @@ export default function FloorPage() {
       <h2 className="font-serif text-2xl">Floor of meaning</h2>
       <p className="mt-3 max-w-3xl">A question is ready for the checks only when every load-bearing term in its answers has one sense with a definition. Where a Lean theorem leaves a predicate open, the definition record is the only thing that fixes what the theorem is about.</p>
       <p className="mt-3 max-w-3xl">Of {data.meaning.length} basic terms, <span className="font-medium">{count("in Lean")}</span> are fixed in Lean, <span className="font-medium">{count("by tag")}</span> by tag only, and <span className="font-medium">{count("open")}</span> are open. The state is computed from the records and from Lean&apos;s report of what each statement uses; a hand-written caveat can lower it and never raise it.</p>
-      <p className="mt-3 max-w-3xl">The <span className="font-medium">floor vocabulary</span> states the terms as Lean declarations of one structure. A statement counts as restated there when a recorded equivalence, naming its theorem, ties it to a statement of the vocabulary. The states below are about the older statements, because the verdicts still rest on those; no verdict rests on a restatement until its question is moved to it.</p>
+      <p className="mt-3 max-w-3xl">The <span className="font-medium">floor vocabulary</span> states the terms as Lean declarations of one structure. A statement counts as restated there when a recorded equivalence, naming its theorem, ties it to a statement of the vocabulary. The states below are about the statements each term lists. For most terms these are the older statements, because their verdicts still rest on those; no verdict rests on a restatement until its question is moved to it.</p>
       <ul className="mt-3 max-w-3xl list-disc pl-6 text-sm">
         <li><span className="font-medium">In Lean:</span> the term names one definition, and the Lean type of every listed statement uses that definition&apos;s declaration.</li>
         <li><span className="font-medium">By tag:</span> Lean leaves the predicate open in some statement, and an authored tag says which sense it has there.</li>
@@ -59,6 +59,7 @@ export default function FloorPage() {
             {missing.length ? <ul className="mt-1 list-disc pl-5">{missing.map((item) => <li key={item}>{item}</li>)}</ul> : null}
             {vocabulary ? <span className="mt-1 block text-xs text-[var(--muted)]">
               In the floor vocabulary: <span className="font-mono">{(row.vocabulary ?? []).map((name) => name.replace("TruthCore.Floor.", "")).join(", ")}</span>, used by <Records refs={resolve(vocabulary.statements)} />.{" "}
+              {vocabulary.stated.length ? <>The term&apos;s statements are stated there: <Records refs={resolve(vocabulary.stated)} />. </> : null}
               {vocabulary.restated.length ? <>Restated there: <Records refs={resolve(vocabulary.restated)} />. </> : null}
               {vocabulary.notRestated.length ? <>Not restated: <Records refs={resolve(vocabulary.notRestated)} />; for these the vocabulary has new statements in a new sense. </> : null}
               {vocabulary.missing.join("; ")}
@@ -76,18 +77,18 @@ export default function FloorPage() {
     <section className="record-section">
       <h2 className="font-serif text-2xl">Floor of acceptance</h2>
       <p className="mt-3 max-w-3xl">Nothing is accepted by declaration. A floor item is accepted because its denial contradicts itself, cannot be held, or removes its own support, using nothing accepted beforehand. It is something to hold; Lean still lists it as a premise.</p>
-      {inGroup("floor").filter((question) => question.status !== "queued").map((question) => <QuestionCard key={question.id} question={question} resolve={resolve} />)}
+      {inGroup("floor").filter((question) => question.status !== "queued").map((question) => <QuestionCard key={question.id} moved={vocabularyStanding(question, facts).moved} question={question} resolve={resolve} />)}
     </section>
 
     <section className="record-section">
       <h2 className="font-serif text-2xl">Working assumptions</h2>
       <p className="mt-3 max-w-3xl">The floor is small, so work proceeds on propositions assumed for now. Each is at least as good as its recorded rivals on every check run so far, and its question is in the queue. A verdict that uses one names it as a condition. <Mark value="assumed" /> is never counted as accepted.</p>
-      {inGroup("working assumption").map((question) => <QuestionCard key={question.id} question={question} resolve={resolve} />)}
+      {inGroup("working assumption").map((question) => <QuestionCard key={question.id} moved={vocabularyStanding(question, facts).moved} question={question} resolve={resolve} />)}
     </section>
 
     <section className="record-section">
       <h2 className="font-serif text-2xl">Not yet evaluated</h2>
-      {inGroup("floor").filter((question) => question.status === "queued").map((question) => <QuestionCard key={question.id} question={question} resolve={resolve} />)}
+      {inGroup("floor").filter((question) => question.status === "queued").map((question) => <QuestionCard key={question.id} moved={vocabularyStanding(question, facts).moved} question={question} resolve={resolve} />)}
       <p className="mt-8 text-sm">Source: <a className="link-quiet" href={sourceUrl("docs/notes/edition-1-floor.md")}>edition 1</a>. The full list of questions is on the <Link className="link-quiet" href="/investigation/board">board</Link>.</p>
     </section>
   </article>;

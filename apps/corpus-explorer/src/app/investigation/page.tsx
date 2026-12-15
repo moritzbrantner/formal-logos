@@ -47,6 +47,7 @@ export default function InvestigationPage() {
         <Tile label="parked: blocked or tied" value={String(counts.blocked + counts.tied)} />
         <Tile label="held as working assumptions" value={String(counts.assumed)} />
         <Tile label="not yet started" value={String(counts.queued)} />
+        <Tile label="questions whose answers are all statements of the floor vocabulary" value={`${counts.moved} of ${counts.questions}`} />
         <Tile label="basic terms fixed in Lean" value={`${counts.meaningInLean} of ${counts.meaningTotal}`} />
         <Tile label="basic terms whose statements all have a recorded restatement in the floor vocabulary (for one filling of the older statement; no verdict rests on it yet)" value={`${counts.restated} of ${counts.meaningTotal}`} />
       </div>

@@ -13,6 +13,6 @@
   "connection_plan": {
     "target_statement_id": "f56b2ee7-c69e-5e3b-85b0-e671d907ba58",
     "missing_bridge": "An argument on the root path that uses f56b2ee7 with its unconstrained relation filled by REASON_4. `TruthCore.Results.Floor.VocabularyChecks.adapter_thereAreReasons_iff` (result 3365119e) shows that f56b2ee7, so filled, is the floor's statement that some thing has a REASON_4; f56b2ee7 itself leaves the relation open, so the adapter alone does not make that statement the one the root path uses.",
-    "blocker": "The arguments on the root path that conclude or use f56b2ee7 each fix their own relation, and none is stated with the vocabulary's. The questions of the floor are moved to the vocabulary one at a time; this one has not been moved."
+    "blocker": "The arguments on the root path that conclude or use f56b2ee7 each fix their own relation, and none is stated with the vocabulary's. The question of the floor that asks for this statement was moved to the vocabulary on 2026-12-15 (docs/investigation.json, question normative-reasons), so its verdict is about this statement. The arguments on the root path have not been restated."
   }
 }
