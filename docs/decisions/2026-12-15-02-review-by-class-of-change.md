@@ -1,0 +1,5 @@
+---
+date: 2026-12-15
+where: "owner decision, 2026-12-15 (AGENTS.md, Formalization, verification and review gates; `docs/agent-operations.md`, Which review a pull request needs)"
+---
+**The independent challenge is required by the class of the change.** `scripts/pr_class.py` reads the class off the diff. A PR that only adds verified results over statements that already exist may merge on green CI. A PR that adds or touches a sense, definition, statement, relation, bridge, verdict, research note, the method or the floor vocabulary, or changes an existing argument, result or Lean file, keeps the independent semantic challenge, and CI fails it until `docs/reviews/pr-NNNN.md` is committed. Reason: Lean, `bind-check` and Comparator already decide whether a conclusion follows from recorded premises, and a reviewer adds nothing to that; what a statement means and how an answer is judged no gate can decide, and before this the requirement was kept by the coordinator's memory alone. The check sees paths and that the review file exists; it does not read the review.
