@@ -60,8 +60,10 @@ generated from [investigation.json](investigation.json).
   [challenged](reviews/pr-2470.md), moves the first question to the
   vocabulary: epistemic reasons in the thin sense. Both answers are
   statements of the vocabulary and carry the result of each of the six
-  checks. The verdict is decided at check 2 as before, now on four named
-  bridges, at level 1. The board computes which questions are stated in
+  checks. The denial fails check 1 given one bridge, check 2 for full
+  belief given four, and check 3 with none on one stated reading; the
+  verdict is decided at check 1, at level 1. The board computes which
+  questions are stated in
   the vocabulary and where the recorded checks first differ. The
   procedure is in
   [agent operations](agent-operations.md#moving-a-question-to-the-floor-vocabulary).
@@ -101,10 +103,12 @@ registered on its own without axioms; the sense bridges on the strength
 results record projections that hold by definition, which the bridge
 rule in the corpus model does not provide for.
 
-Owed from #2470 ([review](reviews/pr-2470.md)): a reviewer who has
-read Streumer's own text, for level 2; the correction of `38f44eff`;
-registration of `noReasons_with_favouring_has_model`; a check that the
-statements of a meaning row are the ones the question's answers name.
+Owed from #2470 ([review and re-check](reviews/pr-2470.md)): a check
+of the corrections made after the re-check, for level 2 (the second
+reviewer read Streumer's paper of 2013); `evidential-support` run again
+with recorded checks; the correction of `38f44eff`; registration of
+`noReasons_with_favouring_has_model`; the checks the board does not yet
+make, listed at the end of the review.
 
 Owed from #2465 ([review and re-check](reviews/pr-2465.md)): the
 queued question on irreducibly normative reasons; "by tag" restricted
@@ -355,8 +359,8 @@ what can discriminate the alternatives at the proposed beginning.
   when the first failure of a rejected answer needs bridges and a later
   check fails with none, is the verdict conditional on those bridges, as
   the text now reads, or does it also hold for someone who grants none
-  of them? The board records the first reading and reports the later
-  failure as information.
+  of them? The board records the first reading; the row's note names
+  the later failures.
 
 ## Current conclusion on rational assent
 

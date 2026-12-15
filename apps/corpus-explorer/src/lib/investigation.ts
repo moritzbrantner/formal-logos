@@ -276,7 +276,9 @@ export const CHECK_NAMES = ["Contradiction", "Cannot be held", "Self-undermining
  *   method: the method does not say what a failure is worth to someone who
  *   does not grant its bridges.
  * - `problem`: why the results give no decision (a check untested on the
- *   winner first, a check the winner fails, or no difference).
+ *   winner first, a check the winner fails, or no difference). This is
+ *   stricter than the method on purpose: two answers that fail the same
+ *   early check alike and differ later are not read as decided.
  *
  * It reads what the board records. Whether a recorded fail is a real one is
  * the judgment of the worker and the reviewer.
