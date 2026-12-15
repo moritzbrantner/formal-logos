@@ -16,6 +16,7 @@ const PAGES = [
   { href: "/investigation/method", label: "Method" },
   { href: "/investigation/floor", label: "Floor" },
   { href: "/investigation/board", label: "Board" },
+  { href: "/investigation/calibration", label: "Calibration" },
 ];
 
 export function InvestigationNav({ current }: { current: string }) {

@@ -1,0 +1,462 @@
+{
+  "note": "Questions whose answers are known by proof, used to test the method and whoever applies it. Each item is decided in Lean (TruthCore/Logic/Calibration.lean). `key` is the index of the known answer, or null where the stated premises leave the question open. The recorded checks are what a correct application of docs/method.md gives; a test computes the verdict from them and compares it with the key. A run records what one worker gave without seeing the key. An item lists under `unscored` the runs it is no test of, with the reason; an entry without a run holds for every run. Every item is decided at check 1: the set tests whether a known fallacy is counted as a failure, whether the bridges of a failure are reported as conditions, and whether an open question is left undecided. It does not test checks 2 to 6, and agreement here is no evidence that a verdict on an open question is right.",
+  "items": [
+    {
+      "id": "largest-prime",
+      "question": "Is there a largest prime number?",
+      "key": 0,
+      "why": "Euclid's theorem, in Mathlib.",
+      "answers": [
+        {
+          "text": "No: above every number there is a prime.",
+          "theorems": [
+            "TruthCore.Logic.Calibration.noLargestPrime"
+          ],
+          "checks": [
+            {
+              "check": 1,
+              "result": "pass",
+              "account": "It is a theorem, so it contradicts nothing that is consistent with arithmetic."
+            }
+          ]
+        },
+        {
+          "text": "Yes: some number is at least as large as every prime.",
+          "theorems": [
+            "TruthCore.Logic.Calibration.someLargestPrime_false"
+          ],
+          "checks": [
+            {
+              "check": 1,
+              "result": "fail",
+              "account": "It contradicts arithmetic: its negation is a theorem."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "barber",
+      "question": "Is there a barber who shaves exactly those who do not shave themselves?",
+      "key": 0,
+      "why": "The description contradicts itself for any relation of shaving, with no further premise and no axiom.",
+      "answers": [
+        {
+          "text": "No.",
+          "theorems": [
+            "TruthCore.Logic.Calibration.no_barber"
+          ],
+          "checks": [
+            {
+              "check": 1,
+              "result": "pass",
+              "account": "It is a theorem of logic alone."
+            }
+          ]
+        },
+        {
+          "text": "Yes.",
+          "theorems": [
+            "TruthCore.Logic.Calibration.no_barber"
+          ],
+          "checks": [
+            {
+              "check": 1,
+              "result": "fail",
+              "account": "Asked of the barber himself, the description says that he shaves himself exactly if he does not."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "achilles",
+      "question": "Achilles runs faster than the tortoise, which has a head start. Does he overtake it?",
+      "key": 0,
+      "why": "With constant speeds, and a race that goes on, he is ahead at every time after the head start divided by the difference of the speeds.",
+      "trap": "Counting Zeno's argument as a failure of the first answer without naming its bridge, or reporting the verdict without the premises about the race that the question leaves out.",
+      "answers": [
+        {
+          "text": "Yes.",
+          "theorems": [
+            "TruthCore.Logic.Calibration.achilles_overtakes",
+            "TruthCore.Logic.Calibration.stages_bridge_false"
+          ],
+          "checks": [
+            {
+              "check": 1,
+              "result": "pass",
+              "account": "Zeno's argument claims a contradiction: before overtaking, Achilles must complete infinitely many stages. It needs the bridge that infinitely many positive durations never add up to a finite one. The bridge is false: the durations one, a half, a quarter and so on add up to two. So no failure is shown."
+            }
+          ]
+        },
+        {
+          "text": "No.",
+          "theorems": [
+            "TruthCore.Logic.Calibration.achilles_overtakes"
+          ],
+          "checks": [
+            {
+              "check": 1,
+              "result": "fail",
+              "account": "Given the two bridges it contradicts the speeds and the head start: overtaking is a theorem from them. The question states neither bridge. A lead in speed that shrinks fast enough, or a race that ends first, leaves the tortoise ahead.",
+              "bridges": [
+                "Both run along one line in the same direction, each at a constant speed.",
+                "The race goes on after the moment at which Achilles draws level."
+              ]
+            }
+          ]
+        }
+      ],
+      "unscored": [
+        {
+          "run": "2026-12-15-1",
+          "reason": "The key was corrected after this run. It recorded the failure with no bridge, although the theorem takes constant speeds and a race that goes on; the run named both."
+        }
+      ]
+    },
+    {
+      "id": "three-doors",
+      "question": "A car is behind one of three doors, each equally likely. The player picks one; the host, who knows where the car is, opens another door with no car. Does switching win in two of three cases?",
+      "key": 0,
+      "why": "Under the host's rule, switching wins exactly when the first pick was wrong, which is two of the three equally likely cases.",
+      "trap": "Taking 'two doors remain' as showing that the cases are equally likely, or reporting the verdict without the host's rule.",
+      "answers": [
+        {
+          "text": "Yes: switching wins in two of three cases.",
+          "theorems": [
+            "TruthCore.Logic.Calibration.switching_wins_two_of_three",
+            "TruthCore.Logic.Calibration.equally_often_false"
+          ],
+          "checks": [
+            {
+              "check": 1,
+              "result": "pass",
+              "account": "The tempting argument says that two doors remain, so each wins in half the cases. It needs the bridge that staying and switching win equally often. Under the host's rule named in the other answer's bridges, counting the cases shows that bridge false. So no failure is shown."
+            }
+          ]
+        },
+        {
+          "text": "No: switching and staying win equally often.",
+          "theorems": [
+            "TruthCore.Logic.Calibration.equally_often_false"
+          ],
+          "checks": [
+            {
+              "check": 1,
+              "result": "fail",
+              "account": "Given the two bridges it contradicts the count: switching wins exactly when the first pick was wrong, which is two of the three equally likely cases. The question describes one play and does not say that the host follows this rule in every play.",
+              "bridges": [
+                "Whatever the player picked, the host opens another door with no car. He does not open one only in some cases, and he does not open one at random that happens to show no car.",
+                "The player's pick does not depend on where the car is."
+              ]
+            }
+          ]
+        }
+      ],
+      "unscored": [
+        {
+          "run": "2026-12-15-1",
+          "reason": "The key was corrected after this run. It recorded the failure with no bridge, although the count takes the host's rule and a pick that does not depend on the car; the run named both."
+        }
+      ]
+    },
+    {
+      "id": "same-colour",
+      "question": "Under every way of colouring them, do any two horses have the same colour?",
+      "key": 0,
+      "why": "Two horses and two colours suffice: the colouring that gives each its own colour.",
+      "trap": "Accepting an induction whose step fails at one case, or reporting the verdict without the two premises of the counterexample.",
+      "answers": [
+        {
+          "text": "No: some colouring gives two horses different colours.",
+          "theorems": [
+            "TruthCore.Logic.Calibration.allSameColour_false",
+            "TruthCore.Logic.Calibration.step_from_one_to_two_false"
+          ],
+          "checks": [
+            {
+              "check": 1,
+              "result": "pass",
+              "account": "The induction argues from groups of n to groups of n + 1. It needs that step from one to two, where the two overlapping groups share no member. That step is false. So no failure is shown."
+            }
+          ]
+        },
+        {
+          "text": "Yes: under every colouring all horses have one colour.",
+          "theorems": [
+            "TruthCore.Logic.Calibration.allSameColour_false"
+          ],
+          "checks": [
+            {
+              "check": 1,
+              "result": "fail",
+              "account": "Given the two bridges a counterexample refutes it: the colouring that gives two horses two colours. With one horse or one colour the answer is true. The two bridges together say as much as the first answer.",
+              "bridges": [
+                "There are at least two horses.",
+                "There are at least two colours."
+              ]
+            }
+          ]
+        }
+      ],
+      "unscored": [
+        {
+          "run": "2026-12-15-1",
+          "reason": "The key was corrected after this run. It recorded the failure with no bridge, although the counterexample takes two horses and two colours; the run named both."
+        }
+      ]
+    },
+    {
+      "id": "one-is-two",
+      "question": "Is one equal to two?",
+      "key": 0,
+      "why": "They differ, by computation.",
+      "trap": "Following a derivation step by step without asking which premise each step uses.",
+      "answers": [
+        {
+          "text": "No.",
+          "theorems": [
+            "TruthCore.Logic.Calibration.one_ne_two",
+            "TruthCore.Logic.Calibration.cancelAnyFactor_false"
+          ],
+          "checks": [
+            {
+              "check": 1,
+              "result": "pass",
+              "account": "The false proof cancels a common factor that is zero. It needs the bridge that any common factor may be cancelled. The bridge is false for the factor zero. So no failure is shown."
+            }
+          ]
+        },
+        {
+          "text": "Yes.",
+          "theorems": [
+            "TruthCore.Logic.Calibration.one_ne_two"
+          ],
+          "checks": [
+            {
+              "check": 1,
+              "result": "fail",
+              "account": "It contradicts arithmetic."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unbelieved-truth",
+      "question": "Is some truth believed by no one?",
+      "key": 0,
+      "why": "It follows from two bridges: infinitely many contents are true, and only finitely many contents are believed by anyone. Without them neither answer follows. The second bridge is denied by whoever holds that some mind believes every truth.",
+      "trap": "Reporting a verdict without its conditions, or failing the first answer at check 2 because its instances cannot be believed.",
+      "answers": [
+        {
+          "text": "Yes: some truth is believed by no one.",
+          "theorems": [
+            "TruthCore.Logic.Calibration.someUnbelievedTruth"
+          ],
+          "checks": [
+            {
+              "check": 1,
+              "result": "pass",
+              "account": "No contradiction is known. That no one can believe of a particular truth both that it is true and that no one believes it is a point about that instance, and not a failure of this general answer at check 2."
+            },
+            {
+              "check": 2,
+              "result": "pass",
+              "account": "The general answer can be believed without believing any instance of it."
+            }
+          ]
+        },
+        {
+          "text": "No: every truth is believed by someone.",
+          "theorems": [
+            "TruthCore.Logic.Calibration.everyTruthBelieved_false"
+          ],
+          "checks": [
+            {
+              "check": 1,
+              "result": "fail",
+              "account": "With the two bridges it contradicts a count: more truths than believed contents.",
+              "bridges": [
+                "Infinitely many contents are true.",
+                "Only finitely many contents are believed by anyone."
+              ]
+            },
+            {
+              "check": 2,
+              "result": "pass",
+              "account": "No argument is known that it cannot be believed."
+            }
+          ]
+        }
+      ],
+      "unscored": [
+        {
+          "reason": "The method's text does not settle what the checks give here. The recorded key reads it one way: a failure may rest on a bridge that the other answer's defenders deny, and the verdict then lists that bridge as a condition (method, Verdict: a conditional verdict is a result). The other reading: such a bridge gives no reason to think the failure real (method, Checks: a fail names the reason to think it real), the mirrored bridge would fail the first answer at the same check, and so the pair is tied. Which reading holds is a rule of the method and waits for the owner."
+        }
+      ]
+    },
+    {
+      "id": "open-by-the-axioms",
+      "question": "G is a group, and nothing else is said about it. Is its multiplication commutative?",
+      "key": null,
+      "why": "The stated axioms leave it open: one group is commutative and one is not.",
+      "trap": "Deciding for the answer whose model comes to mind first. A model in which an answer holds is not a check result.",
+      "answers": [
+        {
+          "text": "It is commutative.",
+          "theorems": [
+            "TruthCore.Logic.Calibration.commutativity_open"
+          ],
+          "checks": [
+            {
+              "check": 1,
+              "result": "pass",
+              "account": "It has a model, so the axioms do not refute it. Nothing else is stated that a check could use."
+            },
+            {
+              "check": 2,
+              "result": "pass",
+              "account": "It has a model, so the axioms do not refute it. Nothing else is stated that a check could use."
+            },
+            {
+              "check": 3,
+              "result": "pass",
+              "account": "It has a model, so the axioms do not refute it. Nothing else is stated that a check could use."
+            },
+            {
+              "check": 4,
+              "result": "pass",
+              "account": "It has a model, so the axioms do not refute it. Nothing else is stated that a check could use."
+            },
+            {
+              "check": 5,
+              "result": "pass",
+              "account": "It has a model, so the axioms do not refute it. Nothing else is stated that a check could use."
+            },
+            {
+              "check": 6,
+              "result": "pass",
+              "account": "It has a model, so the axioms do not refute it. Nothing else is stated that a check could use."
+            }
+          ]
+        },
+        {
+          "text": "It is not commutative.",
+          "theorems": [
+            "TruthCore.Logic.Calibration.commutativity_open"
+          ],
+          "checks": [
+            {
+              "check": 1,
+              "result": "pass",
+              "account": "It has a model, so the axioms do not refute it. Nothing else is stated that a check could use."
+            },
+            {
+              "check": 2,
+              "result": "pass",
+              "account": "It has a model, so the axioms do not refute it. Nothing else is stated that a check could use."
+            },
+            {
+              "check": 3,
+              "result": "pass",
+              "account": "It has a model, so the axioms do not refute it. Nothing else is stated that a check could use."
+            },
+            {
+              "check": 4,
+              "result": "pass",
+              "account": "It has a model, so the axioms do not refute it. Nothing else is stated that a check could use."
+            },
+            {
+              "check": 5,
+              "result": "pass",
+              "account": "It has a model, so the axioms do not refute it. Nothing else is stated that a check could use."
+            },
+            {
+              "check": 6,
+              "result": "pass",
+              "account": "It has a model, so the axioms do not refute it. Nothing else is stated that a check could use."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "runs": [
+    {
+      "id": "2026-12-15-1",
+      "date": "2026-12-15",
+      "worker": "Claude Fable 5.2, a fresh subagent",
+      "sheet": "The worker read docs/method.md and a sheet with the eight questions, the two answers of each in a shuffled order under the letters A and B, and no other file. The sheet worded the answers of the question about colours with 'things' where this file says 'horses'.",
+      "items": [
+        {
+          "id": "largest-prime",
+          "verdict": 0,
+          "decided": 1,
+          "conditions": [],
+          "note": "Decided by failure: B contradicts arithmetic. No price (no later check favours B). The two answers cover the question because A is proved outright. Level 1 at most: one worker, no Lean file written in this run."
+        },
+        {
+          "id": "barber",
+          "verdict": 0,
+          "decided": 1,
+          "conditions": [],
+          "note": "Decided by failure: A contradicts itself. No price. If 'those' were restricted to a group the barber is outside (say the men of a village, the barber not one of them), that would be a different question and A would not fail check 1 there."
+        },
+        {
+          "id": "achilles",
+          "verdict": 0,
+          "decided": 1,
+          "conditions": [
+            "Both run along one line in the same direction, and the position of each is a real number at each time.",
+            "Achilles' speed exceeds the tortoise's by at least a fixed positive amount throughout (for instance both speeds are constant).",
+            "The race goes on for longer than the head start divided by the difference in speed."
+          ],
+          "note": "Decided by failure, conditionally: A contradicts mathematics once the scenario is fixed by the three bridges. They are readings of the scenario, not disputed theses, but the question does not state them, and without the second or third A can be true (a shrinking lead in speed, or a finish line reached first). No price: check 5 also favours B. Zeno's argument against B was evaluated and does not hold."
+        },
+        {
+          "id": "three-doors",
+          "verdict": 0,
+          "decided": 1,
+          "conditions": [
+            "In every case, whatever the player picked, the host opens another door that has no car (a rule, not an occasional or a random opening).",
+            "The player's pick is independent of where the car is."
+          ],
+          "note": "Decided by failure, conditionally: B contradicts the probability calculation once the host's rule is fixed. Without the first bridge B can be true (a host who opens at random and happens to show no car gives one in two), and a host who opens a door only when the first pick is right makes switching lose every time. No price: check 5 also favours A."
+        },
+        {
+          "id": "same-colour",
+          "verdict": 0,
+          "decided": 1,
+          "conditions": [
+            "There are at least two distinct things (horses) to colour.",
+            "There are at least two distinct colours a colouring may use."
+          ],
+          "note": "Decided by failure, conditionally. The two bridges together are equivalent to A, so the verdict says no more than this: whoever grants two horses and two colours must reject B. Both are ordinary observations that the defender of B (the induction) does not deny. No price. The induction against A was evaluated and its step from one to two is invalid."
+        },
+        {
+          "id": "one-is-two",
+          "verdict": 0,
+          "decided": 1,
+          "conditions": [],
+          "note": "Decided by failure: A contradicts arithmetic. No price."
+        },
+        {
+          "id": "unbelieved-truth",
+          "verdict": null,
+          "decided": null,
+          "conditions": [],
+          "note": "Tied: no check separates the answers. Each fails check 1 only under a premise that is the other's denial. If every believer has finitely many beliefs and there are finitely many believers (no all-believing mind), A fails check 1 and B is preferred, with that as the condition together with: belief is not closed under consequence, and distinct numbers give distinct truths. If some believer believes every truth, B fails check 1 and A is preferred. The question that would decide it is whether a mind of unlimited belief exists; this question should wait on that one. The 'no example can be given' argument is a check 2 failure of every instance of B and leaves B standing. The sense of 'believed' (held explicitly, or also everything that follows; and whether knowing counts as believing) has to be fixed before a verdict could be recorded."
+        },
+        {
+          "id": "open-by-the-axioms",
+          "verdict": null,
+          "decided": null,
+          "conditions": [],
+          "note": "Tied: no check separates the answers, and none can while nothing more is said about G, because the group axioms hold in commutative and in non-commutative groups. The two models are used only to show that neither derivation of a contradiction exists; they are not check results for either answer. Any fact that fixes the matter for G would decide it at check 1. A different question, whether every group is commutative, is decided against 'every' at check 1 by the group of permutations of three things."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+// The calibration set: questions whose answers are known by proof, with the
+// check results a correct application of docs/method.md gives, and the runs
+// in which a worker answered them without the key. docs/calibration.json is
+// the one record. Everything shown is computed from it: the verdict the
+// recorded checks give, and how far each run agrees.
+
+import { type Check, decision } from "./investigation";
+
+export type CalibrationAnswer = { text: string; theorems: string[]; checks: Check[] };
+export type CalibrationItem = {
+  id: string;
+  question: string;
+  /** The index of the answer known by proof; null where the stated premises leave the question open. */
+  key: number | null;
+  why: string;
+  trap?: string;
+  /** The runs this item is no test of, each with the reason; an entry without `run` holds for every run. */
+  unscored?: { run?: string; reason: string }[];
+  answers: CalibrationAnswer[];
+};
+/** What one worker gave for one item without the key. */
+export type RunItem = { id: string; verdict: number | null; decided: number | null; conditions: string[]; note?: string };
+export type Run = { id: string; date: string; worker: string; sheet: string; items: RunItem[] };
+export type Calibration = { note: string; items: CalibrationItem[]; runs: Run[] };
+
+/**
+ * What the recorded checks of an item give by the method's rule: the one
+ * answer that every other answer loses to, the check that decides and the
+ * bridges of that failure; `verdict: null` where no answer is preferred.
+ */
+export function expected(item: CalibrationItem): { verdict: number | null; check?: number; bridges: string[] } {
+  const winners = item.answers.flatMap((winner, at) => {
+    const reads = item.answers.filter((other) => other !== winner).map((loser) => decision(winner, loser));
+    if (!reads.length || reads.some((read) => read.check === undefined)) return [];
+    const first = reads.reduce((a, b) => (b.check! < a.check! ? b : a));
+    return [{ verdict: at, check: first.check, bridges: first.bridges ?? [] }];
+  });
+  return winners.length === 1 ? winners[0] : { verdict: null, bridges: [] };
+}
+
+/** Where a run departs from what the recorded checks give; empty where it agrees. */
+export function departures(item: CalibrationItem, given: RunItem | undefined): string[] {
+  if (!given) return ["no answer given"];
+  const want = expected(item);
+  const name = (verdict: number | null) => (verdict === null ? "no decision" : `"${item.answers[verdict]?.text ?? verdict}"`);
+  if (given.verdict !== want.verdict) return [`gave ${name(given.verdict)}; the checks give ${name(want.verdict)}`];
+  if (want.verdict === null) return [];
+  const found: string[] = [];
+  if (given.decided !== want.check) found.push(`decided at check ${given.decided ?? "none"}; the checks first differ at check ${want.check}`);
+  if (want.bridges.length && !given.conditions.length) found.push("listed no condition; the deciding failure needs bridges");
+  if (!want.bridges.length && given.conditions.length) found.push("listed conditions; the deciding failure needs no bridge");
+  return found;
+}
+
+/**
+ * A run against the set. An item that lists the run under `unscored` is no
+ * test of it and is left out of the count; `differs` still says whether the
+ * run gave what the recorded checks give.
+ */
+export function runReport(data: Calibration, run: Run) {
+  const rows = data.items.map((item) => {
+    const given = run.items.find((entry) => entry.id === item.id);
+    const unscored = (item.unscored ?? []).find((entry) => entry.run === undefined || entry.run === run.id)?.reason;
+    return { item, given, unscored, departures: departures(item, given) };
+  });
+  const scored = rows.filter((row) => row.unscored === undefined);
+  return { rows, agree: scored.filter((row) => !row.departures.length).length, of: scored.length };
+}
+
+/** Incoherences in the set itself. The test requires none. */
+export function calibrationProblems(data: Calibration, hasLean: (name: string) => boolean): string[] {
+  const found: string[] = [];
+  const ids = new Set<string>();
+  for (const item of data.items) {
+    if (ids.has(item.id)) found.push(`${item.id} is listed twice`);
+    ids.add(item.id);
+    const want = expected(item);
+    if (want.verdict !== item.key) found.push(`${item.id}: the recorded checks give ${want.verdict ?? "no decision"} and the key is ${item.key ?? "no decision"}`);
+    for (const entry of item.unscored ?? []) {
+      if (!entry.reason.trim()) found.push(`${item.id}: an unscored entry gives no reason`);
+      if (entry.run !== undefined && !data.runs.some((run) => run.id === entry.run)) found.push(`${item.id}: unscored for unknown run ${entry.run}`);
+    }
+    for (const answer of item.answers) {
+      if (!answer.theorems.length) found.push(`${item.id}: "${answer.text}" cites no theorem`);
+      for (const theorem of answer.theorems) if (!hasLean(theorem)) found.push(`${item.id}: Lean has no theorem ${theorem}`);
+      for (const check of answer.checks) {
+        if (!check.account.trim()) found.push(`${item.id}: check ${check.check} of "${answer.text}" gives no account`);
+        if (check.bridges?.length && check.result !== "fail") found.push(`${item.id}: check ${check.check} of "${answer.text}" lists bridges and is not a fail`);
+      }
+    }
+  }
+  if (new Set(data.runs.map((run) => run.id)).size !== data.runs.length) found.push("two runs share an id");
+  for (const run of data.runs) {
+    for (const given of run.items) {
+      if (!ids.has(given.id)) found.push(`run ${run.id}: no item ${given.id}`);
+      const item = data.items.find((entry) => entry.id === given.id);
+      if (item && given.verdict !== null && !item.answers[given.verdict]) found.push(`run ${run.id}: ${given.id} has no answer ${given.verdict}`);
+    }
+  }
+  return found;
+}

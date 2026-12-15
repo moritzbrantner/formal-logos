@@ -55,6 +55,15 @@ A question on the board (`docs/investigation.json`) is stated in the floor vocab
 
 A moved question is no finding that its verdict is right. The computed standing says where the answers are stated; the reviewer judges whether the translation and the check results hold.
 
+## The calibration set
+
+`docs/calibration.json` holds questions whose answers are known by proof, each decided in `TruthCore/Logic/Calibration.lean`, with the check results a correct application of the [method](method.md) gives. The explorer test fails unless those results yield the known answer and every cited theorem is in Lean; the page `/investigation/calibration` computes how each run compares. It tests the application of the method on questions where the answer is not in dispute. Agreement is no evidence that a verdict on an open question is right.
+
+- **An item** states the question, its answers, the theorems, and for each answer the result of each check that the verdict needs. Whatever the theorem or its model takes that the question does not state is a bridge of the failure it supports. `key` is the index of the known answer, or `null` where the stated premises leave the question open.
+- **A blind run** is made by a fresh worker who reads `docs/method.md` and a sheet with the questions and the answers of each in a shuffled order under letters, and no other file. The keys are committed before the run starts. The run records, per item, the answer preferred (or none), the check at which it was decided, the conditions and the worker's note, and the wording of the sheet where it differs from the file.
+- **When a run departs,** find out which side is wrong. If the worker is, the departure stands and is counted. If the key is, correct it and list that run under the item's `unscored` with the reason: a key corrected in the light of a run is no test of that run. If the method's text does not settle what the checks give, add an `unscored` entry without a run, state both readings, and record the question for the owner in the [handoff](handoff.md); the method changes only by owner decision.
+- A change to the set is a change of judgment and takes the [independent semantic challenge](systematic-corpus-loop.md#independent-semantic-challenge).
+
 ## One atomic work item
 
 Perform this loop for each philosophically substantive reading or argument encountered inside the current candidate range. Under [Logic first](../AGENTS.md#logic-first-attribution-when-selected), a new formalization that is not attributed to a source needs no source, passage or claim records; label it an analyst formulation with attribution deferred.
