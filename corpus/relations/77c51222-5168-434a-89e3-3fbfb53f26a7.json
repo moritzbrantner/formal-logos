@@ -6,5 +6,5 @@
   "predicate": "tests",
   "object_kind": "statement",
   "object_id": "dfee0762-9fc0-401b-bdec-11e74a3763d6",
-  "note": "`TruthCore.Results.Floor.VocabularyChecks.adapter_coherent_iff` shows that this statement, taken at the arena built from the vocabulary, is the vocabulary's statement of the same content, and `TruthCore.Results.Floor.VocabularyChecks.controls` gives one model that satisfies that statement together with the thirteen others. A consistency check in one formal model: it shows that the older statement, so filled, can hold together with the other first answers of the floor, and is no evidence that it holds."
+  "note": "`TruthCore.Results.Floor.VocabularyChecks.adapter_coherent_iff` shows that this statement, taken at the arena built from the vocabulary, is given the vocabulary's law from the truth of an existence fact to existence, the vocabulary's premise that existence facts are TRUE_8, and `TruthCore.Results.Floor.VocabularyChecks.controls` gives one model that satisfies that statement together with the thirteen others. A consistency check in one formal model: it shows that the older statement, so filled, can hold together with the other first answers of the floor, and is no evidence that it holds."
 }

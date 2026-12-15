@@ -6,7 +6,7 @@
   ],
   "output_statement_id": "af7ea293-eae5-46fe-9658-081294249f3c",
   "rule": "Project from the stronger statement to the weaker",
-  "meaning": "An existence fact that nothing EXPLAINS_3 has no ancestor at all, so it has none of the two named kinds. A projection from the stronger statement to the weaker; it supports neither.",
+  "meaning": "An existence fact that nothing EXPLAINS_3 has no ancestor at all, so it has none of the two named kinds. A projection from the stronger statement to the weaker; it supports neither. Where a sense bridge is listed on this argument, it records this projection and nothing more: the projection holds by the definition and is no further relation between the senses.",
   "assumption_statement_ids": [],
   "discharged_statement_ids": []
 }

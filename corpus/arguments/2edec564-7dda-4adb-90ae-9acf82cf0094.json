@@ -8,7 +8,7 @@
   "inference_ids": [
     "1abb109d-bd5d-4a04-975b-d69fcb7ac0ee"
   ],
-  "meaning": "An existence fact that nothing EXPLAINS_3 has no ancestor at all, so it has none of the two named kinds. A projection from the stronger statement to the weaker; it supports neither.",
+  "meaning": "An existence fact that nothing EXPLAINS_3 has no ancestor at all, so it has none of the two named kinds. A projection from the stronger statement to the weaker; it supports neither. Where a sense bridge is listed on this argument, it records this projection and nothing more: the projection holds by the definition and is no further relation between the senses.",
   "definition_ids": [
     "2cf2fe1c-6b6e-4f27-83ad-463b00c4cff9",
     "33ac209a-4c9a-41a8-b7fd-a5783c007f83",

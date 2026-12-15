@@ -6,7 +6,7 @@
   ],
   "output_statement_id": "ad5c865a-27a2-48c0-b167-d850231e42ad",
   "rule": "Project from the stronger statement to the weaker",
-  "meaning": "A REASON_6 is defined as a REASON_5 that is not reducible, so where no thing has a REASON_5 none has a REASON_6. A projection from the stronger statement to the weaker; it supports neither.",
+  "meaning": "A REASON_6 is defined as a REASON_5 that is not reducible, so where no thing has a REASON_5 none has a REASON_6. A projection from the stronger statement to the weaker; it supports neither. Where a sense bridge is listed on this argument, it records this projection and nothing more: the projection holds by the definition and is no further relation between the senses.",
   "assumption_statement_ids": [],
   "discharged_statement_ids": []
 }

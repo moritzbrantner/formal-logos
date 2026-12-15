@@ -10,9 +10,13 @@
     "8b6fd474-5a88-43bc-b9cd-3adc19dbe65f",
     "570e376c-2d32-4c4c-ac87-e240c25357c3"
   ],
+  "disambiguation_ids": [
+    "a61d3807-50e9-595e-9011-9123fd606a4b",
+    "339c6bf8-37f1-5d5e-9f26-3258957443cc"
+  ],
   "connection_plan": {
     "target_statement_id": "f56b2ee7-c69e-5e3b-85b0-e671d907ba58",
-    "missing_bridge": "A record that f56b2ee7, as the root path uses it, needs a reason in the sense of REASON_6. Then the denial of that reading is the statement that no thing has a REASON_6, and this statement divides that denial into its two positions.",
+    "missing_bridge": "A record that f56b2ee7, as the root path uses it, needs a reason in the sense of REASON_6. Then the denial of that reading is the statement that no thing has a REASON_6, and this statement divides that denial into its two positions. No adapter yet relates f56b2ee7 to the floor's statements with a REASON_6 filling.",
     "blocker": "Whether the case needs REASON_6, REASON_5 or only REASON_4 is the queued question irreducibly-normative-reasons on the board; nothing is recorded on it yet."
   }
 }

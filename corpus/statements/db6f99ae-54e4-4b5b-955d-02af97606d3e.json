@@ -1,7 +1,7 @@
 {
   "id": "db6f99ae-54e4-4b5b-955d-02af97606d3e",
   "label": "Controls of the floor vocabulary: its first answers hold together in one model",
-  "paraphrase": "One model of the floor vocabulary satisfies together the fourteen statements that the questions of the floor take as their first answers, with the premise that the existence fact of a thing is TRUE_8 where the thing EXISTS_4. This is a fact about one formal model: it shows that those statements are consistent with each other and with the two laws of the vocabulary, and is no evidence that any of them holds. Analyst formulation.",
+  "paraphrase": "One model of the floor vocabulary satisfies together the thirteen statements of the floor vocabulary to which a rival is recorded, and the premise that the existence fact of a thing is TRUE_8 where the thing EXISTS_4. This is a fact about one formal model: it shows that those statements are consistent with each other and with the two laws of the vocabulary, and is no evidence that any of them holds. Analyst formulation.",
   "lean_declaration": "TruthCore.Floor.Models.JointlySatisfiable",
   "definition_ids": [
     "05c2f94c-8445-407b-908c-f38933ad3e6f",
@@ -26,5 +26,18 @@
     "570e376c-2d32-4c4c-ac87-e240c25357c3",
     "2cf2fe1c-6b6e-4f27-83ad-463b00c4cff9",
     "c4da15f4-d46d-42e5-946d-3a212354888f"
+  ],
+  "disambiguation_ids": [
+    "620f1cde-0f67-5ecd-a96c-2851588725d5",
+    "d62cd674-9ae4-564a-8016-13d11ba0c407",
+    "f71f07d2-95ba-4228-847b-ae0997e1c4bb",
+    "21cdb9e0-d4f0-5a57-8277-3345ec8c0fde",
+    "aeac9815-e863-4c42-b7be-89602a40ef61",
+    "784f3293-6601-5730-a89a-c0b84d8d8b57",
+    "a59fd0ac-f276-528d-8dc3-c3eddd331ac7",
+    "623ddbf6-9683-5361-bae4-e348a00ec680",
+    "a61d3807-50e9-595e-9011-9123fd606a4b",
+    "339c6bf8-37f1-5d5e-9f26-3258957443cc",
+    "463466e2-a5cc-556c-bbb0-025eb24e4cf1"
   ]
 }

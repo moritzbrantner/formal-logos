@@ -8,7 +8,7 @@
   "inference_ids": [
     "22a5a949-e819-4668-a6fe-ebba29538bd7"
   ],
-  "meaning": "REASON_5 is defined as REASON_4 together with FAVOURS_1, so a witness of the premise is a witness of the conclusion. A projection from the stronger statement to the weaker; it supports neither.",
+  "meaning": "REASON_5 is defined as REASON_4 together with FAVOURS_1, so a witness of the premise is a witness of the conclusion. A projection from the stronger statement to the weaker; it supports neither. Where a sense bridge is listed on this argument, it records this projection and nothing more: the projection holds by the definition and is no further relation between the senses.",
   "definition_ids": [
     "115ca31b-be99-4fd3-a948-fdd89a2a6cdf",
     "2cbd4deb-1c38-49db-8031-b07c33b4962a",

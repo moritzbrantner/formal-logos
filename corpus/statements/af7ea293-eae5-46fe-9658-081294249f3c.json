@@ -22,7 +22,7 @@
   ],
   "connection_plan": {
     "target_statement_id": "a96fb7a4-e612-4e87-9df9-aee60b13bb3d",
-    "missing_bridge": "An argument on the root path that uses a96fb7a4 at the profile built from a vocabulary. `TruthCore.Results.Floor.VocabularyChecks.adapter_contingentExistenceHasAncestor_iff` (result 3365119e) shows that a96fb7a4, so taken, is the floor's statement that every contingent existence fact has an ancestor of one of the two named kinds, and `TruthCore.Results.Floor.VocabularyChecks.ancestryGap_iff` (result 152b004d) shows that this statement is its denial, by classical logic in one direction. Then this statement can be recorded as an alternative to a96fb7a4.",
-    "blocker": "The arguments on the root path that use a96fb7a4 take their own profile, and none is stated with the profile built from a vocabulary. The questions of the floor are moved to the vocabulary one at a time; this one has not been moved."
+    "missing_bridge": "A record that takes the root path's arguments from a96fb7a4 at the profile built from a vocabulary. `TruthCore.Results.Floor.VocabularyChecks.adapter_contingentExistenceHasAncestor_iff` (result 3365119e) shows that a96fb7a4, so taken, is the floor's statement that every contingent existence fact has an ancestor of one of the two named kinds, and `TruthCore.Results.Floor.VocabularyChecks.ancestryGap_iff` (result 152b004d) shows that this statement is its denial, by classical logic in one direction. Then this statement can be recorded as an alternative to a96fb7a4.",
+    "blocker": "The arguments on the root path that use a96fb7a4 hold for every profile, and no record takes them at the profile built from a vocabulary. The questions of the floor are moved to the vocabulary one at a time; this one has not been moved."
   }
 }

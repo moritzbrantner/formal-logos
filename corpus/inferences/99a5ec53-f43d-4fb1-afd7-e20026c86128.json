@@ -6,7 +6,7 @@
   ],
   "output_statement_id": "6cb32aa4-ce24-4da9-a13c-33e9ddbbad89",
   "rule": "Project from the stronger statement to the weaker",
-  "meaning": "REASON_5 is defined as REASON_4 together with FAVOURS_1, so where no thing has a REASON_4 none has a REASON_5. A projection from the stronger statement to the weaker; it supports neither.",
+  "meaning": "REASON_5 is defined as REASON_4 together with FAVOURS_1, so where no thing has a REASON_4 none has a REASON_5. A projection from the stronger statement to the weaker; it supports neither. Where a sense bridge is listed on this argument, it records this projection and nothing more: the projection holds by the definition and is no further relation between the senses.",
   "assumption_statement_ids": [],
   "discharged_statement_ids": []
 }

@@ -4,7 +4,7 @@
   "input_statement_ids": [],
   "output_statement_id": "db6f99ae-54e4-4b5b-955d-02af97606d3e",
   "rule": "Exhibit the base model and check each statement in it",
-  "meaning": "The base model has two worlds and two things. Each of the fourteen statements and the premise from EXISTS_4 to the TRUE_8 of the existence fact is checked in it by computation. A fact about one formal model, not about the world.",
+  "meaning": "The base model has two worlds and two things. Each of the thirteen statements and the premise from EXISTS_4 to the TRUE_8 of the existence fact is checked in it by computation. A fact about one formal model, not about the world.",
   "assumption_statement_ids": [],
   "discharged_statement_ids": []
 }

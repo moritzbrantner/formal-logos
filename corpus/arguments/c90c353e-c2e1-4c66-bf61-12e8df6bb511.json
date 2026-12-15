@@ -6,7 +6,7 @@
   "inference_ids": [
     "35c72736-72e7-4606-82f7-5ef91d4ff71c"
   ],
-  "meaning": "If no thing has a REASON_5, the first position holds; if some thing has one, the second holds, since none has a REASON_6. The split uses classical logic. The conclusion relates REASON_5 and REASON_6 by their definitions and is its own bridge between them.",
+  "meaning": "If no thing has a REASON_5, the first position holds; if some thing has one, the second holds, since none has a REASON_6. The split uses classical logic. The conclusion relates REASON_4, REASON_5 and REASON_6 by their definitions alone. The sense bridges listed on this argument record that and nothing more; they are no relation between the senses beyond the definitions.",
   "definition_ids": [
     "115ca31b-be99-4fd3-a948-fdd89a2a6cdf",
     "2cbd4deb-1c38-49db-8031-b07c33b4962a",
@@ -45,7 +45,7 @@
     }
   ],
   "disambiguation_ids": [
-    "339c6bf8-37f1-5d5e-9f26-3258957443cc",
-    "a61d3807-50e9-595e-9011-9123fd606a4b"
+    "a61d3807-50e9-595e-9011-9123fd606a4b",
+    "339c6bf8-37f1-5d5e-9f26-3258957443cc"
   ]
 }

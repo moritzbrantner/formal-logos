@@ -1,7 +1,7 @@
 {
   "id": "3c0b0860-0fd3-474f-b774-bcb57dd7aaef",
   "label": "Every content is TRUE_8 at the actual world of the floor vocabulary",
-  "paraphrase": "Every content is TRUE_8 at the actual world. One who holds that some content is both TRUE_8 and false denies it. Stated in the floor vocabulary. Analyst formulation, not attributed.",
+  "paraphrase": "Every content is TRUE_8 at the actual world. The statement that some content is both TRUE_8 and false does not imply it: that statement has a model in which not every content is TRUE_8. The position recorded as the rival of non-contradiction holds that statement and denies this one. Stated in the floor vocabulary. Analyst formulation, not attributed.",
   "lean_declaration": "TruthCore.Floor.Triviality",
   "definition_ids": [
     "14151ca5-e5aa-496a-8dba-e80035549b80",

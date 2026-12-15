@@ -1,0 +1,42 @@
+{
+  "id": "49e86bf7-f72e-475c-a906-5dd3b5ae7ed6",
+  "label": "Register the theorems of the floor vocabulary as results",
+  "date": "2026-12-15",
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "statement_ids": [
+    "af7ea293-eae5-46fe-9658-081294249f3c",
+    "a2da89b1-b958-461e-a2f3-c6fb9f28ef5d",
+    "fb8104e1-cd52-4b3c-a474-00c8c19d5b06",
+    "74648dc0-95bc-4bcb-97a7-76ba2c6afcee",
+    "c5289e4a-5a12-49dc-afce-b5a915df7fe8",
+    "6cb32aa4-ce24-4da9-a13c-33e9ddbbad89",
+    "84a42b9e-a99b-44a5-9483-e45298620a41",
+    "ffd9bf73-ceb6-42ae-a2a8-1f98d9c58b91",
+    "db6f99ae-54e4-4b5b-955d-02af97606d3e",
+    "ad5c865a-27a2-48c0-b167-d850231e42ad",
+    "4a3ecdb3-b0f4-41a8-b262-be3d0c49c79a"
+  ],
+  "summary": "The theorems of TruthCore/Floor are registered as eight results with a frozen Challenge. One model satisfies the thirteen statements of the vocabulary to which a rival is recorded, with the premise that existence facts are TRUE_8; 46 companions cover a model for each rival but two, the denial theorems that need no axiom and the adapters to the older statements. Four rivals are the denials of their statements, and the statement that no thing has a REASON_6 covers two positions; both need classical logic in one direction and are registered with the three standard axioms. Five projections from a stronger statement to a weaker one back the strength order. None of the eight reaches the root and none supports a premise: two are placed as tests of older statements on a root path, six carry a connection plan.",
+  "blocker": "The step from each floor statement to the root path is a record that the root path's statement is used with the vocabulary's filling. No such record exists; the questions of the floor are moved to the vocabulary one at a time.",
+  "evidence": [
+    "152b004d-f131-415b-a54a-6fce82e6425b",
+    "1b716555-7af1-4cb1-bf6a-d65a75c65574",
+    "3365119e-c071-479b-9343-1f9b9781d73e",
+    "5663c813-de03-4889-9f76-bb33bdb54cc5",
+    "63f18d72-8d53-4c43-bba8-f06ab0c1f1bf",
+    "6ba710dd-f7f8-4849-94cc-1b17b91cadc7",
+    "b9728994-abdd-4fd0-8977-e804c64bf79e",
+    "da09c2da-3e90-4946-95f5-23060d6b1c97",
+    "PR-2468"
+  ],
+  "workers": [
+    {
+      "role": "author",
+      "provider": "anthropic",
+      "model": "claude-fable-5-2",
+      "date": "2026-12-15",
+      "pr": "PR-2468"
+    }
+  ]
+}

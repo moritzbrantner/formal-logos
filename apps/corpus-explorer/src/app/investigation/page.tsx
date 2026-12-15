@@ -48,7 +48,7 @@ export default function InvestigationPage() {
         <Tile label="held as working assumptions" value={String(counts.assumed)} />
         <Tile label="not yet started" value={String(counts.queued)} />
         <Tile label="basic terms fixed in Lean" value={`${counts.meaningInLean} of ${counts.meaningTotal}`} />
-        <Tile label="basic terms whose statements are all restated in the floor vocabulary" value={`${counts.restated} of ${counts.meaningTotal}`} />
+        <Tile label="basic terms whose statements all have a recorded restatement in the floor vocabulary (for one filling of the older statement; no verdict rests on it yet)" value={`${counts.restated} of ${counts.meaningTotal}`} />
       </div>
       <p className="mt-4 max-w-3xl text-sm text-[var(--muted)]">Nothing here is claimed to be proved true. Accepted means: preferred over every other recorded answer, at the stated level, on the stated conditions.</p>
     </section>

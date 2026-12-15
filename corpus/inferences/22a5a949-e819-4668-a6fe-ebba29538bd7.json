@@ -6,7 +6,7 @@
   ],
   "output_statement_id": "fb8104e1-cd52-4b3c-a474-00c8c19d5b06",
   "rule": "Project from the stronger statement to the weaker",
-  "meaning": "REASON_5 is defined as REASON_4 together with FAVOURS_1, so a witness of the premise is a witness of the conclusion. A projection from the stronger statement to the weaker; it supports neither.",
+  "meaning": "REASON_5 is defined as REASON_4 together with FAVOURS_1, so a witness of the premise is a witness of the conclusion. A projection from the stronger statement to the weaker; it supports neither. Where a sense bridge is listed on this argument, it records this projection and nothing more: the projection holds by the definition and is no further relation between the senses.",
   "assumption_statement_ids": [],
   "discharged_statement_ids": []
 }

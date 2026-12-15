@@ -8,7 +8,7 @@
   "inference_ids": [
     "a1843d50-0622-4e30-82eb-c633d49c3e6d"
   ],
-  "meaning": "A REASON_6 is defined as a REASON_5 that is not reducible, so where no thing has a REASON_5 none has a REASON_6. A projection from the stronger statement to the weaker; it supports neither.",
+  "meaning": "A REASON_6 is defined as a REASON_5 that is not reducible, so where no thing has a REASON_5 none has a REASON_6. A projection from the stronger statement to the weaker; it supports neither. Where a sense bridge is listed on this argument, it records this projection and nothing more: the projection holds by the definition and is no further relation between the senses.",
   "definition_ids": [
     "115ca31b-be99-4fd3-a948-fdd89a2a6cdf",
     "2cbd4deb-1c38-49db-8031-b07c33b4962a",
