@@ -1,6 +1,7 @@
 import { readFileSync } from "node:fs";
 import path from "node:path";
 
+import type { Calibration } from "./calibration";
 import { getCorpus } from "./corpus";
 import { type Facts, type Investigation, type RecordIndex, type RecordRef, resolveRecord } from "./investigation";
 import { leanIndex } from "./lean-source";
@@ -9,6 +10,10 @@ const root = path.resolve(process.cwd(), "../..");
 
 export function getInvestigation(): Investigation {
   return JSON.parse(readFileSync(path.join(root, "docs/investigation.json"), "utf8"));
+}
+
+export function getCalibration(): Calibration {
+  return JSON.parse(readFileSync(path.join(root, "docs/calibration.json"), "utf8"));
 }
 
 export function getMethodText() {

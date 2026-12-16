@@ -10,6 +10,7 @@ public import TruthCore.Logic.AssertionRetorsion
 public import TruthCore.Logic.AtomismIndependence
 public import TruthCore.Logic.BearerEvidence
 public import TruthCore.Logic.BeliefReasonWitness
+public import TruthCore.Logic.Calibration
 public import TruthCore.Logic.CarrierProbability
 public import TruthCore.Logic.CaseNonContradiction
 public import TruthCore.Logic.CertifiedCorrection

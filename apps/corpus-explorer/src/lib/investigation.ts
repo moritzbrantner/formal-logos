@@ -283,8 +283,8 @@ export const CHECK_NAMES = ["Contradiction", "Cannot be held", "Self-undermining
  * It reads what the board records. Whether a recorded fail is a real one is
  * the judgment of the worker and the reviewer.
  */
-export function decision(winner: Answer, loser: Answer): { check?: number; bridges?: string[]; withoutBridges?: number; problem?: string } {
-  const at = (answer: Answer, check: number) => (answer.checks ?? []).find((entry) => entry.check === check);
+export function decision(winner: Pick<Answer, "checks">, loser: Pick<Answer, "checks">): { check?: number; bridges?: string[]; withoutBridges?: number; problem?: string } {
+  const at = (answer: Pick<Answer, "checks">, check: number) => (answer.checks ?? []).find((entry) => entry.check === check);
   let first: { check: number; bridges: string[] } | undefined;
   for (let check = 1; check <= CHECK_NAMES.length; check += 1) {
     const won = at(winner, check)?.result ?? "untested";

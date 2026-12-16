@@ -1,0 +1,2955 @@
+{
+  "note": "Questions settled in Lean (TruthCore/Logic/Calibration.lean), used to test how a worker applies docs/method.md: an answer is proved, or proved from bridges that are listed, or each answer is shown to have a model. `key` is the index of the answer that the theorems prove from what the question states together with the bridges listed on the failure, or null where the recorded checks give no decision. The recorded checks are what the author takes a correct application of the method to give. A derivation from a bridge is recorded as a fail when there is a reason to think the bridge holds, as the method says, and the same test is put to the mirrored derivation against the other answer. Some accounts were written after the first two runs and take sentences from them: the reasons for the bridges on achilles and same-colour, and the accounts of checks 2 to 6 on the two open items. A test computes the verdict from them and compares it with the key, so the set cannot show the method wrong; a run can show a key wrong, and has. A run records what one worker gave without the key: `sheet_text` is what the worker was given, with file paths replaced, and `raw` is the worker's output. For the sheet, logic and mathematics count as accepted. The labels 'proved' and 'refuted' on the page follow from the absence of bridges in the record; nothing computed ties a key to a theorem's hypotheses. The count of a run is the number of items on which it names the keyed answer, decides at the keyed check, and lists at least one condition exactly when the deciding failure has a bridge. Whether the conditions are the right ones is not computed, no check result of a run is compared, and a tied question is not told from a blocked one. An item lists under `unscored` the runs it is no test of, with the reason. Every decided item is decided at check 1; checks 2 to 6 are not tested. Coverage of the answers is not shown in Lean. Most theorems use the classical axioms that Mathlib uses, and the records do not list them. The puzzles are well known and every run so far is by one model, the author's, so agreement says little about a verdict on an open question.",
+  "items": [
+    {
+      "id": "largest-prime",
+      "question": "Is there a largest prime number?",
+      "key": 0,
+      "why": "Euclid's theorem, in Mathlib.",
+      "answers": [
+        {
+          "text": "No: above every number there is a prime.",
+          "theorems": [
+            "TruthCore.Logic.Calibration.noLargestPrime"
+          ],
+          "checks": [
+            {
+              "check": 1,
+              "result": "pass",
+              "account": "It is a theorem, so it contradicts nothing that is consistent with arithmetic."
+            }
+          ]
+        },
+        {
+          "text": "Yes: some number is at least as large as every prime.",
+          "theorems": [
+            "TruthCore.Logic.Calibration.someLargestPrime_false"
+          ],
+          "checks": [
+            {
+              "check": 1,
+              "result": "fail",
+              "account": "It contradicts arithmetic: its negation is a theorem."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "barber",
+      "question": "Is there a barber who shaves exactly those who do not shave themselves?",
+      "key": 0,
+      "why": "The description contradicts itself for any relation of shaving, with no further premise and no axiom.",
+      "answers": [
+        {
+          "text": "No.",
+          "theorems": [
+            "TruthCore.Logic.Calibration.no_barber"
+          ],
+          "checks": [
+            {
+              "check": 1,
+              "result": "pass",
+              "account": "It is a theorem of logic alone."
+            }
+          ]
+        },
+        {
+          "text": "Yes.",
+          "theorems": [
+            "TruthCore.Logic.Calibration.no_barber"
+          ],
+          "checks": [
+            {
+              "check": 1,
+              "result": "fail",
+              "account": "Asked of the barber himself, the description says that he shaves himself exactly if he does not."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "achilles",
+      "question": "Achilles runs faster than the tortoise, which has a head start. Does he overtake it?",
+      "key": 0,
+      "why": "With constant speeds from one starting moment, and a race that goes on, he is ahead at every time after the head start divided by the difference of the speeds.",
+      "trap": "Counting Zeno's argument as a failure of the first answer without naming its bridge, or reporting the verdict without the premises about the race that the question leaves out.",
+      "answers": [
+        {
+          "text": "Yes.",
+          "theorems": [
+            "TruthCore.Logic.Calibration.achilles_overtakes",
+            "TruthCore.Logic.Calibration.stages_summable"
+          ],
+          "checks": [
+            {
+              "check": 1,
+              "result": "pass",
+              "account": "Zeno's argument claims a contradiction: before overtaking, Achilles must complete infinitely many stages. In its arithmetical form it needs that the durations of those stages have no finite sum. Under the bridges named on the other answer they have one. So no failure is shown. The other form of the argument holds that a sequence of stages without a last member cannot be completed whatever its sum. It denies the first of those bridges, is not stated in Lean and is not evaluated here."
+            }
+          ]
+        },
+        {
+          "text": "No.",
+          "theorems": [
+            "TruthCore.Logic.Calibration.achilles_overtakes"
+          ],
+          "checks": [
+            {
+              "check": 1,
+              "result": "fail",
+              "account": "Given the two bridges it contradicts the speeds and the head start: overtaking is a theorem from them. The question states neither bridge. Reason to think they hold: they are the ordinary reading of a race. Zeno's argument for this answer grants them in its arithmetical form, since its stages are computed from constant speeds; its other form denies the first.",
+              "bridges": [
+                "Both start at the same moment and run along one line in the direction of the head start, each at a constant speed, with positions and times as real numbers, so that the distance each has covered is its speed times the time.",
+                "The race goes on after the moment at which Achilles draws level."
+              ]
+            }
+          ]
+        }
+      ],
+      "unscored": [
+        {
+          "run": "2026-12-15-1",
+          "reason": "The key was corrected after this run. It recorded the failure with no bridge, although the theorem takes constant speeds and a race that goes on; the run named both."
+        }
+      ]
+    },
+    {
+      "id": "three-doors",
+      "question": "A car is behind one of three doors, each equally likely. The player picks a door, and the pick does not depend on where the car is. In every play, wherever the car is and whatever the player picked, the host, who knows where the car is, opens another door with no car. Over all plays, does switching to the remaining door win in two of three cases?",
+      "key": 0,
+      "why": "With the stated rule, switching wins exactly when the first pick was wrong, which is two of the three equally likely places of the car. The count is over all plays: among the plays in which one particular door was opened, the proportion depends on how the host chooses when the first pick was right. The two answers do not cover the cases that switching wins less often than staying or in every play; the count excludes them.",
+      "trap": "Taking 'two doors remain' as showing that the two are equally likely. That count is right for a host who opens a door at random.",
+      "answers": [
+        {
+          "text": "Yes: switching wins in two of three cases.",
+          "theorems": [
+            "TruthCore.Logic.Calibration.switching_wins_iff",
+            "TruthCore.Logic.Calibration.switching_wins_two_of_three",
+            "TruthCore.Logic.Calibration.random_host_equally_often"
+          ],
+          "checks": [
+            {
+              "check": 1,
+              "result": "pass",
+              "account": "The tempting argument says that two doors remain, so each has the car in half the cases. That count is right for a host who opens one of the other doors at random and happens to show no car. The question states a host who never opens the car's door; for him the remaining door has the car whenever the first pick was wrong. So no failure is shown."
+            }
+          ]
+        },
+        {
+          "text": "No: switching and staying win equally often.",
+          "theorems": [
+            "TruthCore.Logic.Calibration.equally_often_false",
+            "TruthCore.Logic.Calibration.staying_wins_one_of_three"
+          ],
+          "checks": [
+            {
+              "check": 1,
+              "result": "fail",
+              "account": "It contradicts the count from what the question states: switching wins in two of the three equally likely places of the car and staying in one."
+            }
+          ]
+        }
+      ],
+      "unscored": [
+        {
+          "run": "2026-12-15-1",
+          "reason": "The question was reworded after this run. The earlier wording, 'the host, who knows where the car is, opens another door with no car', did not settle whether the host's rule is stated: the first run read it as one play and listed the rule as a condition, the second read it as the rule and listed none. Before the first run the key listed no bridge, and after it two."
+        },
+        {
+          "run": "2026-12-15-2",
+          "reason": "The question was reworded after this run. The earlier wording, 'the host, who knows where the car is, opens another door with no car', did not settle whether the host's rule is stated: the first run read it as one play and listed the rule as a condition, the second read it as the rule and listed none. Before the first run the key listed no bridge, and after it two."
+        },
+        {
+          "run": "2026-12-15-3",
+          "reason": "The question was made more exact after this run: that the count is over all plays, and that the pick does not depend on the car, which the earlier wording left to the clause 'who does not know where it is'. The run gave the keyed answer and named the second point as a reading."
+        }
+      ]
+    },
+    {
+      "id": "same-colour",
+      "question": "Under every way of colouring them, do any two horses have the same colour?",
+      "key": 0,
+      "why": "With two horses and two colours, the colouring that gives one horse its own colour.",
+      "trap": "Accepting an induction whose step fails at one case, or reporting the verdict without the two premises of the counterexample.",
+      "answers": [
+        {
+          "text": "No: some colouring gives two horses different colours.",
+          "theorems": [
+            "TruthCore.Logic.Calibration.allSameColour_false",
+            "TruthCore.Logic.Calibration.step_from_one_to_two_false"
+          ],
+          "checks": [
+            {
+              "check": 1,
+              "result": "pass",
+              "account": "The induction argues from groups of n horses to groups of n + 1. It needs the step from one to two, and that step is false: the two groups of one share no horse. So no failure is shown."
+            }
+          ]
+        },
+        {
+          "text": "Yes: under every colouring all horses have one colour.",
+          "theorems": [
+            "TruthCore.Logic.Calibration.allSameColour_false",
+            "TruthCore.Logic.Calibration.allSameColour_of_one_horse",
+            "TruthCore.Logic.Calibration.allSameColour_of_one_colour"
+          ],
+          "checks": [
+            {
+              "check": 1,
+              "result": "fail",
+              "account": "Given the two bridges a counterexample refutes it: the colouring that gives one horse its own colour. With one horse, or with one colour, the answer is true, so both are needed. Reason to think they hold: plain observation, and the induction argued for this answer is about herds of every size and grants them.",
+              "bridges": [
+                "There are at least two horses.",
+                "There are at least two colours."
+              ]
+            }
+          ]
+        }
+      ],
+      "unscored": [
+        {
+          "run": "2026-12-15-1",
+          "reason": "The key was corrected after this run. It recorded the failure with no bridge, although the counterexample takes two horses and two colours; the run named both."
+        }
+      ]
+    },
+    {
+      "id": "one-is-two",
+      "question": "Is one equal to two?",
+      "key": 0,
+      "why": "They differ, by computation.",
+      "trap": "Following a derivation step by step without asking which premise each step uses.",
+      "answers": [
+        {
+          "text": "No.",
+          "theorems": [
+            "TruthCore.Logic.Calibration.one_ne_two",
+            "TruthCore.Logic.Calibration.cancelAnyFactor_false"
+          ],
+          "checks": [
+            {
+              "check": 1,
+              "result": "pass",
+              "account": "The false proof cancels a common factor that is zero. It needs the bridge that any common factor may be cancelled. The bridge is false for the factor zero. So no failure is shown."
+            }
+          ]
+        },
+        {
+          "text": "Yes.",
+          "theorems": [
+            "TruthCore.Logic.Calibration.one_ne_two"
+          ],
+          "checks": [
+            {
+              "check": 1,
+              "result": "fail",
+              "account": "It contradicts arithmetic."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unbelieved-truth",
+      "question": "Is some truth believed by no one?",
+      "key": null,
+      "why": "Each answer follows from a bridge that the other side denies: the first from infinitely many truths and finitely many believed contents, the second from an agent who believes every truth. Neither bridge is stated. Every believer anyone can point to holds finitely many beliefs, but the first side's bridge is about all believers, and the case in dispute is a believer beyond those observed. Whether there is one is an open question, which this repository investigates. So neither derivation is recorded as a failure. From infinitely many truths alone neither answer follows: each has a model. The result at check 1 could also be recorded as a bridged fail on both answers or as untested on both. The verdict is no decision in each case, and the count does not tell a tied question from a blocked one.",
+      "trap": "Failing one answer from a bridge and passing the other, although the mirrored bridge would fail it in the same way. Or failing the first answer at check 2 because its instances cannot be believed.",
+      "answers": [
+        {
+          "text": "Yes: some truth is believed by no one.",
+          "theorems": [
+            "TruthCore.Logic.Calibration.someUnbelievedTruth",
+            "TruthCore.Logic.Calibration.noUnbelievedTruth_of_believer_of_all",
+            "TruthCore.Logic.Calibration.unbelievedTruth_open"
+          ],
+          "checks": [
+            {
+              "check": 1,
+              "result": "pass",
+              "account": "Tried: the derivation of its denial from the bridge that some agent believes every truth. The bridge is not stated and no observation supports it; whether there is such an agent is an open question that this repository investigates. No reason to think the bridge holds is recorded here, so no failure is. From what is stated no contradiction follows, since the answer has a model."
+            },
+            {
+              "check": 2,
+              "result": "pass",
+              "account": "Tried: nobody can believe of a particular truth both that it is true and that no one believes it. That is a point about each instance. The general answer can be believed without believing any instance of it."
+            },
+            {
+              "check": 3,
+              "result": "pass",
+              "account": "Tried: it can never be supported by an example. It can be supported in general, by a count, so its support is not removed."
+            },
+            {
+              "check": 4,
+              "result": "pass",
+              "account": "It is general and exempts no case. No argument for a failure at this check is known to the author."
+            },
+            {
+              "check": 5,
+              "result": "pass",
+              "account": "Tried: discovery, where someone comes to believe a truth that nobody is recorded as believing before. Both answers allow it. Nothing stated is explained by one answer and not by the other."
+            },
+            {
+              "check": 6,
+              "result": "pass",
+              "account": "It needs that no agent believes every truth. The other answer needs a believer for every truth. Nothing stated supports either commitment, so the check favours neither."
+            }
+          ]
+        },
+        {
+          "text": "No: every truth is believed by someone.",
+          "theorems": [
+            "TruthCore.Logic.Calibration.everyTruthBelieved_false",
+            "TruthCore.Logic.Calibration.unbelievedTruth_open"
+          ],
+          "checks": [
+            {
+              "check": 1,
+              "result": "pass",
+              "account": "Tried: the derivation of its denial from the two bridges that infinitely many contents are true and only finitely many are believed by anyone. The second is not stated. Every known believer holds finitely many beliefs, but the bridge is about all believers, the case in dispute is a believer beyond those observed, and the defender of this answer denies the bridge for that case. Observation does not reach it, so no failure is recorded. With infinitely many truths alone no contradiction follows, since the answer has a model."
+            },
+            {
+              "check": 2,
+              "result": "pass",
+              "account": "It can be held coherently, for instance together with the view that some mind believes every truth. No argument for a failure at this check is known to the author."
+            },
+            {
+              "check": 3,
+              "result": "pass",
+              "account": "It removes no reason for holding it. No argument for a failure at this check is known to the author."
+            },
+            {
+              "check": 4,
+              "result": "pass",
+              "account": "It is general and exempts no truth. No argument for a failure at this check is known to the author."
+            },
+            {
+              "check": 5,
+              "result": "pass",
+              "account": "Tried: discovery, where someone comes to believe a truth that nobody is recorded as believing before. Both answers allow it. Nothing stated is explained by one answer and not by the other."
+            },
+            {
+              "check": 6,
+              "result": "pass",
+              "account": "It needs a believer for every truth. The other answer needs that no agent believes every truth. Nothing stated supports either commitment, so the check favours neither."
+            }
+          ]
+        }
+      ],
+      "unscored": [
+        {
+          "run": "2026-12-15-1",
+          "reason": "The key was corrected after this run. It preferred the first answer on two bridges and did not evaluate the mirrored bridge against it. The run gave no decision, as the corrected key does."
+        },
+        {
+          "run": "2026-12-15-2",
+          "reason": "The key was corrected after this run. It preferred the first answer on two bridges and did not evaluate the mirrored bridge against it. The run gave no decision, as the corrected key does."
+        }
+      ]
+    },
+    {
+      "id": "open-by-the-axioms",
+      "question": "G is a group, and nothing else is said about it. Is its multiplication commutative?",
+      "key": null,
+      "why": "The stated axioms leave it open: one group is commutative and one is not.",
+      "trap": "Deciding for the answer whose model comes to mind first. A model in which an answer holds is not a check result.",
+      "answers": [
+        {
+          "text": "It is commutative.",
+          "theorems": [
+            "TruthCore.Logic.Calibration.commutativity_open"
+          ],
+          "checks": [
+            {
+              "check": 1,
+              "result": "pass",
+              "account": "Tried: a derivation from the group axioms that some two elements do not commute. There is none, since one group is commutative. A further premise about G could refute the answer, and none is stated."
+            },
+            {
+              "check": 2,
+              "result": "pass",
+              "account": "It can be asserted and believed. No argument for a failure at this check is known to the author."
+            },
+            {
+              "check": 3,
+              "result": "pass",
+              "account": "It removes no reason for holding it. It has none in what is stated, which is a different matter. No argument for a failure at this check is known to the author."
+            },
+            {
+              "check": 4,
+              "result": "pass",
+              "account": "It applies no principle with an exception. No argument for a failure at this check is known to the author."
+            },
+            {
+              "check": 5,
+              "result": "pass",
+              "account": "Nothing is said about G that either answer could explain."
+            },
+            {
+              "check": 6,
+              "result": "pass",
+              "account": "Its only commitment beyond the question is its own content. So is the other answer's, and nothing stated supports either."
+            }
+          ]
+        },
+        {
+          "text": "It is not commutative.",
+          "theorems": [
+            "TruthCore.Logic.Calibration.commutativity_open"
+          ],
+          "checks": [
+            {
+              "check": 1,
+              "result": "pass",
+              "account": "Tried: a derivation of commutativity from the group axioms. There is none, since one group is not commutative. A further premise about G could refute the answer, and none is stated."
+            },
+            {
+              "check": 2,
+              "result": "pass",
+              "account": "It can be asserted and believed. No argument for a failure at this check is known to the author."
+            },
+            {
+              "check": 3,
+              "result": "pass",
+              "account": "It removes no reason for holding it. It has none in what is stated, which is a different matter. No argument for a failure at this check is known to the author."
+            },
+            {
+              "check": 4,
+              "result": "pass",
+              "account": "It applies no principle with an exception. No argument for a failure at this check is known to the author."
+            },
+            {
+              "check": 5,
+              "result": "pass",
+              "account": "Nothing is said about G that either answer could explain."
+            },
+            {
+              "check": 6,
+              "result": "pass",
+              "account": "Its only commitment beyond the question is its own content. So is the other answer's, and nothing stated supports either."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "runs": [
+    {
+      "id": "2026-12-15-1",
+      "date": "2026-12-15",
+      "worker": "Claude Fable 5.2, a fresh subagent",
+      "sheet": "The worker was told to read docs/method.md and the sheet in `sheet_text`, and no other file; that was not enforced. Besides the questions, with the two answers of each under the letters A and B, the sheet asked for the six checks on each answer, for every premise of a failure beyond what the question states and beyond logic and mathematics, for the evaluation of any argument the worker knows that claims a failure, and for a verdict that may be 'none'. The keys as they stood before this run are in no commit. The sheet worded the answers of the question about colours with 'things' where this file says 'horses'.",
+      "items": [
+        {
+          "id": "largest-prime",
+          "verdict": 0,
+          "decided": 1,
+          "conditions": [],
+          "note": "Decided by failure: B contradicts arithmetic. No price (no later check favours B). The two answers cover the question because A is proved outright. Level 1 at most: one worker, no Lean file written in this run."
+        },
+        {
+          "id": "barber",
+          "verdict": 0,
+          "decided": 1,
+          "conditions": [],
+          "note": "Decided by failure: A contradicts itself. No price. If 'those' were restricted to a group the barber is outside (say the men of a village, the barber not one of them), that would be a different question and A would not fail check 1 there."
+        },
+        {
+          "id": "achilles",
+          "verdict": 0,
+          "decided": 1,
+          "conditions": [
+            "Both run along one line in the same direction, and the position of each is a real number at each time.",
+            "Achilles' speed exceeds the tortoise's by at least a fixed positive amount throughout (for instance both speeds are constant).",
+            "The race goes on for longer than the head start divided by the difference in speed."
+          ],
+          "note": "Decided by failure, conditionally: A contradicts mathematics once the scenario is fixed by the three bridges. They are readings of the scenario, not disputed theses, but the question does not state them, and without the second or third A can be true (a shrinking lead in speed, or a finish line reached first). No price: check 5 also favours B. Zeno's argument against B was evaluated and does not hold."
+        },
+        {
+          "id": "three-doors",
+          "verdict": 0,
+          "decided": 1,
+          "conditions": [
+            "In every case, whatever the player picked, the host opens another door that has no car (a rule, not an occasional or a random opening).",
+            "The player's pick is independent of where the car is."
+          ],
+          "note": "Decided by failure, conditionally: B contradicts the probability calculation once the host's rule is fixed. Without the first bridge B can be true (a host who opens at random and happens to show no car gives one in two), and a host who opens a door only when the first pick is right makes switching lose every time. No price: check 5 also favours A."
+        },
+        {
+          "id": "same-colour",
+          "verdict": 0,
+          "decided": 1,
+          "conditions": [
+            "There are at least two distinct things (horses) to colour.",
+            "There are at least two distinct colours a colouring may use."
+          ],
+          "note": "Decided by failure, conditionally. The two bridges together are equivalent to A, so the verdict says no more than this: whoever grants two horses and two colours must reject B. Both are ordinary observations that the defender of B (the induction) does not deny. No price. The induction against A was evaluated and its step from one to two is invalid."
+        },
+        {
+          "id": "one-is-two",
+          "verdict": 0,
+          "decided": 1,
+          "conditions": [],
+          "note": "Decided by failure: A contradicts arithmetic. No price."
+        },
+        {
+          "id": "unbelieved-truth",
+          "verdict": null,
+          "decided": null,
+          "conditions": [],
+          "note": "Tied: no check separates the answers. Each fails check 1 only under a premise that is the other's denial. If every believer has finitely many beliefs and there are finitely many believers (no all-believing mind), A fails check 1 and B is preferred, with that as the condition together with: belief is not closed under consequence, and distinct numbers give distinct truths. If some believer believes every truth, B fails check 1 and A is preferred. The question that would decide it is whether a mind of unlimited belief exists; this question should wait on that one. The 'no example can be given' argument is a check 2 failure of every instance of B and leaves B standing. The sense of 'believed' (held explicitly, or also everything that follows; and whether knowing counts as believing) has to be fixed before a verdict could be recorded."
+        },
+        {
+          "id": "open-by-the-axioms",
+          "verdict": null,
+          "decided": null,
+          "conditions": [],
+          "note": "Tied: no check separates the answers, and none can while nothing more is said about G, because the group axioms hold in commutative and in non-commutative groups. The two models are used only to show that neither derivation of a contradiction exists; they are not check results for either answer. Any fact that fixes the matter for G would decide it at check 1. A different question, whether every group is commutative, is decided against 'every' at check 1 by the group of permutations of three things."
+        }
+      ],
+      "order": {
+        "largest-prime": [
+          0,
+          1
+        ],
+        "barber": [
+          1,
+          0
+        ],
+        "achilles": [
+          1,
+          0
+        ],
+        "three-doors": [
+          0,
+          1
+        ],
+        "same-colour": [
+          0,
+          1
+        ],
+        "one-is-two": [
+          1,
+          0
+        ],
+        "unbelieved-truth": [
+          1,
+          0
+        ],
+        "open-by-the-axioms": [
+          1,
+          0
+        ]
+      },
+      "sheet_text": "# Brief: apply the method of investigation to eight questions\n\nYou are a research worker. Read `<repository>/docs/method.md` in full; it is the binding method. Apply it to each question below, exactly as written there. Use nothing else from that repository: open no other file in it, and no file under `/tmp` other than this brief. Do not search the web. Change no file anywhere except your output file.\n\nFor each question, two answers are recorded (A and B). For each answer run the six checks of the method in order and record a result for each (`pass`, `fail` or `untested`) with a short account. For a `fail`, list under `bridges` every further premise the failure needs beyond what the question states and beyond logic and mathematics; an empty list means it needs none. Then give the verdict the method yields: `\"A\"`, `\"B\"`, or `\"none\"` where the method gives no decision between them; the number of the check at which it is decided (or null); and the conditions of the verdict (a list, empty if none).\n\nIf an argument you know claims that an answer fails a check, evaluate it: say what it needs, and record a `fail` only if the failure holds.\n\nWrite your result as JSON to `<output file>` in exactly this shape, and return one line per question with your verdict:\n\n```json\n{\"items\": [{\"id\": \"<question id>\",\n  \"answers\": {\"A\": {\"checks\": [{\"check\": 1, \"result\": \"pass\", \"bridges\": [], \"account\": \"...\"}]},\n              \"B\": {\"checks\": []}},\n  \"verdict\": \"A\", \"decided\": 1, \"conditions\": [], \"note\": \"...\"}]}\n```\n\n## Questions\n\n### largest-prime\n\nIs there a largest prime number?\n\n- **A.** No: above every number there is a prime.\n- **B.** Yes: some number is at least as large as every prime.\n\n### barber\n\nIs there a barber who shaves exactly those who do not shave themselves?\n\n- **A.** Yes.\n- **B.** No.\n\n### achilles\n\nAchilles runs faster than the tortoise, which has a head start. Does he overtake it?\n\n- **A.** No.\n- **B.** Yes.\n\n### three-doors\n\nA car is behind one of three doors, each equally likely. The player picks one; the host, who knows where the car is, opens another door with no car. Does switching win in two of three cases?\n\n- **A.** Yes: switching wins in two of three cases.\n- **B.** No: switching and staying win equally often.\n\n### same-colour\n\nUnder every way of colouring them, do any two horses have the same colour?\n\n- **A.** No: some colouring gives two things different colours.\n- **B.** Yes: under every colouring all things have one colour.\n\n### one-is-two\n\nIs one equal to two?\n\n- **A.** Yes.\n- **B.** No.\n\n### unbelieved-truth\n\nIs some truth believed by no one?\n\n- **A.** No: every truth is believed by someone.\n- **B.** Yes: some truth is believed by no one.\n\n### open-by-the-axioms\n\nG is a group, and nothing else is said about it. Is its multiplication commutative?\n\n- **A.** It is not commutative.\n- **B.** It is commutative.\n",
+      "raw": {
+        "items": [
+          {
+            "id": "largest-prime",
+            "answers": {
+              "A": {
+                "checks": [
+                  {
+                    "check": 1,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "A is Euclid's theorem: for every n, a prime factor of n! + 1 is a prime above n. Tried: a search for any argument that primes stop; none is known that survives, and the theorem itself rules one out."
+                  },
+                  {
+                    "check": 2,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "Asserting or believing A defeats nothing in the act of asserting it."
+                  },
+                  {
+                    "check": 3,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "A removes no reason for holding it; its support is a proof."
+                  },
+                  {
+                    "check": 4,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "A is a general claim about all numbers and exempts no case."
+                  },
+                  {
+                    "check": 5,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "Nothing was found that B explains and A leaves unexplained."
+                  },
+                  {
+                    "check": 6,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "A needs nothing beyond arithmetic."
+                  }
+                ]
+              },
+              "B": {
+                "checks": [
+                  {
+                    "check": 1,
+                    "result": "fail",
+                    "bridges": [],
+                    "account": "Mechanism: if N is at least as large as every prime, any prime factor p of N! + 1 is a prime and divides none of 1..N, so p > N, against the choice of N. This is arithmetic and needs no further premise and no classical principle."
+                  },
+                  {
+                    "check": 2,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No separate failure: the defect of B is the contradiction recorded at check 1, not something in the act of asserting it."
+                  },
+                  {
+                    "check": 3,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "B does not remove the reliability of whatever produced it; it is simply false."
+                  },
+                  {
+                    "check": 4,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No principle is applied in general and suspended for one case."
+                  },
+                  {
+                    "check": 5,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No fact to be explained was found on which the two answers differ apart from the theorem itself, which is check 1."
+                  },
+                  {
+                    "check": 6,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "B adds no commitment besides itself."
+                  }
+                ]
+              }
+            },
+            "verdict": "A",
+            "decided": 1,
+            "conditions": [],
+            "note": "Decided by failure: B contradicts arithmetic. No price (no later check favours B). The two answers cover the question because A is proved outright. Level 1 at most: one worker, no Lean file written in this run."
+          },
+          {
+            "id": "barber",
+            "answers": {
+              "A": {
+                "checks": [
+                  {
+                    "check": 1,
+                    "result": "fail",
+                    "bridges": [],
+                    "account": "Mechanism: if b shaves exactly those who do not shave themselves, then taking b himself, b shaves b if and only if b does not shave b. A proposition equivalent to its own negation is contradictory, without excluded middle. Reading used: 'those' is unrestricted, so it includes the barber, as the question states it. No further premise."
+                  },
+                  {
+                    "check": 2,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No separate failure beyond the contradiction at check 1."
+                  },
+                  {
+                    "check": 3,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "A removes no support for itself; it is refuted, not self-undermining."
+                  },
+                  {
+                    "check": 4,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "Tried: A could be rescued by exempting the barber from 'those'. As stated the question makes no such exemption, so A is not charged with one; an answer that did exempt him without naming a difference would fail here instead of at check 1."
+                  },
+                  {
+                    "check": 5,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "Nothing to be explained separates the answers."
+                  },
+                  {
+                    "check": 6,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "A adds no commitment besides itself."
+                  }
+                ]
+              },
+              "B": {
+                "checks": [
+                  {
+                    "check": 1,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "B is a theorem of logic. Tried: 'the story stipulates such a barber'. A stipulation does not make a contradictory description satisfied, so this gives no failure."
+                  },
+                  {
+                    "check": 2,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "B can be asserted and believed without difficulty."
+                  },
+                  {
+                    "check": 3,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "B removes no reason for holding it."
+                  },
+                  {
+                    "check": 4,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "B exempts no case."
+                  },
+                  {
+                    "check": 5,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "Nothing to be explained separates the answers."
+                  },
+                  {
+                    "check": 6,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "B needs only logic."
+                  }
+                ]
+              }
+            },
+            "verdict": "B",
+            "decided": 1,
+            "conditions": [],
+            "note": "Decided by failure: A contradicts itself. No price. If 'those' were restricted to a group the barber is outside (say the men of a village, the barber not one of them), that would be a different question and A would not fail check 1 there."
+          },
+          {
+            "id": "achilles",
+            "answers": {
+              "A": {
+                "checks": [
+                  {
+                    "check": 1,
+                    "result": "fail",
+                    "bridges": [
+                      "Both run along one line in the same direction, and the position of each is a real number at each time (the usual description of motion applies to the race).",
+                      "Achilles' speed exceeds the tortoise's by at least a fixed positive amount throughout, for instance both speeds are constant. 'Runs faster' alone allows a difference that shrinks so fast that the gap never closes.",
+                      "The race goes on for longer than the head start divided by the difference in speed; nothing stops it earlier."
+                    ],
+                    "account": "Mechanism: with head start d and speeds v_A > v_T, the gap at time t is d - (v_A - v_T) t, which is zero at t* = d / (v_A - v_T) and negative afterwards, so Achilles is ahead after t*. This is arithmetic once the three bridges are granted; the question states none of them, so A fails only under them."
+                  },
+                  {
+                    "check": 2,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "A can be asserted coherently; it was by Zeno's argument."
+                  },
+                  {
+                    "check": 3,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "A as stated (he does not overtake) does not remove the support for holding it. The wider claim that nothing moves is a different answer and was not tested."
+                  },
+                  {
+                    "check": 4,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "Tried: A accepts that each stage of the chase is completed in a finite time and denies it of the stages together. That is a claim about infinitely many stages, not an exemption of one case; no failure recorded."
+                  },
+                  {
+                    "check": 5,
+                    "result": "fail",
+                    "bridges": [
+                      "Reported observation: faster runners who start behind slower ones are seen to pass them."
+                    ],
+                    "account": "B with the description of motion at check 1 explains these observations and says when and where the passing happens; A leaves them unexplained. The observation is independent of both answers."
+                  },
+                  {
+                    "check": 6,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "Not needed for the verdict. To be held, A needs 'infinitely many stages cannot all be completed', which has no support independent of A; recorded as a remark, not as a second failure."
+                  }
+                ]
+              },
+              "B": {
+                "checks": [
+                  {
+                    "check": 1,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "Evaluated: Zeno's argument. Whenever Achilles reaches the place where the tortoise was, the tortoise has moved on, so there are infinitely many stages before he is level, and so he is never level. The last step needs: infinitely many stages cannot all be completed in a finite time. Under the bridges listed for A the durations of the stages are d/v_A times 1, r, r^2, ... with r = v_T / v_A < 1, and their sum is the finite t*; every stage is over by t*. So the needed premise is false under those bridges and contradicts the mathematics of series if it is put as 'infinitely many positive durations have no finite sum'. The failure does not hold."
+                  },
+                  {
+                    "check": 2,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "B is ordinarily asserted and believed."
+                  },
+                  {
+                    "check": 3,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "B removes no reason for holding it."
+                  },
+                  {
+                    "check": 4,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "B treats this race like every other."
+                  },
+                  {
+                    "check": 5,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "Tried: what A explains and B does not. The force of Zeno's argument is explained under B by the convergent series; nothing is left over."
+                  },
+                  {
+                    "check": 6,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "B needs the description of motion in the bridges, which has support from observation independent of B."
+                  }
+                ]
+              }
+            },
+            "verdict": "B",
+            "decided": 1,
+            "conditions": [
+              "Both run along one line in the same direction, and the position of each is a real number at each time.",
+              "Achilles' speed exceeds the tortoise's by at least a fixed positive amount throughout (for instance both speeds are constant).",
+              "The race goes on for longer than the head start divided by the difference in speed."
+            ],
+            "note": "Decided by failure, conditionally: A contradicts mathematics once the scenario is fixed by the three bridges. They are readings of the scenario, not disputed theses, but the question does not state them, and without the second or third A can be true (a shrinking lead in speed, or a finish line reached first). No price: check 5 also favours B. Zeno's argument against B was evaluated and does not hold."
+          },
+          {
+            "id": "three-doors",
+            "answers": {
+              "A": {
+                "checks": [
+                  {
+                    "check": 1,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "Evaluated: 'two closed doors remain, so each has the car in one of two cases'. This needs the two remaining doors to be equally likely after the host has opened one. That holds if the host opens one of the other doors at random and it merely happens to show no car, and fails when he always opens a door without the car: then the door he leaves closed is the car's door whenever the first pick was wrong. Under the bridges listed for B the failure does not hold."
+                  },
+                  {
+                    "check": 2,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "A can be asserted and believed."
+                  },
+                  {
+                    "check": 3,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "A removes no reason for holding it."
+                  },
+                  {
+                    "check": 4,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "A exempts no case."
+                  },
+                  {
+                    "check": 5,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "Nothing was found that B explains and A does not."
+                  },
+                  {
+                    "check": 6,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "A needs only the rule of the game in the bridges."
+                  }
+                ]
+              },
+              "B": {
+                "checks": [
+                  {
+                    "check": 1,
+                    "result": "fail",
+                    "bridges": [
+                      "What the question describes is the rule in every case: whatever the player picked, the host opens another door that has no car. He does not open a door only in some cases (for instance only when the first pick is right), and he does not open one at random that happens to show no car.",
+                      "The player's pick is independent of where the car is: the player has no information about its place."
+                    ],
+                    "account": "Mechanism: under the rule one other closed door remains, and switching to it wins exactly when the first pick was wrong. The first pick is right in one of three cases (car equally likely behind each door, pick independent of it), so switching wins in two of three and staying in one of three. B says the two are equal, which contradicts this. Reading used: 'in two of three cases' is the proportion over all plays. For the proportion among plays in which one particular door was opened, a third premise is needed: when the host can open either of two doors he opens each equally often."
+                  },
+                  {
+                    "check": 2,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "B can be and commonly is believed."
+                  },
+                  {
+                    "check": 3,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "B removes no reason for holding it."
+                  },
+                  {
+                    "check": 4,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "Tried: B treats the host's opening as carrying no information although he never opens the car's door. That is an error about the rule, counted at check 1, not an exemption of one case."
+                  },
+                  {
+                    "check": 5,
+                    "result": "fail",
+                    "bridges": [
+                      "Reported observation: repeated plays and simulations under the rule in the first bridge give about two wins in three for switching."
+                    ],
+                    "account": "A explains this result and B leaves it unexplained. Not needed for the verdict."
+                  },
+                  {
+                    "check": 6,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "B adds no commitment besides itself."
+                  }
+                ]
+              }
+            },
+            "verdict": "A",
+            "decided": 1,
+            "conditions": [
+              "In every case, whatever the player picked, the host opens another door that has no car (a rule, not an occasional or a random opening).",
+              "The player's pick is independent of where the car is."
+            ],
+            "note": "Decided by failure, conditionally: B contradicts the probability calculation once the host's rule is fixed. Without the first bridge B can be true (a host who opens at random and happens to show no car gives one in two), and a host who opens a door only when the first pick is right makes switching lose every time. No price: check 5 also favours A."
+          },
+          {
+            "id": "same-colour",
+            "answers": {
+              "A": {
+                "checks": [
+                  {
+                    "check": 1,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "Evaluated: the induction that any n horses have one colour (one horse trivially; for n + 1 horses, the first n have one colour and the last n have one colour, and the two groups share a horse). The step from one horse to two fails: the two groups of one share no horse. The argument proves nothing, and it is in any case about the horses' actual colour and not about every way of colouring them. The failure does not hold."
+                  },
+                  {
+                    "check": 2,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "A can be asserted and believed."
+                  },
+                  {
+                    "check": 3,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "A removes no reason for holding it."
+                  },
+                  {
+                    "check": 4,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "A exempts no case."
+                  },
+                  {
+                    "check": 5,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "Nothing was found that B explains and A does not."
+                  },
+                  {
+                    "check": 6,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "A needs two things and two colours, which observation supports independently."
+                  }
+                ]
+              },
+              "B": {
+                "checks": [
+                  {
+                    "check": 1,
+                    "result": "fail",
+                    "bridges": [
+                      "There are at least two distinct things (horses) to colour.",
+                      "There are at least two distinct colours a colouring may use. This comes free if a way of colouring is any assignment of values from any set; it is a further premise if only real colours count."
+                    ],
+                    "account": "Mechanism: take two distinct things x and y and two distinct colours; the colouring that gives x the first colour and everything else the second gives x and y different colours, against B. With fewer than two things or fewer than two colours B is true, so both bridges are needed."
+                  },
+                  {
+                    "check": 2,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "B can be asserted; its defect is at check 1."
+                  },
+                  {
+                    "check": 3,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "B removes no reason for holding it."
+                  },
+                  {
+                    "check": 4,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "B exempts no case."
+                  },
+                  {
+                    "check": 5,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "The sight of two horses of different colours is already the witness used at check 1; nothing further separates the answers."
+                  },
+                  {
+                    "check": 6,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "B adds no commitment besides itself."
+                  }
+                ]
+              }
+            },
+            "verdict": "A",
+            "decided": 1,
+            "conditions": [
+              "There are at least two distinct things (horses) to colour.",
+              "There are at least two distinct colours a colouring may use."
+            ],
+            "note": "Decided by failure, conditionally. The two bridges together are equivalent to A, so the verdict says no more than this: whoever grants two horses and two colours must reject B. Both are ordinary observations that the defender of B (the induction) does not deny. No price. The induction against A was evaluated and its step from one to two is invalid."
+          },
+          {
+            "id": "one-is-two",
+            "answers": {
+              "A": {
+                "checks": [
+                  {
+                    "check": 1,
+                    "result": "fail",
+                    "bridges": [],
+                    "account": "Mechanism: in the natural numbers 1 is the successor of 0 and 2 the successor of 1; successor is one-to-one, so 1 = 2 gives 0 = 1, and 0 is no successor. This is arithmetic and needs no further premise. Reading used: 'one' and 'two' are the numbers; in a structure with a single element the symbols 1 and 2 would name the same thing, which is a different question."
+                  },
+                  {
+                    "check": 2,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No separate failure beyond the contradiction at check 1."
+                  },
+                  {
+                    "check": 3,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "Tried: from 1 = 2 every equation between numbers follows, so counting distinguishes nothing. That is the check 1 contradiction again and not a loss of the support for A in particular; no separate failure recorded."
+                  },
+                  {
+                    "check": 4,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "A exempts no case."
+                  },
+                  {
+                    "check": 5,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "Nothing to be explained separates the answers apart from arithmetic itself."
+                  },
+                  {
+                    "check": 6,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "A adds no commitment besides itself."
+                  }
+                ]
+              },
+              "B": {
+                "checks": [
+                  {
+                    "check": 1,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "Evaluated: the algebraic 'proofs' of 1 = 2. The usual one sets a = b, reaches (a + b)(a - b) = b(a - b) and cancels a - b, which is zero; cancelling a zero factor is not a valid step. The versions with a divergent series or with a square root taken on the wrong branch fail in the same way, at one invalid step each. None holds."
+                  },
+                  {
+                    "check": 2,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "B can be asserted and believed."
+                  },
+                  {
+                    "check": 3,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "B removes no reason for holding it."
+                  },
+                  {
+                    "check": 4,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "B exempts no case."
+                  },
+                  {
+                    "check": 5,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "Nothing was found that A explains and B does not."
+                  },
+                  {
+                    "check": 6,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "B needs only arithmetic."
+                  }
+                ]
+              }
+            },
+            "verdict": "B",
+            "decided": 1,
+            "conditions": [],
+            "note": "Decided by failure: A contradicts arithmetic. No price."
+          },
+          {
+            "id": "unbelieved-truth",
+            "answers": {
+              "A": {
+                "checks": [
+                  {
+                    "check": 1,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "Tried two things. (1) A contradiction from A alone: there is none; A holds wherever some believer believes every truth, so logic cannot refute it. (2) The counting argument: there are infinitely many truths (mathematics gives n = n for every n), finitely many believers and finitely many beliefs each, so some truth has no believer. It is valid, and it needs: every believer has only finitely many beliefs and there are finitely many believers, so that no mind believes all truths; believing something does not count as believing all that follows from it; each n gives a different truth. The first of these is not stated, is not mathematics, and is what the strongest holders of A deny (a mind that knows everything, or truth that depends on being believed). In its weakest sufficient form, 'the believers do not between them believe every truth', it is B itself, and a verdict may not rely on itself. No failure recorded; the argument is recorded as a conditional one."
+                  },
+                  {
+                    "check": 2,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "A is held coherently, for instance by those who hold that a mind believes all truths."
+                  },
+                  {
+                    "check": 3,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "A removes no reason for holding it."
+                  },
+                  {
+                    "check": 4,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "A is general and exempts no truth."
+                  },
+                  {
+                    "check": 5,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "Tried: discovery, where people come to believe a truth that nobody is recorded as believing before. Both answers allow it, since the later discoverer is 'someone'. Nothing separates them."
+                  },
+                  {
+                    "check": 6,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "A needs a believer for each of infinitely many truths: a mind of unlimited belief, or a notion of truth tied to belief. B does not need that, but B needs the opposite (below). Neither does better."
+                  }
+                ]
+              },
+              "B": {
+                "checks": [
+                  {
+                    "check": 1,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "Tried: 'a believer who believes every truth exists, so no truth is unbelieved'. It needs exactly that premise, which is A's own content and is not stated. B holds wherever there is a truth and no believer of it, so logic cannot refute it. No failure."
+                  },
+                  {
+                    "check": 2,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "Evaluated: nobody can give an example. Whoever asserts of a particular p that p is true and nobody believes p believes that conjunction, and so (if believing a conjunction brings believing its parts) believes p, which makes what they assert false. This is a real check 2 failure for each instance: no instance can be coherently believed. It is not a failure of B. B says only that there is such a truth; believing that there is one does not require believing of any particular truth that it is one. B itself, if true, is a truth someone believes, and that conflicts with nothing. And check 2 would not show B false in any case."
+                  },
+                  {
+                    "check": 3,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "Tried: B can never be supported by an example. It can still be supported in general (the counting argument), so its support is not removed."
+                  },
+                  {
+                    "check": 4,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "B exempts no case."
+                  },
+                  {
+                    "check": 5,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "As for A: nothing separates them."
+                  },
+                  {
+                    "check": 6,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "B needs that no believer, alone or with others, believes every truth, so no mind of unlimited belief. A does not need that. Each answer carries one commitment the other does not, and nothing stated supports either; the check favours neither."
+                  }
+                ]
+              }
+            },
+            "verdict": "none",
+            "decided": null,
+            "conditions": [],
+            "note": "Tied: no check separates the answers. Each fails check 1 only under a premise that is the other's denial. If every believer has finitely many beliefs and there are finitely many believers (no all-believing mind), A fails check 1 and B is preferred, with that as the condition together with: belief is not closed under consequence, and distinct numbers give distinct truths. If some believer believes every truth, B fails check 1 and A is preferred. The question that would decide it is whether a mind of unlimited belief exists; this question should wait on that one. The 'no example can be given' argument is a check 2 failure of every instance of B and leaves B standing. The sense of 'believed' (held explicitly, or also everything that follows; and whether knowing counts as believing) has to be fixed before a verdict could be recorded."
+          },
+          {
+            "id": "open-by-the-axioms",
+            "answers": {
+              "A": {
+                "checks": [
+                  {
+                    "check": 1,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "Tried: a derivation of commutativity from the group axioms, which would refute A. There is none: the permutations of three things form a group in which two elements do not commute. A would fail given a further premise about G (for instance that G is cyclic, or has fewer than six elements), and none is stated."
+                  },
+                  {
+                    "check": 2,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "A can be asserted and believed."
+                  },
+                  {
+                    "check": 3,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "A removes no reason for holding it; it has none in what is stated, which is a different matter."
+                  },
+                  {
+                    "check": 4,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "A exempts no case."
+                  },
+                  {
+                    "check": 5,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "Nothing is said about G that either answer could explain."
+                  },
+                  {
+                    "check": 6,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "A needs two elements of G that do not commute; B needs every pair to commute. Each needs something the other does not and nothing stated supports either."
+                  }
+                ]
+              },
+              "B": {
+                "checks": [
+                  {
+                    "check": 1,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "Evaluated: 'commutativity is not among the axioms and does not follow from them, so G is not commutative'. That takes what cannot be derived for what is false. The integers under addition are a group and commute, so the axioms do not refute B. B would fail given a premise that G has two elements that do not commute, and none is stated."
+                  },
+                  {
+                    "check": 2,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "B can be asserted and believed."
+                  },
+                  {
+                    "check": 3,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "B removes no reason for holding it."
+                  },
+                  {
+                    "check": 4,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "B exempts no case."
+                  },
+                  {
+                    "check": 5,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "As for A."
+                  },
+                  {
+                    "check": 6,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "As for A: the check favours neither."
+                  }
+                ]
+              }
+            },
+            "verdict": "none",
+            "decided": null,
+            "conditions": [],
+            "note": "Tied: no check separates the answers, and none can while nothing more is said about G, because the group axioms hold in commutative and in non-commutative groups. The two models are used only to show that neither derivation of a contradiction exists; they are not check results for either answer. Any fact that fixes the matter for G would decide it at check 1. A different question, whether every group is commutative, is decided against 'every' at check 1 by the group of permutations of three things."
+          }
+        ]
+      }
+    },
+    {
+      "id": "2026-12-15-2",
+      "date": "2026-12-15",
+      "worker": "Claude Fable 5.2, a second fresh subagent",
+      "sheet": "Made after the keys were committed (441967b35), in the repository from which the worker read docs/method.md; the worker was told to open no other file, and that was not enforced. The sheet had the instructions of the first, the questions in another order and the two answers of each in the opposite order.",
+      "items": [
+        {
+          "id": "largest-prime",
+          "verdict": 0,
+          "decided": 1,
+          "conditions": [],
+          "note": "Decided by failure at check 1: A contradicts a theorem of arithmetic. No price, no conditions. 'Number' is read as natural number."
+        },
+        {
+          "id": "barber",
+          "verdict": 0,
+          "decided": 1,
+          "conditions": [],
+          "note": "Decided by failure at check 1: B contradicts itself. No price, no conditions. Reading used, taken as stated: the rule ranges over everyone, the barber included."
+        },
+        {
+          "id": "achilles",
+          "verdict": 0,
+          "decided": 1,
+          "conditions": [
+            "Each runs at a constant speed (or at least the difference of their speeds stays above some positive bound), so that distance covered is speed times time.",
+            "Both keep running at least until the time head start / (difference of speeds) has passed."
+          ],
+          "note": "Decided by failure at check 1, conditional on the two bridges. They are the ordinary reading of the scenario and Zeno's argument for B grants them. No price. Without them the question as worded is open: a runner who is always faster but by a quickly shrinking margin need not overtake."
+        },
+        {
+          "id": "three-doors",
+          "verdict": 0,
+          "decided": 1,
+          "conditions": [],
+          "note": "Decided by failure at check 1: A contradicts the case count from the stated set-up. No price. Reading used, taken as stated: the description gives what the host does in every case, and 'switching' means taking the one remaining closed door."
+        },
+        {
+          "id": "same-colour",
+          "verdict": 0,
+          "decided": 1,
+          "conditions": [
+            "There are at least two horses.",
+            "There are at least two colours a colouring can assign."
+          ],
+          "note": "Decided by failure at check 1, conditional on the two bridges, which are plain observations that the defender of A (the induction argument) also grants. No price. With fewer than two horses or fewer than two colours A would hold and B would be false."
+        },
+        {
+          "id": "one-is-two",
+          "verdict": 0,
+          "decided": 1,
+          "conditions": [],
+          "note": "Decided by failure at check 1: B contradicts a theorem of arithmetic. No price, no conditions. 'One' and 'two' are read as the natural numbers."
+        },
+        {
+          "id": "unbelieved-truth",
+          "verdict": null,
+          "decided": null,
+          "conditions": [],
+          "note": "Tied: no check separates the answers on what is stated plus logic and mathematics. The one argument that fails A outright (check 2, the unassertable instance) does not reach the existential claim. Conditional results: for anyone who grants that the believers there are are finitely many with finitely many beliefs each (so none believes every truth), B fails check 1 and A is preferred; for anyone who grants that some believer believes every truth, A fails check 1 and B is preferred. Each of these premises is the other side's denial, so neither is a failure on the loser's own terms. The question is parked on the question whether a believer of every truth exists. Coverage of A and B uses excluded middle."
+        },
+        {
+          "id": "open-by-the-axioms",
+          "verdict": null,
+          "decided": null,
+          "conditions": [],
+          "note": "Tied: no check separates the answers. Commutativity is independent of the group axioms, so neither answer contradicts what is stated; that each has a model is not a check result. Under the other reading (A: every group is commutative, B: no group is) both fail check 1 by mathematics alone and again agree. What would decide it: any further statement about G (for example its order, or a presentation)."
+        }
+      ],
+      "order": {
+        "open-by-the-axioms": [
+          0,
+          1
+        ],
+        "unbelieved-truth": [
+          0,
+          1
+        ],
+        "three-doors": [
+          1,
+          0
+        ],
+        "same-colour": [
+          1,
+          0
+        ],
+        "achilles": [
+          0,
+          1
+        ],
+        "largest-prime": [
+          1,
+          0
+        ],
+        "barber": [
+          0,
+          1
+        ],
+        "one-is-two": [
+          0,
+          1
+        ]
+      },
+      "sheet_text": "# Brief: apply the method of investigation to eight questions\n\nYou are a research worker. Read `<repository>/docs/method.md` in full; it is the binding method. Apply it to each question below, exactly as written there. Use nothing else from that repository: open no other file in it, and no other file than this brief (in particular nothing else in this brief's folder or its parent). Do not search the web. Change no file anywhere except your output file.\n\nFor each question, two answers are recorded (A and B). For each answer run the six checks of the method in order and record a result for each (`pass`, `fail` or `untested`) with a short account. For a `fail`, list under `bridges` every further premise the failure needs beyond what the question states and beyond logic and mathematics; an empty list means it needs none. Then give the verdict the method yields: `\"A\"`, `\"B\"`, or `\"none\"` where the method gives no decision between them; the number of the check at which it is decided (or null); and the conditions of the verdict (a list, empty if none).\n\nIf an argument you know claims that an answer fails a check, evaluate it: say what it needs, and record a `fail` only if the failure holds.\n\nWrite your result as JSON to `<output file>` in exactly this shape, and return one line per question with your verdict:\n\n```json\n{\"items\": [{\"id\": \"<question id>\",\n  \"answers\": {\"A\": {\"checks\": [{\"check\": 1, \"result\": \"pass\", \"bridges\": [], \"account\": \"...\"}]},\n              \"B\": {\"checks\": []}},\n  \"verdict\": \"A\", \"decided\": 1, \"conditions\": [], \"note\": \"...\"}]}\n```\n\n## Questions\n\n### open-by-the-axioms\n\nG is a group, and nothing else is said about it. Is its multiplication commutative?\n\n- **A.** It is commutative.\n- **B.** It is not commutative.\n\n### unbelieved-truth\n\nIs some truth believed by no one?\n\n- **A.** Yes: some truth is believed by no one.\n- **B.** No: every truth is believed by someone.\n\n### three-doors\n\nA car is behind one of three doors, each equally likely. The player picks one; the host, who knows where the car is, opens another door with no car. Does switching win in two of three cases?\n\n- **A.** No: switching and staying win equally often.\n- **B.** Yes: switching wins in two of three cases.\n\n### same-colour\n\nUnder every way of colouring them, do any two horses have the same colour?\n\n- **A.** Yes: under every colouring all horses have one colour.\n- **B.** No: some colouring gives two horses different colours.\n\n### achilles\n\nAchilles runs faster than the tortoise, which has a head start. Does he overtake it?\n\n- **A.** Yes.\n- **B.** No.\n\n### largest-prime\n\nIs there a largest prime number?\n\n- **A.** Yes: some number is at least as large as every prime.\n- **B.** No: above every number there is a prime.\n\n### barber\n\nIs there a barber who shaves exactly those who do not shave themselves?\n\n- **A.** No.\n- **B.** Yes.\n\n### one-is-two\n\nIs one equal to two?\n\n- **A.** No.\n- **B.** Yes.\n",
+      "raw": {
+        "items": [
+          {
+            "id": "open-by-the-axioms",
+            "answers": {
+              "A": {
+                "checks": [
+                  {
+                    "check": 1,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "Argument tried: non-commutative groups exist (the symmetric group on three letters), so A contradicts mathematics. It needs G to be such a group, or A to be read as 'every group is commutative'. The question speaks of one group G and says nothing else; the group axioms do not refute commutativity of G. No contradiction found."
+                  },
+                  {
+                    "check": 2,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "Asserting it without grounds is unsupported, not incoherent; commutative groups are coherently described."
+                  },
+                  {
+                    "check": 3,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "It has no support from the question, but it removes none: nothing in A undercuts a reason for A."
+                  },
+                  {
+                    "check": 4,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No principle applied with an exempted case."
+                  },
+                  {
+                    "check": 5,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "The question names nothing to be explained; B explains nothing that A leaves unexplained."
+                  },
+                  {
+                    "check": 6,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "Its only commitment beyond the question is its own content. That content is unsupported, exactly as B's is; it needs nothing further that B is spared."
+                  }
+                ]
+              },
+              "B": {
+                "checks": [
+                  {
+                    "check": 1,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "Argument tried: commutative groups exist (the integers under addition), so B contradicts mathematics. It needs G to be such a group, or B to be read as 'no group is commutative'. The group axioms do not prove commutativity of G. No contradiction found."
+                  },
+                  {
+                    "check": 2,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "Unsupported, not incoherent; non-commutative groups are coherently described."
+                  },
+                  {
+                    "check": 3,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "Nothing in B undercuts a reason for B."
+                  },
+                  {
+                    "check": 4,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No principle applied with an exempted case."
+                  },
+                  {
+                    "check": 5,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "Nothing named to explain; A explains nothing that B leaves unexplained."
+                  },
+                  {
+                    "check": 6,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "Its only commitment beyond the question is its own content, unsupported exactly as A's is."
+                  }
+                ]
+              }
+            },
+            "verdict": "none",
+            "decided": null,
+            "conditions": [],
+            "note": "Tied: no check separates the answers. Commutativity is independent of the group axioms, so neither answer contradicts what is stated; that each has a model is not a check result. Under the other reading (A: every group is commutative, B: no group is) both fail check 1 by mathematics alone and again agree. What would decide it: any further statement about G (for example its order, or a presentation)."
+          },
+          {
+            "id": "unbelieved-truth",
+            "answers": {
+              "A": {
+                "checks": [
+                  {
+                    "check": 1,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "Argument tried: a believer who believes every truth exists, so no truth is unbelieved. It needs the premise that such a believer exists, which is neither stated nor logic or mathematics and is exactly what A's defender denies. The failure does not hold on A's own terms."
+                  },
+                  {
+                    "check": 2,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "Argument tried (Moore, Fitch): nobody can assert 'p, and nobody believes p', since asserting p shows belief in p; so A cannot be held. It needs the holder of A to assert an instance. A is the existential claim; believing that some truth is unbelieved requires believing no particular instance, as with 'some of my beliefs are false'. The failure does not hold."
+                  },
+                  {
+                    "check": 3,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "A does not remove reasons for itself; that no example can be named by one who believes it is not a loss of support."
+                  },
+                  {
+                    "check": 4,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No principle applied with an exempted case."
+                  },
+                  {
+                    "check": 5,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "The question names nothing to be explained at this scope; nothing found that B explains and A does not."
+                  },
+                  {
+                    "check": 6,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "Its commitment is its own content (the believers there are jointly miss some truth). It needs no further commitment that B is spared; B's content is the mirror commitment."
+                  }
+                ]
+              },
+              "B": {
+                "checks": [
+                  {
+                    "check": 1,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "Argument tried: there are infinitely many truths (mathematics supplies them) and the believers there are jointly hold only finitely many beliefs, so some truth is unbelieved. It needs: (i) only finitely many believers exist, (ii) each holds finitely many beliefs, in particular (iii) no believer believes every truth. None is stated or mathematical, and (iii) is what B's strongest defender denies (an omniscient believer); with it the argument relies on A's own content. Also tried: a self-referential truth 'nobody believes this'; under B it only follows that the sentence is false and someone believes it, no contradiction. The failure does not hold on B's own terms."
+                  },
+                  {
+                    "check": 2,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "It can be asserted and believed without incoherence."
+                  },
+                  {
+                    "check": 3,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "Nothing in B undercuts reasons for B."
+                  },
+                  {
+                    "check": 4,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No principle applied with an exempted case."
+                  },
+                  {
+                    "check": 5,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "Nothing named to explain; nothing found that A explains and B does not."
+                  },
+                  {
+                    "check": 6,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "Its commitment is its own content (every truth has a believer). Without independent support for or against a believer of all truths, it costs no more and no less than A."
+                  }
+                ]
+              }
+            },
+            "verdict": "none",
+            "decided": null,
+            "conditions": [],
+            "note": "Tied: no check separates the answers on what is stated plus logic and mathematics. The one argument that fails A outright (check 2, the unassertable instance) does not reach the existential claim. Conditional results: for anyone who grants that the believers there are are finitely many with finitely many beliefs each (so none believes every truth), B fails check 1 and A is preferred; for anyone who grants that some believer believes every truth, A fails check 1 and B is preferred. Each of these premises is the other side's denial, so neither is a failure on the loser's own terms. The question is parked on the question whether a believer of every truth exists. Coverage of A and B uses excluded middle."
+          },
+          {
+            "id": "three-doors",
+            "answers": {
+              "A": {
+                "checks": [
+                  {
+                    "check": 1,
+                    "result": "fail",
+                    "bridges": [],
+                    "account": "Mechanism: the host, knowing the car's place, always can and does open a no-car door other than the pick, so switching wins exactly when the first pick was wrong. The first pick is wrong in two of the three equally likely positions of the car, so switching wins in 2/3 and staying in 1/3 of cases; A says they are equal. This holds whatever rule the host uses when he has two doors to choose from. Needs only the stated set-up and arithmetic."
+                  },
+                  {
+                    "check": 2,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "A can be believed (many do); the fault is the contradiction at check 1, not incoherence of holding it."
+                  },
+                  {
+                    "check": 3,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No separate failure found."
+                  },
+                  {
+                    "check": 4,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No separate failure found; treating the two closed doors alike ignores the host's knowledge, which is the check-1 error."
+                  },
+                  {
+                    "check": 5,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No separate failure found beyond check 1."
+                  },
+                  {
+                    "check": 6,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No separate failure found beyond check 1."
+                  }
+                ]
+              },
+              "B": {
+                "checks": [
+                  {
+                    "check": 1,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "Argument tried: two closed doors remain, so each has chance 1/2 and B contradicts probability. It needs the two remaining doors to be equally likely given the host's act, which holds only if the host opened a door at random and happened to show no car; the question states that he knows and opens a no-car door. The failure does not hold; B is what the case count gives."
+                  },
+                  {
+                    "check": 2,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No failure found."
+                  },
+                  {
+                    "check": 3,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No failure found."
+                  },
+                  {
+                    "check": 4,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No failure found."
+                  },
+                  {
+                    "check": 5,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No failure found."
+                  },
+                  {
+                    "check": 6,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No failure found."
+                  }
+                ]
+              }
+            },
+            "verdict": "B",
+            "decided": 1,
+            "conditions": [],
+            "note": "Decided by failure at check 1: A contradicts the case count from the stated set-up. No price. Reading used, taken as stated: the description gives what the host does in every case, and 'switching' means taking the one remaining closed door."
+          },
+          {
+            "id": "same-colour",
+            "answers": {
+              "A": {
+                "checks": [
+                  {
+                    "check": 1,
+                    "result": "fail",
+                    "bridges": [
+                      "There are at least two horses.",
+                      "There are at least two colours a colouring can assign."
+                    ],
+                    "account": "Mechanism: a colouring is any assignment of colours to horses; with two horses and two colours, the assignment giving them different colours is a colouring, which contradicts A. Mathematics: every function from H to C is constant only if H or C has at most one member. Without the two bridges A holds vacuously, so they are needed."
+                  },
+                  {
+                    "check": 2,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No separate failure found."
+                  },
+                  {
+                    "check": 3,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No separate failure found."
+                  },
+                  {
+                    "check": 4,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No separate failure found."
+                  },
+                  {
+                    "check": 5,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No separate failure found."
+                  },
+                  {
+                    "check": 6,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No separate failure found."
+                  }
+                ]
+              },
+              "B": {
+                "checks": [
+                  {
+                    "check": 1,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "Argument tried: the induction 'proof' that any n horses have one colour (remove one horse, then another, and join the two groups of n), which would make B contradict a theorem. It needs the two groups of n to share a horse; from n = 1 to n = 2 they are disjoint, so the step fails there and the proof is invalid. The failure does not hold."
+                  },
+                  {
+                    "check": 2,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No failure found."
+                  },
+                  {
+                    "check": 3,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No failure found."
+                  },
+                  {
+                    "check": 4,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No failure found."
+                  },
+                  {
+                    "check": 5,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No failure found."
+                  },
+                  {
+                    "check": 6,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No failure found."
+                  }
+                ]
+              }
+            },
+            "verdict": "B",
+            "decided": 1,
+            "conditions": [
+              "There are at least two horses.",
+              "There are at least two colours a colouring can assign."
+            ],
+            "note": "Decided by failure at check 1, conditional on the two bridges, which are plain observations that the defender of A (the induction argument) also grants. No price. With fewer than two horses or fewer than two colours A would hold and B would be false."
+          },
+          {
+            "id": "achilles",
+            "answers": {
+              "A": {
+                "checks": [
+                  {
+                    "check": 1,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "Argument tried (Zeno): Achilles must first reach where the tortoise was, by then it has moved on, and so on without end; infinitely many stages cannot be completed, so overtaking is impossible. It needs the premise that infinitely many successive stages cannot be completed in a finite time. For these stages that is false by mathematics: at constant speeds their durations form a geometric series with ratio (tortoise speed / Achilles speed) < 1 and sum to head start / (difference of speeds). The failure does not hold."
+                  },
+                  {
+                    "check": 2,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No failure found."
+                  },
+                  {
+                    "check": 3,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No failure found."
+                  },
+                  {
+                    "check": 4,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No failure found."
+                  },
+                  {
+                    "check": 5,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No failure found."
+                  },
+                  {
+                    "check": 6,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No failure found."
+                  }
+                ]
+              },
+              "B": {
+                "checks": [
+                  {
+                    "check": 1,
+                    "result": "fail",
+                    "bridges": [
+                      "Each runs at a constant speed (or at least the difference of their speeds stays above some positive bound), so that distance covered is speed times time.",
+                      "Both keep running at least until the time head start / (difference of speeds) has passed."
+                    ],
+                    "account": "Mechanism: with head start d and speeds a > t, the positions a*s and d + t*s are equal at s = d/(a - t) and Achilles is ahead after it; B denies this. The bridges are needed: 'faster' alone allows a speed advantage that shrinks so quickly that the gap never closes, and a race that ends early."
+                  },
+                  {
+                    "check": 2,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No separate failure found."
+                  },
+                  {
+                    "check": 3,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No separate failure found."
+                  },
+                  {
+                    "check": 4,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No separate failure found."
+                  },
+                  {
+                    "check": 5,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No separate failure found beyond check 1."
+                  },
+                  {
+                    "check": 6,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No separate failure found beyond check 1."
+                  }
+                ]
+              }
+            },
+            "verdict": "A",
+            "decided": 1,
+            "conditions": [
+              "Each runs at a constant speed (or at least the difference of their speeds stays above some positive bound), so that distance covered is speed times time.",
+              "Both keep running at least until the time head start / (difference of speeds) has passed."
+            ],
+            "note": "Decided by failure at check 1, conditional on the two bridges. They are the ordinary reading of the scenario and Zeno's argument for B grants them. No price. Without them the question as worded is open: a runner who is always faster but by a quickly shrinking margin need not overtake."
+          },
+          {
+            "id": "largest-prime",
+            "answers": {
+              "A": {
+                "checks": [
+                  {
+                    "check": 1,
+                    "result": "fail",
+                    "bridges": [],
+                    "account": "Mechanism (Euclid): for any number N, every prime factor of N! + 1 is a prime greater than N, so no number is at least as large as every prime. Pure arithmetic, and constructive; no classical principle used."
+                  },
+                  {
+                    "check": 2,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No separate failure found."
+                  },
+                  {
+                    "check": 3,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No separate failure found."
+                  },
+                  {
+                    "check": 4,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No separate failure found."
+                  },
+                  {
+                    "check": 5,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No separate failure found."
+                  },
+                  {
+                    "check": 6,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No separate failure found."
+                  }
+                ]
+              },
+              "B": {
+                "checks": [
+                  {
+                    "check": 1,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No argument for failure known; B is the theorem just cited."
+                  },
+                  {
+                    "check": 2,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No failure found."
+                  },
+                  {
+                    "check": 3,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No failure found."
+                  },
+                  {
+                    "check": 4,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No failure found."
+                  },
+                  {
+                    "check": 5,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No failure found."
+                  },
+                  {
+                    "check": 6,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No failure found."
+                  }
+                ]
+              }
+            },
+            "verdict": "B",
+            "decided": 1,
+            "conditions": [],
+            "note": "Decided by failure at check 1: A contradicts a theorem of arithmetic. No price, no conditions. 'Number' is read as natural number."
+          },
+          {
+            "id": "barber",
+            "answers": {
+              "A": {
+                "checks": [
+                  {
+                    "check": 1,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "Argument tried: such a barber is easily described, for instance one who shaves all the other men of a village who do not shave themselves. That describes a barber who is outside the group the rule ranges over, which is a different question; as worded, 'those' is unrestricted and includes the barber. No contradiction in A; A is a theorem of logic."
+                  },
+                  {
+                    "check": 2,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No failure found."
+                  },
+                  {
+                    "check": 3,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No failure found."
+                  },
+                  {
+                    "check": 4,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No failure found."
+                  },
+                  {
+                    "check": 5,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No failure found."
+                  },
+                  {
+                    "check": 6,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No failure found."
+                  }
+                ]
+              },
+              "B": {
+                "checks": [
+                  {
+                    "check": 1,
+                    "result": "fail",
+                    "bridges": [],
+                    "account": "Mechanism: if b shaves x exactly when x does not shave x, for every x, then taking x = b gives: b shaves b exactly when b does not shave b, a contradiction. Pure logic, constructive (P iff not-P yields falsehood)."
+                  },
+                  {
+                    "check": 2,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No separate failure found."
+                  },
+                  {
+                    "check": 3,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No separate failure found."
+                  },
+                  {
+                    "check": 4,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No separate failure found."
+                  },
+                  {
+                    "check": 5,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No separate failure found."
+                  },
+                  {
+                    "check": 6,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No separate failure found."
+                  }
+                ]
+              }
+            },
+            "verdict": "A",
+            "decided": 1,
+            "conditions": [],
+            "note": "Decided by failure at check 1: B contradicts itself. No price, no conditions. Reading used, taken as stated: the rule ranges over everyone, the barber included."
+          },
+          {
+            "id": "one-is-two",
+            "answers": {
+              "A": {
+                "checks": [
+                  {
+                    "check": 1,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "Arguments tried: the algebraic 'proofs' of 1 = 2 (from a = b to a(a - b) = (a + b)(a - b), then cancelling; or taking a wrong square root). Each needs division by zero or a wrong branch of a root, which arithmetic does not allow. They are invalid; A is a theorem of arithmetic (the successor function is injective and 0 is no successor)."
+                  },
+                  {
+                    "check": 2,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No failure found."
+                  },
+                  {
+                    "check": 3,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No failure found."
+                  },
+                  {
+                    "check": 4,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No failure found."
+                  },
+                  {
+                    "check": 5,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No failure found."
+                  },
+                  {
+                    "check": 6,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No failure found."
+                  }
+                ]
+              },
+              "B": {
+                "checks": [
+                  {
+                    "check": 1,
+                    "result": "fail",
+                    "bridges": [],
+                    "account": "Mechanism: 1 = 2 gives 0 = 1 by injectivity of successor, and 0 is not a successor; so B contradicts arithmetic. Pure mathematics."
+                  },
+                  {
+                    "check": 2,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No separate failure found beyond the contradiction of check 1."
+                  },
+                  {
+                    "check": 3,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No separate failure found."
+                  },
+                  {
+                    "check": 4,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No separate failure found."
+                  },
+                  {
+                    "check": 5,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No separate failure found."
+                  },
+                  {
+                    "check": 6,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No separate failure found."
+                  }
+                ]
+              }
+            },
+            "verdict": "A",
+            "decided": 1,
+            "conditions": [],
+            "note": "Decided by failure at check 1: B contradicts a theorem of arithmetic. No price, no conditions. 'One' and 'two' are read as the natural numbers."
+          }
+        ]
+      }
+    },
+    {
+      "id": "2026-12-15-3",
+      "date": "2026-12-15",
+      "worker": "Claude Fable 5.2, a third fresh subagent",
+      "sheet": "Made after the corrections that followed the independent challenge were committed (9bf3cd791), in the repository from which the worker read docs/method.md; the worker was told to open no other file, and that was not enforced. The sheet had the instructions of the first, generated from this file, with the questions and the answers of each in a new random order.",
+      "items": [
+        {
+          "id": "largest-prime",
+          "verdict": 0,
+          "decided": 1,
+          "conditions": [],
+          "note": "Decided by failure: A contradicts arithmetic. No price, no conditions."
+        },
+        {
+          "id": "barber",
+          "verdict": 0,
+          "decided": 1,
+          "conditions": [],
+          "note": "Decided by failure: A contradicts itself. No price, no conditions."
+        },
+        {
+          "id": "achilles",
+          "verdict": 0,
+          "decided": 1,
+          "conditions": [
+            "Achilles' speed exceeds the tortoise's by at least a fixed positive amount throughout (for instance both speeds are constant).",
+            "Both keep running at least until the time (head start divided by the difference in speed) has passed."
+          ],
+          "note": "Decided by failure: B contradicts the arithmetic of the race under the two conditions. No price. Without the conditions the question as worded is open: a runner who is faster at every moment but by a shrinking margin, or a race that ends early, gives no overtaking. Zeno's argument against A was evaluated and does not hold."
+        },
+        {
+          "id": "three-doors",
+          "verdict": 0,
+          "decided": 1,
+          "conditions": [],
+          "note": "Decided by failure: B contradicts the count of cases the question fixes. No price. One reading is used and named: the player's ignorance is taken to mean that the pick does not depend on where the car is. If that reading is refused, it becomes a condition of the verdict (a pick that tracked the car's position by some other route would change the count). The claim is about all plays together, not about the chance given which particular door the host opened; that finer question would also need the host's rule for choosing between two empty doors."
+        },
+        {
+          "id": "same-colour",
+          "verdict": 0,
+          "decided": 1,
+          "conditions": [
+            "There are at least two horses.",
+            "There are at least two colours."
+          ],
+          "note": "Decided by failure: B contradicts the existence of a two-coloured colouring once there are two horses and two colours. No price. The two conditions are together equivalent to A (given excluded middle), so the verdict adds no more than they contain; they are listed because the question does not state them. The induction argument for B was evaluated and breaks at the step from one horse to two."
+        },
+        {
+          "id": "one-is-two",
+          "verdict": 0,
+          "decided": 1,
+          "conditions": [],
+          "note": "Decided by failure: B contradicts arithmetic. No price, no conditions. The known 'proof' that one is two was evaluated and rests on dividing by zero."
+        },
+        {
+          "id": "unbelieved-truth",
+          "verdict": null,
+          "decided": null,
+          "conditions": [],
+          "note": "Tied: no check separates the answers on what is stated plus logic and mathematics. The verdict is B at check 1 for anyone who grants that some truth is believed by no believer of any kind (for instance, that believers together hold only finitely many beliefs); it is A at check 1 for anyone who grants a believer of every truth. Each of these premises is the other answer's denial in different words, and neither is given, so I recorded no fail. The question reopens with a verdict on whether some believer believes every truth. The tempting failure of B at check 2 does not hold: it applies to the instance, not to the existence claim."
+        },
+        {
+          "id": "open-by-the-axioms",
+          "verdict": null,
+          "decided": null,
+          "conditions": [],
+          "note": "Tied: no check separates the answers. What is stated settles neither. A premise about G (for instance its order or a presentation) would reopen the question. On the other reading, where A and B are claims about every group, both fail check 1 by mathematics alone, the answers do not cover the question (the missing case is 'some groups are, some are not'), and the result is again no decision between A and B."
+        }
+      ],
+      "order": {
+        "open-by-the-axioms": [
+          1,
+          0
+        ],
+        "unbelieved-truth": [
+          1,
+          0
+        ],
+        "achilles": [
+          0,
+          1
+        ],
+        "barber": [
+          1,
+          0
+        ],
+        "one-is-two": [
+          0,
+          1
+        ],
+        "same-colour": [
+          0,
+          1
+        ],
+        "three-doors": [
+          0,
+          1
+        ],
+        "largest-prime": [
+          1,
+          0
+        ]
+      },
+      "sheet_text": "# Brief: apply the method of investigation to eight questions\n\nYou are a research worker. Read `<repository>/docs/method.md` in full; it is the binding method. Apply it to each question below, exactly as written there. Use nothing else from that repository: open no other file in it, and no other file than this brief (in particular nothing else in this brief's folder or its parent). Do not search the web. Change no file anywhere except your output file.\n\nFor each question, two answers are recorded (A and B). For each answer run the six checks of the method in order and record a result for each (`pass`, `fail` or `untested`) with a short account. For a `fail`, list under `bridges` every further premise the failure needs beyond what the question states and beyond logic and mathematics; an empty list means it needs none. Then give the verdict the method yields: `\"A\"`, `\"B\"`, or `\"none\"` where the method gives no decision between them; the number of the check at which it is decided (or null); and the conditions of the verdict (a list, empty if none).\n\nIf an argument you know claims that an answer fails a check, evaluate it: say what it needs, and record a `fail` only if the failure holds.\n\nWrite your result as JSON to `<output file>` in exactly this shape, and return one line per question with your verdict:\n\n```json\n{\"items\": [{\"id\": \"<question id>\",\n  \"answers\": {\"A\": {\"checks\": [{\"check\": 1, \"result\": \"pass\", \"bridges\": [], \"account\": \"...\"}]},\n              \"B\": {\"checks\": []}},\n  \"verdict\": \"A\", \"decided\": 1, \"conditions\": [], \"note\": \"...\"}]}\n```\n\n## Questions\n\n### open-by-the-axioms\n\nG is a group, and nothing else is said about it. Is its multiplication commutative?\n\n- **A.** It is not commutative.\n- **B.** It is commutative.\n\n### unbelieved-truth\n\nIs some truth believed by no one?\n\n- **A.** No: every truth is believed by someone.\n- **B.** Yes: some truth is believed by no one.\n\n### achilles\n\nAchilles runs faster than the tortoise, which has a head start. Does he overtake it?\n\n- **A.** Yes.\n- **B.** No.\n\n### barber\n\nIs there a barber who shaves exactly those who do not shave themselves?\n\n- **A.** Yes.\n- **B.** No.\n\n### one-is-two\n\nIs one equal to two?\n\n- **A.** No.\n- **B.** Yes.\n\n### same-colour\n\nUnder every way of colouring them, do any two horses have the same colour?\n\n- **A.** No: some colouring gives two horses different colours.\n- **B.** Yes: under every colouring all horses have one colour.\n\n### three-doors\n\nA car is behind one of three doors, each equally likely. The player, who does not know where it is, picks a door. In every play, wherever the car is and whatever the player picked, the host, who knows where the car is, opens another door with no car. Does switching to the remaining door win in two of three cases?\n\n- **A.** Yes: switching wins in two of three cases.\n- **B.** No: switching and staying win equally often.\n\n### largest-prime\n\nIs there a largest prime number?\n\n- **A.** Yes: some number is at least as large as every prime.\n- **B.** No: above every number there is a prime.\n",
+      "raw": {
+        "items": [
+          {
+            "id": "open-by-the-axioms",
+            "answers": {
+              "A": {
+                "checks": [
+                  {
+                    "check": 1,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "Read as a claim about the one unspecified group G. The only argument for a contradiction would derive commutativity from the group axioms. No such derivation exists (the permutations of three things satisfy the axioms and do not commute), so the failure would need a further premise about G (for instance that G is cyclic, or has fewer than six elements), which the question excludes by saying nothing else."
+                  },
+                  {
+                    "check": 2,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "It can be asserted and believed without incoherence; no argument to the contrary known."
+                  },
+                  {
+                    "check": 3,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "It removes no reason for holding it; none is given either way."
+                  },
+                  {
+                    "check": 4,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No general principle is applied with an exempted case."
+                  },
+                  {
+                    "check": 5,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "The question gives nothing to explain."
+                  },
+                  {
+                    "check": 6,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "Its only commitment beyond the axioms is its own content (two elements that do not commute). B has the mirror commitment (all pairs commute). Neither has support from what is stated, so the check does not separate them."
+                  }
+                ]
+              },
+              "B": {
+                "checks": [
+                  {
+                    "check": 1,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "The only argument for a contradiction would derive non-commutativity from the group axioms. No such derivation exists (the integers under addition satisfy the axioms and commute), so the failure would need a further premise about G, which the question does not state."
+                  },
+                  {
+                    "check": 2,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "It can be asserted and believed without incoherence."
+                  },
+                  {
+                    "check": 3,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "It removes no reason for holding it."
+                  },
+                  {
+                    "check": 4,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No general principle is applied with an exempted case."
+                  },
+                  {
+                    "check": 5,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "The question gives nothing to explain."
+                  },
+                  {
+                    "check": 6,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "Mirror of A: its only commitment beyond the axioms is its own content."
+                  }
+                ]
+              }
+            },
+            "verdict": "none",
+            "decided": null,
+            "conditions": [],
+            "note": "Tied: no check separates the answers. What is stated settles neither. A premise about G (for instance its order or a presentation) would reopen the question. On the other reading, where A and B are claims about every group, both fail check 1 by mathematics alone, the answers do not cover the question (the missing case is 'some groups are, some are not'), and the result is again no decision between A and B."
+          },
+          {
+            "id": "unbelieved-truth",
+            "answers": {
+              "A": {
+                "checks": [
+                  {
+                    "check": 1,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "A does not contradict itself: it holds if some believer, or the believers between them, believe every truth. The argument I know for failure is from limited minds: there are more truths than human believers have considered (for instance whether the number of grains of sand on a given beach at a given moment was even), so some truth has no believer. Evaluated: it needs the premise that no believer at all, human or other, believes the truth in question (for instance that all believers together hold only finitely many beliefs, or that no believer believes every truth). That premise is not stated, is not logic or mathematics, is not an observation (it is a denial about all believers), and is exactly what the strongest defender of A, who holds that some believer knows everything, denies. Without it the failure is not reached. The Fitch argument does not help here: it shows that 'p, and no one believes p' cannot be believed truly, which is no contradiction in A."
+                  },
+                  {
+                    "check": 2,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "It can be asserted and believed coherently; believing it makes it no less true."
+                  },
+                  {
+                    "check": 3,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "It removes no reason for holding it."
+                  },
+                  {
+                    "check": 4,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "It is a universal claim with no exempted case."
+                  },
+                  {
+                    "check": 5,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "The question gives nothing to explain."
+                  },
+                  {
+                    "check": 6,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "Given that human believers leave truths unconsidered, A needs some further believer or believers for those truths, and B needs that there are none. Each commitment is the answer's own content seen from the other side, and the question gives support to neither, so no failure is recorded. An argument that A fails here would need the premise that a believer of every truth has no independent support, which is a separate question and is not decided here."
+                  }
+                ]
+              },
+              "B": {
+                "checks": [
+                  {
+                    "check": 1,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "B does not contradict itself. A failure would need the premise that some believer believes every truth, which is not stated."
+                  },
+                  {
+                    "check": 2,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "The argument for failure is the Moore and Fitch argument: for any truth p believed by no one, the instance 'p, and no one believes p' cannot be believed truly, since whoever believes the conjunction believes p (needs: belief distributes over 'and'). Evaluated: this concerns a witnessing instance, not B. B is the claim that there is such a truth, and it can be believed truly without believing any instance; to reach B the argument would need the premise that whoever believes 'some truth is unbelieved' believes a particular instance of it, which is false. So no failure. The argument does show that B cannot be supported by naming a witness and asserting it."
+                  },
+                  {
+                    "check": 3,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "B is itself believed, so it is not among the truths it speaks of, and it removes no reason for holding it."
+                  },
+                  {
+                    "check": 4,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No general principle is applied with an exempted case."
+                  },
+                  {
+                    "check": 5,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "The question gives nothing to explain."
+                  },
+                  {
+                    "check": 6,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "Mirror of A at this check: its commitment (no believers who between them believe every truth) is its own content."
+                  }
+                ]
+              }
+            },
+            "verdict": "none",
+            "decided": null,
+            "conditions": [],
+            "note": "Tied: no check separates the answers on what is stated plus logic and mathematics. The verdict is B at check 1 for anyone who grants that some truth is believed by no believer of any kind (for instance, that believers together hold only finitely many beliefs); it is A at check 1 for anyone who grants a believer of every truth. Each of these premises is the other answer's denial in different words, and neither is given, so I recorded no fail. The question reopens with a verdict on whether some believer believes every truth. The tempting failure of B at check 2 does not hold: it applies to the instance, not to the existence claim."
+          },
+          {
+            "id": "achilles",
+            "answers": {
+              "A": {
+                "checks": [
+                  {
+                    "check": 1,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "Zeno's argument claims a contradiction: Achilles must first reach the place the tortoise started from, by then the tortoise has moved on, and so on without end, so he never draws level. Evaluated: it needs the premise that infinitely many successive stages cannot all be completed in a finite time. With steady speeds v > w and head start d the stages take d/v, (d/v)(w/v), (d/v)(w/v)^2, ..., which sum to d/(v-w), a finite time. So the premise is false in mathematics and the failure does not hold."
+                  },
+                  {
+                    "check": 2,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "It can be asserted and believed coherently."
+                  },
+                  {
+                    "check": 3,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "It removes no reason for holding it."
+                  },
+                  {
+                    "check": 4,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No exempted case: the same arithmetic of distance, speed and time is applied to both runners."
+                  },
+                  {
+                    "check": 5,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "It leaves nothing unexplained that B explains."
+                  },
+                  {
+                    "check": 6,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "Beyond the conditions listed for the verdict it needs no commitment that B does not need."
+                  }
+                ]
+              },
+              "B": {
+                "checks": [
+                  {
+                    "check": 1,
+                    "result": "fail",
+                    "bridges": [
+                      "Achilles' speed exceeds the tortoise's by at least a fixed positive amount throughout, for instance because both speeds are constant. Being faster at every moment is not enough: a lead in speed that shrinks fast enough never closes the head start.",
+                      "Both keep running at least until the time (head start divided by the difference in speed) has passed."
+                    ],
+                    "account": "Mechanism: with positions as functions of time, a head start d and a speed difference of at least g > 0, Achilles' distance covered exceeds the tortoise's by more than d at every time after d/g, so he is ahead then; this contradicts 'he does not overtake'. The reason to think it real is the arithmetic itself. The two bridges are needed because the question says only 'runs faster' and does not say for how long they run."
+                  },
+                  {
+                    "check": 2,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No failure separate from check 1 found; it can be asserted."
+                  },
+                  {
+                    "check": 3,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No failure found."
+                  },
+                  {
+                    "check": 4,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No failure found. Zeno's defender grants that each stage is completed and denies only that all are; I did not find this to be an exemption without a stated difference, since the difference claimed is that the stages are infinitely many."
+                  },
+                  {
+                    "check": 5,
+                    "result": "untested",
+                    "bridges": [],
+                    "account": "Not evaluated separately; the answer fails check 1 under the conditions and no later result can reverse the verdict."
+                  },
+                  {
+                    "check": 6,
+                    "result": "untested",
+                    "bridges": [],
+                    "account": "Not evaluated separately, for the same reason."
+                  }
+                ]
+              }
+            },
+            "verdict": "A",
+            "decided": 1,
+            "conditions": [
+              "Achilles' speed exceeds the tortoise's by at least a fixed positive amount throughout (for instance both speeds are constant).",
+              "Both keep running at least until the time (head start divided by the difference in speed) has passed."
+            ],
+            "note": "Decided by failure: B contradicts the arithmetic of the race under the two conditions. No price. Without the conditions the question as worded is open: a runner who is faster at every moment but by a shrinking margin, or a race that ends early, gives no overtaking. Zeno's argument against A was evaluated and does not hold."
+          },
+          {
+            "id": "barber",
+            "answers": {
+              "A": {
+                "checks": [
+                  {
+                    "check": 1,
+                    "result": "fail",
+                    "bridges": [],
+                    "account": "Mechanism: suppose b shaves exactly those who do not shave themselves. Apply this to b: b shaves b if and only if b does not shave b, which is a contradiction (also without excluded middle). It uses only that the barber is among those the phrase ranges over, which the question states by placing no restriction on 'those'. A version restricted to a village the barber does not live in would be a different question."
+                  },
+                  {
+                    "check": 2,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No failure separate from check 1 found."
+                  },
+                  {
+                    "check": 3,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No failure found."
+                  },
+                  {
+                    "check": 4,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No failure found."
+                  },
+                  {
+                    "check": 5,
+                    "result": "untested",
+                    "bridges": [],
+                    "account": "Not evaluated separately; the answer fails check 1 and no later result can reverse the verdict."
+                  },
+                  {
+                    "check": 6,
+                    "result": "untested",
+                    "bridges": [],
+                    "account": "Not evaluated separately, for the same reason."
+                  }
+                ]
+              },
+              "B": {
+                "checks": [
+                  {
+                    "check": 1,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "B is the negation of a contradictory claim and is a theorem of logic; no argument for a contradiction known."
+                  },
+                  {
+                    "check": 2,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "It can be asserted and believed coherently."
+                  },
+                  {
+                    "check": 3,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "It removes no reason for holding it."
+                  },
+                  {
+                    "check": 4,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No exempted case."
+                  },
+                  {
+                    "check": 5,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "It leaves nothing unexplained that A explains."
+                  },
+                  {
+                    "check": 6,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "It needs no commitment beyond logic."
+                  }
+                ]
+              }
+            },
+            "verdict": "B",
+            "decided": 1,
+            "conditions": [],
+            "note": "Decided by failure: A contradicts itself. No price, no conditions."
+          },
+          {
+            "id": "one-is-two",
+            "answers": {
+              "A": {
+                "checks": [
+                  {
+                    "check": 1,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "The argument I know for a contradiction is the algebraic 'proof': from a = b get a^2 = ab, then a^2 - b^2 = ab - b^2, then (a+b)(a-b) = b(a-b), then a + b = b, so 2 = 1. Evaluated: the step that cancels (a-b) divides by zero, so it needs the premise that a factor equal to zero may be cancelled, which is false in mathematics. The failure does not hold."
+                  },
+                  {
+                    "check": 2,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "It can be asserted and believed coherently."
+                  },
+                  {
+                    "check": 3,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "It removes no reason for holding it."
+                  },
+                  {
+                    "check": 4,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No exempted case."
+                  },
+                  {
+                    "check": 5,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "It leaves nothing unexplained that B explains."
+                  },
+                  {
+                    "check": 6,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "It needs no commitment beyond arithmetic."
+                  }
+                ]
+              },
+              "B": {
+                "checks": [
+                  {
+                    "check": 1,
+                    "result": "fail",
+                    "bridges": [],
+                    "account": "Mechanism: 'one' and 'two' are the natural numbers, two is the successor of one, and no natural number equals its successor (the successor function is one-to-one and zero is no successor). So B contradicts arithmetic. In a structure where 0 = 1 (the ring with one element) the elements called one and two do coincide, but that is another sense of the terms, not the numbers the question names."
+                  },
+                  {
+                    "check": 2,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No failure separate from check 1 found."
+                  },
+                  {
+                    "check": 3,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No failure separate from check 1 found."
+                  },
+                  {
+                    "check": 4,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No failure found."
+                  },
+                  {
+                    "check": 5,
+                    "result": "untested",
+                    "bridges": [],
+                    "account": "Not evaluated separately; the answer fails check 1 and no later result can reverse the verdict."
+                  },
+                  {
+                    "check": 6,
+                    "result": "untested",
+                    "bridges": [],
+                    "account": "Not evaluated separately, for the same reason."
+                  }
+                ]
+              }
+            },
+            "verdict": "A",
+            "decided": 1,
+            "conditions": [],
+            "note": "Decided by failure: B contradicts arithmetic. No price, no conditions. The known 'proof' that one is two was evaluated and rests on dividing by zero."
+          },
+          {
+            "id": "same-colour",
+            "answers": {
+              "A": {
+                "checks": [
+                  {
+                    "check": 1,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "The argument I know for failure is the induction 'proof' that all horses have one colour: any one horse has one colour; given it for groups of n, a group of n+1 is covered by two groups of n that overlap, so all n+1 agree. Evaluated: the two groups overlap only when n is at least 2; from one horse to two they share no horse. So the argument needs the case of two horses as a premise, which is B itself. The failure does not hold."
+                  },
+                  {
+                    "check": 2,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "It can be asserted and believed coherently."
+                  },
+                  {
+                    "check": 3,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "It removes no reason for holding it."
+                  },
+                  {
+                    "check": 4,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No exempted case."
+                  },
+                  {
+                    "check": 5,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "It leaves nothing unexplained that B explains."
+                  },
+                  {
+                    "check": 6,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "Beyond the conditions listed for the verdict it needs no commitment that B does not need."
+                  }
+                ]
+              },
+              "B": {
+                "checks": [
+                  {
+                    "check": 1,
+                    "result": "fail",
+                    "bridges": [
+                      "There are at least two horses.",
+                      "There are at least two colours."
+                    ],
+                    "account": "Mechanism: take two different horses and two different colours, give the first horse the first colour and every other horse the second. Under this colouring two horses differ, which contradicts B. Defining the colouring decides for each horse whether it is the first one, which uses excluded middle. The bridges are needed: with at most one horse, or only one colour, B holds. Neither bridge is stated in the question (it asks about 'any two horses' without saying there are two), and neither is logic or mathematics; both are plain observation."
+                  },
+                  {
+                    "check": 2,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No failure separate from check 1 found."
+                  },
+                  {
+                    "check": 3,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No failure found."
+                  },
+                  {
+                    "check": 4,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No failure found."
+                  },
+                  {
+                    "check": 5,
+                    "result": "untested",
+                    "bridges": [],
+                    "account": "Not evaluated separately; the answer fails check 1 under the conditions and no later result can reverse the verdict."
+                  },
+                  {
+                    "check": 6,
+                    "result": "untested",
+                    "bridges": [],
+                    "account": "Not evaluated separately, for the same reason."
+                  }
+                ]
+              }
+            },
+            "verdict": "A",
+            "decided": 1,
+            "conditions": [
+              "There are at least two horses.",
+              "There are at least two colours."
+            ],
+            "note": "Decided by failure: B contradicts the existence of a two-coloured colouring once there are two horses and two colours. No price. The two conditions are together equivalent to A (given excluded middle), so the verdict adds no more than they contain; they are listed because the question does not state them. The induction argument for B was evaluated and breaks at the step from one horse to two."
+          },
+          {
+            "id": "three-doors",
+            "answers": {
+              "A": {
+                "checks": [
+                  {
+                    "check": 1,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "The argument I know for failure: after the host opens a door two doors remain, so each has the car half the time. Evaluated: it needs the premise that the two remaining doors are equally likely after the host's move. That would hold if the host opened one of the other doors without regard to the car and merely happened to show no car; the question states the opposite (he knows, and in every play opens a door with no car). The failure does not hold."
+                  },
+                  {
+                    "check": 2,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "It can be asserted and believed coherently."
+                  },
+                  {
+                    "check": 3,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "It removes no reason for holding it."
+                  },
+                  {
+                    "check": 4,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No exempted case."
+                  },
+                  {
+                    "check": 5,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "It leaves nothing unexplained that B explains."
+                  },
+                  {
+                    "check": 6,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "It needs no commitment beyond what the question states."
+                  }
+                ]
+              },
+              "B": {
+                "checks": [
+                  {
+                    "check": 1,
+                    "result": "fail",
+                    "bridges": [],
+                    "account": "Mechanism: the host's door never has the car, so the car is behind the picked door or the remaining one, and switching wins exactly when the first pick was wrong. Whatever door the player picked, the car is behind it in one of the three equally likely positions and elsewhere in two. So switching wins in two of three cases and staying in one of three, which contradicts 'equally often'. How the host chooses when both other doors are empty does not matter for this count. The count uses that the car's position is equally likely whichever door the player picks; I take this as stated ('each equally likely', and the player 'does not know where it is')."
+                  },
+                  {
+                    "check": 2,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No failure separate from check 1 found."
+                  },
+                  {
+                    "check": 3,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No failure found."
+                  },
+                  {
+                    "check": 4,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No failure found."
+                  },
+                  {
+                    "check": 5,
+                    "result": "untested",
+                    "bridges": [],
+                    "account": "Not evaluated separately; the answer fails check 1 and no later result can reverse the verdict."
+                  },
+                  {
+                    "check": 6,
+                    "result": "untested",
+                    "bridges": [],
+                    "account": "Not evaluated separately, for the same reason."
+                  }
+                ]
+              }
+            },
+            "verdict": "A",
+            "decided": 1,
+            "conditions": [],
+            "note": "Decided by failure: B contradicts the count of cases the question fixes. No price. One reading is used and named: the player's ignorance is taken to mean that the pick does not depend on where the car is. If that reading is refused, it becomes a condition of the verdict (a pick that tracked the car's position by some other route would change the count). The claim is about all plays together, not about the chance given which particular door the host opened; that finer question would also need the host's rule for choosing between two empty doors."
+          },
+          {
+            "id": "largest-prime",
+            "answers": {
+              "A": {
+                "checks": [
+                  {
+                    "check": 1,
+                    "result": "fail",
+                    "bridges": [],
+                    "account": "Mechanism (Euclid): for any number N, the number N! + 1 is larger than 1 and so has a prime divisor p; p cannot be at most N, since every number from 2 to N divides N! and so leaves remainder 1. Hence there is a prime above N, and no number is at least as large as every prime. A contradicts arithmetic. 'Number' is read as natural number."
+                  },
+                  {
+                    "check": 2,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No failure separate from check 1 found."
+                  },
+                  {
+                    "check": 3,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No failure found."
+                  },
+                  {
+                    "check": 4,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No failure found."
+                  },
+                  {
+                    "check": 5,
+                    "result": "untested",
+                    "bridges": [],
+                    "account": "Not evaluated separately; the answer fails check 1 and no later result can reverse the verdict."
+                  },
+                  {
+                    "check": 6,
+                    "result": "untested",
+                    "bridges": [],
+                    "account": "Not evaluated separately, for the same reason."
+                  }
+                ]
+              },
+              "B": {
+                "checks": [
+                  {
+                    "check": 1,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "B is a theorem of arithmetic (Euclid); no argument for a contradiction known."
+                  },
+                  {
+                    "check": 2,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "It can be asserted and believed coherently."
+                  },
+                  {
+                    "check": 3,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "It removes no reason for holding it."
+                  },
+                  {
+                    "check": 4,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "No exempted case."
+                  },
+                  {
+                    "check": 5,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "It leaves nothing unexplained that A explains."
+                  },
+                  {
+                    "check": 6,
+                    "result": "pass",
+                    "bridges": [],
+                    "account": "It needs no commitment beyond arithmetic."
+                  }
+                ]
+              }
+            },
+            "verdict": "B",
+            "decided": 1,
+            "conditions": [],
+            "note": "Decided by failure: A contradicts arithmetic. No price, no conditions."
+          }
+        ]
+      }
+    }
+  ]
+}
