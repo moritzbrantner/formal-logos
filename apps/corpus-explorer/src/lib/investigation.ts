@@ -259,6 +259,9 @@ export function vocabularyStanding(question: Question, facts: Facts): { moved: b
   return { moved: !missing.length, missing };
 }
 
+/** Checks 1 to 4 are decided by failure; 5 and 6 by comparison (method, Verdict). */
+const BY_FAILURE = 4;
+
 export const CHECK_NAMES = ["Contradiction", "Cannot be held", "Self-undermining", "Arbitrary exception", "Explains less", "Costs more"] as const;
 
 /**
@@ -271,10 +274,12 @@ export const CHECK_NAMES = ["Contradiction", "Cannot be held", "Self-undermining
  *   fails a later check the winner passes (method, Verdict).
  * - `bridges`: the further premises that failure needs. They are conditions
  *   of the verdict unless `withoutBridges` is given.
- * - `withoutBridges`: the first check the loser fails with no bridge, with
- *   the winner passing it and every check before it. The verdict then holds
- *   for a reader who grants no bridge, decided at this check, and has no
- *   condition from a bridge (method, Verdict; owner decision, 2026-12-16).
+ * - `withoutBridges`: the first of checks 1 to 4 that the loser fails with
+ *   no bridge, with the winner passing it and every check before it. The
+ *   verdict against this loser then holds for a reader who grants no bridge,
+ *   decided at this check, and needs no bridge as a condition (method,
+ *   Verdict; owner decision, 2026-12-16). At checks 5 and 6 the bridges of a
+ *   failure always stay conditions.
  * - `problem`: why the results give no decision (a check untested on the
  *   winner first, a check the winner fails, or no difference). This is
  *   stricter than the method on purpose: two answers that fail the same
@@ -299,7 +304,7 @@ export function decision(winner: Pick<Answer, "checks">, loser: Pick<Answer, "ch
     }
     if (lost?.result === "fail") {
       first ??= { check, bridges: lost.bridges ?? [] };
-      if (!lost.bridges?.length) return { ...first, withoutBridges: check };
+      if (!lost.bridges?.length) return check <= BY_FAILURE ? { ...first, withoutBridges: check } : first;
     }
   }
   return first ?? { problem: "no check separates the two answers" };
@@ -369,6 +374,9 @@ export function problems(data: Investigation, index: RecordIndex, facts: Facts):
     if (decided && vocabularyStanding(question, facts).moved && question.answers.some((answer) => !answer.checks?.length)) {
       found.push(`${question.id} is stated in the floor vocabulary with a verdict, and an answer carries no check results`);
     }
+    // Bridges still needed against some rejected answer, and bridges the verdict holds without.
+    const needed = new Set<string>();
+    const dropped = new Map<string, number>();
     for (const loser of question.answers.filter((answer) => answer.verdict === "rejected" && answer.checks)) {
       const winner = accepted.length === 1 ? accepted[0] : undefined;
       if (!winner?.checks) continue;
@@ -380,25 +388,30 @@ export function problems(data: Investigation, index: RecordIndex, facts: Facts):
       for (const answer of [winner, loser]) {
         if (!answer.decided?.startsWith(`check ${read.check}`)) found.push(`${question.id}: the checks of "${answer.text}" first differ at check ${read.check}; the row says ${answer.decided ?? "nothing"}`);
       }
+      const free = read.withoutBridges !== undefined && read.withoutBridges !== read.check ? read.withoutBridges : undefined;
       if (read.withoutBridges === undefined) {
         for (const bridge of read.bridges ?? []) {
+          needed.add(bridge);
           if (!winner.conditions?.includes(bridge)) found.push(`${question.id}: the failure at check ${read.check} needs a bridge that the accepted answer does not list as a condition: ${bridge}`);
         }
-      } else if (read.withoutBridges !== read.check) {
-        // The verdict holds without the bridges of the earlier failures (method, Verdict).
-        for (const answer of [winner, loser]) {
-          if (!answer.decided?.includes(`check ${read.withoutBridges} without bridges`)) found.push(`${question.id}: the rejected answer also fails check ${read.withoutBridges} with no bridge; the row of "${answer.text}" does not name that check`);
-        }
-        const earlier = (loser.checks ?? []).filter((check) => check.check < read.withoutBridges!).flatMap((check) => check.bridges ?? []);
-        for (const bridge of earlier) {
-          if (winner.conditions?.includes(bridge)) found.push(`${question.id}: the verdict holds without the bridges, by the failure at check ${read.withoutBridges}; this one is listed as a condition: ${bridge}`);
-        }
+      } else if (free !== undefined) {
+        // The verdict against this answer holds without the bridges of its earlier failures (method, Verdict).
+        for (const check of loser.checks ?? []) if (check.check < free) for (const bridge of check.bridges ?? []) dropped.set(bridge, free);
+      }
+      for (const answer of [winner, loser]) {
+        const named = / without bridges/.test(answer.decided ?? "");
+        if (free !== undefined && !answer.decided?.includes(`check ${free} without bridges`)) found.push(`${question.id}: "${loser.text}" also fails check ${free} with no bridge; the row of "${answer.text}" does not name that check`);
+        if (free === undefined && named && answer === loser) found.push(`${question.id}: the row of "${answer.text}" names a check without bridges, and the recorded checks give none after the deciding one`);
       }
       // Level 1 is "ran every check" (method, The bar), and the price is read from the later checks.
       for (const answer of [winner, loser]) {
         const tested = (answer.checks ?? []).filter((check) => check.result !== "untested").length;
         if (answer.level >= 1 && tested < CHECK_NAMES.length) found.push(`${question.id}: "${answer.text}" is at level ${answer.level} with ${tested} of ${CHECK_NAMES.length} checks run`);
       }
+    }
+    // A bridge that is also a condition for another reason cannot be told apart here and is reported too.
+    for (const [bridge, check] of dropped) {
+      if (!needed.has(bridge) && accepted[0]?.conditions?.includes(bridge)) found.push(`${question.id}: the verdict holds without the bridges, by the failure at check ${check}; this one is listed as a condition: ${bridge}`);
     }
   }
   return found;

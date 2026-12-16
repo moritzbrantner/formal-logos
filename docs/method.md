@@ -53,13 +53,13 @@ Every accepted or rejected verdict records:
 - **Its price:** every later check that favours the loser. A verdict with no price holds under any order of the checks.
 - **Its conditions:** every proposition it relied on that is not yet accepted, with that proposition's level. A conditional verdict is a result: it says what follows for anyone who grants the conditions. A verdict never relies on itself, directly or through others.
 
-A failure that needs bridges separates the answers only for a reader who grants them; a reader who does not reads that check as passed. So the bridges of the deciding failure are conditions of the verdict, with one exception. If the rejected answer also fails a later check with no bridge, and the preferred answer passes that check and every check before it, the verdict holds without those conditions. The row then names both checks: where the verdict is decided for a reader who grants the bridges, and where for one who grants none.
+At checks 1 to 4 a failure that needs bridges separates the answers only for a reader who grants all of them; a reader who does not grant them reads that check as passed. So the bridges of the deciding failure are conditions of the verdict, with one exception. If the rejected answer also fails a later one of these checks with no bridge, and the preferred answer passes that check and every check before it, the verdict holds without those conditions. The row then names both checks: where the verdict is decided for a reader who grants the bridges, and where for one who grants none. For that second reader the price is read after the check that decides for him, on the results as he reads them; where the two prices differ, the row names both. With three or more answers this is applied to each rejected answer, and a bridge still needed against one of them stays a condition. The bridges of a failure at check 5 or 6 always stay conditions: a reader who rejects the premise under an explanation reads the preferred answer as explaining less, and not the other answer as passing.
 
 ## Floor and working assumptions
 
 Nothing is accepted by declaration. The queue starts with questions that need nothing accepted beforehand:
 
-- **Denial fails check 1, 2 or 3** using nothing accepted. Bridges are listed as conditions, unless a failure without bridges decides as well (see Verdict).
+- **Denial fails check 1, 2 or 3** using nothing accepted. Bridges are listed as conditions, unless a failure without bridges at check 1, 2 or 3, using nothing accepted, decides as well (see Verdict).
 - **Observation.** A reported observation is accepted when each sceptical answer fails check 2, 3 or 4.
 
 Because the floor is small, work proceeds on **working assumptions**: a proposition may be assumed when it is at least as good as each recorded rival on every check run so far and its question is queued. Each is listed with its rivals and the checks owed. It is never counted as accepted in an edition. When its question is decided, every verdict that named it drops the condition or is requeued.
@@ -119,6 +119,6 @@ The verdict and tightening rules are checked in `TruthCore/Logic/MethodCoherence
 - Every finite set of answers has one that no other is preferred to, using nothing accepted beforehand. Under the earlier rule (accepted only by argument from accepted premises) nothing could be accepted.
 - A verdict decided at a check, with all earlier checks tested, survives any result of the later ones.
 - Added checks only break ties. A verdict with no price holds under every order; one with a price can reverse.
-- A failure without bridges decides for every reader when the preferred answer passes every check up to it, whatever is granted about the earlier failures. Without that proviso the verdict can reverse for a reader who rejects the bridges.
+- With pass or fail checks, a failure without bridges decides under every assignment of results to the other checks of the rejected answer, when the preferred answer passes every check up to it. Without that proviso the verdict can reverse for a reader who rejects the bridges. A verdict with no recorded price can have a price for that reader.
 
 The two provisos in the verdict rule (stop at a check that favours neither; the other answer must pass the untested check) are there because Lean found counterexamples without them.

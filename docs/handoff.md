@@ -1,6 +1,6 @@
 # Current handoff
 
-Updated 2026-12-15. It includes local work relative to `main` as of the commit that last changed this file (`git log -1 docs/handoff.md`); PRs it calls open may have merged since.
+Updated 2026-12-16. It includes local work relative to `main` as of the commit that last changed this file (`git log -1 docs/handoff.md`); PRs it calls open may have merged since.
 
 This file is the one current handoff ([AGENTS.md](../AGENTS.md#concise-reporting-and-persistence)). The coordinator alone edits it: in the PR that changes the state it describes, or in a short PR of its own at the end of a session. Workers return a delta to the coordinator and do not edit it. It links to the evidence and does not copy it. For the state of one statement, run `truth synthesis`, `truth brief` and `truth reviews`; this file does not track statements. A worker's target comes from the coordinator's brief. Work on a statement outside the programs below is in scope when the brief assigns it or when it is chosen under [Selecting work](../AGENTS.md#selecting-work-and-source-ingestion).
 
@@ -83,18 +83,21 @@ generated from [investigation.json](investigation.json), and
   challenge showed a fourth key wrong; the page says which questions
   count for which run. The corrections made after the re-check are not
   re-checked. Every run is by one model.
-- [PR #2473](https://github.com/moritzbrantner/formal-logos/pull/2473)
-  puts an owner decision of 2026-12-16 into the
-  [method](method.md#verdict): a failure that needs bridges separates
-  the answers only for a reader who grants them, and where the rejected
-  answer also fails a later check with no bridge, with the preferred
-  answer passing every check up to it, the verdict holds without those
-  bridges. Lean proves it and shows the proviso is needed
+- [PR #2473](https://github.com/moritzbrantner/formal-logos/pull/2473),
+  [challenged](reviews/pr-2473.md), puts an owner decision of 2026-12-16
+  into the [method](method.md#verdict). At checks 1 to 4 a failure that
+  needs bridges separates the answers only for a reader who grants them.
+  Where the rejected answer also fails a later one of these checks with
+  no bridge, and the preferred answer passes every check up to it, the
+  verdict holds without those bridges. Lean proves it for pass or fail
+  results and shows that the proviso is needed and that the price can
+  differ for that reader
   (`TruthCore.Logic.MethodCoherence.bridge_free_failure_decides`). The
-  board enforces it. The verdict on epistemic reasons in the thin sense
-  now lists no condition and names both checks: check 1 for a reader
-  who grants the bridge, check 3 for one who grants none, on the reading
-  of check 3 its row states.
+  board checks it on the rows that carry check results, which is one
+  row. The verdict on epistemic reasons in the thin sense names both
+  checks, 1 and 3, and no longer lists the bridge of check 1. It lists
+  one condition in its place: the loss of the vocabulary's translation
+  of a reason, on which the failure at check 3 rests.
 
 The floor page counts a term as fixed only when the Lean type of each
 listed statement uses the sense's declaration. The open terms and their

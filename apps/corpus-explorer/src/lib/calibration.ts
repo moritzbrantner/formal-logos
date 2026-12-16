@@ -28,14 +28,16 @@ export type Calibration = { note: string; items: CalibrationItem[]; runs: Run[] 
 /**
  * What the recorded checks of an item give by the method's rule: the one
  * answer that every other answer loses to, the check that decides and the
- * bridges of that failure; `verdict: null` where no answer is preferred.
+ * bridges that are conditions of the verdict; `verdict: null` where no
+ * answer is preferred.
  */
 export function expected(item: CalibrationItem): { verdict: number | null; check?: number; bridges: string[] } {
   const winners = item.answers.flatMap((winner, at) => {
     const reads = item.answers.filter((other) => other !== winner).map((loser) => decision(winner, loser));
     if (!reads.length || reads.some((read) => read.check === undefined)) return [];
     const first = reads.reduce((a, b) => (b.check! < a.check! ? b : a));
-    return [{ verdict: at, check: first.check, bridges: first.bridges ?? [] }];
+    // A verdict that holds without the bridges of its first failure has none as a condition (method, Verdict).
+    return [{ verdict: at, check: first.check, bridges: first.withoutBridges !== undefined ? [] : first.bridges ?? [] }];
   });
   return winners.length === 1 ? winners[0] : { verdict: null, bridges: [] };
 }
