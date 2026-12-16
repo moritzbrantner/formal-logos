@@ -443,4 +443,5 @@ warrant: build on it or say why you depart from it.
 | 2468 | full | CORRECT BEFORE MERGE (challenge of fb6e99a22); CORRECT BEFORE MERGE (re-check of 34d1d0926: one P1, a wrong count, and ten P2); the corrections made after the re-check are NOT RE-CHECKED | Record the floor vocabulary in the corpus and register its theorems as results |
 | 2470 | full | CORRECT BEFORE MERGE (challenge of 138f0e5fc: three P1); CORRECT BEFORE MERGE (re-check of 2c378497a: two P1); the corrections made after the re-check are NOT RE-CHECKED | Move the question about epistemic reasons in the thin sense to the floor vocabulary |
 | 2471 | full | CORRECT BEFORE MERGE (challenge of c68cfd968: eight P1); CORRECT BEFORE MERGE (re-check of 9bf3cd791: two P1, both of wording); the corrections made after the re-check are NOT RE-CHECKED | A calibration set for the method |
+| 2473 | full | CORRECT BEFORE MERGE (challenge of 848368c94: three P1); CORRECT BEFORE MERGE (re-check of 56b5b587c: two P1, both of wording); the corrections made after the re-check are NOT RE-CHECKED | A failure without bridges makes the verdict hold without the bridges of earlier failures |
 <!-- END GENERATED -->
