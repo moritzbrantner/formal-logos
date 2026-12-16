@@ -364,6 +364,16 @@ what can discriminate the alternatives at the proposed beginning.
 
 ## Coherence and tooling
 
+- [PR #2472](https://github.com/moritzbrantner/formal-logos/pull/2472):
+  `scripts/pr_class.py` reads off the diff which review a pull request
+  needs ([rule](../AGENTS.md#formalization-verification-and-review-gates),
+  owner decision 2026-12-15;
+  [classes](agent-operations.md#which-review-a-pull-request-needs)). One
+  that changes meaning or judgment fails CI until
+  `docs/reviews/pr-NNNN.md` is committed. One that only adds results
+  over statements that already exist may merge on green CI. The check
+  reads paths and that the review file exists, not the review.
+
 - [Structural search for earlier Lean laws](../scripts/lean-similarity.md)
   merged in [#2451](https://github.com/moritzbrantner/formal-logos/pull/2451).
   The historical `UniformRoleLaw` query surfaced both target laws.
