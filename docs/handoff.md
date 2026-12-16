@@ -84,7 +84,8 @@ generated from [investigation.json](investigation.json), and
   count for which run. The corrections made after the re-check are not
   re-checked. Every run is by one model.
 - [PR #2473](https://github.com/moritzbrantner/formal-logos/pull/2473),
-  [challenged](reviews/pr-2473.md), puts an owner decision of 2026-12-16
+  [challenged and re-checked](reviews/pr-2473.md), with the last
+  corrections not checked again, puts an owner decision of 2026-12-16
   into the [method](method.md#verdict). At checks 1 to 4 a failure that
   needs bridges separates the answers only for a reader who grants them.
   Where the rejected answer also fails a later one of these checks with
@@ -130,6 +131,20 @@ the direct half of each of the six classical equivalences could be
 registered on its own without axioms; the sense bridges on the strength
 results record projections that hold by definition, which the bridge
 rule in the corpus model does not provide for.
+
+Owed from #2473 ([review and re-check](reviews/pr-2473.md)): the
+board does not compute the price, for any reader; it rejects a bridge
+the verdict holds without even where the same proposition is a
+condition for another reason; it does not check the "without bridges"
+clause on the accepted row, nor "by failure" and "by comparison"
+against the check number; with rejected answers decided at different
+checks the accepted row cannot be written, and the method does not say
+what it names then. The row on `evidential-support` rests on the same
+reading of check 3 and owes the same condition when it is run again
+with recorded checks. The limit of the later check to checks 1 to 4 is
+a simplification: a failure without a bridge at check 5 or 6 would also
+do where no failure with bridges at check 5 precedes it. Which sense
+"reason" has in check 3 of the method is not a question on the board.
 
 Owed from #2471 ([review and re-check](reviews/pr-2471.md)): a run by
 another model, with the sheet as the only file the worker can reach; a

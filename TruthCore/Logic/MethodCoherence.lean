@@ -56,7 +56,8 @@ What is proved:
   fail results, so for checks 1 to 4; it has no notion of a bridge, and a
   reader is any assignment of results to the rejected answer's other checks.
   `bridged_failure_can_hide_a_price`: a verdict with no recorded price can
-  have one for that reader.
+  have one for that reader. The three theorems use `Classical.choice`, as
+  `prefers_total` does.
 
 Two defects of the draft are witnessed:
 
@@ -392,14 +393,14 @@ theorem bridge_free_failure_needs_passes :
 `pa` is preferred to `pb` at the first check and no later check favours `pb`, so the recorded
 price is none; `pb` also fails the third check, and `pa` passes the first three. A reader who
 does not grant the bridges of `pb`'s failures at the first and fourth check reads `pb` as
-`pb'`. For that reader `pa` is still preferred, and the fourth check favours `pb'`. -/
+`pb'`, which passes wherever `pb` passes. For that reader `pa` is still preferred, and the fourth check favours `pb'`. -/
 theorem bridged_failure_can_hide_a_price :
     ∃ pa pb pb' : Fin 4 → Bool, DecidedAt 0 pa pb ∧ (∀ i, 0 < i → ¬ pa i < pb i) ∧
       (∀ i, i ≤ 2 → pa i = true) ∧ pb 2 = false ∧ pb' 2 = false ∧
-      Prefers pa pb' ∧ pa 3 < pb' 3 := by
+      (∀ i, pb i = true → pb' i = true) ∧ Prefers pa pb' ∧ pa 3 < pb' 3 := by
   refine ⟨![true, true, true, false], ![false, true, false, false], ![true, true, false, true],
     ⟨fun j hj => absurd hj (by decide +revert), by decide⟩, by decide, by decide, rfl, rfl,
-    ⟨2, by decide, by decide⟩, by decide⟩
+    by decide, ⟨2, by decide, by decide⟩, by decide⟩
 
 end Bridges
 
