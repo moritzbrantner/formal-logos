@@ -96,10 +96,12 @@ test("the recorded check results are read by the method's rule: stop at the firs
     checks: results.map(([check, result, bridges]) => ({ check, result, account: "x", bridges })),
   });
   const passes = answer([[1, "pass"], [2, "pass"], [3, "pass"]]);
-  // The first failure decides, with its bridges as conditions. A later failure without a bridge is reported apart.
+  // The first failure decides. A later failure without a bridge, with the winner passing up to it, makes the verdict hold without the bridges.
   expect(decision(passes, answer([[1, "pass"], [2, "fail", ["b"]], [3, "fail"]]))).toEqual({ check: 2, bridges: ["b"], withoutBridges: 3 });
   expect(decision(passes, answer([[1, "fail"]]))).toEqual({ check: 1, bridges: [], withoutBridges: 1 });
   expect(decision(passes, answer([[1, "pass"], [2, "fail", ["b"]], [3, "pass"]]))).toEqual({ check: 2, bridges: ["b"] });
+  // The winner fails a check before the failure without a bridge: the verdict keeps its conditions.
+  expect(decision(answer([[1, "pass"], [2, "fail"], [3, "pass"]]), answer([[1, "fail", ["b"]], [2, "pass"], [3, "fail"]]))).toEqual({ check: 1, bridges: ["b"] });
   // A check untested on the loser that the winner passes cannot reverse a later failure (method, Verdict).
   expect(decision(passes, answer([[1, "pass"], [2, "untested"], [3, "fail"]]))).toEqual({ check: 3, bridges: [], withoutBridges: 3 });
   // A check untested on the preferred answer, or failed by it, before any difference gives no decision.
@@ -145,6 +147,19 @@ test("a row's check results, older statements and verdict have to agree", () => 
   data.questions[0].answers = [{ ...winner, older: [], checks: undefined }, { ...loser, checks: undefined }];
   expect(problems(data, index, tied).slice(1)).toEqual(["q is stated in the floor vocabulary with a verdict, and an answer carries no check results"]);
   data.questions[0].answers = [{ ...winner, older: ["aaaa2222"], decided: "check 2, by failure", conditions: ["b", "c"], checks: all("pass") }, loser];
+  expect(problems(data, index, tied).slice(1)).toEqual([]);
+  // The loser also fails check 3 with no bridge: both rows name that check, and the bridges are no conditions.
+  const free = { ...loser, checks: loser.checks.map((check) => (check.check === 3 ? { ...check, result: "fail" as const } : check)) };
+  data.questions[0].answers = [{ ...winner, older: ["aaaa2222"], decided: "check 2, by failure", conditions: ["b", "other"], checks: all("pass") }, free];
+  expect(problems(data, index, tied).slice(1)).toEqual([
+    "q: the rejected answer also fails check 3 with no bridge; the row of \"w\" does not name that check",
+    "q: the rejected answer also fails check 3 with no bridge; the row of \"l\" does not name that check",
+    "q: the verdict holds without the bridges, by the failure at check 3; this one is listed as a condition: b",
+  ]);
+  data.questions[0].answers = [
+    { ...winner, older: ["aaaa2222"], decided: "check 2, by failure; check 3 without bridges", conditions: ["other"], checks: all("pass") },
+    { ...free, decided: "check 2; check 3 without bridges" },
+  ];
   expect(problems(data, index, tied).slice(1)).toEqual([]);
 });
 

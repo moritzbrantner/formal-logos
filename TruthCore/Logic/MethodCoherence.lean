@@ -48,6 +48,11 @@ What is proved:
 * `untested_loser_cannot_reverse`: an untested earlier check on the losing
   answer cannot reverse the verdict, **provided the winner passes that check**.
   `untested_can_reverse_without_pass`: without that proviso it can.
+* `bridge_free_failure_decides`: a failure that needs no bridge decides for
+  every reader, whatever is granted about the earlier failures, **provided the
+  preferred answer passes every check up to it**.
+  `bridge_free_failure_needs_passes`: without that proviso the verdict can
+  reverse for a reader who rejects the bridges.
 
 Two defects of the draft are witnessed:
 
@@ -340,6 +345,46 @@ theorem untested_can_reverse_without_pass :
   · intro j hj; exact absurd hj (by decide +revert)
 
 end UntestedPassFail
+
+/-! ## Failures that need bridges -/
+
+section Bridges
+
+variable {ι : Type} [LinearOrder ι] [WellFoundedLT ι]
+
+/-- A failure that needs no bridge decides for every reader. If the preferred answer passes
+every check up to `k` and the other answer fails `k`, the other answer is rejected whatever
+its results at the earlier checks are. A reader who does not grant the bridges of an earlier
+failure reads that check as passed; this theorem holds for every such reading, since it puts
+no condition on the earlier results of the rejected answer. -/
+theorem bridge_free_failure_decides {a b : ι → Bool} {k : ι}
+    (ha : ∀ i, i ≤ k → a i = true) (hb : b k = false) : Prefers a b := by
+  obtain ⟨j, hj, hmin⟩ := wellFounded_lt.has_min {i | b i = false} ⟨k, hb⟩
+  have hjk : j ≤ k := not_lt.mp fun h => hmin k hb h
+  refine ⟨j, fun i hi => ?_, ?_⟩
+  · have hbi : b i = true := by
+      cases hbi : b i with
+      | true => rfl
+      | false => exact absurd hi (hmin i hbi)
+    rw [ha i (hi.le.trans hjk), hbi]
+  · rw [ha j hjk, hj]
+    exact Bool.false_lt_true
+
+/-- The proviso is needed. Here `a` is preferred to `b` at the first check, where `b` fails;
+`a` fails the second check and `b` fails the third. A reader who does not grant the bridges
+of the first failure reads `b` as `b'`, and for that reader `b'` is preferred to `a`. -/
+theorem bridge_free_failure_needs_passes :
+    ∃ a b b' : Fin 3 → Bool, b 2 = false ∧ b' 2 = false ∧ a 2 = true ∧
+      (∀ i, i ≠ 0 → b i = b' i) ∧ Prefers a b ∧ Prefers b' a := by
+  refine ⟨![true, false, true], ![false, true, false], ![true, true, false], rfl, rfl, rfl,
+    by decide, ⟨0, fun j hj => absurd hj (by decide +revert), by decide⟩, ⟨1, ?_, by decide⟩⟩
+  intro j hj
+  fin_cases j
+  · rfl
+  · exact absurd hj (by decide)
+  · exact absurd hj (by decide)
+
+end Bridges
 
 /-! ## Incomparable results -/
 

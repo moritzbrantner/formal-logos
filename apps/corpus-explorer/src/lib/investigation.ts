@@ -269,12 +269,12 @@ export const CHECK_NAMES = ["Contradiction", "Cannot be held", "Self-undermining
  *   that is untested on the loser and that the winner passes does not stop
  *   the reading, because it cannot reverse the comparison once the loser
  *   fails a later check the winner passes (method, Verdict).
- * - `bridges`: the further premises that failure needs. The method lists
- *   them as conditions of the verdict.
- * - `withoutBridges`: the first check the loser fails with no bridge and the
- *   winner passes. This is information for the reader and no rule of the
- *   method: the method does not say what a failure is worth to someone who
- *   does not grant its bridges.
+ * - `bridges`: the further premises that failure needs. They are conditions
+ *   of the verdict unless `withoutBridges` is given.
+ * - `withoutBridges`: the first check the loser fails with no bridge, with
+ *   the winner passing it and every check before it. The verdict then holds
+ *   for a reader who grants no bridge, decided at this check, and has no
+ *   condition from a bridge (method, Verdict; owner decision, 2026-12-16).
  * - `problem`: why the results give no decision (a check untested on the
  *   winner first, a check the winner fails, or no difference). This is
  *   stricter than the method on purpose: two answers that fail the same
@@ -380,8 +380,19 @@ export function problems(data: Investigation, index: RecordIndex, facts: Facts):
       for (const answer of [winner, loser]) {
         if (!answer.decided?.startsWith(`check ${read.check}`)) found.push(`${question.id}: the checks of "${answer.text}" first differ at check ${read.check}; the row says ${answer.decided ?? "nothing"}`);
       }
-      for (const bridge of read.bridges ?? []) {
-        if (!winner.conditions?.includes(bridge)) found.push(`${question.id}: the failure at check ${read.check} needs a bridge that the accepted answer does not list as a condition: ${bridge}`);
+      if (read.withoutBridges === undefined) {
+        for (const bridge of read.bridges ?? []) {
+          if (!winner.conditions?.includes(bridge)) found.push(`${question.id}: the failure at check ${read.check} needs a bridge that the accepted answer does not list as a condition: ${bridge}`);
+        }
+      } else if (read.withoutBridges !== read.check) {
+        // The verdict holds without the bridges of the earlier failures (method, Verdict).
+        for (const answer of [winner, loser]) {
+          if (!answer.decided?.includes(`check ${read.withoutBridges} without bridges`)) found.push(`${question.id}: the rejected answer also fails check ${read.withoutBridges} with no bridge; the row of "${answer.text}" does not name that check`);
+        }
+        const earlier = (loser.checks ?? []).filter((check) => check.check < read.withoutBridges!).flatMap((check) => check.bridges ?? []);
+        for (const bridge of earlier) {
+          if (winner.conditions?.includes(bridge)) found.push(`${question.id}: the verdict holds without the bridges, by the failure at check ${read.withoutBridges}; this one is listed as a condition: ${bridge}`);
+        }
       }
       // Level 1 is "ran every check" (method, The bar), and the price is read from the later checks.
       for (const answer of [winner, loser]) {

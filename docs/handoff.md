@@ -83,6 +83,18 @@ generated from [investigation.json](investigation.json), and
   challenge showed a fourth key wrong; the page says which questions
   count for which run. The corrections made after the re-check are not
   re-checked. Every run is by one model.
+- [PR #2473](https://github.com/moritzbrantner/formal-logos/pull/2473)
+  puts an owner decision of 2026-12-16 into the
+  [method](method.md#verdict): a failure that needs bridges separates
+  the answers only for a reader who grants them, and where the rejected
+  answer also fails a later check with no bridge, with the preferred
+  answer passing every check up to it, the verdict holds without those
+  bridges. Lean proves it and shows the proviso is needed
+  (`TruthCore.Logic.MethodCoherence.bridge_free_failure_decides`). The
+  board enforces it. The verdict on epistemic reasons in the thin sense
+  now lists no condition and names both checks: check 1 for a reader
+  who grants the bridge, check 3 for one who grants none, on the reading
+  of check 3 its row states.
 
 The floor page counts a term as fixed only when the Lean type of each
 listed statement uses the sense's declaration. The open terms and their
@@ -122,7 +134,10 @@ comparison of the conditions a run lists with the bridges of the key;
 coverage of the answers in Lean. The rule its procedure states for a
 failure that needs a bridge (a reason to think the bridge holds, and
 the same test for the mirrored derivation) is the method's text applied
-to the set; the rows of the board have not been read against it.
+to the set; the rows of the board have not been read against it. The
+moved row gives no such reason for the bridges of its checks 1 and 2,
+and the eight rows that name a deciding check without check results
+cannot be read against it until they are moved.
 
 Owed from #2470 ([review and re-check](reviews/pr-2470.md)): a check
 of the corrections made after the re-check, for level 2 (the second
@@ -386,12 +401,6 @@ what can discriminate the alternatives at the proposed beginning.
 ## Waiting for the owner
 
 - Which #2145 lane follows lane 1.
-- A rule of the method ([review of #2470](reviews/pr-2470.md), D1):
-  when the first failure of a rejected answer needs bridges and a later
-  check fails with none, is the verdict conditional on those bridges, as
-  the text now reads, or does it also hold for someone who grants none
-  of them? The board records the first reading; the row's note names
-  the later failures.
 
 ## Current conclusion on rational assent
 
