@@ -15,6 +15,8 @@ const item = (key: number | null, first: ReturnType<typeof check>[], second: Ret
 test("the verdict of an item is read from its recorded checks", () => {
   expect(expected(item(0, [check(1, "pass")], [check(1, "fail")]))).toEqual({ verdict: 0, check: 1, bridges: [] });
   expect(expected(item(1, [check(1, "fail", ["b"])], [check(1, "pass")]))).toEqual({ verdict: 1, check: 1, bridges: ["b"] });
+  // A later failure without a bridge: the verdict has no bridge as a condition.
+  expect(expected(item(1, [check(1, "fail", ["b"]), check(2, "fail")], [check(1, "pass"), check(2, "pass")]))).toEqual({ verdict: 1, check: 1, bridges: [] });
   // Two answers that pass every check: the method gives no decision.
   expect(expected(item(null, [check(1, "pass")], [check(1, "pass")]))).toEqual({ verdict: null, bridges: [] });
 });

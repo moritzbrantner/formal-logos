@@ -1,6 +1,6 @@
 # Current handoff
 
-Updated 2026-12-15. It includes local work relative to `main` as of the commit that last changed this file (`git log -1 docs/handoff.md`); PRs it calls open may have merged since.
+Updated 2026-12-16. It includes local work relative to `main` as of the commit that last changed this file (`git log -1 docs/handoff.md`); PRs it calls open may have merged since.
 
 This file is the one current handoff ([AGENTS.md](../AGENTS.md#concise-reporting-and-persistence)). The coordinator alone edits it: in the PR that changes the state it describes, or in a short PR of its own at the end of a session. Workers return a delta to the coordinator and do not edit it. It links to the evidence and does not copy it. For the state of one statement, run `truth synthesis`, `truth brief` and `truth reviews`; this file does not track statements. A worker's target comes from the coordinator's brief. Work on a statement outside the programs below is in scope when the brief assigns it or when it is chosen under [Selecting work](../AGENTS.md#selecting-work-and-source-ingestion).
 
@@ -83,6 +83,22 @@ generated from [investigation.json](investigation.json), and
   challenge showed a fourth key wrong; the page says which questions
   count for which run. The corrections made after the re-check are not
   re-checked. Every run is by one model.
+- [PR #2473](https://github.com/moritzbrantner/formal-logos/pull/2473),
+  [challenged and re-checked](reviews/pr-2473.md), with the last
+  corrections not checked again, puts an owner decision of 2026-12-16
+  into the [method](method.md#verdict). At checks 1 to 4 a failure that
+  needs bridges separates the answers only for a reader who grants them.
+  Where the rejected answer also fails a later one of these checks with
+  no bridge, and the preferred answer passes every check up to it, the
+  verdict holds without those bridges. Lean proves it for pass or fail
+  results and shows that the proviso is needed and that the price can
+  differ for that reader
+  (`TruthCore.Logic.MethodCoherence.bridge_free_failure_decides`). The
+  board checks it on the rows that carry check results, which is one
+  row. The verdict on epistemic reasons in the thin sense names both
+  checks, 1 and 3, and no longer lists the bridge of check 1. It lists
+  one condition in its place: the loss of the vocabulary's translation
+  of a reason, on which the failure at check 3 rests.
 
 The floor page counts a term as fixed only when the Lean type of each
 listed statement uses the sense's declaration. The open terms and their
@@ -116,13 +132,30 @@ registered on its own without axioms; the sense bridges on the strength
 results record projections that hold by definition, which the bridge
 rule in the corpus model does not provide for.
 
+Owed from #2473 ([review and re-check](reviews/pr-2473.md)): the
+board does not compute the price, for any reader; it rejects a bridge
+the verdict holds without even where the same proposition is a
+condition for another reason; it does not check the "without bridges"
+clause on the accepted row, nor "by failure" and "by comparison"
+against the check number; with rejected answers decided at different
+checks the accepted row cannot be written, and the method does not say
+what it names then. The row on `evidential-support` rests on the same
+reading of check 3 and owes the same condition when it is run again
+with recorded checks. The limit of the later check to checks 1 to 4 is
+a simplification: a failure without a bridge at check 5 or 6 would also
+do where no failure with bridges at check 5 precedes it. Which sense
+"reason" has in check 3 of the method is not a question on the board.
+
 Owed from #2471 ([review and re-check](reviews/pr-2471.md)): a run by
 another model, with the sheet as the only file the worker can reach; a
 comparison of the conditions a run lists with the bridges of the key;
 coverage of the answers in Lean. The rule its procedure states for a
 failure that needs a bridge (a reason to think the bridge holds, and
 the same test for the mirrored derivation) is the method's text applied
-to the set; the rows of the board have not been read against it.
+to the set; the rows of the board have not been read against it. The
+moved row gives no such reason for the bridges of its checks 1 and 2,
+and the eight rows that name a deciding check without check results
+cannot be read against it until they are moved.
 
 Owed from #2470 ([review and re-check](reviews/pr-2470.md)): a check
 of the corrections made after the re-check, for level 2 (the second
@@ -386,12 +419,6 @@ what can discriminate the alternatives at the proposed beginning.
 ## Waiting for the owner
 
 - Which #2145 lane follows lane 1.
-- A rule of the method ([review of #2470](reviews/pr-2470.md), D1):
-  when the first failure of a rejected answer needs bridges and a later
-  check fails with none, is the verdict conditional on those bridges, as
-  the text now reads, or does it also hold for someone who grants none
-  of them? The board records the first reading; the row's note names
-  the later failures.
 
 ## Current conclusion on rational assent
 
