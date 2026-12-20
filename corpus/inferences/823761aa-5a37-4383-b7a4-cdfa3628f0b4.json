@@ -1,0 +1,12 @@
+{
+  "id": "823761aa-5a37-4383-b7a4-cdfa3628f0b4",
+  "label": "Pass from shared concrete grounds to retained individuals (inference)",
+  "input_statement_ids": [
+    "09f39a68-81c8-45e4-8cb3-3206e3fed9d7"
+  ],
+  "output_statement_id": "140d8257-3e16-4eae-8575-36e3e480f3c7",
+  "rule": "Preserve each step of the path",
+  "meaning": "A concrete ground active at the second world exists there.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

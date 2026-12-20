@@ -1,0 +1,16 @@
+{
+  "id": "52b9b9bd-400b-44a5-850f-cc8f3a85b0aa",
+  "label": "A necessary actual root by transmission from sources (inference)",
+  "input_statement_ids": [
+    "dfee0762-9fc0-401b-bdec-11e74a3763d6",
+    "e3912d37-19c6-435e-a352-c7c638da4168",
+    "a96fb7a4-e612-4e87-9df9-aee60b13bb3d",
+    "ef6ba28b-9f42-4798-b939-69429cb34216",
+    "2aa97789-8e53-4662-9e37-3690fbfe19db"
+  ],
+  "output_statement_id": "d516423a-662c-4d37-b3b6-92d4635b787c",
+  "rule": "Test the source of the path for actual concrete grounds.",
+  "meaning": "Ancestry excludes a contingent existence fact at the source found through the least solution. Its path to the selected contingent existence fact gives concreteness and truth here. Coherence gives existence here and throughout the accessible worlds. By the support path premise an actual concrete ground would give an incoming arrow at the source.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

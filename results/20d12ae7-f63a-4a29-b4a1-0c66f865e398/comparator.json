@@ -1,0 +1,13 @@
+{
+  "challenge_module": "TruthCore.Results.Explanation.EndpointLoss.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.EndpointLoss.Solution",
+  "theorem_names": [
+    "TruthCore.Results.Explanation.EndpointLoss.endpoint"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}

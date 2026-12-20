@@ -1,0 +1,10 @@
+{
+  "id": "f677d42e-e4d0-4a78-96d5-1b60cd78d3a5",
+  "label": "Test whether the reversal of a recommendation supplies the subject of revision",
+  "subject_kind": "argument",
+  "subject_id": "0d460c45-1cdf-40df-b78d-3d64016e6826",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "d1fb6414-976e-4833-908d-17787cca2502",
+  "note": "An argument from revision to apprehension by the bearer needs to locate the endorsements in that bearer. Here endorsement enters as an extra assumption even for judgments about the recipient. The further passage to apprehending candidate signals stays open."
+}

@@ -1,0 +1,12 @@
+{
+  "id": "cef2b959-47a7-48a8-aa74-247d50e914aa",
+  "label": "Transmission with and without withheld starting marks",
+  "subject_kind": "statement",
+  "subject_id": "38751201-1736-4861-9820-98fd937cd67f",
+  "predicate": "strengthens",
+  "object_kind": "statement",
+  "object_id": "e3912d37-19c6-435e-a352-c7c638da4168",
+  "verification_result_id": "755e77f3-0828-4720-a663-234bdfe25046",
+  "strictness_result_id": "5fd9b8e5-2676-46d7-917e-55c280f2fb8d",
+  "note": "The profile with a single brute origin separates the converse for the family allowing any single exception."
+}

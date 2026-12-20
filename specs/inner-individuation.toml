@@ -1,0 +1,95 @@
+[batch]
+vocab = "TruthCore.Causality.InnerIndividuation"
+results = "TruthCore.Results.Causality.InnerIndividuation"
+
+[[statement]]
+id = "2eee0ea0-9ca9-4d1e-b968-8944ac519ed8"
+label = "Natures record pairs of objects of one operation"
+lean = "RecordsPairs"
+definitions = ["c57e2682-08e6-527e-950f-0fa0a7ff11ef", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "f1457903-8e70-48ec-8263-c5d36a0e740d", "a1b2e330-388f-4120-bc5c-969642317792", "52352824-6be9-53c6-83d4-82fed9a08cbb", "9f2678f7-6b80-40b5-b4b3-3d808ee90852", "31afdf5a-39c5-4345-9830-acd3e38dc7fe", "183b48d2-1753-583d-aef9-4199cff86231"]
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680", "6e92c6e3-edf0-5d7e-b2b3-788b24b8b768", "c529e8d3-43e3-53a8-a82f-3955e9815265", "6f1d1395-7c1d-5bd5-a45d-03380857aed6", "1aef8986-ed29-564f-9803-d812d2ff63e1", "2eef7e66-376a-57e0-81de-9757a1ae1e14"]
+paraphrase = "Analyst formulation. For each root here and at each accessible world, the entry for a pair in its represented essence holds exactly when one actual operation of that root concerns both objects there. This includes pairs with the same object twice. It leaves the entries for effects on others unrestricted."
+
+[[statement]]
+id = "487cca9b-700e-4f00-8cd0-e8964f6540a3"
+label = "Each pair of objects encountered separately occurs at a common exercise"
+lean = "SharedExercise"
+definitions = ["c57e2682-08e6-527e-950f-0fa0a7ff11ef", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "f1457903-8e70-48ec-8263-c5d36a0e740d", "a1b2e330-388f-4120-bc5c-969642317792", "52352824-6be9-53c6-83d4-82fed9a08cbb", "9f2678f7-6b80-40b5-b4b3-3d808ee90852", "31afdf5a-39c5-4345-9830-acd3e38dc7fe"]
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680", "6e92c6e3-edf0-5d7e-b2b3-788b24b8b768", "c529e8d3-43e3-53a8-a82f-3955e9815265", "6f1d1395-7c1d-5bd5-a45d-03380857aed6"]
+paraphrase = "Analyst formulation. At each root here and at accessible worlds, if some actual operation concerns one object and some actual operation concerns another, both objects occur at a common index of operation (the parameter `exercise` in OperationAt) of this root there. The two operations at that index may differ. The index may depend on the pair."
+
+[[statement]]
+id = "4c69080f-3f3d-4bac-8285-9c19bc85dec6"
+label = "Constitutive simplicity at the roots here and at accessible worlds"
+lean = "SimpleRoots"
+definitions = ["c57e2682-08e6-527e-950f-0fa0a7ff11ef", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "f1457903-8e70-48ec-8263-c5d36a0e740d", "a1b2e330-388f-4120-bc5c-969642317792", "52352824-6be9-53c6-83d4-82fed9a08cbb", "d6912ecb-aed2-411a-913e-0dab9106d910"]
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680", "6e92c6e3-edf0-5d7e-b2b3-788b24b8b768", "c529e8d3-43e3-53a8-a82f-3955e9815265", "6f1d1395-7c1d-5bd5-a45d-03380857aed6"]
+paraphrase = "Analyst formulation. Every root here and at every accessible world has at most one real constituent."
+
+[[statement]]
+id = "9e93f3be-e5f1-4821-b0a6-60d8a78019e1"
+label = "Intrinsic realization of the operations of the compared roots"
+lean = "IntrinsicAtRoots"
+definitions = ["c57e2682-08e6-527e-950f-0fa0a7ff11ef", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "f1457903-8e70-48ec-8263-c5d36a0e740d", "a1b2e330-388f-4120-bc5c-969642317792", "52352824-6be9-53c6-83d4-82fed9a08cbb", "9f2678f7-6b80-40b5-b4b3-3d808ee90852", "127126f2-a1e6-4789-8fe0-e3d04898b78a", "d6912ecb-aed2-411a-913e-0dab9106d910"]
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680", "6e92c6e3-edf0-5d7e-b2b3-788b24b8b768", "c529e8d3-43e3-53a8-a82f-3955e9815265", "6f1d1395-7c1d-5bd5-a45d-03380857aed6"]
+paraphrase = "Analyst formulation. For every root here or at an accessible world each of its selected actual operations there has a complete immediate realization that is a real constituent of that root."
+
+[[statement]]
+id = "256dda95-1ef7-4f86-9156-38c4898a3c78"
+label = "A bearer, exercise and complete immediate actuality determine an operation"
+lean = "TruthCore.Causality.IntentionalUnity.OperationProfileComplete"
+definitions = ["9f2678f7-6b80-40b5-b4b3-3d808ee90852", "c8f69e93-4ed5-4f04-bd9a-8332a4d20aad"]
+disambiguations = []
+paraphrase = "Analyst formulation. The triple consisting of bearer, index of occurrence as in OperationAt and complete immediate realization identifies each operation token. This is assumed on the supplied operation domain."
+
+[[statement]]
+id = "29074f44-aade-4835-8676-4decc7b713e7"
+label = "Two roots agree on each object separately but differ on a pair"
+lean = "Control.Tests"
+definitions = ["c57e2682-08e6-527e-950f-0fa0a7ff11ef", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "f1457903-8e70-48ec-8263-c5d36a0e740d", "a1b2e330-388f-4120-bc5c-969642317792", "52352824-6be9-53c6-83d4-82fed9a08cbb", "a919ce52-6c8b-5e0f-9aaa-5b570bded78b", "85f7f569-ab4d-514b-aa2c-cf75171ad105", "1d9aa4d9-18cc-5930-95fb-5af65e32c0f8", "25e19d5a-5cdf-5916-a888-f6a0ce970f11", "183b48d2-1753-583d-aef9-4199cff86231", "3aba5f19-f48d-50db-bc57-93ba2e99f845", "3f8e5e3c-e85a-4388-af9c-4da1c8a02069", "65e38ffa-5a1c-55d0-935c-6538d843b780", "a5452da9-32eb-47d4-98fb-0da507cf4ce5", "c48266c2-ba78-41c2-8860-61273abf0ef8", "02893366-5126-4150-bafa-444bb9451901", "86b6b285-4fc6-530b-80e6-16e41aeaf4d6", "d1d83d53-3fa9-4445-9ec4-acc82fb7c84e", "0d2eb15b-b7df-42dd-baa2-e855f6476315", "38b92bb6-33ae-5817-85c6-b5a1afa63bd1", "9f2678f7-6b80-40b5-b4b3-3d808ee90852", "127126f2-a1e6-4789-8fe0-e3d04898b78a", "c8f69e93-4ed5-4f04-bd9a-8332a4d20aad", "31afdf5a-39c5-4345-9830-acd3e38dc7fe", "d6912ecb-aed2-411a-913e-0dab9106d910", "8ce4f4d6-a221-5db8-aef5-2f0babdfb416", "3f482cce-c9bc-5eab-9809-deed61c3ccee", "4e9b4461-3b9b-4e48-969f-e7a3a5772d2d", "8f67132e-5c8d-5132-a04b-6d194240cb4a"]
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680", "6e92c6e3-edf0-5d7e-b2b3-788b24b8b768", "c529e8d3-43e3-53a8-a82f-3955e9815265", "6f1d1395-7c1d-5bd5-a45d-03380857aed6", "1aef8986-ed29-564f-9803-d812d2ff63e1", "2eef7e66-376a-57e0-81de-9757a1ae1e14", "bb604f7b-9e16-4168-b433-be76bd3995a9", "19190b6e-359f-590c-b434-4e6f5803da4f", "1da63c28-4572-5787-82a0-51425c0f4b6a"]
+paraphrase = "Analyst formulation. The alternating roots agree on signals and individual objects. Only one has an actual operation concerning both. All premises of the identification proof except SharedExercise hold while the necessary root and common essence fail. The second can have or lack the joint capacity. UnlimitedDeterminationsArePure requires the joint item to be pure. Admitting the first profile leaves the omission unexplained in the second."
+
+[[argument]]
+id = "9eb6a538-1b0e-4683-ae49-180e891e122d"
+label = "Identify a root by recovering pairs from single objects"
+theorem = "necessary"
+premises = ["dc397705-d727-419e-92f9-65d44e1ff15d", "2344542e-8036-5cbe-9dfc-af5e7907cde5", "48d5af1b-7c48-4b7c-89b0-5c5bca0f26ba", "c85f8d26-2eeb-4333-acc3-c119f2084e8b", "f7ba225e-3f5c-47df-ab15-63daaf16438e", "2eee0ea0-9ca9-4d1e-b968-8944ac519ed8", "487cca9b-700e-4f00-8cd0-e8964f6540a3", "4c69080f-3f3d-4bac-8285-9c19bc85dec6", "9e93f3be-e5f1-4821-b0a6-60d8a78019e1", "256dda95-1ef7-4f86-9156-38c4898a3c78"]
+conclusion = "d516423a-662c-4d37-b3b6-92d4635b787c"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Recover matching joint incidence from local operation unity"
+meaning = "Match on the supplied items for external effects and on individual objects. By SharedExercise each pair of objects present separately must occur at a common index in OperationAt. At that index simplicity, IntrinsicAtRoots and OperationProfileComplete force one operation. Recording pairs therefore gives agreement on the full profile. Identification on that richer profile and the two basis premises give the same individual."
+description = "Analyst formulation. See docs/notes/inner-individuation.md."
+sense_bridges = [{ term = "SUPPOSITUM_VERSUS_NATURE_IN_Q11", from = "SUPPOSITUM_VERSUS_NATURE_IN_Q11_1", to = "SUPPOSITUM_VERSUS_NATURE_IN_Q11_2", statement_id = "48d5af1b-7c48-4b7c-89b0-5c5bca0f26ba" }]
+
+[[argument]]
+id = "3b66fb67-e0b7-497c-aaf7-bfee4961c6ec"
+label = "Test the shared exercise requirement on alternating roots"
+theorem = "tests"
+premises = []
+conclusion = "29074f44-aade-4835-8676-4decc7b713e7"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Compare the pairs with the same single objects and the same outward powers"
+meaning = "Give each bearer both separate operations and one bearer a further operation concerning both objects. Check identity, capacity and joint admissibility on this assignment."
+description = "Analyst formulation. See docs/notes/inner-individuation.md."
+sense_mixing_control = true
+
+[[relation]]
+id = "9ff7516c-16a8-4c08-8f52-f9c9fe5c6546"
+label = "Test the need for a common exercise"
+subject_kind = "argument"
+subject_id = "3b66fb67-e0b7-497c-aaf7-bfee4961c6ec"
+predicate = "tests"
+object_kind = "statement"
+object_id = "487cca9b-700e-4f00-8cd0-e8964f6540a3"
+note = "All other premises hold but the conclusion fails."
+
+[[relation]]
+id = "e1422a9c-af8e-40ce-b7a0-15249051367d"
+label = "Test identification by individual objects"
+subject_kind = "argument"
+subject_id = "3b66fb67-e0b7-497c-aaf7-bfee4961c6ec"
+predicate = "tests"
+object_kind = "statement"
+object_id = "f7ba225e-3f5c-47df-ab15-63daaf16438e"
+note = "The diagonal fails to distinguish the two profiles. The full relation on objects distinguishes them."

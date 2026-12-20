@@ -1,0 +1,13 @@
+{
+  "id": "e1073f27-16ca-4976-9e2c-115fed953b19",
+  "label": "Strict minimax choice between the two answers and suspension",
+  "term": "strict minimax choice for the detector comparison",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Logic.DetectorReturn.Best",
+  "definition": "The compatible accounts admit an assignment of PowerFor for this detector on the world rosters selected by the same rule in both accounts. Affirmation selects persistence. Denial selects possible absence. Rank a correct answer first, giving no answer second and an error last. Each rival response has greater loss on some compatible account than the selected response has on every compatible account.",
+  "definition_ids": [
+    "8b7a7509-586a-4106-8d74-d01d3ba1519f",
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1"
+  ],
+  "note": "Analyst rule for a pair of accounts when the investigator gives no weights and treats error as more costly than giving no answer. Whether to adopt this rule and which rosters to include are open. See docs/notes/detector-return.md."
+}

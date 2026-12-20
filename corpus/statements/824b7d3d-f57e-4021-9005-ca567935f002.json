@@ -1,0 +1,42 @@
+{
+  "id": "824b7d3d-f57e-4021-9005-ca567935f002",
+  "label": "Grasp of the giving of esse with and without NOESIS_2",
+  "paraphrase": "Analyst formulation. In the model the source is an actual root. All three cases retain the recipient, transfer, purity of the selected determination, fidelity, reference and a grounded restriction. One observation gives integration without access. Two taken separately give access without integration. Both cases lack NOESIS_2 at the source. Using the pair gives both conditions and NOESIS_2 at the source.",
+  "lean_declaration": "TruthCore.Causality.GiverAccess.Control.Tests",
+  "definition_ids": [
+    "c751f318-12df-4590-8aca-d5080b3e4cfc",
+    "a5081e66-7432-442f-9fb3-0bb4f67fadfa",
+    "82959374-647b-48e6-859e-12a8eae259b6",
+    "56070bb0-2553-4ceb-8cf0-5c5be4515d68",
+    "a2c88ad4-fb87-484b-97c7-b7e9ae635953",
+    "8934912c-7997-4af7-9520-ec94ff221043",
+    "33ebf451-eb02-48f5-b420-24a34da9b865",
+    "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",
+    "07f3fb85-6036-4e42-8eb8-a18db846719f",
+    "e1c85e81-7fb9-41c3-83c9-970ce40fa2d5",
+    "14d30c53-51c2-502d-b009-247dac0421e0",
+    "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
+    "3aba5f19-f48d-50db-bc57-93ba2e99f845",
+    "04d7652c-25df-46b0-8bef-2b619664855b",
+    "a49e4cf1-ca4f-5519-9724-892af257cedb",
+    "3ea2762f-1a85-5059-b4e7-d29f192b16b6",
+    "7959846d-3075-4383-bb31-de170956e7b3",
+    "c57e2682-08e6-527e-950f-0fa0a7ff11ef",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "a1b2e330-388f-4120-bc5c-969642317792",
+    "52352824-6be9-53c6-83d4-82fed9a08cbb",
+    "65e38ffa-5a1c-55d0-935c-6538d843b780",
+    "a6e1ef95-8138-5cfc-8fe2-1202ba3b9a5c"
+  ],
+  "disambiguation_ids": [
+    "623ddbf6-9683-5361-bae4-e348a00ec680",
+    "6e92c6e3-edf0-5d7e-b2b3-788b24b8b768",
+    "c529e8d3-43e3-53a8-a82f-3955e9815265",
+    "6f1d1395-7c1d-5bd5-a45d-03380857aed6",
+    "1aef8986-ed29-564f-9803-d812d2ff63e1",
+    "2eef7e66-376a-57e0-81de-9757a1ae1e14",
+    "e3357539-06c0-4b22-a646-f9452848b6a9",
+    "7938ca3a-c43a-4d89-a1a9-b4f418cba327"
+  ]
+}

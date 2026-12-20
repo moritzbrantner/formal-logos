@@ -1,0 +1,12 @@
+{
+  "id": "a30a4364-0ac0-49c0-b16e-7c3ced8948cd",
+  "label": "Test denial and permission under the two aims (inference)",
+  "input_statement_ids": [
+    "a78d12ca-b0d6-4cea-809e-7aaa748c6559"
+  ],
+  "output_statement_id": "e9ab6862-b8db-4ca8-a3f1-73d9646f05a4",
+  "rule": "Compare three answers",
+  "meaning": "A denial leads to contradiction. Passing the test by withholding would rule out every witness, giving that same denial. Assent passes because a witness rules out any strictly better answer.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

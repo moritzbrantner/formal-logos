@@ -6,9 +6,11 @@
   "sense_definition_ids": [
     "6b30d5d8-9d30-51f1-9830-e356325c2529",
     "9bd881c9-2227-5883-9595-96db5e630da3",
-    "a7904c82-eef8-58e4-ac7c-0bb93374cb43"
+    "a7904c82-eef8-58e4-ac7c-0bb93374cb43",
+    "66670a6a-4db6-447c-80b8-ed5a747303c2",
+    "580ff397-cb66-4f73-b57d-29151bb91047"
   ],
-  "resolution": "McTaggart's denial of change (STMT-MCTAGGART-NO-A-SERIES-CHANGE-BUT-APPEARS) uses the A-series sense; his thesis that all change is A-series change (STMT-MCTAGGART-ALL-CHANGE-IS-A-SERIES-CHANGE) takes change in the general sense (any variation, thoughts included) and asserts that it requires A-series change; the prima via's observation premise STMT-SOMETHING-IS-MOVED-IN-THIS-WORLD uses reduction from potency to act. They are three separate Lean predicates (`ASeriesChanges`, `Changes`, `MovedIn`), and no argument passes from one to another without an explicit premise. The passages from McTaggart's thesis to a denial of the observation premise are explicit open premises: the unattributed STMT-BEING-MOVED-INVOLVES-A-SERIES-CHANGE, or McTaggart's own STMT-MCTAGGART-ALL-CHANGE-IS-A-SERIES-CHANGE together with the unattributed STMT-MOTION-IS-A-CHANGE (whatever is moved changes in the general sense). The rival STMT-CHANGE-UNREAL-BUT-APPEARS states the result of that passage and is not attributed to McTaggart. A B-theorist who accepts McTaggart's argument against the A series but keeps change as variation along the B series denies STMT-BEING-MOVED-INVOLVES-A-SERIES-CHANGE and McTaggart's all-change thesis, accepts STMT-MOTION-IS-A-CHANGE, and is not this rival.",
+  "resolution": "McTaggart's denial of change (STMT-MCTAGGART-NO-A-SERIES-CHANGE-BUT-APPEARS) uses the A-series sense; his thesis that all change is A-series change (STMT-MCTAGGART-ALL-CHANGE-IS-A-SERIES-CHANGE) takes change in the general sense (any variation, thoughts included) and asserts that it requires A-series change; the prima via's observation premise STMT-SOMETHING-IS-MOVED-IN-THIS-WORLD uses reduction from potency to act. They are three separate Lean predicates (`ASeriesChanges`, `Changes`, `MovedIn`), and no argument passes from one to another without an explicit premise. The passages from McTaggart's thesis to a denial of the observation premise are explicit open premises: the unattributed STMT-BEING-MOVED-INVOLVES-A-SERIES-CHANGE, or McTaggart's own STMT-MCTAGGART-ALL-CHANGE-IS-A-SERIES-CHANGE together with the unattributed STMT-MOTION-IS-A-CHANGE (whatever is moved changes in the general sense). The rival STMT-CHANGE-UNREAL-BUT-APPEARS states the result of that passage and is not attributed to McTaggart. A B-theorist who accepts McTaggart's argument against the A series but keeps change as variation along the B series denies STMT-BEING-MOVED-INVOLVES-A-SERIES-CHANGE and McTaggart's all-change thesis, accepts STMT-MOTION-IS-A-CHANGE, and is not this rival. CHANGE_4 is the general sense of CHANGE_2 as a primitive of the floor vocabulary (`TruthCore.Floor.Vocabulary.changes`), and CHANGE_5 is the sense of CHANGE_3 as a primitive of the same vocabulary (`TruthCore.Floor.Vocabulary.movedIn`), so there are five declarations. `TruthCore.Floor.Adapters.somethingChanges_iff`, `nothingChanges_iff` and `somethingIsMoved_iff` fill the free predicate of an older statement with the vocabulary's and prove it the same as the floor's statement; that filling is the only passage between the older senses and these. The vocabulary assumes no relation between CHANGE_4 and CHANGE_5.",
   "term_label": "CHANGE",
   "senses": [
     {
@@ -21,13 +23,55 @@
       "id": "1579ad0f-dd12-4e9e-9899-66b9df93c128",
       "label": "CHANGE_2",
       "definition_id": "9bd881c9-2227-5883-9595-96db5e630da3",
-      "lean_declaration": "TruthCore.Alternatives.McTaggart.AllChangeIsASeriesChangeReading"
+      "lean_declaration": "TruthCore.Observation.Change.ChangeFrame.Changes",
+      "lean_parameters": [
+        {
+          "declaration": "TruthCore.Observation.Change.ChangeFrame",
+          "parameter": "Changes"
+        },
+        {
+          "declaration": "TruthCore.Observation.Change.SomethingChangesReading",
+          "parameter": "Changes"
+        },
+        {
+          "declaration": "TruthCore.Observation.ChangeRivalCoverage.NoChange",
+          "parameter": "Changes"
+        },
+        {
+          "declaration": "TruthCore.Alternatives.McTaggart.AllChangeIsASeriesChangeReading",
+          "parameter": "Changes"
+        },
+        {
+          "declaration": "TruthCore.Alternatives.McTaggart.MotionIsChangeReading",
+          "parameter": "Changes"
+        },
+        {
+          "declaration": "TruthCore.Alternatives.McTaggart.AppearingsDoNotChangeReading",
+          "parameter": "Changes"
+        },
+        {
+          "declaration": "TruthCore.Comparison.McTaggart.UnrealityOfTime",
+          "parameter": "Changes"
+        }
+      ]
     },
     {
       "id": "b4c531fe-429a-4302-9747-7c46ef7bcd26",
       "label": "CHANGE_3",
       "definition_id": "a7904c82-eef8-58e4-ac7c-0bb93374cb43",
       "lean_declaration": "TruthCore.Latin.Aquinas.SummaTheologiae.MotionModel.MovedIn"
+    },
+    {
+      "id": "8f0e025d-0654-47d0-9d43-ad53b4314921",
+      "label": "CHANGE_4",
+      "definition_id": "66670a6a-4db6-447c-80b8-ed5a747303c2",
+      "lean_declaration": "TruthCore.Floor.Vocabulary.changes"
+    },
+    {
+      "id": "6658aeef-527b-45e7-bcdd-60f79570cbeb",
+      "label": "CHANGE_5",
+      "definition_id": "580ff397-cb66-4f73-b57d-29151bb91047",
+      "lean_declaration": "TruthCore.Floor.Vocabulary.movedIn"
     }
   ]
 }

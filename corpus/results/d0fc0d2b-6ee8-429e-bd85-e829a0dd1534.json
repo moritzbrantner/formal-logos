@@ -1,0 +1,11 @@
+{
+  "id": "d0fc0d2b-6ee8-429e-bd85-e829a0dd1534",
+  "label": "Bound the residual risk of immediate causation in three interpretations",
+  "argument_id": "cb2dbcd2-91b2-4030-9c3f-ec2e868f43a2",
+  "challenge_module": "TruthCore.Results.Logic.AncestryTransfer.Challenge",
+  "solution_module": "TruthCore.Results.Logic.AncestryTransfer.Solution",
+  "theorem": "TruthCore.Results.Logic.AncestryTransfer.threeWay",
+  "comparator_config": "results/d0fc0d2b-6ee8-429e-bd85-e829a0dd1534/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst comparison for #143. Attribution deferred. See docs/notes/ancestry-transfer.md."
+}

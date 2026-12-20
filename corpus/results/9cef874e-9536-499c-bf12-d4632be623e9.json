@@ -1,0 +1,11 @@
+{
+  "id": "9cef874e-9536-499c-bf12-d4632be623e9",
+  "label": "Derive necessary existence of an actual root through possible joint existence",
+  "argument_id": "3b21047d-32d4-462e-aa21-f7846436035e",
+  "challenge_module": "TruthCore.Results.Causality.RootCoexistence.Challenge",
+  "solution_module": "TruthCore.Results.Causality.RootCoexistence.Solution",
+  "theorem": "TruthCore.Results.Causality.RootCoexistence.necessary",
+  "comparator_config": "results/9cef874e-9536-499c-bf12-d4632be623e9/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation. See docs/notes/root-coexistence.md."
+}

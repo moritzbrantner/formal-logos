@@ -3,5 +3,11 @@
   "label": "Global epistemic nihilism: no agent has an epistemic reason to believe anything",
   "legacy_id": "STMT-GLOBAL-EPISTEMIC-NIHILISM",
   "paraphrase": "Global epistemic nihilism: no agent has an epistemic reason to believe anything. Held at full strength by Bart Streumer (Unbelievable Errors, OUP 2017) as part of his global normative error theory; he grants that we cannot believe the theory and denies that this makes it false. Attribution pending a pinned witness.",
-  "lean_declaration": "TruthCore.Logic.EpistemicReasons.EpistemicNihilism"
+  "lean_declaration": "TruthCore.Logic.EpistemicReasons.EpistemicNihilism",
+  "disambiguation_ids": [
+    "339c6bf8-37f1-5d5e-9f26-3258957443cc"
+  ],
+  "definition_ids": [
+    "dcbd9590-2c87-5550-a69c-b4af6e272fa4"
+  ]
 }

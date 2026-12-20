@@ -1,0 +1,15 @@
+{
+  "id": "081bdf00-2127-443d-a859-15f3a4f53881",
+  "label": "Which finite tests give SAME_FORMAL_STRUCTURE_1 for the correction procedure?",
+  "paraphrase": "The procedure reaches every state within two inputs and distinguishes any two states within one further input. For two procedures with common bounds d and k on these lengths, matching acceptance on every sequence up to length d + 1 + k gives SAME_FORMAL_STRUCTURE_1. For every finite length there is a reduced procedure with finitely many states matching the given one through that length but differing on some sequence and lacking SAME_FORMAL_STRUCTURE_1 with it.",
+  "lean_declaration": "TruthCore.Logic.CorrectionSubject.Evidence.Boundary",
+  "definition_ids": [
+    "996a16e5-253c-4953-aa7b-0561fd71b707",
+    "2d12e637-4a2b-44a9-8178-52272554eaf4",
+    "ec66dff1-81d6-4fbd-beaa-de1845a871ec",
+    "19deb631-a8e0-48e1-ac5e-c755c94762b7"
+  ],
+  "disambiguation_ids": [
+    "0dfbd449-6bba-4263-b6d4-3fd5891562a5"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "2fcc2647-58dc-4894-9045-d1b88f3241cb",
+  "label": "Test compact sets of suppliers with one NECESSARY_2 recipient",
+  "subject_kind": "argument",
+  "subject_id": "e6da8dcd-b2c8-4904-bd58-c6bdd9920551",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "c137c07b-0da4-4dda-af9d-97f50ce1ddca",
+  "note": "The extra point can be a recipient or a supplier. The former assignment defeats compactness of the set of grounds with closed populations."
+}

@@ -1,0 +1,43 @@
+{
+  "id": "ad0b69ce-b178-4344-8220-7b99881c5e06",
+  "label": "Derive stability of roots along population paths",
+  "premise_statement_ids": [
+    "2b20b5af-d653-56ba-8001-35903fb3d1ea",
+    "26d6b671-9886-4dd8-8de2-8b88c0531828",
+    "10e44618-b49c-4bcc-8f25-fa82d207eb88",
+    "3fe4673c-73cc-42aa-9e6c-7c4075bee4ce"
+  ],
+  "conclusion_statement_id": "3325b2bb-5021-4bb1-8a8e-2bfb2acb75a3",
+  "inference_ids": [
+    "a1bfa0b2-f7eb-4f39-9f48-a5d149bdbfa4"
+  ],
+  "meaning": "Reflexivity puts the base on the graph. Along an inclusion a root passes to the larger population. Existence below and uniqueness above give the reverse step. The same root throughout gives stability.",
+  "definition_ids": [
+    "216b85b7-a406-48c4-93af-da75caa05421",
+    "33c7ff2a-d838-4bc0-ae8f-92d6b7a4e43a",
+    "35bff721-d19d-4727-8198-9dcab6ef8b37",
+    "735d59a6-61de-5e43-bcf6-4ff64bceb90d",
+    "52352824-6be9-53c6-83d4-82fed9a08cbb",
+    "c57e2682-08e6-527e-950f-0fa0a7ff11ef",
+    "1b8baf77-84fa-5513-a138-7fa14840dd87",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "f8948e28-b13a-5244-95f1-41a05cd4fff2",
+    "ba85645e-b933-5a7f-a648-b527dea115fa",
+    "e1ff44df-ed97-5990-8424-1abd720f23ea",
+    "9aa95dab-4e15-56e4-b9cf-8ad8aef87540",
+    "a1b2e330-388f-4120-bc5c-969642317792",
+    "c775ef81-55af-41a2-964d-2e16ffc3b765",
+    "cdbbae1a-5cce-4367-b6b4-d135135a2ecd",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d"
+  ],
+  "disambiguation_ids": [
+    "6e92c6e3-edf0-5d7e-b2b3-788b24b8b768",
+    "623ddbf6-9683-5361-bae4-e348a00ec680",
+    "6f1d1395-7c1d-5bd5-a45d-03380857aed6",
+    "83264cf5-01fe-52fc-9a00-eeb024f6496e",
+    "c529e8d3-43e3-53a8-a82f-3955e9815265"
+  ],
+  "strong_version_needed": {
+    "26d6b671-9886-4dd8-8de2-8b88c0531828": "The reverse step uses a root below and uniqueness above each inclusion. Supply only in populations with no newcomer provides neither uniqueness nor a root at every step."
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "id": "2c173e5c-7118-431d-8d5e-7946bff3728e",
+  "label": "The test with no marks withheld gives ordinary determination (inference)",
+  "input_statement_ids": [
+    "38751201-1736-4861-9820-98fd937cd67f"
+  ],
+  "output_statement_id": "e3912d37-19c6-435e-a352-c7c638da4168",
+  "rule": "Use the empty set.",
+  "meaning": "Keep the same target and include every source as an input.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

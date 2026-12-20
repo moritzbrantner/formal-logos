@@ -1,0 +1,10 @@
+{
+  "id": "b46f8a8c-254f-4d53-bc22-3914e4f434b3",
+  "label": "Check two search designs on profiles with the same downstream reasons (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "5c5fe6ad-2559-408b-81cf-dfca344e1051",
+  "rule": "Compute the report probabilities with and without a search at the point of disagreement.",
+  "meaning": "Apply the ancestry argument to the first profile. In the second no individual exists at the other accessible world. Compute the two likelihoods and compare the accuracy of the answers in each design. See docs/notes/ancestry-evidence.md.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

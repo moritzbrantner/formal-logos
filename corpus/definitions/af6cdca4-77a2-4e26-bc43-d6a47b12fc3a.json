@@ -1,0 +1,9 @@
+{
+  "id": "af6cdca4-77a2-4e26-bc43-d6a47b12fc3a",
+  "label": "Value account: a value order over candidates, their realization and their members",
+  "term": "value account (ValueAccount)",
+  "basis": "stipulative",
+  "definition": "`ValueAccount W B X` has four stated primitives with no assumed relation between them: the frame of worlds and individuals (`ontic`); `better x y`, the candidate x ranks above the candidate y in value; `realized w x`, the candidate x is realized at the world w; `inhabits x b`, the individual b is a member of the candidate x. The value order has no world argument, so it is the same at every world. A candidate may be one possible individual or a whole possible population. A candidate is maximal when no candidate ranks above it (`Undominated`), and strictly best when it ranks above every other candidate (`StrictlyBest`). Examples: possible worlds ranked by value with the best one realized; possible individuals ranked by value. A ranking that varies with the world cannot serve as this ranking. The origin of the ranking is unspecified.",
+  "note": "Stipulative analyst notion (#2145, rival X1), attribution deferred. See docs/notes/abstract-value-foundation.md. No order axioms are built in. AsymmetricValue adds asymmetry and NoBest says that every candidate is ranked below some candidate. Applicability remains open.",
+  "lean_declaration": "TruthCore.Explanation.AbstractValueFoundation.ValueAccount"
+}

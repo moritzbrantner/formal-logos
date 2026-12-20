@@ -1,0 +1,11 @@
+{
+  "id": "e064e773-2670-4f8e-be9f-e019f5b9b5aa",
+  "label": "Test actual naming and classical attributes against variation in presence",
+  "argument_id": "30c97134-3338-4ea8-83b4-f21270e59ffd",
+  "challenge_module": "TruthCore.Results.Causality.NamedNecessity.Challenge",
+  "solution_module": "TruthCore.Results.Causality.NamedNecessity.Solution",
+  "theorem": "TruthCore.Results.Causality.NamedNecessity.variation",
+  "comparator_config": "results/e064e773-2670-4f8e-be9f-e019f5b9b5aa/comparator.json",
+  "status": "solution-present",
+  "description": "The extra world may keep every individual except the source. The assigned attributes alone do not ensure existence at both worlds. See docs/notes/named-necessity.md."
+}

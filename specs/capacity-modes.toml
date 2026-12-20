@@ -1,0 +1,106 @@
+[batch]
+vocab = "TruthCore.Causality.CapacityModes"
+results = "TruthCore.Results.Causality.CapacityModes"
+
+[[statement]]
+id = "ed6a6cbd-16c5-47ef-85bf-c976fbbaa969"
+label = "One inclusive reading of act"
+lean = "Inclusive"
+definitions = ["aaef086f-422e-4925-8cbc-8066c120f8a5", "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168", "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1", "a5bda545-3e76-5240-808d-25f897a07be5", "f7833666-c764-5624-a766-708949d9feee", "115f23e3-2a19-5dcb-bc7f-96408004f110"]
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680", "6e92c6e3-edf0-5d7e-b2b3-788b24b8b768", "c529e8d3-43e3-53a8-a82f-3955e9815265", "6f1d1395-7c1d-5bd5-a45d-03380857aed6", "1aef8986-ed29-564f-9803-d812d2ff63e1", "2eef7e66-376a-57e0-81de-9757a1ae1e14", "dba7b1de-f3a0-57af-9af9-b2a4da3136fa", "bb604f7b-9e16-4168-b433-be76bd3995a9"]
+paraphrase = "Analyst formulation. The act predicate of the argument holds exactly for the disjunction of formal possession and virtual possession in the supplied frame. Virtual possession is read as higher productive ability without formal possession of that respect. The proof does not use this exclusion."
+
+[[statement]]
+id = "95ef6cfe-7e1d-4fdf-8acb-e5980f96bb24"
+label = "Formal instances of intellectual and volitional capacities"
+lean = "Examples"
+definitions = ["6e2fea27-2201-4601-8fa0-e279f9279414", "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168", "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1", "c57e2682-08e6-527e-950f-0fa0a7ff11ef", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "f1457903-8e70-48ec-8263-c5d36a0e740d", "a1b2e330-388f-4120-bc5c-969642317792", "52352824-6be9-53c6-83d4-82fed9a08cbb", "88bc0655-9dd0-5879-ba1b-3fca9f86c1f4", "7c64b499-6dba-5e03-bdf3-5acea95d8836", "a5bda545-3e76-5240-808d-25f897a07be5"]
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680", "6e92c6e3-edf0-5d7e-b2b3-788b24b8b768", "c529e8d3-43e3-53a8-a82f-3955e9815265", "6f1d1395-7c1d-5bd5-a45d-03380857aed6", "1aef8986-ed29-564f-9803-d812d2ff63e1", "2eef7e66-376a-57e0-81de-9757a1ae1e14", "dba7b1de-f3a0-57af-9af9-b2a4da3136fa", "bb604f7b-9e16-4168-b433-be76bd3995a9"]
+paraphrase = "Analyst formulation. Each of two selected respects is formally present in some actual individual satisfying the selected domain restriction. Formal possession of the first suffices for HAS_INTELLECT_1 and formal possession of the second for HAS_WILL_1. The individuals need not coincide."
+
+[[statement]]
+id = "f75cfa5e-f8bc-491b-968f-cf5cb5a27085"
+label = "A strict gain in formal possession requires a new respect"
+lean = "GainVisible"
+definitions = ["41b9f47f-ae51-495d-98a7-10158bb6a097", "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168", "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1", "c57e2682-08e6-527e-950f-0fa0a7ff11ef", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "f1457903-8e70-48ec-8263-c5d36a0e740d", "a1b2e330-388f-4120-bc5c-969642317792", "52352824-6be9-53c6-83d4-82fed9a08cbb", "3aba5f19-f48d-50db-bc57-93ba2e99f845", "3f8e5e3c-e85a-4388-af9c-4da1c8a02069", "a5452da9-32eb-47d4-98fb-0da507cf4ce5", "c48266c2-ba78-41c2-8860-61273abf0ef8", "a5bda545-3e76-5240-808d-25f897a07be5"]
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680", "6e92c6e3-edf0-5d7e-b2b3-788b24b8b768", "c529e8d3-43e3-53a8-a82f-3955e9815265", "6f1d1395-7c1d-5bd5-a45d-03380857aed6", "1aef8986-ed29-564f-9803-d812d2ff63e1", "2eef7e66-376a-57e0-81de-9757a1ae1e14", "dba7b1de-f3a0-57af-9af9-b2a4da3136fa", "bb604f7b-9e16-4168-b433-be76bd3995a9"]
+paraphrase = "Analyst formulation. At each actual root consider any admissible profile at fixed productive abilities that retains every respect the root has formally. If the root already covers each member under the act predicate then every member is already formally present in the root."
+
+[[statement]]
+id = "cac456c7-a689-4b22-9247-bad7d053999f"
+label = "Compatibility of formal possession with the productive powers"
+lean = "CanInclude"
+definitions = ["f08a0609-5e19-4f04-a81a-ba6802c60ea6", "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168", "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1", "c57e2682-08e6-527e-950f-0fa0a7ff11ef", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "f1457903-8e70-48ec-8263-c5d36a0e740d", "a1b2e330-388f-4120-bc5c-969642317792", "52352824-6be9-53c6-83d4-82fed9a08cbb", "3aba5f19-f48d-50db-bc57-93ba2e99f845", "3f8e5e3c-e85a-4388-af9c-4da1c8a02069", "a5452da9-32eb-47d4-98fb-0da507cf4ce5", "c48266c2-ba78-41c2-8860-61273abf0ef8", "a5bda545-3e76-5240-808d-25f897a07be5", "f7833666-c764-5624-a766-708949d9feee", "5b250004-b964-4568-b8c8-a0481b0eea44"]
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680", "6e92c6e3-edf0-5d7e-b2b3-788b24b8b768", "c529e8d3-43e3-53a8-a82f-3955e9815265", "6f1d1395-7c1d-5bd5-a45d-03380857aed6", "1aef8986-ed29-564f-9803-d812d2ff63e1", "2eef7e66-376a-57e0-81de-9757a1ae1e14", "dba7b1de-f3a0-57af-9af9-b2a4da3136fa", "bb604f7b-9e16-4168-b433-be76bd3995a9"]
+paraphrase = "Analyst formulation. For either selected respect which an actual root has virtually, some bounded admissible profile at fixed productive abilities contains that respect and all the respects the root already has formally. The test is separate for each respect."
+
+[[statement]]
+id = "4a15287a-f5ff-47e7-89fb-855fba7d9648"
+label = "What the visibility requirement amounts to at roots with all represented acts"
+lean = "Comparison"
+definitions = ["41b9f47f-ae51-495d-98a7-10158bb6a097", "5b250004-b964-4568-b8c8-a0481b0eea44", "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168", "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1", "c57e2682-08e6-527e-950f-0fa0a7ff11ef", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "f1457903-8e70-48ec-8263-c5d36a0e740d", "a1b2e330-388f-4120-bc5c-969642317792", "52352824-6be9-53c6-83d4-82fed9a08cbb", "3aba5f19-f48d-50db-bc57-93ba2e99f845", "3f8e5e3c-e85a-4388-af9c-4da1c8a02069", "a5452da9-32eb-47d4-98fb-0da507cf4ce5", "c48266c2-ba78-41c2-8860-61273abf0ef8", "5f851204-5991-5e16-87f1-e8b3ed729708", "a5bda545-3e76-5240-808d-25f897a07be5"]
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680", "6e92c6e3-edf0-5d7e-b2b3-788b24b8b768", "c529e8d3-43e3-53a8-a82f-3955e9815265", "6f1d1395-7c1d-5bd5-a45d-03380857aed6", "1aef8986-ed29-564f-9803-d812d2ff63e1", "2eef7e66-376a-57e0-81de-9757a1ae1e14", "dba7b1de-f3a0-57af-9af9-b2a4da3136fa", "bb604f7b-9e16-4168-b433-be76bd3995a9"]
+paraphrase = "Analyst formulation. If each actual root has every represented act then the requirement that a strict gain in formal possession require a new respect is equivalent to excluding unexplained absences of formal possession relative to bounded admissible profiles."
+
+[[statement]]
+id = "90d1aa7d-43cf-46d9-a121-bca2a19fefc1"
+label = "Vary formal possession at fixed productive abilities"
+lean = "Control.Tests"
+definitions = ["aaef086f-422e-4925-8cbc-8066c120f8a5", "6e2fea27-2201-4601-8fa0-e279f9279414", "5b250004-b964-4568-b8c8-a0481b0eea44", "41b9f47f-ae51-495d-98a7-10158bb6a097", "f08a0609-5e19-4f04-a81a-ba6802c60ea6", "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168", "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1", "c57e2682-08e6-527e-950f-0fa0a7ff11ef", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "f1457903-8e70-48ec-8263-c5d36a0e740d", "a1b2e330-388f-4120-bc5c-969642317792", "52352824-6be9-53c6-83d4-82fed9a08cbb", "3aba5f19-f48d-50db-bc57-93ba2e99f845", "3f8e5e3c-e85a-4388-af9c-4da1c8a02069", "a5452da9-32eb-47d4-98fb-0da507cf4ce5", "c48266c2-ba78-41c2-8860-61273abf0ef8", "a5bda545-3e76-5240-808d-25f897a07be5", "f7833666-c764-5624-a766-708949d9feee", "115f23e3-2a19-5dcb-bc7f-96408004f110", "88bc0655-9dd0-5879-ba1b-3fca9f86c1f4", "7c64b499-6dba-5e03-bdf3-5acea95d8836", "5f851204-5991-5e16-87f1-e8b3ed729708", "211a6432-8b8f-53ed-85e3-75173bb15b24", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72", "c19faf56-0908-5e6e-8c39-ccba40dce5d1"]
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680", "6e92c6e3-edf0-5d7e-b2b3-788b24b8b768", "c529e8d3-43e3-53a8-a82f-3955e9815265", "6f1d1395-7c1d-5bd5-a45d-03380857aed6", "1aef8986-ed29-564f-9803-d812d2ff63e1", "2eef7e66-376a-57e0-81de-9757a1ae1e14", "dba7b1de-f3a0-57af-9af9-b2a4da3136fa", "bb604f7b-9e16-4168-b433-be76bd3995a9"]
+paraphrase = "Analyst formulation. Zero is an actual root with every represented act. Preexistence and transfer at the cause of all others hold. With unrestricted admissibility formal inclusion is feasible and visibility holds exactly when both HAS_INTELLECT_1 and HAS_WILL_1 are present at zero. Excluding their formal coexistence with a respect present only at zero restores visibility without either HAS_INTELLECT_1 or HAS_WILL_1 and defeats feasibility."
+
+[[argument]]
+id = "5f367796-bb76-47cd-8bee-718eaa372fa2"
+label = "Intellect and will at the same root from formal extensions"
+theorem = "derive"
+premises = ["7abdee27-8abc-59d9-9b20-740616a1a8dd", "ee4ab504-c8fe-59bc-bc96-7cbeefed6410", "da09703b-0b1e-5dca-9dd7-6c0c8d1610d7", "cb1cdea9-eb6c-578c-8008-84e0d4107fd3", "7067553d-cad9-5d79-b6b2-912e35051530", "00e962ae-f109-55f7-a7fd-f107ce0dea6b", "b26c10a0-983d-5a88-aa03-cc601bc1ddc6", "ca07cae9-6102-564e-a7fd-efb013744b3d", "d7741cdc-881b-5bda-85ce-d70223162f78", "86efed1a-f353-5b5d-9431-df7fc643ace1", "09c6d5f0-d412-5038-85f9-75fffb935727", "ed6a6cbd-16c5-47ef-85bf-c976fbbaa969", "95ef6cfe-7e1d-4fdf-8acb-e5980f96bb24", "f75cfa5e-f8bc-491b-968f-cf5cb5a27085", "cac456c7-a689-4b22-9247-bad7d053999f"]
+conclusion = "017befa2-6ac0-52d2-b49c-d1d10507c2cf"
+axioms = []
+rule = "Recover formal possession at the perfect root"
+meaning = "The formal examples put both respects in the inclusive range of the perfect root. For any merely virtual case use an admissible extension. Perfection covers its bounded range and the visibility premise forces formal possession. Retain the structural and goodness conclusions of the earlier derivation."
+description = "Analyst formulation. See docs/notes/capacity-modes.md."
+sense_bridges = [{"term" = "IN_ACT", "from" = "IN_ACT_3", "to" = "IN_ACT_1", "statement_id" = "ed6a6cbd-16c5-47ef-85bf-c976fbbaa969", "role" = "premise"}, {"term" = "IN_ACT", "from" = "IN_ACT_3", "to" = "IN_ACT_2", "statement_id" = "ed6a6cbd-16c5-47ef-85bf-c976fbbaa969", "role" = "premise"}]
+
+[[argument]]
+id = "74539b01-0ed1-42fe-acf7-ef1b84482467"
+label = "Compare formal gains with unexplained absences"
+theorem = "comparison"
+premises = []
+conclusion = "4a15287a-f5ff-47e7-89fb-855fba7d9648"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Restrict admissibility to represented respects"
+meaning = "Perfection covers every member of any bounded profile. Conversely any profile covered by the root is bounded using the root itself."
+description = "Analyst formulation. See docs/notes/capacity-modes.md."
+
+[[relation]]
+id = "5a01207d-232f-4dfc-b451-b4db375bbee2"
+label = "Compare formal gains with unexplained absences"
+subject_kind = "argument"
+subject_id = "74539b01-0ed1-42fe-acf7-ef1b84482467"
+predicate = "tests"
+object_kind = "statement"
+object_id = "f75cfa5e-f8bc-491b-968f-cf5cb5a27085"
+note = "Test the proposed restriction on admissible gains at the selected root."
+
+[[argument]]
+id = "167424ce-f9dd-4bd3-b7db-e78dda6c6065"
+label = "Test the two requirements at a productive source"
+theorem = "tests"
+premises = []
+conclusion = "90d1aa7d-43cf-46d9-a121-bca2a19fefc1"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Vary the admissible profiles and modes"
+meaning = "The productive abilities are given by the fixed causal outputs. The free family admits all formal gains. The restricted family separates the cause from all recipients using a respect only the cause has."
+description = "Analyst formulation. See docs/notes/capacity-modes.md."
+sense_mixing_control = true
+
+[[relation]]
+id = "6a779f0b-7171-41ca-ba4e-0df21e98cedb"
+label = "Test the two requirements at a productive source"
+subject_kind = "argument"
+subject_id = "167424ce-f9dd-4bd3-b7db-e78dda6c6065"
+predicate = "tests"
+object_kind = "statement"
+object_id = "f75cfa5e-f8bc-491b-968f-cf5cb5a27085"
+note = "Test the proposed restriction on admissible gains at the selected root."

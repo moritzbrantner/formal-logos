@@ -1,0 +1,10 @@
+{
+  "id": "07d1e72a-1026-4103-b059-0eccd3a19e5e",
+  "label": "Test stable identity on the bare plurality domain",
+  "subject_kind": "argument",
+  "subject_id": "9cccae82-ad7b-4460-bc05-a3d69c35a418",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "aede33f4-7c3e-4bd4-a0c9-87bee7576651",
+  "note": "The application is a conditional inference on the domain. No satisfaction of its causal premises by the first movers is assumed."
+}

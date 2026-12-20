@@ -1,0 +1,19 @@
+{
+  "id": "586fcde1-4fcb-413f-8bb1-21a38aeaf594",
+  "label": "Self knowledge from giving esse to a participant with wisdom (inference)",
+  "input_statement_ids": [
+    "a30c5963-cb81-5366-aab0-2454363e18f7",
+    "26e8e6ed-964e-55ef-a9fd-756164aad6a7",
+    "8bc0c8d1-9fb3-4947-b066-1db84689c3b4",
+    "191395d0-e3ac-4aea-bff5-77dd437993b9",
+    "44e39691-9c30-4d4e-8a7d-254f18a3ec97",
+    "d41af47e-4252-4843-875c-f4a3cfc6d260",
+    "d73266a0-6ae2-40b7-ae1f-dc03d56e41a1",
+    "03a5e479-2bad-400f-83cd-7781a6625f12"
+  ],
+  "output_statement_id": "00d02e10-d650-4ef8-a061-1d4b25d15964",
+  "rule": "Apply preservation to wisdom at a recipient of each actual root",
+  "meaning": "The selected determination at the recipient is also present at the root by the rule for giving esse. Restrict the earlier proof to this single determination.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

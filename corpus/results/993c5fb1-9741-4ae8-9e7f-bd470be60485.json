@@ -1,0 +1,11 @@
+{
+  "id": "993c5fb1-9741-4ae8-9e7f-bd470be60485",
+  "label": "Necessary concrete existence by local descent",
+  "argument_id": "51d00079-5a7e-40c3-b78e-ea58e2315d67",
+  "challenge_module": "TruthCore.Results.Explanation.LocalDescent.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.LocalDescent.Solution",
+  "theorem": "TruthCore.Results.Explanation.LocalDescent.necessaryConcrete",
+  "comparator_config": "results/993c5fb1-9741-4ae8-9e7f-bd470be60485/comparator.json",
+  "status": "solution-present",
+  "description": "Among the selected fact and earlier existence facts, take those that are contingent or concern concrete individuals. A minimal one is true here and cannot be contingent by the ancestry premise. Coherence and classical logic give the same concrete individual at w and all accessible worlds."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "d56f71cd-ca05-415b-a087-51afdf76989e",
+  "label": "Derive a necessary actual root along population paths (inference)",
+  "input_statement_ids": [
+    "2b20b5af-d653-56ba-8001-35903fb3d1ea",
+    "26d6b671-9886-4dd8-8de2-8b88c0531828",
+    "10e44618-b49c-4bcc-8f25-fa82d207eb88",
+    "3fe4673c-73cc-42aa-9e6c-7c4075bee4ce"
+  ],
+  "output_statement_id": "d516423a-662c-4d37-b3b6-92d4635b787c",
+  "rule": "Apply the coexistence argument",
+  "meaning": "Obtain an actual root by reflexivity and local existence. Apply `RootCoexistence.necessary` with stability and possible coexistence derived along population paths.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

@@ -1,9 +1,13 @@
 {
   "id": "82441670-8398-47fe-b0d8-b979bef07f87",
-  "label": "Nothing exists in the supplied interpretation",
+  "label": "Nothing EXISTS_3 in the supplied interpretation",
   "paraphrase": "No candidate satisfies the supplied existence predicate. This allows an inhabited type of candidates with empty existence extension.",
   "lean_declaration": "TruthCore.Logic.AssertionRetorsion.NothingExistsIn",
   "definition_ids": [
-    "e9d86382-0aa2-4b87-b721-461ec85ed0f1"
+    "e9d86382-0aa2-4b87-b721-461ec85ed0f1",
+    "f3777d41-654c-4238-bead-19c84ae79465"
+  ],
+  "disambiguation_ids": [
+    "620f1cde-0f67-5ecd-a96c-2851588725d5"
   ]
 }

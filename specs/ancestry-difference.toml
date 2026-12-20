@@ -1,0 +1,106 @@
+# Analyst formulations for #143. Attribution deferred.
+[batch]
+vocab = "TruthCore.Explanation.AncestryDifference"
+results = "TruthCore.Results.Explanation.AncestryDifference"
+
+[[statement]]
+id = "SourcesOutside"
+label = "No permitted nonempty removal covers the sources reaching one eligible target"
+lean = "SourcesOutside"
+definitions = ["fe4b7da0-cbd6-5d1f-b589-953f9def12b7", "179d4557-bda1-59c4-938a-b91e9974a27f", "070437c5-bd65-46e9-958a-c6a2be5c0a0d", "0671e02a-85d8-4a82-b733-898e4addd3c7", "f1457903-8e70-48ec-8263-c5d36a0e740d", "1dff2d68-1348-5e7e-8ee7-248af63c8c53", "beb654a7-e204-5f4c-a7b4-45e886ba7109"]
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680"]
+paraphrase = "If there is any contingent existence fact here, choose one such target with all its earlier existence facts true here. Consider all sources with a finite path to that target in the graph of contributions, allowing a path of length zero. No nonempty member of the given family contains all those sources. A source has no incoming arrow. An arrow runs from an earlier existence fact of a concrete individual or an earlier contingent existence fact to the later fact along a nonempty path of reasons."
+
+[[statement]]
+id = "TransmissionDifference"
+label = "The extra condition on source paths when starting marks can be withheld"
+lean = "TransmissionDifference"
+definitions = ["fe4b7da0-cbd6-5d1f-b589-953f9def12b7", "179d4557-bda1-59c4-938a-b91e9974a27f", "070437c5-bd65-46e9-958a-c6a2be5c0a0d", "0671e02a-85d8-4a82-b733-898e4addd3c7", "f1457903-8e70-48ec-8263-c5d36a0e740d", "1dff2d68-1348-5e7e-8ee7-248af63c8c53", "beb654a7-e204-5f4c-a7b4-45e886ba7109"]
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680"]
+paraphrase = "For every arena, world, concrete predicate and family of permitted removals, the transmission test with marks withheld is equivalent to the test with no marks withheld together with the condition that, given contingency here, one can choose an eligible target such that no permitted nonempty removal contains all sources reaching it. Eligibility requires a contingent existence fact and truth here of every earlier existence fact."
+
+[[statement]]
+id = "RegressTest"
+label = "Varying permitted removals on the chain of successor reasons"
+lean = "RegressTest"
+definitions = ["fe4b7da0-cbd6-5d1f-b589-953f9def12b7", "179d4557-bda1-59c4-938a-b91e9974a27f", "070437c5-bd65-46e9-958a-c6a2be5c0a0d", "0671e02a-85d8-4a82-b733-898e4addd3c7", "f1457903-8e70-48ec-8263-c5d36a0e740d", "1dff2d68-1348-5e7e-8ee7-248af63c8c53", "beb654a7-e204-5f4c-a7b4-45e886ba7109"]
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680"]
+paraphrase = "On the chain where each successor gives a reason for its predecessor here, the test with no marks withheld fails. The condition on sources reaching an eligible target holds for the empty family and fails for the family allowing the singleton containing zero."
+
+[[statement]]
+id = "CoverageDifference"
+label = "What universal ancestry requires within the permitted exceptions"
+lean = "CoverageDifference"
+definitions = ["fe4b7da0-cbd6-5d1f-b589-953f9def12b7", "179d4557-bda1-59c4-938a-b91e9974a27f", "070437c5-bd65-46e9-958a-c6a2be5c0a0d", "0671e02a-85d8-4a82-b733-898e4addd3c7", "f1457903-8e70-48ec-8263-c5d36a0e740d", "1dff2d68-1348-5e7e-8ee7-248af63c8c53", "beb654a7-e204-5f4c-a7b4-45e886ba7109"]
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680"]
+paraphrase = "For any profile, choices of facts and reasons, world and family of permitted exceptions, ancestry for all contingent existence facts is equivalent to ancestry outside some allowed set, including the empty set, together with ancestry at all contingent existence facts for individuals belonging to the union of the family. Both requirements use the same profile and facts."
+
+[[argument]]
+id = "transmission"
+label = "Separate nonempty removals from the test with all starts present"
+theorem = "transmission"
+premises = []
+conclusion = "TransmissionDifference"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Trace each surviving mark to a source outside the removal."
+meaning = "If any permitted removal is nonempty, use the paths escaping it also for the empty test. Otherwise take the target supplied by the test with no marks withheld."
+
+[[argument]]
+id = "regressTest"
+label = "Check the condition on nonempty removals where ordinary determination fails"
+theorem = "regressTest"
+premises = []
+conclusion = "RegressTest"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Test the eligible targets of the successor chain."
+meaning = "Every node has an incoming arrow. Thus even the singleton containing zero covers the empty set of sources reaching each target. With no permitted sets to check an eligible target suffices."
+
+[[argument]]
+id = "coverage"
+label = "Recover universal ancestry by checking the possible exceptions"
+theorem = "coverage"
+premises = []
+conclusion = "CoverageDifference"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Split on membership in the set witnessing limited ancestry."
+meaning = "Any member of that set belongs to the union of permitted exceptions. At all other individuals the original coverage test suffices. This comparison uses the arena built from the given profile, facts and reasons."
+
+[[relation]]
+id = "Source paths required beyond ordinary determination"
+subject_kind = "statement"
+subject_id = "38751201-1736-4861-9820-98fd937cd67f"
+predicate = "strength_comparison"
+object_kind = "statement"
+object_id = "e3912d37-19c6-435e-a352-c7c638da4168"
+comparison_spec = "comparison"
+delta_statement_id = "SourcesOutside"
+evidence_result_ids = { implication = "755e77f3-0828-4720-a663-234bdfe25046", equivalence = "transmission" }
+statement_parameter_indices = { stronger = [0,1,2,3,4,5,6], weaker = [0,1,2,3,4,5], delta = [0,1,2,3,4,5,6] }
+note = "Ordinary determination covers the case with all starts present. For nonempty removals, the sources reaching a single eligible target must escape each allowed set. The test on the successor chain varies this condition while ordinary determination stays false."
+
+[[relation]]
+id = "Test the stronger mark requirement by tracing source paths"
+subject_kind = "argument"
+subject_id = "transmission"
+predicate = "tests"
+object_kind = "statement"
+object_id = "38751201-1736-4861-9820-98fd937cd67f"
+note = "Identify the evidence required in addition to the test with all marks present."
+
+[[relation]]
+id = "Check the extra path condition when ordinary determination fails"
+subject_kind = "argument"
+subject_id = "regressTest"
+predicate = "tests"
+object_kind = "statement"
+object_id = "38751201-1736-4861-9820-98fd937cd67f"
+note = "Vary the permitted removals in a profile where the stronger mark requirement also fails."
+
+[[relation]]
+id = "Test coverage within the possible exceptions"
+subject_kind = "argument"
+subject_id = "coverage"
+predicate = "tests"
+object_kind = "statement"
+object_id = "a96fb7a4-e612-4e87-9df9-aee60b13bb3d"
+note = "Isolate the additional coverage at the same profile and designated facts."

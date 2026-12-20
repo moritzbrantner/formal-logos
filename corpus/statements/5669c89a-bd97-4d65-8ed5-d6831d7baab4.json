@@ -1,0 +1,10 @@
+{
+  "id": "5669c89a-bd97-4d65-8ed5-d6831d7baab4",
+  "label": "A strict improvement over the intersection can be made over the other population",
+  "paraphrase": "OPEN analyst premise. Take any candidates x and y and any candidate i whose members are exactly those common to x and y. If x ranks above i then some candidate with exactly the members of x or y or both ranks above y. This can fail if the combined population is unavailable or if one member is as good as both together.",
+  "lean_declaration": "TruthCore.Explanation.ValueOverlap.Gains",
+  "definition_ids": [
+    "6625723c-a433-4c5d-a746-ec001370b1ab",
+    "af6cdca4-77a2-4e26-bc43-d6a47b12fc3a"
+  ]
+}

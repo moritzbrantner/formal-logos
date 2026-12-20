@@ -1,0 +1,17 @@
+{
+  "id": "935227a1-cba2-4c65-95d1-f23f9d338289",
+  "label": "Concrete candidates absent here",
+  "term": "Concrete candidates absent here",
+  "definition": "Take the set of concrete candidates that do not exist at the selected world. They need not be possible.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.RootReplacement.outsiders",
+  "definition_ids": [
+    "cdbbae1a-5cce-4367-b6b4-d135135a2ecd",
+    "f8948e28-b13a-5244-95f1-41a05cd4fff2",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "1b8baf77-84fa-5513-a138-7fa14840dd87",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "ba85645e-b933-5a7f-a648-b527dea115fa"
+  ],
+  "note": "Analyst formulation. See docs/notes/root-replacement.md."
+}

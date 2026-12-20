@@ -1,0 +1,32 @@
+{
+  "id": "f4b8e934-33c2-4ed2-958a-ca360bda7e78",
+  "label": "Can a source identify who gives esse",
+  "date": "2026-12-12",
+  "statement_ids": [
+    "00d02e10-d650-4ef8-a061-1d4b25d15964",
+    "8bc0c8d1-9fb3-4947-b066-1db84689c3b4",
+    "191395d0-e3ac-4aea-bff5-77dd437993b9",
+    "44e39691-9c30-4d4e-8a7d-254f18a3ec97",
+    "721c403d-0f4a-46c1-83da-6ce4c402127d",
+    "d3d9cd29-00ae-4c69-ae40-14b15d454bbf",
+    "67e8878d-5f00-4934-bb22-a013f709cb90",
+    "bbc437f6-e702-40f8-bf4a-9cbe8a43bd4e",
+    "824b7d3d-f57e-4021-9005-ca567935f002"
+  ],
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "summary": "Grounded apprehension of two restrictions on all who give esse can identify a single bearer when the subject takes both together. The same model with separate observations lacks NOESIS_2 in the source. See docs/notes/giver-access.md.",
+  "evidence": [
+    "5ded0875-2e32-48d2-8c7d-1b9ff5d093aa",
+    "2e5be333-7b87-4148-9541-20fa2daabdd4"
+  ],
+  "blocker": "The automatic search could not represent q.toProfile.essenceOf. The direct cases separate access from integration. The application still needs evidence that the source can distinguish who gives esse and that the content is about that bearer.",
+  "workers": [
+    {
+      "role": "author",
+      "provider": "codex",
+      "model": "gpt-6",
+      "date": "2026-12-12"
+    }
+  ]
+}

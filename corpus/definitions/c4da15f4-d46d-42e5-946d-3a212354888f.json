@@ -1,0 +1,25 @@
+{
+  "id": "c4da15f4-d46d-42e5-946d-3a212354888f",
+  "label": "EXPLAINS_3, in the floor vocabulary: at w, r is admitted as a reason why f",
+  "term": "explains (floor vocabulary: admitted as a reason why)",
+  "definition": "`V.explains w r f`: at w, r is admitted as a reason why f. EXPLAINS_3, also REASON_3, is the thin sense of explaining, whatever answers the question why f, as a primitive of the floor vocabulary. It has the meaning of the older admitted relation (f37cc983), from which EXPLAINS_1 and REASON_1 are defined, and `TruthCore.Floor.Adapters.arena` passes EXPLAINS_3 in as that relation; no adapter for the defined EXPLAINS_1 itself is proved. The older record added no sense for this meaning. EXPLAINS_3 is registered as a sense of its own because the method ties a sense to its declaration (docs/method.md), so a passage between the older relation and this one has to be named. It assumes no necessitation (EXPLAINS_2). It is not an epistemic reason (REASON_2, REASON_4, REASON_5, REASON_6).",
+  "basis": "stipulative",
+  "note": "Stipulated for the floor vocabulary (owner direction, 2026-12-14). The meaning sentence, examples, exclusions and what is not assumed are those of the doc comment of the field in TruthCore/Floor/Vocabulary.lean.",
+  "lean_declaration": "TruthCore.Floor.Vocabulary.explains",
+  "formal_gap": {
+    "kind": "primitive",
+    "meaning": "explains w r f: at w, r is admitted as a reason why f. The thin sense: whatever answers \"why f?\".",
+    "examples": [
+      "\"the window was hit by a stone\" for \"the window broke\"."
+    ],
+    "exclusions": [
+      "Evidence that f which is no reason why f, such as a barometer reading for a storm."
+    ],
+    "open_obligations": [
+      "Not assumed: that a reason is true.",
+      "Not assumed: that it necessitates what it explains.",
+      "Not assumed: that nothing explains itself.",
+      "Not assumed: that chains of reasons end."
+    ]
+  }
+}

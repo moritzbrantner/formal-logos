@@ -1,0 +1,25 @@
+{
+  "id": "33ac209a-4c9a-41a8-b7fd-a5783c007f83",
+  "label": "TRUE_8: V.trueAt w p, in the floor vocabulary: truth of a content p at w, not relative to a subject",
+  "term": "true (floor vocabulary: of a content at a world, without relation to a subject)",
+  "definition": "`V.trueAt w p`: the content p is TRUE_8 at w, without relation to a subject, a framework or a standard. A primitive of the floor vocabulary. It has the meaning of TRUE_1 with an index for the world added, and no rule from a content to its truth is built in. `TruthCore.Floor.Adapters.somethingIsTrue_iff` and `nothingIsTrue_iff` prove the TRUE_1 statements, taken at a truth semantics whose unindexed truth is TRUE_8 at the vocabulary's designated world, the same as the floor's statements. Truth for an agent (TRUE_2) is not represented, so the position that all truth is truth for a subject cannot be stated with TRUE_8; this is a named loss of the translation. TRUE_8 is not TRUE_6, the holding of a Lean proposition: the vocabulary has no term for what a content says, so no statement passes between the two. Whether TRUE_8 is a substantive property (TRUE_4) or no more than what asserting the content says (TRUE_5) is left open.",
+  "basis": "stipulative",
+  "note": "Stipulated for the floor vocabulary (owner direction, 2026-12-14). The meaning sentence, examples, exclusions and what is not assumed are those of the doc comment of the field in TruthCore/Floor/Vocabulary.lean.",
+  "lean_declaration": "TruthCore.Floor.Vocabulary.trueAt",
+  "formal_gap": {
+    "kind": "primitive",
+    "meaning": "trueAt w p: the content p is true at w, without relation to a subject, a framework or a standard.",
+    "examples": [
+      "\"snow is white\", at the actual world."
+    ],
+    "exclusions": [
+      "Being believed, being verified, being true for someone."
+    ],
+    "open_obligations": [
+      "Not assumed: that some content is true.",
+      "Not assumed: that no content is true together with its negation.",
+      "Not assumed: that a true content is meaningful.",
+      "Not assumed: that a content is true whenever things are as it says."
+    ]
+  }
+}

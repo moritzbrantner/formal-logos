@@ -1,0 +1,12 @@
+{
+  "id": "74dbafc4-fc41-4707-bc3a-2f9ae76150a7",
+  "label": "A GOD_4 witness excludes denial (inference)",
+  "input_statement_ids": [
+    "8626f8a5-9531-5da7-9ebd-f901e74b1129"
+  ],
+  "output_statement_id": "a78d12ca-b0d6-4cea-809e-7aaa748c6559",
+  "rule": "Introduce double negation",
+  "meaning": "An existential witness contradicts its denial.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

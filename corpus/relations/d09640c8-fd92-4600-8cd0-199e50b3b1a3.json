@@ -1,0 +1,10 @@
+{
+  "id": "d09640c8-fd92-4600-8cd0-199e50b3b1a3",
+  "label": "Test a necessary actual root without the support path premise",
+  "subject_kind": "argument",
+  "subject_id": "71837540-de90-4b74-8eff-d4ce3203bc32",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "d516423a-662c-4d37-b3b6-92d4635b787c",
+  "note": "A cycle and an infinite chain can each leave no necessary root. The positive profile also lacks the support path premise."
+}

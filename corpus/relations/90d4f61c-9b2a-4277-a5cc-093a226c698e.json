@@ -1,0 +1,10 @@
+{
+  "id": "90d4f61c-9b2a-4277-a5cc-093a226c698e",
+  "label": "Floor: an ancestry gap alternative to floor: contingent existence has an ancestor",
+  "subject_kind": "statement",
+  "subject_id": "af7ea293-eae5-46fe-9658-081294249f3c",
+  "predicate": "alternative_to",
+  "object_kind": "statement",
+  "object_id": "e8ef7ff4-95dd-479e-a21b-1da6673c1b62",
+  "note": "The denial: `TruthCore.Floor.ancestryGap_iff`, classical in one direction. `TruthCore.Floor.Models.bruteContingentExistence_has_model` gives a model of the stronger brute case. Registered: result 152b004d checks `TruthCore.Results.Floor.VocabularyChecks.ancestryGap_iff`; result 3365119e checks `TruthCore.Results.Floor.VocabularyChecks.bruteContingentExistence_has_model`, each a restatement proved by the theorem named here."
+}

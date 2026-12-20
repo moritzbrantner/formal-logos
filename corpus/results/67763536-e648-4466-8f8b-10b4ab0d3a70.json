@@ -1,0 +1,11 @@
+{
+  "id": "67763536-e648-4466-8f8b-10b4ab0d3a70",
+  "label": "Intellect and will at the same root from formal extensions",
+  "argument_id": "07b3b551-25b9-497e-813a-01b1e15e2db9",
+  "challenge_module": "TruthCore.Results.Causality.CapacityModes.Challenge",
+  "solution_module": "TruthCore.Results.Causality.CapacityModes.Solution",
+  "theorem": "TruthCore.Results.Causality.CapacityModes.derive",
+  "comparator_config": "results/67763536-e648-4466-8f8b-10b4ab0d3a70/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation. See docs/notes/capacity-modes.md."
+}

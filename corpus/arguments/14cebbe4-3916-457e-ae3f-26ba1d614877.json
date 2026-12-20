@@ -1,0 +1,25 @@
+{
+  "id": "14cebbe4-3916-457e-ae3f-26ba1d614877",
+  "label": "Symmetries of value and two populations at the same actual world",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "2bdbb30e-1661-49e8-867d-99e2b97e6f3f",
+  "inference_ids": [
+    "1a11d24e-60e3-40ad-9eca-91c11995b1f7"
+  ],
+  "meaning": "Under REALIZATION_LAW_2 with exclusivity and invariance, the unique realized candidate is maximal and fixed by every symmetry of value. On a nonempty world domain, a symmetry that exchanges the only two maximal candidates therefore rules out those conditions together. On another order with two fixed maximal candidates, realization can vary across worlds or remain constant. Both assignments respect every symmetry and agree on the population at the selected world.",
+  "definition_ids": [
+    "20cb08ea-64f1-4536-b8d4-6df9fb131052",
+    "2dc3724c-be79-4811-bd7a-3dd559ea4d44",
+    "49d330b6-ffef-4e18-b170-3eb1cb0a0191",
+    "578df098-de9e-4e44-86f9-0299825fa7c6",
+    "1b8baf77-84fa-5513-a138-7fa14840dd87",
+    "97f37f5c-7f82-5077-9bb9-6cfc8673631d",
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
+    "af6cdca4-77a2-4e26-bc43-d6a47b12fc3a",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "fb2e89e1-96de-45f2-8e7b-0c5341f13e8c"
+  ],
+  "disambiguation_ids": [
+    "623ddbf6-9683-5361-bae4-e348a00ec680"
+  ]
+}

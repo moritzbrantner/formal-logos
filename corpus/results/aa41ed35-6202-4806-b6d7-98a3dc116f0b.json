@@ -1,0 +1,11 @@
+{
+  "id": "aa41ed35-6202-4806-b6d7-98a3dc116f0b",
+  "label": "Read the strict gain in the matched detector case",
+  "argument_id": "1de191b1-0344-43df-ab0e-38e76458c3fd",
+  "challenge_module": "TruthCore.Results.Logic.FoundationPreference.Challenge",
+  "solution_module": "TruthCore.Results.Logic.FoundationPreference.Solution",
+  "theorem": "TruthCore.Results.Logic.FoundationPreference.matched",
+  "comparator_config": "results/aa41ed35-6202-4806-b6d7-98a3dc116f0b/comparator.json",
+  "status": "solution-present",
+  "description": "Direct projection from the comparison proof. The modal assumption and the warrant and support assignments are inputs of the interpretation."
+}

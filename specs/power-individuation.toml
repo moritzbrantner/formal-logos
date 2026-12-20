@@ -1,0 +1,61 @@
+[batch]
+vocab = "TruthCore.Causality.PowerIndividuation"
+results = "TruthCore.Results.Causality.PowerIndividuation"
+
+[[statement]]
+id = "ebef6801-177f-4e8c-a322-ad42b8b05e9c"
+label = "Maximal profiles at roots without a LIMITING_PRINCIPLE_2"
+lean = "MaximalRoots"
+definitions = ["cfb58aed-0121-4108-9a19-551fe6e6b9a7", "c57e2682-08e6-527e-950f-0fa0a7ff11ef", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "f1457903-8e70-48ec-8263-c5d36a0e740d", "a1b2e330-388f-4120-bc5c-969642317792", "52352824-6be9-53c6-83d4-82fed9a08cbb", "a919ce52-6c8b-5e0f-9aaa-5b570bded78b", "85f7f569-ab4d-514b-aa2c-cf75171ad105", "1d9aa4d9-18cc-5930-95fb-5af65e32c0f8", "25e19d5a-5cdf-5916-a888-f6a0ce970f11", "183b48d2-1753-583d-aef9-4199cff86231", "3aba5f19-f48d-50db-bc57-93ba2e99f845", "3f8e5e3c-e85a-4388-af9c-4da1c8a02069"]
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680", "6e92c6e3-edf0-5d7e-b2b3-788b24b8b768", "c529e8d3-43e3-53a8-a82f-3955e9815265", "6f1d1395-7c1d-5bd5-a45d-03380857aed6", "1aef8986-ed29-564f-9803-d812d2ff63e1", "2eef7e66-376a-57e0-81de-9757a1ae1e14"]
+paraphrase = "Analyst formulation. Each root here or at an accessible world that lacks the three represented limiting principles has an admissible set of determinations. No admissible set properly includes it. One family of admissible sets applies throughout."
+
+[[statement]]
+id = "14947233-9499-463b-bf01-93ebf03b3d31"
+label = "Compare the signals of two roots at one receiver"
+lean = "Control.Tests"
+definitions = ["cfb58aed-0121-4108-9a19-551fe6e6b9a7", "c57e2682-08e6-527e-950f-0fa0a7ff11ef", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "f1457903-8e70-48ec-8263-c5d36a0e740d", "a1b2e330-388f-4120-bc5c-969642317792", "52352824-6be9-53c6-83d4-82fed9a08cbb", "a919ce52-6c8b-5e0f-9aaa-5b570bded78b", "85f7f569-ab4d-514b-aa2c-cf75171ad105", "1d9aa4d9-18cc-5930-95fb-5af65e32c0f8", "25e19d5a-5cdf-5916-a888-f6a0ce970f11", "183b48d2-1753-583d-aef9-4199cff86231", "3aba5f19-f48d-50db-bc57-93ba2e99f845", "3f8e5e3c-e85a-4388-af9c-4da1c8a02069", "65e38ffa-5a1c-55d0-935c-6538d843b780", "a5452da9-32eb-47d4-98fb-0da507cf4ce5", "c48266c2-ba78-41c2-8860-61273abf0ef8", "02893366-5126-4150-bafa-444bb9451901", "86b6b285-4fc6-530b-80e6-16e41aeaf4d6", "d1d83d53-3fa9-4445-9ec4-acc82fb7c84e", "0d2eb15b-b7df-42dd-baa2-e855f6476315", "38b92bb6-33ae-5817-85c6-b5a1afa63bd1"]
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680", "6e92c6e3-edf0-5d7e-b2b3-788b24b8b768", "c529e8d3-43e3-53a8-a82f-3955e9815265", "6f1d1395-7c1d-5bd5-a45d-03380857aed6", "1aef8986-ed29-564f-9803-d812d2ff63e1", "2eef7e66-376a-57e0-81de-9757a1ae1e14", "bb604f7b-9e16-4168-b433-be76bd3995a9", "19190b6e-359f-590c-b434-4e6f5803da4f"]
+paraphrase = "Analyst formulation. The channel tests recover the assigned channels. Neither alternating root has a represented limit. The root here fails to persist. With all channels shared, different essence values match. Exclusive channels allow maximal profiles with different outputs despite agreement that a signal arrives. Exclusion then fails to imply a limit. With every set allowed, omitting a compatible channel defeats maximality while the exclusion rule holds."
+
+[[argument]]
+id = "e4bfe5b9-6d30-4760-8cd2-459c2b7e30be"
+label = "Match roots by the maximal sets of determinations they have"
+theorem = "matching"
+premises = ["ee4ab504-c8fe-59bc-bc96-7cbeefed6410", "a30c5963-cb81-5366-aab0-2454363e18f7", "092aaf44-e052-4a7c-8740-f5f4e46ef48a", "ebef6801-177f-4e8c-a322-ad42b8b05e9c", "c78c77da-91b0-5928-bd5f-ba670a6f3660", "4ff76ab8-bd4e-4a22-9cff-5f2d854697d6"]
+conclusion = "c85f8d26-2eeb-4333-acc3-c119f2084e8b"
+axioms = []
+rule = "Compare two maximal sets in one admissible family"
+meaning = "Take any root here and a root without a limiting principle there. If either lacks an item of the other, maximality excludes its addition. The item is pure and occurs in an admissible set, so this exclusion entails a limiting principle. Both lack one."
+description = "Analyst formulation. See docs/notes/power-individuation.md."
+
+[[argument]]
+id = "43b075ca-1619-4947-8256-03f2719f1f97"
+label = "Compare the signals of two roots at one receiver"
+theorem = "tests"
+premises = []
+conclusion = "14947233-9499-463b-bf01-93ebf03b3d31"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Vary the assigned channels and the admissible sets"
+meaning = "Keep the same target and input in every test. Check for any signal and then for a signal on each channel. Compare the sets of channels while holding the two roots and their essence values fixed."
+description = "Analyst formulation. See docs/notes/power-individuation.md."
+
+[[relation]]
+id = "ea282a45-e631-4a75-b18f-5ba9646d4c08"
+label = "Test whether unequal natures require different intrinsic capacities"
+subject_kind = "argument"
+subject_id = "43b075ca-1619-4947-8256-03f2719f1f97"
+predicate = "tests"
+object_kind = "statement"
+object_id = "f7ba225e-3f5c-47df-ab15-63daaf16438e"
+note = "Check how much agreement on the channel tests identifies."
+
+[[relation]]
+id = "9ea51702-07bc-4809-bf55-bf56b73c21d8"
+label = "Test whether excluding another channel entails a LIMITING_PRINCIPLE_2"
+subject_kind = "argument"
+subject_id = "43b075ca-1619-4947-8256-03f2719f1f97"
+predicate = "tests"
+object_kind = "statement"
+object_id = "4ff76ab8-bd4e-4a22-9cff-5f2d854697d6"
+note = "Exclusive outputs block adding a channel while the bearer has no represented limiting principle."

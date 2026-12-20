@@ -1,0 +1,29 @@
+{
+  "id": "cec64c38-298a-4b7a-9acc-d30242863d53",
+  "label": "What the absence of a NECESSARY_2 actual root would require",
+  "paraphrase": "Assume excluded middle, agreement of existence facts, the condition on earlier truths and inclusion in every solution, ancestry and the support path premise. A necessary actual root exists exactly when the necessity of every actual concrete individual implies actual concrete supply. If there is no such root, no existence fact is contingent, every actual concrete individual is necessary and, if actual concrete grounding is acyclic, a regress of distinct grounds starts at each such individual. In the one-world successor profile, grounds also give the reasons for existence. Reasons are factive and the four premises about facts and paths hold. Grounding is acyclic, every actual concrete individual is necessary, at least one such individual exists, each starts such a regress and neither supply nor a necessary actual root obtains.",
+  "lean_declaration": "TruthCore.Explanation.InquiryPresence.RootTest",
+  "definition_ids": [
+    "f825624c-78af-5df8-ba76-c9ef691eb9af",
+    "e8523a80-d3e5-4c00-a168-63ad37471b27",
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "179d4557-bda1-59c4-938a-b91e9974a27f",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "070437c5-bd65-46e9-958a-c6a2be5c0a0d",
+    "0671e02a-85d8-4a82-b733-898e4addd3c7",
+    "1dff2d68-1348-5e7e-8ee7-248af63c8c53",
+    "a1b2e330-388f-4120-bc5c-969642317792",
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
+    "d8e2ed12-8089-5202-ae51-e807cf611c76",
+    "52352824-6be9-53c6-83d4-82fed9a08cbb",
+    "1b8baf77-84fa-5513-a138-7fa14840dd87",
+    "baddf770-36bf-542f-bb3c-2297342d5452",
+    "e1ff44df-ed97-5990-8424-1abd720f23ea"
+  ],
+  "disambiguation_ids": [
+    "623ddbf6-9683-5361-bae4-e348a00ec680",
+    "83264cf5-01fe-52fc-9a00-eeb024f6496e",
+    "7507d645-874d-5434-add8-2f49c2801d36"
+  ]
+}

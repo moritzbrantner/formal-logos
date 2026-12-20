@@ -1,0 +1,10 @@
+{
+  "id": "915ac098-c013-4785-8867-de5becd292c6",
+  "label": "Floor: something is moved logically equivalent to older something is moved",
+  "subject_kind": "statement",
+  "subject_id": "2c31486c-b430-4a24-8316-27e7a6521935",
+  "predicate": "logically_equivalent_to",
+  "object_kind": "statement",
+  "object_id": "fbc516c1-a6cb-5495-9d31-6e2bb45e8e67",
+  "note": "With the older statement's free predicate filled by V.movedIn, the older statement is this one: `TruthCore.Floor.Adapters.somethingIsMoved_iff`, by unfolding. The record of the new sense states its meaning to be that of the older one, so these are two presentations of one statement, not independent evidence. Registered: result 3365119e checks `TruthCore.Results.Floor.VocabularyChecks.adapter_somethingIsMoved_iff`, each a restatement proved by the theorem named here."
+}

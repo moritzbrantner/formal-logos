@@ -1,0 +1,10 @@
+{
+  "id": "114d3ede-d7ae-47d4-8c22-e36d95edac4f",
+  "label": "Test assent to GOD_4 and the rival answers on the two accounts",
+  "subject_kind": "argument",
+  "subject_id": "ee8051af-d427-49ef-a95f-479a6e5d6e74",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "8626f8a5-9531-5da7-9ebd-f901e74b1129",
+  "note": "The result compares the accounts on the common causal interpretation of 602f76ef."
+}

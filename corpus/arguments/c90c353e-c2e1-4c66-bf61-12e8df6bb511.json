@@ -1,0 +1,51 @@
+{
+  "id": "c90c353e-c2e1-4c66-bf61-12e8df6bb511",
+  "label": "No REASON_6 covers exactly two positions, by classical logic (floor vocabulary)",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "ffd9bf73-ceb6-42ae-a2a8-1f98d9c58b91",
+  "inference_ids": [
+    "35c72736-72e7-4606-82f7-5ef91d4ff71c"
+  ],
+  "meaning": "If no thing has a REASON_5, the first position holds; if some thing has one, the second holds, since none has a REASON_6. The split uses classical logic. The conclusion relates REASON_4, REASON_5 and REASON_6 by their definitions alone. The sense bridges listed on this argument record that and nothing more; they are no relation between the senses beyond the definitions.",
+  "definition_ids": [
+    "115ca31b-be99-4fd3-a948-fdd89a2a6cdf",
+    "2cbd4deb-1c38-49db-8031-b07c33b4962a",
+    "570e376c-2d32-4c4c-ac87-e240c25357c3",
+    "8b6fd474-5a88-43bc-b9cd-3adc19dbe65f",
+    "f2282d15-a171-41f1-91f3-5977567528e2"
+  ],
+  "sense_bridges": [
+    {
+      "term": "REASON",
+      "from": "90a6e0a9-6ee8-4bf8-82b4-1610868b1ead",
+      "to": "34bca527-c666-421c-ba65-6c46de354897",
+      "statement_id": "ffd9bf73-ceb6-42ae-a2a8-1f98d9c58b91",
+      "role": "conclusion"
+    },
+    {
+      "term": "EXISTENCE_OF_EPISTEMIC_REASONS_THIN_ENCODING",
+      "from": "dec49ebd-07c5-4e73-8528-7d753222c6ec",
+      "to": "7586aa46-d1b0-4663-853d-adc4f2dd5daa",
+      "statement_id": "ffd9bf73-ceb6-42ae-a2a8-1f98d9c58b91",
+      "role": "conclusion"
+    },
+    {
+      "term": "REASON",
+      "from": "7b0d5ea5-bfae-4bce-b78c-12a1fef60113",
+      "to": "90a6e0a9-6ee8-4bf8-82b4-1610868b1ead",
+      "statement_id": "ffd9bf73-ceb6-42ae-a2a8-1f98d9c58b91",
+      "role": "conclusion"
+    },
+    {
+      "term": "EXISTENCE_OF_EPISTEMIC_REASONS_THIN_ENCODING",
+      "from": "a555fbb4-da5f-4e5e-a159-db1f45771a87",
+      "to": "dec49ebd-07c5-4e73-8528-7d753222c6ec",
+      "statement_id": "ffd9bf73-ceb6-42ae-a2a8-1f98d9c58b91",
+      "role": "conclusion"
+    }
+  ],
+  "disambiguation_ids": [
+    "a61d3807-50e9-595e-9011-9123fd606a4b",
+    "339c6bf8-37f1-5d5e-9f26-3258957443cc"
+  ]
+}

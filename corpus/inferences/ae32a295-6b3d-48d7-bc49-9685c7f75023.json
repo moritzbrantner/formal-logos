@@ -1,0 +1,12 @@
+{
+  "id": "ae32a295-6b3d-48d7-bc49-9685c7f75023",
+  "label": "General excluded middle implies stable identity on the selected domain (inference)",
+  "input_statement_ids": [
+    "ee4ab504-c8fe-59bc-bc96-7cbeefed6410"
+  ],
+  "output_statement_id": "aede33f4-7c3e-4bd4-a0c9-87bee7576651",
+  "rule": "Specialize to equality",
+  "meaning": "Apply excluded middle to the equality of the two supplied individuals and eliminate the negative case.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

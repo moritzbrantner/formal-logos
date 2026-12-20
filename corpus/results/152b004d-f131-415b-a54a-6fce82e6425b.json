@@ -1,0 +1,11 @@
+{
+  "id": "152b004d-f131-415b-a54a-6fce82e6425b",
+  "label": "Floor vocabulary: four rivals are denials of their statements, by classical logic",
+  "argument_id": "ab35211b-c530-49ce-981e-550897a1cc0b",
+  "challenge_module": "TruthCore.Results.Floor.VocabularyChecks.Challenge",
+  "solution_module": "TruthCore.Results.Floor.VocabularyChecks.Solution",
+  "theorem": "TruthCore.Results.Floor.VocabularyChecks.classicalDenials",
+  "comparator_config": "results/152b004d-f131-415b-a54a-6fce82e6425b/comparator.json",
+  "status": "solution-present",
+  "description": "The denial theorems of the floor vocabulary that use classical logic in one direction, with the single theorems as companions; one companion holds only under the premise that existence facts are TRUE_8. The three standard axioms are permitted. It must not count as evidence where excluded middle is itself in question."
+}

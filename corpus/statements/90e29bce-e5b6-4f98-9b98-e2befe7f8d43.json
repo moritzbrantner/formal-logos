@@ -1,0 +1,16 @@
+{
+  "id": "90e29bce-e5b6-4f98-9b98-e2befe7f8d43",
+  "label": "Two tests distinguish each giver of esse by its instructions",
+  "paraphrase": "Analyst formulation. Consider efficient total giving of esse to an actual recipient with ESSE_BY_PARTICIPATION_1. Each bearer of this role has two admitted tests such that any candidate agreeing with it on both instructions is that bearer. The tests may coincide.",
+  "lean_declaration": "TruthCore.Causality.EndSetting.Conflicts",
+  "definition_ids": [
+    "6bd37cb6-37d6-4288-9a03-569a350f2214",
+    "fa0a9d82-1237-4a98-9247-76d2242ee4f1",
+    "a2c88ad4-fb87-484b-97c7-b7e9ae635953",
+    "8934912c-7997-4af7-9520-ec94ff221043",
+    "33ebf451-eb02-48f5-b420-24a34da9b865",
+    "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",
+    "14d30c53-51c2-502d-b009-247dac0421e0",
+    "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168"
+  ]
+}

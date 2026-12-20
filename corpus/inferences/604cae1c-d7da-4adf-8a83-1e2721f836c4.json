@@ -1,0 +1,22 @@
+{
+  "id": "604cae1c-d7da-4adf-8a83-1e2721f836c4",
+  "label": "GOD_4 exists from a necessary actual root and the full description at esse (inference)",
+  "input_statement_ids": [
+    "d516423a-662c-4d37-b3b6-92d4635b787c",
+    "ee4ab504-c8fe-59bc-bc96-7cbeefed6410",
+    "86efed1a-f353-5b5d-9431-df7fc643ace1",
+    "da09703b-0b1e-5dca-9dd7-6c0c8d1610d7",
+    "0436de86-6579-53f2-9ff5-2111ba44ebae",
+    "cb1cdea9-eb6c-578c-8008-84e0d4107fd3",
+    "e4e6b0cd-f61a-5605-a302-573c67cf063a",
+    "7067553d-cad9-5d79-b6b2-912e35051530",
+    "b26c10a0-983d-5a88-aa03-cc601bc1ddc6",
+    "09c6d5f0-d412-5038-85f9-75fffb935727",
+    "1ec205ed-b2a6-5384-bb5f-2565a9d325bf"
+  ],
+  "output_statement_id": "8626f8a5-9531-5da7-9ebd-f901e74b1129",
+  "rule": "Derive firstness at the actual root, identify every maximum at esse with it and apply the full naming premise.",
+  "meaning": "Whatever is simply prior and distinct would be an actual concrete ground. Thus the root is first. The grades premise at esse and the passage from existence to act yield a maximum there. A distinct maximum would supply an actual concrete ground by the cause premise at esse and the passage from a distinct cause to a ground. Hence the root is the maximum and every maximum is first. Apply the reduced description result with the actuality, transfer, component and naming premises.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

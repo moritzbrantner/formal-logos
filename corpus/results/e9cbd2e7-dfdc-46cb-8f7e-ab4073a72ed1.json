@@ -1,0 +1,11 @@
+{
+  "id": "e9cbd2e7-dfdc-46cb-8f7e-ab4073a72ed1",
+  "label": "Test the limit of restriction when existence draws on the exercise",
+  "argument_id": "7d2e429f-235b-4bd1-b837-ce43fd6e7436",
+  "challenge_module": "TruthCore.Results.Causality.ExerciseAlternatives.Challenge",
+  "solution_module": "TruthCore.Results.Causality.ExerciseAlternatives.Solution",
+  "theorem": "TruthCore.Results.Causality.ExerciseAlternatives.feedbackTest",
+  "comparator_config": "results/e9cbd2e7-dfdc-46cb-8f7e-ab4073a72ed1/comparator.json",
+  "status": "solution-present",
+  "description": "The target survives removal of records using it. In this example supply of the existence label `positive ()` does not survive the same cut. A separate input starts supply of the exercise. Equal ranks allow weak partial ground both ways."
+}

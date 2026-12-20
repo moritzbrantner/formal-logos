@@ -1,0 +1,11 @@
+{
+  "id": "7d139bae-a397-4a1a-849f-8d7cca59e7ef",
+  "label": "A finite cost of losing the root",
+  "argument_id": "0a8717bd-1f6f-4e33-9181-c4c57cecc21c",
+  "challenge_module": "TruthCore.Results.Causality.RootReplacement.Challenge",
+  "solution_module": "TruthCore.Results.Causality.RootReplacement.Solution",
+  "theorem": "TruthCore.Results.Causality.RootReplacement.cover",
+  "comparator_config": "results/7d139bae-a397-4a1a-849f-8d7cca59e7ef/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation. See docs/notes/root-replacement.md."
+}

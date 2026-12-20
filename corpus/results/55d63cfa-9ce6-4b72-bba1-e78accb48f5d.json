@@ -1,0 +1,11 @@
+{
+  "id": "55d63cfa-9ce6-4b72-bba1-e78accb48f5d",
+  "label": "Trace the missing input for the companion through any full derivation",
+  "argument_id": "e83e60b0-007b-4053-9164-3e1f661f5c58",
+  "challenge_module": "TruthCore.Results.Explanation.ValueCompanion.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.ValueCompanion.Solution",
+  "theorem": "TruthCore.Results.Explanation.ValueCompanion.original",
+  "comparator_config": "results/55d63cfa-9ce6-4b72-bba1-e78accb48f5d/comparator.json",
+  "status": "solution-present",
+  "description": "Use the producer conditions in the two populations for ancestry. Project the contributor derivation and apply the result for a necessary actual root. Among facts outside the existence facts, only realization of c can fail at the other world. Add it and supply all members."
+}

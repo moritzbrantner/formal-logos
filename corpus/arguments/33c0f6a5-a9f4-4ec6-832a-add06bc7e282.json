@@ -1,0 +1,43 @@
+{
+  "id": "33c0f6a5-a9f4-4ec6-832a-add06bc7e282",
+  "label": "Reach a NECESSARY_2 actual root by descent among NECESSARY_2 concrete individuals",
+  "premise_statement_ids": [
+    "ee4ab504-c8fe-59bc-bc96-7cbeefed6410",
+    "b19ffd92-01bd-5c0b-9643-e7407137ea5e",
+    "fd70e443-69e0-4ee5-aa12-79c255ec2c23",
+    "4eac680c-3214-4f77-87c9-10150a4b9cff"
+  ],
+  "conclusion_statement_id": "d516423a-662c-4d37-b3b6-92d4635b787c",
+  "inference_ids": [
+    "f2434ac8-2720-4665-b27d-9cd87a83d697"
+  ],
+  "meaning": "Keep edges with necessary suppliers. On the concrete candidates the actual descent result gives, with excluded middle, a necessary actual individual without such a ground. Any actual concrete ground of this individual would give a necessary one.",
+  "definition_ids": [
+    "13580a14-a567-446f-a3a9-989964217a1d",
+    "52352824-6be9-53c6-83d4-82fed9a08cbb",
+    "9146789d-5b36-572f-baa1-7eef28967793",
+    "d8e2ed12-8089-5202-ae51-e807cf611c76",
+    "1b8baf77-84fa-5513-a138-7fa14840dd87",
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "f8948e28-b13a-5244-95f1-41a05cd4fff2",
+    "ba85645e-b933-5a7f-a648-b527dea115fa",
+    "e1ff44df-ed97-5990-8424-1abd720f23ea",
+    "baddf770-36bf-542f-bb3c-2297342d5452",
+    "a1b2e330-388f-4120-bc5c-969642317792",
+    "b8fb270e-04c6-4bcb-a384-91aa738f65c5",
+    "db4dd05a-9190-485f-8691-43811e6eeddc",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d"
+  ],
+  "disambiguation_ids": [
+    "6e92c6e3-edf0-5d7e-b2b3-788b24b8b768",
+    "623ddbf6-9683-5361-bae4-e348a00ec680",
+    "6f1d1395-7c1d-5bd5-a45d-03380857aed6",
+    "dba7b1de-f3a0-57af-9af9-b2a4da3136fa",
+    "7507d645-874d-5434-add8-2f49c2801d36",
+    "c529e8d3-43e3-53a8-a82f-3955e9815265"
+  ],
+  "strong_version_needed": {
+    "ee4ab504-c8fe-59bc-bc96-7cbeefed6410": "Use excluded middle on the existence of a necessary actual root. The local rule about identity with a proposed bearer does not decide this."
+  }
+}

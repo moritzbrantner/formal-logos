@@ -1,0 +1,37 @@
+{
+  "id": "72485106-c5be-4d3a-8c6b-487cea86f199",
+  "label": "No REASON_5, from no REASON_4 (floor vocabulary)",
+  "premise_statement_ids": [
+    "84a42b9e-a99b-44a5-9483-e45298620a41"
+  ],
+  "conclusion_statement_id": "6cb32aa4-ce24-4da9-a13c-33e9ddbbad89",
+  "inference_ids": [
+    "99a5ec53-f43d-4fb1-afd7-e20026c86128"
+  ],
+  "meaning": "REASON_5 is defined as REASON_4 together with FAVOURS_1, so where no thing has a REASON_4 none has a REASON_5. A projection from the stronger statement to the weaker; it supports neither. Where a sense bridge is listed on this argument, it records this projection and nothing more: the projection holds by the definition and is no further relation between the senses.",
+  "definition_ids": [
+    "115ca31b-be99-4fd3-a948-fdd89a2a6cdf",
+    "2cbd4deb-1c38-49db-8031-b07c33b4962a",
+    "8b6fd474-5a88-43bc-b9cd-3adc19dbe65f"
+  ],
+  "disambiguation_ids": [
+    "339c6bf8-37f1-5d5e-9f26-3258957443cc",
+    "a61d3807-50e9-595e-9011-9123fd606a4b"
+  ],
+  "sense_bridges": [
+    {
+      "term": "REASON",
+      "from": "7b0d5ea5-bfae-4bce-b78c-12a1fef60113",
+      "to": "90a6e0a9-6ee8-4bf8-82b4-1610868b1ead",
+      "statement_id": "6cb32aa4-ce24-4da9-a13c-33e9ddbbad89",
+      "role": "conclusion"
+    },
+    {
+      "term": "EXISTENCE_OF_EPISTEMIC_REASONS_THIN_ENCODING",
+      "from": "a555fbb4-da5f-4e5e-a159-db1f45771a87",
+      "to": "dec49ebd-07c5-4e73-8528-7d753222c6ec",
+      "statement_id": "6cb32aa4-ce24-4da9-a13c-33e9ddbbad89",
+      "role": "conclusion"
+    }
+  ]
+}

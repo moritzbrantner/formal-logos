@@ -1,0 +1,20 @@
+{
+  "id": "347c9db5-280a-417c-8bfa-8b829caf7209",
+  "label": "A separate gift reaches the independent input where joint production can miss it",
+  "paraphrase": "In the separate gift row the giver reaches all relevant entries outside esse and the restriction to entries at esse fails. In the joint row the giver fails to reach a relevant entry outside esse. Composition holds in both rows.",
+  "lean_declaration": "TruthCore.Causality.ExerciseComposition.Test.EntryComparison",
+  "definition_ids": [
+    "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
+    "8163859b-95b3-4dd2-8a69-541bd332f32f",
+    "211a6432-8b8f-53ed-85e3-75173bb15b24",
+    "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",
+    "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8",
+    "7b20df90-a3d9-41c7-be8b-1d2beb5b995a",
+    "c9d479bb-308a-5a2b-9755-ddc0170d4e35",
+    "d9aa3415-506e-40ef-bb8b-5e6d1c6ad892",
+    "a0a9e610-979f-476d-834e-7616343d4863"
+  ],
+  "disambiguation_ids": [
+    "00e0d443-eb39-56a3-9179-9c8852ca4a2b"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "a7ac078f-489b-4ca1-a1db-c35062678ee8",
+  "label": "Calculate the joint risk of the causal and naming rules for the mediated argument (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "0f003ce7-070a-49e7-81c3-de4d5ae2e6fb",
+  "rule": "Separate disjoint errors and apply the common loss rule",
+  "meaning": "The antecedent of the naming rule gives a unique maximum causing the esse of each other bearer of esse. It implies input 3, so failure of input 3 leaves input 10 vacuous. Compute the probability of the intersection, then apply the assent result with that whole conjunction as the shared condition. Separate cases satisfying the conclusion outside that condition.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

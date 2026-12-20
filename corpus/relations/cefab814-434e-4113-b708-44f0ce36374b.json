@@ -1,0 +1,10 @@
+{
+  "id": "cefab814-434e-4113-b708-44f0ce36374b",
+  "label": "Compare formal gains with unexplained absences",
+  "subject_kind": "argument",
+  "subject_id": "8466f289-c262-4d3c-9d4a-78f20702c213",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "cd05525e-4e26-48c9-a36b-1d3a61d3e54f",
+  "note": "Test the proposed restriction on admissible gains at the selected root."
+}

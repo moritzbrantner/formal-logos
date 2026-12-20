@@ -1,0 +1,13 @@
+{
+  "challenge_module": "TruthCore.Results.Explanation.LocalDescent.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.LocalDescent.Solution",
+  "theorem_names": [
+    "TruthCore.Results.Explanation.LocalDescent.necessaryConcrete"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}

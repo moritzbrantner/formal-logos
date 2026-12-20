@@ -1,0 +1,10 @@
+{
+  "id": "d177e733-043a-4fc8-b323-87543cedf97f",
+  "label": "Compare answers about the exception bound and the necessary root (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "565d7e0f-8347-4a3a-8c74-a1fe48e065ef",
+  "rule": "Apply the two aims on the same live cases.",
+  "meaning": "Use the root inference at each admitted assessment. Where both answers still occur the rule permits every answer. See docs/notes/ancestry-exceptions.md.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

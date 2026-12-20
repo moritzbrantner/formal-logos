@@ -1,0 +1,10 @@
+{
+  "id": "91c544e0-6055-4b63-9973-52970d63dee5",
+  "label": "Trace the same individual through the losses and test the modal limit in ancestry",
+  "subject_kind": "argument",
+  "subject_id": "301c65e5-bac8-415d-b69c-2b04dc3eba1f",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "a96fb7a4-e612-4e87-9df9-aee60b13bb3d",
+  "note": "The same eligible earlier existence fact must stand at the start of a path to this individual."
+}

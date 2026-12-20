@@ -1,0 +1,12 @@
+{
+  "id": "19f948d6-fffb-411b-9a5b-f5d783cbfe17",
+  "label": "Restrict root stability to population inclusions (inference)",
+  "input_statement_ids": [
+    "3325b2bb-5021-4bb1-8a8e-2bfb2acb75a3"
+  ],
+  "output_statement_id": "3fe4673c-73cc-42aa-9e6c-7c4075bee4ce",
+  "rule": "Apply stability to each inclusion",
+  "meaning": "A concrete root at the first world exists at the second by the assumed inclusion.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

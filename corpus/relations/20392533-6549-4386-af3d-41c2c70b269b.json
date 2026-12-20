@@ -1,0 +1,10 @@
+{
+  "id": "20392533-6549-4386-af3d-41c2c70b269b",
+  "label": "Check ancestry with errors in the reported reasons",
+  "subject_kind": "argument",
+  "subject_id": "80352d04-c04d-4330-8bc4-2d56ce544b79",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "a96fb7a4-e612-4e87-9df9-aee60b13bb3d",
+  "note": "Each immediate reason suffices here because the facts in this reading all concern individuals in the selected population."
+}

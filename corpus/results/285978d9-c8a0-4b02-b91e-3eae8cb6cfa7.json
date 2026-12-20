@@ -1,0 +1,11 @@
+{
+  "id": "285978d9-c8a0-4b02-b91e-3eae8cb6cfa7",
+  "label": "Test individuation and the content of natures across worlds",
+  "argument_id": "cb76aa0b-d73f-4841-b0fa-d37ecb063e21",
+  "challenge_module": "TruthCore.Results.Causality.RootIndividuation.Challenge",
+  "solution_module": "TruthCore.Results.Causality.RootIndividuation.Solution",
+  "theorem": "TruthCore.Results.Causality.RootIndividuation.tests",
+  "comparator_config": "results/285978d9-c8a0-4b02-b91e-3eae8cb6cfa7/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation. See docs/notes/root-individuation.md."
+}

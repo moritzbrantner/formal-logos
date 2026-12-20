@@ -1,0 +1,11 @@
+{
+  "id": "9a4fd4bc-5d91-49fa-9de0-874d61861166",
+  "label": "Trace the companion through a record for the signal that need not guarantee it",
+  "argument_id": "5b9daadf-2496-4172-9075-2ccc595d4fa4",
+  "challenge_module": "TruthCore.Results.Explanation.SignalReason.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.SignalReason.Solution",
+  "theorem": "TruthCore.Results.Explanation.SignalReason.supplyTest",
+  "comparator_config": "results/9a4fd4bc-5d91-49fa-9de0-874d61861166/comparator.json",
+  "status": "solution-present",
+  "description": "At (0,0) offer the additional preference, the law, the common existence fact and, under the coded rule, code 0. Supply both rows and derive inclusion and necessary actual roothood in this table. At (0,1) every input remains true but the companion is missing. Trace the failure through any proposed derivation preserving truth. See docs/notes/signal-reason.md."
+}

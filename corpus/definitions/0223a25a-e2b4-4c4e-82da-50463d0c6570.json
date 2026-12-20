@@ -1,0 +1,9 @@
+{
+  "id": "0223a25a-e2b4-4c4e-82da-50463d0c6570",
+  "term": "ordinary reason with force for assent on one assessment",
+  "label": "The same consideration gives pro tanto force for belief and lacks force for denial",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Logic.InvestigatorAssent.ForBelief",
+  "definition": "For the selected investigator the consideration is an OrdinaryInstance for believing the content of the event and has force for that belief at the current preference. At that preference the same consideration lacks force for believing the content of the complement.",
+  "note": "Analyst application of ordinary epistemic favoring and pro tanto force. Other considerations may still count against belief. See docs/notes/investigator-assent.md."
+}

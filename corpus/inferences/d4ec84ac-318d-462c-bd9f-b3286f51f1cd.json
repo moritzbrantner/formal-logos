@@ -1,0 +1,10 @@
+{
+  "id": "d4ec84ac-318d-462c-bd9f-b3286f51f1cd",
+  "label": "Compare two accounts of the token and of the cause of the exercise (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "124f9e6d-3184-4d8e-a32e-df4337a406e5",
+  "rule": "Compare assignments with the same response",
+  "meaning": "Test loss of the token and the response when one input is removed. Retain the first input at the second world. Apply the result about a necessary act to the case with fixed content.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

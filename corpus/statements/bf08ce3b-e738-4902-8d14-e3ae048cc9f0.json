@@ -1,0 +1,14 @@
+{
+  "id": "bf08ce3b-e738-4902-8d14-e3ae048cc9f0",
+  "label": "No thing EXISTS_4 at the actual world of the floor vocabulary",
+  "paraphrase": "Nothing exists: no thing EXISTS_4 at the actual world. The rival of the statement that something exists. Stated in the floor vocabulary. Analyst formulation, not attributed.",
+  "lean_declaration": "TruthCore.Floor.NothingExists",
+  "definition_ids": [
+    "3e7aa438-d334-4234-81f5-84a379d5d93b",
+    "05c2f94c-8445-407b-908c-f38933ad3e6f",
+    "b0899a74-8995-4714-82f8-ba87e2cb4157"
+  ],
+  "disambiguation_ids": [
+    "620f1cde-0f67-5ecd-a96c-2851588725d5"
+  ]
+}

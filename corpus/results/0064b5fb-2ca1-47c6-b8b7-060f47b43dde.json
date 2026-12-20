@@ -1,0 +1,11 @@
+{
+  "id": "0064b5fb-2ca1-47c6-b8b7-060f47b43dde",
+  "label": "Keep the actual ground and occupant fixed and vary who exists elsewhere",
+  "argument_id": "4afc5e51-6c1e-472a-9f39-810d4ae6a968",
+  "challenge_module": "TruthCore.Results.Causality.ContingentLocation.Challenge",
+  "solution_module": "TruthCore.Results.Causality.ContingentLocation.Solution",
+  "theorem": "TruthCore.Results.Causality.ContingentLocation.switchTest",
+  "comparator_config": "results/0064b5fb-2ca1-47c6-b8b7-060f47b43dde/comparator.json",
+  "status": "solution-present",
+  "description": "The frame and the path at the selected world stay fixed. This is a test of the stated conditions only. See docs/notes/compact-ancestry.md."
+}

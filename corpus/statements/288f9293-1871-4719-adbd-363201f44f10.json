@@ -1,0 +1,15 @@
+{
+  "id": "288f9293-1871-4719-adbd-363201f44f10",
+  "label": "Where a thing EXISTS_4, its existence fact is TRUE_8 (floor vocabulary)",
+  "paraphrase": "Existence facts are true: at every world, where a thing EXISTS_4, the content that it exists is TRUE_8. An instance of the rule from p to 'p is true'. A premise, not a law of the floor vocabulary. Stated in the floor vocabulary. Analyst formulation.",
+  "lean_declaration": "TruthCore.Floor.ExistenceFactsTrue",
+  "definition_ids": [
+    "05c2f94c-8445-407b-908c-f38933ad3e6f",
+    "33ac209a-4c9a-41a8-b7fd-a5783c007f83",
+    "a7a55ac5-6f04-4528-972a-1bcba98207d3"
+  ],
+  "disambiguation_ids": [
+    "620f1cde-0f67-5ecd-a96c-2851588725d5",
+    "d62cd674-9ae4-564a-8016-13d11ba0c407"
+  ]
+}

@@ -1,0 +1,146 @@
+[batch]
+vocab = "TruthCore.Causality.ExerciseComposition"
+results = "TruthCore.Results.Causality.ExerciseComposition"
+
+[[statement]]
+id = "Supplied exercises for actual causes at esse"
+lean = "SuppliedExercises"
+paraphrase = "Open analyst premise. The exercise is coherent. For each actual distinct cause of another bearer at esse, an event of that cause has inductive supply on the exercised records and a nonempty productive path to an event of the recipient at esse. Supply can start at the exercise itself."
+definitions = ["ff1ba8f4-ab6e-5bdd-9e17-02b08a025168", "8163859b-95b3-4dd2-8a69-541bd332f32f", "211a6432-8b8f-53ed-85e3-75173bb15b24", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72", "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8", "7b20df90-a3d9-41c7-be8b-1d2beb5b995a", "c9d479bb-308a-5a2b-9755-ddc0170d4e35"]
+disambiguations = ["00e0d443-eb39-56a3-9179-9c8852ca4a2b"]
+
+[[statement]]
+id = "Each giver reaches every actual event of the recipient at esse"
+lean = "UniformReceipt"
+paraphrase = "Open analyst premise. For each actual distinct cause of another bearer at esse and each occurring event of that recipient at esse in the selected scenario `m.actual`, some event of the cause has a nonempty productive path to that very event."
+definitions = ["ff1ba8f4-ab6e-5bdd-9e17-02b08a025168", "8163859b-95b3-4dd2-8a69-541bd332f32f", "211a6432-8b8f-53ed-85e3-75173bb15b24", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72", "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8", "7b20df90-a3d9-41c7-be8b-1d2beb5b995a"]
+disambiguations = ["00e0d443-eb39-56a3-9179-9c8852ca4a2b"]
+
+[[statement]]
+id = "The intermediary receives each independent input to its production at esse"
+lean = "EntriesAtEsse"
+paraphrase = "Open analyst premise. Given actual cause links from a to b and from b to c at esse, consider any event of b with a nonempty productive path to an event of c at esse. If that input has inductive supply even after removing every exercised record with any contributor borne by b, the input itself is at esse."
+definitions = ["ff1ba8f4-ab6e-5bdd-9e17-02b08a025168", "8163859b-95b3-4dd2-8a69-541bd332f32f", "211a6432-8b8f-53ed-85e3-75173bb15b24", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72", "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8", "7b20df90-a3d9-41c7-be8b-1d2beb5b995a", "c9d479bb-308a-5a2b-9755-ddc0170d4e35", "d9aa3415-506e-40ef-bb8b-5e6d1c6ad892"]
+disambiguations = ["00e0d443-eb39-56a3-9179-9c8852ca4a2b"]
+
+[[statement]]
+id = "An independent input outside esse when a giver lacks credit"
+lean = "MissedCredit"
+paraphrase = "For actual cause links from a to b and from b to c at esse where a does not cause the esse of c, some supplied exercise of b and an entry into the events of b both have nonempty productive paths to the same event of c at esse. This entry lies outside esse and receives no productive path from a. Its mark reaches the exercise in every solution. It is an initial input or has an exercised record whose contributors all belong to bearers other than a and b, each a cause of the esse of c. The record may have no contributors."
+definitions = ["ff1ba8f4-ab6e-5bdd-9e17-02b08a025168", "8163859b-95b3-4dd2-8a69-541bd332f32f", "211a6432-8b8f-53ed-85e3-75173bb15b24", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72", "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8", "7b20df90-a3d9-41c7-be8b-1d2beb5b995a", "c9d479bb-308a-5a2b-9755-ddc0170d4e35", "d9aa3415-506e-40ef-bb8b-5e6d1c6ad892", "1e889025-e0d0-4ebc-9c3d-9aef371a0509"]
+disambiguations = ["00e0d443-eb39-56a3-9179-9c8852ca4a2b"]
+
+[[statement]]
+id = "A fixed exercise with five assignments of power and credit at esse"
+lean = "Test.Tests"
+paraphrase = "Analyst controls. Every row has supplied exercises, `Credit` as causation, the same actual links from giver to agent and agent to patient at esse, and a lender for the stroke. Receipt is uniform except in the split row. Only the split row and the row through the esse of the agent meet the entry condition. The latter and the separate gift give the giver a path through the stroke. Those two rows and joint production make the giver a cause of the esse of the patient. In each row composition holds exactly when the giver causes the esse of the patient."
+definitions = ["ff1ba8f4-ab6e-5bdd-9e17-02b08a025168", "8163859b-95b3-4dd2-8a69-541bd332f32f", "211a6432-8b8f-53ed-85e3-75173bb15b24", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72", "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8", "7b20df90-a3d9-41c7-be8b-1d2beb5b995a", "c9d479bb-308a-5a2b-9755-ddc0170d4e35", "d9aa3415-506e-40ef-bb8b-5e6d1c6ad892", "a0a9e610-979f-476d-834e-7616343d4863", "99ce5669-b1db-4613-9d17-2b57251129e4", "df1369a5-8710-57be-97ca-08ccb49f3314"]
+disambiguations = ["00e0d443-eb39-56a3-9179-9c8852ca4a2b"]
+
+[[argument]]
+id = "Composition from the origin of inputs to a supplied exercise"
+theorem = "compose"
+strong_version_needed = { "eeee8e40-1cd6-4ac9-ba39-e6164215a78d" = "This proof identifies an entry at esse to invoke uniform receipt directly. The alternative route tests paths from the giver to entries outside esse." }
+premises = ["Supplied exercises for actual causes at esse", "Each giver reaches every actual event of the recipient at esse", "The intermediary receives each independent input to its production at esse", "4c32ba60-2d18-4b12-83d9-1e04a0b344c4"]
+conclusion = "b4987085-f7b0-4031-a795-364873d3c216"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Trace the exercise to an input supplied without contributors of the intermediary"
+meaning = "If the first cause is the intermediary itself the second link suffices. Otherwise trace the supplied exercise to an entry with a productive path to the same result. The entry is at esse. Uniform receipt gives a path from the giver to that input. Extending it to the result gives `Credit`, which licenses the causal link."
+description = "Conditional on the interpretation and supply of exercises, receipt, the restriction on entries and the export of `Credit`. See docs/notes/exercise-composition.md."
+
+[[argument]]
+id = "What a giver without credit leaves to the intermediary or others"
+theorem = "missed"
+premises = ["Supplied exercises for actual causes at esse", "Each giver reaches every actual event of the recipient at esse", "4c32ba60-2d18-4b12-83d9-1e04a0b344c4"]
+conclusion = "An independent input outside esse when a giver lacks credit"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Inspect the supply of an entry whose mark reaches the exercise"
+meaning = "Any path from the giver to this entry extends to the same result and would make the giver a cause of the result at esse. Uniform receipt therefore excludes an entry at esse. A record supplying it in the cut takes no contributor from the intermediary. Each contributor reaches the result and its bearer causes the esse of the recipient."
+description = "The entry can be the exercise itself. An outside contributor can belong to the recipient. See docs/notes/exercise-composition.md."
+
+[[argument]]
+id = "Compare power supplied through esse with an independent power and joint production"
+theorem = "tests"
+sense_mixing_control = true
+disambiguations = ["00e0d443-eb39-56a3-9179-9c8852ca4a2b", "e16b26b1-32ed-500a-a5d6-ff88540d8da2"]
+premises = []
+conclusion = "A fixed exercise with five assignments of power and credit at esse"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Compute productive paths in the five assignments"
+meaning = "The giver supplies the agent at esse. The stroke has a lender at `m.actual` and inductive supply in each row. Neither the test for a retained power nor the test for a power present only under a lender enters. The productive origin of the power, its respect and a separate contribution to the result distinguish the rows."
+description = "The result at esse is stipulated. No production of a quality establishes this interpretation. See docs/notes/exercise-composition.md."
+
+[[relation]]
+id = "Test composition at esse while holding the stroke fixed"
+subject_kind = "argument"
+subject_id = "Compare power supplied through esse with an independent power and joint production"
+predicate = "tests"
+object_kind = "statement"
+object_id = "b4987085-f7b0-4031-a795-364873d3c216"
+note = "The local power and split rows omit the entry and receipt premises in turn."
+
+[[statement]]
+id = "A giver reaches the independent inputs outside esse"
+lean = "OtherEntriesReached"
+paraphrase = "Open analyst premise. Given actual cause links from a to b and from b to c at esse, consider an event of b outside esse with a nonempty productive path to an event of c at esse. If it has supply after removing records with any contributor borne by b, some event of a has a nonempty productive path to that input of b."
+definitions = ["ff1ba8f4-ab6e-5bdd-9e17-02b08a025168", "8163859b-95b3-4dd2-8a69-541bd332f32f", "211a6432-8b8f-53ed-85e3-75173bb15b24", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72", "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8", "7b20df90-a3d9-41c7-be8b-1d2beb5b995a", "c9d479bb-308a-5a2b-9755-ddc0170d4e35", "d9aa3415-506e-40ef-bb8b-5e6d1c6ad892"]
+disambiguations = ["00e0d443-eb39-56a3-9179-9c8852ca4a2b"]
+
+[[statement]]
+id = "A separate gift reaches the independent input where joint production can miss it"
+lean = "Test.EntryComparison"
+paraphrase = "In the separate gift row the giver reaches all relevant entries outside esse and the restriction to entries at esse fails. In the joint row the giver fails to reach a relevant entry outside esse. Composition holds in both rows."
+definitions = ["ff1ba8f4-ab6e-5bdd-9e17-02b08a025168", "8163859b-95b3-4dd2-8a69-541bd332f32f", "211a6432-8b8f-53ed-85e3-75173bb15b24", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72", "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8", "7b20df90-a3d9-41c7-be8b-1d2beb5b995a", "c9d479bb-308a-5a2b-9755-ddc0170d4e35", "d9aa3415-506e-40ef-bb8b-5e6d1c6ad892", "a0a9e610-979f-476d-834e-7616343d4863"]
+disambiguations = ["00e0d443-eb39-56a3-9179-9c8852ca4a2b"]
+
+[[argument]]
+id = "Composition from the consequence of a missing cause and the supply of other entries"
+theorem = "fromOtherEntries"
+premises = ["ee4ab504-c8fe-59bc-bc96-7cbeefed6410", "ea97ee75-4506-41ff-87f3-862c31a77c44", "A giver reaches the independent inputs outside esse"]
+strong_version_needed = { "ee4ab504-c8fe-59bc-bc96-7cbeefed6410" = "The split concerns the causal relation at esse on arbitrary profiles and bearers. Only those instances of excluded middle enter." }
+conclusion = "b4987085-f7b0-4031-a795-364873d3c216"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Exclude the missing link by tracing the giver to the independent input"
+meaning = "Split on the composed link. Its absence makes the first cause distinct from the intermediary and gives an entry outside esse with no productive path from the giver. The premise for those entries gives such a path to this very input."
+description = "The premise about the cost of a missing link has a separate derivation from supplied exercises, uniform receipt and the export of `Credit`. See docs/notes/exercise-composition.md."
+
+[[argument]]
+id = "Restriction to esse leaves no further independent input to reach"
+theorem = "restrictEntries"
+premises = ["eeee8e40-1cd6-4ac9-ba39-e6164215a78d"]
+strong_version_needed = { "eeee8e40-1cd6-4ac9-ba39-e6164215a78d" = "This direction registers the strength comparison." }
+conclusion = "A giver reaches the independent inputs outside esse"
+transcription = "single_application"
+axioms = []
+rule = "Apply the restriction to an entry outside esse"
+meaning = "The entry would have to be at esse and outside esse. The demand on the giver therefore holds with no such inputs."
+
+[[argument]]
+id = "Compare the independent inputs in the separate gift and joint rows"
+theorem = "entryComparison"
+premises = []
+conclusion = "A separate gift reaches the independent input where joint production can miss it"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Trace the productive paths to the power as well as the result"
+meaning = "The separate gift supplies an input outside esse by a productive path from the giver. In the joint row that input has supply on its own and the giver reaches the result without reaching the input."
+description = "The weaker condition is sufficient with the other premises and is absent in one row with composition. See docs/notes/exercise-composition.md."
+
+[[relation]]
+id = "Restriction to esse strengthens the demand on entries outside esse"
+subject_kind = "statement"
+subject_id = "eeee8e40-1cd6-4ac9-ba39-e6164215a78d"
+predicate = "strengthens"
+object_kind = "statement"
+object_id = "A giver reaches the independent inputs outside esse"
+verification_result_id = "Restriction to esse leaves no further independent input to reach"
+strictness_result_id = "Compare the independent inputs in the separate gift and joint rows"
+note = "The stronger condition excludes all such inputs. The separate gift row satisfies the weaker condition while violating the stronger one."
+
+[[relation]]
+id = "Test the weaker entry condition on two exercises with composition"
+subject_kind = "argument"
+subject_id = "Compare the independent inputs in the separate gift and joint rows"
+predicate = "tests"
+object_kind = "statement"
+object_id = "A giver reaches the independent inputs outside esse"
+note = "The separate gift supplies the input. The joint contribution supplies the result without a path to that input."

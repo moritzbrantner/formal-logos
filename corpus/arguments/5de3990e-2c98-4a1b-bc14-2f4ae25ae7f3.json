@@ -14,6 +14,7 @@
   ],
   "meaning": "Let y hold the power. By P3' it is concrete; by the existence premise it exists at w. For an accessible v, by excluded middle y exists at v or not; if not, y is contingent at w, but P2' puts y at an accessible world where every concrete being contingent at w is absent, a contradiction. So y is NECESSARY_2 at w, and NAR makes it an actual root of G at w.",
   "definition_ids": [
+    "13580a14-a567-446f-a3a9-989964217a1d",
     "c57e2682-08e6-527e-950f-0fa0a7ff11ef",
     "d8e2ed12-8089-5202-ae51-e807cf611c76",
     "1b8baf77-84fa-5513-a138-7fa14840dd87",

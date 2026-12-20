@@ -21,7 +21,8 @@ The repository is `formal-logos`. It was called `truth-core`, and that name rema
 | --- | --- | --- |
 | [handoff](handoff.md) | Current state | The one current handoff, kept by the coordinator. |
 | [agent-operations](agent-operations.md) | Binding | Procedures moved out of `AGENTS.md`: retrieval, worker environment, generated files, formalization steps, verification commands, self-sweep, naming, full invariant wording. |
-| [systematic-corpus-loop](systematic-corpus-loop.md) | Binding (the research method) | Selection, judgment, challenge, integration, worker ownership, lanes, issue and PR contracts, committed reviews. |
+| [method](method.md) | Binding (the research method) | Questions and answers, the ordered checks, verdicts and conditions, levels, editions, the queue. [roadmap](roadmap.md) gives the phases. |
+| [systematic-corpus-loop](systematic-corpus-loop.md) | Binding for procedures | Challenge, integration, worker ownership, lanes, issue and PR contracts, committed reviews. Superseded by the method on selection and judgment. |
 | [configuration-elimination-loop](configuration-elimination-loop.md) | Follow when selected | Configuration comparison and certified forks. |
 | [catholic-case](catholic-case.md) | Read first for epic #143 | Program, root and stages, owner decision table (generated from `decisions/`), working method. |
 | [corpus-model](corpus-model.md) | Reference | Records, definitions, senses, strength order, placement, frontier and closure rules. |

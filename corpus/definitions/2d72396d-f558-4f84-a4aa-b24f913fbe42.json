@@ -1,0 +1,12 @@
+{
+  "id": "2d72396d-f558-4f84-a4aa-b24f913fbe42",
+  "label": "Maximal candidates rank above all dominated candidates",
+  "term": "maximal candidates rank above all dominated candidates (TopDominance)",
+  "basis": "stipulative",
+  "definition": "Each maximal candidate ranks above every candidate that has some candidate ranked above it. This can fail when two maximal candidates differ about a third.",
+  "note": "Analyst formulation for #2145. Application to the ranking of populations remains open. See docs/notes/value-overlap.md.",
+  "lean_declaration": "TruthCore.Explanation.ValueOverlap.TopDominance",
+  "definition_ids": [
+    "af6cdca4-77a2-4e26-bc43-d6a47b12fc3a"
+  ]
+}

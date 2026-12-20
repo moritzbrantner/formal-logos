@@ -1,0 +1,132 @@
+[batch]
+vocab = "TruthCore.Causality.PopulationPaths"
+results = "TruthCore.Results.Causality.PopulationPaths"
+
+[[statement]]
+id = "10e44618-b49c-4bcc-8f25-fa82d207eb88"
+label = "Accessible populations are connected by steps of inclusion"
+lean = "Linked"
+definitions = ["35bff721-d19d-4727-8198-9dcab6ef8b37", "e1ff44df-ed97-5990-8424-1abd720f23ea", "f8948e28-b13a-5244-95f1-41a05cd4fff2"]
+paraphrase = "Analyst formulation. For any two worlds accessible from the base, some finite sequence of accessible worlds joins them with the population at each step included in the next or conversely. Inclusion allows equality. The sequence may have length zero in edges."
+
+[[statement]]
+id = "3fe4673c-73cc-42aa-9e6c-7c4075bee4ce"
+label = "Concrete roots persist under inclusion of accessible concrete populations"
+lean = "Upward"
+definitions = ["c775ef81-55af-41a2-964d-2e16ffc3b765", "cdbbae1a-5cce-4367-b6b4-d135135a2ecd", "f8948e28-b13a-5244-95f1-41a05cd4fff2", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "1b8baf77-84fa-5513-a138-7fa14840dd87", "f1457903-8e70-48ec-8263-c5d36a0e740d", "ba85645e-b933-5a7f-a648-b527dea115fa", "c57e2682-08e6-527e-950f-0fa0a7ff11ef", "a1b2e330-388f-4120-bc5c-969642317792", "52352824-6be9-53c6-83d4-82fed9a08cbb"]
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680", "6e92c6e3-edf0-5d7e-b2b3-788b24b8b768", "c529e8d3-43e3-53a8-a82f-3955e9815265", "6f1d1395-7c1d-5bd5-a45d-03380857aed6", "83264cf5-01fe-52fc-9a00-eeb024f6496e"]
+paraphrase = "Analyst formulation. For any worlds u and v accessible from the base, if every concrete individual present at u is present at v, every concrete root at u is a concrete root at v. This includes equal populations. No accessibility from u to v is assumed."
+
+[[statement]]
+id = "4821b856-b820-42f4-b81e-308222755b23"
+label = "Test root persistence and the connection between accessible populations"
+lean = "Control.Tests"
+definitions = ["35bff721-d19d-4727-8198-9dcab6ef8b37", "c775ef81-55af-41a2-964d-2e16ffc3b765", "cdbbae1a-5cce-4367-b6b4-d135135a2ecd", "f8948e28-b13a-5244-95f1-41a05cd4fff2", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "1b8baf77-84fa-5513-a138-7fa14840dd87", "f1457903-8e70-48ec-8263-c5d36a0e740d", "ba85645e-b933-5a7f-a648-b527dea115fa", "c57e2682-08e6-527e-950f-0fa0a7ff11ef", "a1b2e330-388f-4120-bc5c-969642317792", "52352824-6be9-53c6-83d4-82fed9a08cbb", "e1ff44df-ed97-5990-8424-1abd720f23ea", "96b756de-1ba1-594b-ba05-ac63da55f63f", "735d59a6-61de-5e43-bcf6-4ff64bceb90d", "216b85b7-a406-48c4-93af-da75caa05421", "9aa95dab-4e15-56e4-b9cf-8ad8aef87540", "33c7ff2a-d838-4bc0-ae8f-92d6b7a4e43a", "bbdf3dc3-d4ed-43d5-91ea-f1032c525e3c", "38b92bb6-33ae-5817-85c6-b5a1afa63bd1", "f43fc8c7-d415-48e6-aca6-50936838528f"]
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680", "6e92c6e3-edf0-5d7e-b2b3-788b24b8b768", "c529e8d3-43e3-53a8-a82f-3955e9815265", "6f1d1395-7c1d-5bd5-a45d-03380857aed6", "83264cf5-01fe-52fc-9a00-eeb024f6496e", "e0c88ff5-5878-5ab9-ac83-bb9314ed6dc0", "7507d645-874d-5434-add8-2f49c2801d36"]
+paraphrase = "Analyst controls. Growth connects two populations even though `SubtractableAt` and `AbsenceAmalgamation` fail. On the same two incomparable populations the shared individual can be a recipient under different roots, a root throughout, or a root here with a concrete ground elsewhere. Further cases test reflection to the base, local uniqueness and reflexivity."
+
+[[argument]]
+id = "09e7497b-1a1f-40c6-8f6b-1bf288caa5d9"
+label = "Connect accessible populations by a common smaller population"
+theorem = "linked"
+premises = ["09e9333a-d596-5ee1-99ce-80f1bad4a0ba"]
+conclusion = "10e44618-b49c-4bcc-8f25-fa82d207eb88"
+axioms = []
+rule = "Construct a path with two steps"
+meaning = "Pass through a population contained in both, traversing the first inclusion backwards."
+description = "Analyst formulation. Attribution deferred. See docs/notes/population-paths.md."
+strong_version_needed = {"09e9333a-d596-5ee1-99ce-80f1bad4a0ba" = "This proves the implication to the weaker condition."}
+
+[[argument]]
+id = "1e20d3cc-25fb-4cdc-99be-bad7cc50c1c2"
+label = "Restrict root stability to population inclusions"
+theorem = "upward"
+premises = ["3325b2bb-5021-4bb1-8a8e-2bfb2acb75a3"]
+conclusion = "3fe4673c-73cc-42aa-9e6c-7c4075bee4ce"
+axioms = []
+rule = "Apply stability to each inclusion"
+meaning = "A concrete root at the first world exists at the second by the assumed inclusion."
+transcription = "single_application"
+description = "Analyst transcription by a single application of `Stable` to a population inclusion. Attribution deferred. See docs/notes/population-paths.md."
+strong_version_needed = {"3325b2bb-5021-4bb1-8a8e-2bfb2acb75a3" = "This proves the implication to the weaker condition."}
+
+[[argument]]
+id = "93961028-9506-4857-bef9-60c4e480ab4c"
+label = "Derive possible coexistence of roots along population paths"
+theorem = "together"
+premises = ["2b20b5af-d653-56ba-8001-35903fb3d1ea", "26d6b671-9886-4dd8-8de2-8b88c0531828", "10e44618-b49c-4bcc-8f25-fa82d207eb88", "3fe4673c-73cc-42aa-9e6c-7c4075bee4ce"]
+conclusion = "78da0e12-97ab-4965-b0e7-21a777fd2719"
+axioms = []
+rule = "Carry the root along a finite path"
+meaning = "Reflexivity puts the base on the graph. Along an inclusion a root passes to the larger population. Existence below and uniqueness above give the reverse step. The same root throughout gives possible coexistence."
+description = "Analyst formulation. Attribution deferred. See docs/notes/population-paths.md."
+strong_version_needed = {"26d6b671-9886-4dd8-8de2-8b88c0531828" = "The reverse step uses a root below and uniqueness above each inclusion. Supply only in populations with no newcomer provides neither uniqueness nor a root at every step."}
+
+[[argument]]
+id = "ad0b69ce-b178-4344-8220-7b99881c5e06"
+label = "Derive stability of roots along population paths"
+theorem = "stable"
+premises = ["2b20b5af-d653-56ba-8001-35903fb3d1ea", "26d6b671-9886-4dd8-8de2-8b88c0531828", "10e44618-b49c-4bcc-8f25-fa82d207eb88", "3fe4673c-73cc-42aa-9e6c-7c4075bee4ce"]
+conclusion = "3325b2bb-5021-4bb1-8a8e-2bfb2acb75a3"
+axioms = []
+rule = "Carry the root along a finite path"
+meaning = "Reflexivity puts the base on the graph. Along an inclusion a root passes to the larger population. Existence below and uniqueness above give the reverse step. The same root throughout gives stability."
+description = "Analyst formulation. Attribution deferred. See docs/notes/population-paths.md."
+strong_version_needed = {"26d6b671-9886-4dd8-8de2-8b88c0531828" = "The reverse step uses a root below and uniqueness above each inclusion. Supply only in populations with no newcomer provides neither uniqueness nor a root at every step."}
+
+[[argument]]
+id = "59d3a2a5-4faa-4d3e-9275-2eca98e130f7"
+label = "Derive a necessary actual root along population paths"
+theorem = "necessary"
+premises = ["2b20b5af-d653-56ba-8001-35903fb3d1ea", "26d6b671-9886-4dd8-8de2-8b88c0531828", "10e44618-b49c-4bcc-8f25-fa82d207eb88", "3fe4673c-73cc-42aa-9e6c-7c4075bee4ce"]
+conclusion = "d516423a-662c-4d37-b3b6-92d4635b787c"
+axioms = []
+rule = "Apply the coexistence argument"
+meaning = "Obtain an actual root by reflexivity and local existence. Apply `RootCoexistence.necessary` with stability and possible coexistence derived along population paths."
+description = "Analyst formulation. Attribution deferred. See docs/notes/population-paths.md."
+strong_version_needed = {"26d6b671-9886-4dd8-8de2-8b88c0531828" = "The reverse step uses a root below and uniqueness above each inclusion. Supply only in populations with no newcomer provides neither uniqueness nor a root at every step."}
+
+[[argument]]
+id = "5febec1c-dab1-4179-be4c-7ca7d124f924"
+label = "Separate population paths, overlap and joint absence"
+theorem = "tests"
+premises = []
+conclusion = "4821b856-b820-42f4-b81e-308222755b23"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Vary populations and grounding"
+meaning = "Check a common extension, three assignments of grounds on two incomparable populations, two singleton populations and their union, and a base outside the accessible range."
+description = "Analyst formulation. Attribution deferred. See docs/notes/population-paths.md."
+
+[[relation]]
+id = "f22592fb-c801-433f-8eb6-93b482de2b68"
+label = "Joint absence gives paths of comparable populations"
+subject_kind = "statement"
+subject_id = "09e9333a-d596-5ee1-99ce-80f1bad4a0ba"
+predicate = "strengthens"
+object_kind = "statement"
+object_id = "10e44618-b49c-4bcc-8f25-fa82d207eb88"
+verification_result_id = "09e7497b-1a1f-40c6-8f6b-1bf288caa5d9"
+strictness_result_id = "5febec1c-dab1-4179-be4c-7ca7d124f924"
+note = "In the growth model the two smaller populations have a common extension and no accessible common subpopulation."
+
+[[relation]]
+id = "afc10bc8-4f25-4cf5-bc1a-39e50a44572e"
+label = "Stability of roots gives persistence under inclusion"
+subject_kind = "statement"
+subject_id = "3325b2bb-5021-4bb1-8a8e-2bfb2acb75a3"
+predicate = "strengthens"
+object_kind = "statement"
+object_id = "3fe4673c-73cc-42aa-9e6c-7c4075bee4ce"
+verification_result_id = "1e20d3cc-25fb-4cdc-99be-bad7cc50c1c2"
+strictness_result_id = "5febec1c-dab1-4179-be4c-7ca7d124f924"
+note = "In `change` the two distinct populations are incomparable. Their shared individual is a root at just one world."
+
+[[relation]]
+id = "d1351ac2-3abe-42a0-a2b6-4c13baea6915"
+label = "Test a route to a necessary actual root by population paths"
+subject_kind = "argument"
+subject_id = "5febec1c-dab1-4179-be4c-7ca7d124f924"
+predicate = "tests"
+object_kind = "statement"
+object_id = "d516423a-662c-4d37-b3b6-92d4635b787c"
+note = "Vary the premises of the route through inclusions of accessible populations."

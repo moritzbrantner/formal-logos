@@ -1,0 +1,10 @@
+{
+  "id": "6c9f3c5f-5670-40d1-b723-7e7a61062f02",
+  "label": "Compare retention with root existence and test both directions for act (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "3ea59d70-2232-4314-9329-9e05cb42180c",
+  "rule": "Use direct common coverage and compare the two assignments of existence",
+  "meaning": "An actual root present throughout gives a shared start and is a ground of every other actual concrete individual under direct common coverage. Apply descent for the converse. Transfer existence through act in each direction separately.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

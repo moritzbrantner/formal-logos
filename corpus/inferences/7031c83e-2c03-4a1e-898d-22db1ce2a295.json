@@ -1,0 +1,10 @@
+{
+  "id": "7031c83e-2c03-4a1e-898d-22db1ce2a295",
+  "label": "Compare reporting all pairs with reporting matches alone (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "74635291-5abd-4024-8175-2339141957a4",
+  "rule": "Change the filter for the same two matches",
+  "meaning": "Both tables fit the two equal Boolean pairs under selection for equality. The standing table alone fits the same report when every pair would be retained.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

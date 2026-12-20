@@ -1,0 +1,10 @@
+{
+  "id": "174f89f2-fc70-48ad-969d-a0ad612ceb14",
+  "label": "Vary grounds and credit for an episode while holding its causes at esse fixed (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "b2083b5e-1ae3-4d81-9e5d-762c9fd51d89",
+  "rule": "Compare finite assignments on the same carrier",
+  "meaning": "Only the subject grounds the episode. The source either grounds the subject and the other cause or neither has a ground. Vary attribution of the exercise to each of the two causes distinct from the subject.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

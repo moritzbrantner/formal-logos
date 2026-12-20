@@ -1,0 +1,19 @@
+{
+  "id": "37045d9a-9f6d-46ec-a097-727972de74fe",
+  "label": "A loss on other reasons reveals a preference under the fit premise",
+  "premise_statement_ids": [
+    "56d23ba0-b650-43be-9a1d-a524c3ca8cef",
+    "591492fd-0562-450b-8cd4-a6a3089e76ee"
+  ],
+  "conclusion_statement_id": "b4351980-4d62-4fdb-bbc0-3f22a65049c2",
+  "inference_ids": [
+    "b95219cd-a8f2-4118-8b53-ade9e8c366bc"
+  ],
+  "meaning": "The alternative improves on the other criteria. If its attitude were at least as preferred, the alternative would also improve on the pair, against fit. Thus the bearer prefers the attitude expressed in the operation performed.",
+  "definition_ids": [
+    "0ad280b1-1a7e-4ad8-b3f2-ecbc06785ecb",
+    "1500b939-272a-4c1b-9a6c-8ced4a1bc925",
+    "99f1191f-fd40-4db2-98a5-b8b976dd2015",
+    "88f9f6e8-997b-5f7d-afa1-c501954c3807"
+  ]
+}

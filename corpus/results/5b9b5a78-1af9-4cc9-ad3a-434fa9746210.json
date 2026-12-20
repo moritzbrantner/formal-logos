@@ -1,0 +1,25 @@
+{
+  "id": "5b9b5a78-1af9-4cc9-ad3a-434fa9746210",
+  "label": "Compare positive contributions under substitutions and a joint benefit",
+  "argument_id": "8a2e78ac-7fcf-4249-89b8-0bc39dfd9bce",
+  "challenge_module": "TruthCore.Results.Explanation.ValueCapacity.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.ValueCapacity.Solution",
+  "theorem": "TruthCore.Results.Explanation.ValueCapacity.certificate",
+  "comparator_config": "results/5b9b5a78-1af9-4cc9-ad3a-434fa9746210/comparator.json",
+  "status": "solution-present",
+  "description": "At most two of three individuals can occur together. With each contribution above zero there can be one common member or none. Realizing the same tied pair throughout can leave a necessary member with no member shared by all maxima. A further good achieved together can defeat `Priority` even when every available addition improves the population. See docs/notes/value-capacity.md.",
+  "research_comparisons": [
+    {
+      "target_statement_id": "b19ffd92-01bd-5c0b-9643-e7407137ea5e",
+      "rival_statement_id": "8828e960-a161-497d-b5ae-3e6d8608687e",
+      "sense_definition_id": "2dc3724c-be79-4811-bd7a-3dd559ea4d44",
+      "outcome": "model-witnessed",
+      "conditions": "REALIZATION_LAW_2 and existence through realization with equal positive contributions added over the population.",
+      "scope": "All populations of at most two of three concrete individuals. Every world is accessible.",
+      "coverage": "The three pairs occur. This tests the stated ranking.",
+      "exclusivity": "A single population is realized at each world.",
+      "witness": "In `varying` world i omits individual i. Every actual member can be absent.",
+      "next_step": "Investigate any independent reason for the bound or for a difference between the contributions of the individuals."
+    }
+  ]
+}

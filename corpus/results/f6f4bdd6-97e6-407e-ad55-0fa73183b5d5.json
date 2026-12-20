@@ -1,0 +1,11 @@
+{
+  "id": "f6f4bdd6-97e6-407e-ad55-0fa73183b5d5",
+  "label": "Identify the subject by whose comparisons also switch the giver’s instruction",
+  "argument_id": "52a46c84-4412-454e-9668-3a48e73d5f4e",
+  "challenge_module": "TruthCore.Results.Causality.SelfLocation.Challenge",
+  "solution_module": "TruthCore.Results.Causality.SelfLocation.Solution",
+  "theorem": "TruthCore.Results.Causality.SelfLocation.location",
+  "comparator_config": "results/f6f4bdd6-97e6-407e-ad55-0fa73183b5d5/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation. See docs/notes/self-location.md."
+}

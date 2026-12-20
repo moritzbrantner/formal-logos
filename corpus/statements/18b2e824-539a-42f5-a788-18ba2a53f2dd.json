@@ -1,0 +1,14 @@
+{
+  "id": "18b2e824-539a-42f5-a788-18ba2a53f2dd",
+  "label": "Some thing EXISTS_4 at the actual world of the floor vocabulary",
+  "paraphrase": "Something exists: some thing EXISTS_4 at the actual world. Stated in the floor vocabulary. Analyst formulation.",
+  "lean_declaration": "TruthCore.Floor.SomethingExists",
+  "definition_ids": [
+    "3e7aa438-d334-4234-81f5-84a379d5d93b",
+    "05c2f94c-8445-407b-908c-f38933ad3e6f",
+    "b0899a74-8995-4714-82f8-ba87e2cb4157"
+  ],
+  "disambiguation_ids": [
+    "620f1cde-0f67-5ecd-a96c-2851588725d5"
+  ]
+}

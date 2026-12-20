@@ -1,0 +1,13 @@
+{
+  "challenge_module": "TruthCore.Results.Causality.RootReplacement.Challenge",
+  "solution_module": "TruthCore.Results.Causality.RootReplacement.Solution",
+  "theorem_names": [
+    "TruthCore.Results.Causality.RootReplacement.subtract"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}

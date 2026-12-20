@@ -10,6 +10,7 @@
   ],
   "meaning": "Non-transcription conditional derivation of the relation between NONNECESSARY_VERSUS_CONTINGENT_ROOT_1 and _2. Let x be an actual root at w that is not necessary from w. By excluded middle either some accessible world lacks x, and x is a contingent root, or none does; in that case excluded middle at each accessible world v decides whether x exists at v, and an absence would be an accessible world lacking x, so x exists at every accessible world, contradicting nonnecessity. Applies NecessaryRootFork.contingentRootOfNonnecessary. The relation is not definitional: over all profiles it implies excluded middle (NonnecessaryRootContingency.universalImpliesExcludedMiddle). It establishes neither excluded middle nor any root.",
   "definition_ids": [
+    "13580a14-a567-446f-a3a9-989964217a1d",
     "c57e2682-08e6-527e-950f-0fa0a7ff11ef",
     "d8e2ed12-8089-5202-ae51-e807cf611c76",
     "97f37f5c-7f82-5077-9bb9-6cfc8673631d",

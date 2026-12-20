@@ -1,0 +1,10 @@
+{
+  "id": "34ee9eb2-fa97-47d3-8a24-073c0522a0b5",
+  "label": "Test whole roster nontrapping with variable membership",
+  "subject_kind": "argument",
+  "subject_id": "0b8a1ae4-60c6-4943-b0eb-aaab7ea60f49",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "5c898d24-d1f7-5087-b09e-3287a723e787",
+  "note": "One individual always exists. The other exists just when P and then grounds the first. The ten other inputs of 5cfae543 hold. Inspection, root existence and the full description naming conclusion each hold exactly when P or its negation holds."
+}

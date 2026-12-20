@@ -1,0 +1,24 @@
+{
+  "id": "5b667776-d813-4bc2-ad36-173c55f24ca0",
+  "label": "When two selectors give the same distribution of observations",
+  "paraphrase": "Analyst certificate. The first rule selects c when code and signal agree, the second when the signal is 0. Otherwise each selects d. Distributions of code, population and report agree exactly when the map that reverses the signal at code 1 matches the input masses and matches the reports at every input with mass greater than zero. With uniform inputs any common report from code and outcome gives agreement. Reporting the signal gives disagreement. In the first model coverage holds without `SharedPresenceAt`. In the second `SharedPresenceAt` holds without coverage. Both satisfy the bare value foundation. Combining the first realization with the second existence table gives both conditions without existence through realization. Each of these models lacks a necessary concretum at the selected world. Including the first individual in both populations of the first model gives all three conditions with REALIZATION_LAW_2 and a necessary concretum there.",
+  "lean_declaration": "TruthCore.Explanation.ValueSelection.Signal.SignalCertificate",
+  "definition_ids": [
+    "07908337-d9a4-4176-82ee-71b09384d80e",
+    "1e92b56e-b136-4398-8df9-680cbe39460b",
+    "a3dddfab-621e-4b50-b2f5-aaa2ba080810",
+    "8507f07d-6f40-4614-bb26-66e7f912f5de",
+    "af6cdca4-77a2-4e26-bc43-d6a47b12fc3a",
+    "f8948e28-b13a-5244-95f1-41a05cd4fff2",
+    "1b8baf77-84fa-5513-a138-7fa14840dd87",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "2dc3724c-be79-4811-bd7a-3dd559ea4d44",
+    "97f37f5c-7f82-5077-9bb9-6cfc8673631d",
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
+    "fb2e89e1-96de-45f2-8e7b-0c5341f13e8c"
+  ],
+  "disambiguation_ids": [
+    "623ddbf6-9683-5361-bae4-e348a00ec680",
+    "b6a61884-3383-40e7-8d54-7dfabd680e2f"
+  ]
+}

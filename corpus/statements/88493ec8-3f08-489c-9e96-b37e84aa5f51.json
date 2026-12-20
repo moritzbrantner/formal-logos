@@ -1,0 +1,20 @@
+{
+  "id": "88493ec8-3f08-489c-9e96-b37e84aa5f51",
+  "label": "When identifying tagged existence facts with old designations preserves truth",
+  "paraphrase": "Analyst test on any profile with a supplied fact table, designations and reasons. Give each individual a distinct new tag read directly from the population. Agreement with existence holds for any choice of reasons on the enlarged domain. Keeping only old links preserves the old truths and old links but leaves no paths of reasons between tags. Ancestry then fails given a contingent tag. Identifying tags with old designations preserves truth of all facts at all worlds exactly under dfee0762. Copying links along this identification preserves paths between designated facts in both directions. Classically failure of dfee0762 is equivalent to a true designation of an absent individual or a false designation of an existing one at some world.",
+  "lean_declaration": "TruthCore.Explanation.ExistenceDesignation.TagTest",
+  "definition_ids": [
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "179d4557-bda1-59c4-938a-b91e9974a27f",
+    "070437c5-bd65-46e9-958a-c6a2be5c0a0d",
+    "0671e02a-85d8-4a82-b733-898e4addd3c7",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "1dff2d68-1348-5e7e-8ee7-248af63c8c53",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "e8523a80-d3e5-4c00-a168-63ad37471b27",
+    "fcb346d7-ddd2-50bb-a7c2-3d79d41b8eae"
+  ],
+  "disambiguation_ids": [
+    "623ddbf6-9683-5361-bae4-e348a00ec680"
+  ]
+}

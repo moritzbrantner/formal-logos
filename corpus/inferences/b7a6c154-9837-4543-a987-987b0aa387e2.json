@@ -1,0 +1,10 @@
+{
+  "id": "b7a6c154-9837-4543-a987-987b0aa387e2",
+  "label": "Compare power supplied through esse with an independent power and joint production (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "a0d65f72-2ce2-45dc-94a0-944230d2f665",
+  "rule": "Compute productive paths in the five assignments",
+  "meaning": "The giver supplies the agent at esse. The stroke has a lender at `m.actual` and inductive supply in each row. Neither the test for a retained power nor the test for a power present only under a lender enters. The productive origin of the power, its respect and a separate contribution to the result distinguish the rows.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

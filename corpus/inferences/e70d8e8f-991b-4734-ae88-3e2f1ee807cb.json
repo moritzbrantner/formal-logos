@@ -1,0 +1,15 @@
+{
+  "id": "e70d8e8f-991b-4734-ae88-3e2f1ee807cb",
+  "label": "Necessary concrete existence from paths among existence facts (inference)",
+  "input_statement_ids": [
+    "dfee0762-9fc0-401b-bdec-11e74a3763d6",
+    "b0a92232-c0e9-4436-a4ed-86b76b131f83",
+    "a96fb7a4-e612-4e87-9df9-aee60b13bb3d",
+    "ef6ba28b-9f42-4798-b939-69429cb34216"
+  ],
+  "output_statement_id": "b19ffd92-01bd-5c0b-9643-e7407137ea5e",
+  "rule": "Choose a minimal eligible existence fact under nonempty paths of reasons.",
+  "meaning": "Consider true existence facts that are contingent or are of concrete individuals. A contingent one exists. A minimal one cannot be contingent since the ancestry requirement and factivity would then supply an earlier eligible fact. Coherence and classical logic give the same concrete individual at w and all accessible worlds.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

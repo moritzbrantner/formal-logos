@@ -1,0 +1,12 @@
+{
+  "id": "f8ca1285-2747-42b6-82c8-a8d9f6d29ab6",
+  "label": "Unconditional and triggered population requirements",
+  "term": "Unconditional and triggered population requirements",
+  "definition": "A menu is a set of roster members. The stipulated families in Rules assign unconditional requirements and further requirements triggered by each individual. Each requirement asks that the population meet a menu by including at least one of its members. A population is `Viable` if it meets every requirement triggered by a member. An admissible population is `Viable` and meets every unconditional requirement. Whether these rules describe the accessible populations stays open.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Modal.PopulationRequirements.Admissible",
+  "definition_ids": [
+    "e1ff44df-ed97-5990-8424-1abd720f23ea"
+  ],
+  "note": "Analyst formulation. See docs/notes/population-requirements.md."
+}

@@ -1,0 +1,13 @@
+{
+  "challenge_module": "TruthCore.Results.Causality.EpisodeDecision.Challenge",
+  "solution_module": "TruthCore.Results.Causality.EpisodeDecision.Solution",
+  "theorem_names": [
+    "TruthCore.Results.Causality.EpisodeDecision.omission"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}

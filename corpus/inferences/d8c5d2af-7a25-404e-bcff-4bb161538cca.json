@@ -1,0 +1,10 @@
+{
+  "id": "d8c5d2af-7a25-404e-bcff-4bb161538cca",
+  "label": "Check whether the remaining premises exclude actuality without being (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "c22cef71-e58b-4bd4-9d27-64f7727b707b",
+  "rule": "Compare the same reports and vary the treatment of a characterization",
+  "meaning": "Keep the actual effect and its source fixed. Vary whether the candidate has the respect attributed to it in the report. Test the naming rule with and without a named source and apply the same comparison of losses.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

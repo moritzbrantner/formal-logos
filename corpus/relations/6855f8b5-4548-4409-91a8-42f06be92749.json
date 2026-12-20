@@ -1,0 +1,10 @@
+{
+  "id": "6855f8b5-4548-4409-91a8-42f06be92749",
+  "label": "Compare necessary existence and continued absence of concrete grounds",
+  "subject_kind": "argument",
+  "subject_id": "55de7c37-c8a1-4340-ac66-04456366f334",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "d516423a-662c-4d37-b3b6-92d4635b787c",
+  "note": "Test a condition for necessary existence of an actual concrete root."
+}

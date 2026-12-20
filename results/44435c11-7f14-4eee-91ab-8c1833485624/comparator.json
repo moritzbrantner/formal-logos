@@ -1,0 +1,13 @@
+{
+  "challenge_module": "TruthCore.Results.Causality.RootRequirements.Challenge",
+  "solution_module": "TruthCore.Results.Causality.RootRequirements.Solution",
+  "theorem_names": [
+    "TruthCore.Results.Causality.RootRequirements.alternationTest"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}

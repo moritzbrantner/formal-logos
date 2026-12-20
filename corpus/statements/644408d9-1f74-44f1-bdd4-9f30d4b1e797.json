@@ -1,0 +1,16 @@
+{
+  "id": "644408d9-1f74-44f1-bdd4-9f30d4b1e797",
+  "label": "Each supplied contributor step gives weak partial ground",
+  "paraphrase": "Open analyst bridge. At each world, for every admitted record whose contributors all have inductive supply, each contributor is a derivable weak partial ground of the effect in that world's PLG presentation. No export of an input follows from its role as an enabler alone.",
+  "lean_declaration": "TruthCore.Causality.ExerciseContributionGround.ContributionToGround",
+  "definition_ids": [
+    "c9d479bb-308a-5a2b-9755-ddc0170d4e35",
+    "e21a82a2-5129-554c-947e-597f22a567ab",
+    "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8",
+    "df5284cb-8f1f-5b61-9b1c-ee4c1544b469"
+  ],
+  "disambiguation_ids": [
+    "79644a0a-db5b-5497-bb47-9f96d14cdae7",
+    "23dd6f32-b456-4963-adb3-7befbf0dc4fb"
+  ]
+}

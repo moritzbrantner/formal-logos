@@ -1,0 +1,11 @@
+{
+  "id": "c7422f53-e616-45f3-848b-0420daf2d88d",
+  "label": "Test separate descent and the two restrictions between roots",
+  "argument_id": "71837540-de90-4b74-8eff-d4ce3203bc32",
+  "challenge_module": "TruthCore.Results.Explanation.RootAlternation.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.RootAlternation.Solution",
+  "theorem": "TruthCore.Results.Explanation.RootAlternation.controls",
+  "comparator_config": "results/c7422f53-e616-45f3-848b-0420daf2d88d/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation, attribution deferred. See docs/notes/root-alternation.md."
+}

@@ -1,0 +1,14 @@
+{
+  "id": "6b3cf59b-428b-4853-bdcb-d5053e7f28dd",
+  "label": "Find a NECESSARY_2 actual individual by compactness (inference)",
+  "input_statement_ids": [
+    "d2c61b91-e521-46bd-afaa-cb5e54440862",
+    "37553aef-0c29-47f0-869a-465fa90b9f71",
+    "0c641ea9-1513-49d3-92fa-d5a6ef198a35"
+  ],
+  "output_statement_id": "b19ffd92-01bd-5c0b-9643-e7407137ea5e",
+  "rule": "Apply the compact set condition to the actual population",
+  "meaning": "Each accessible world contains a member of the actual concrete population. The same individual given by the bridge belongs to the actual population and exists throughout.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

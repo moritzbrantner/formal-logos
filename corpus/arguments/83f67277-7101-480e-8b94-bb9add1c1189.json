@@ -1,0 +1,27 @@
+{
+  "id": "83f67277-7101-480e-8b94-bb9add1c1189",
+  "label": "Find a missing contributor by testing the effect of an actual record",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "e08c31c5-f0fb-46d7-bd78-2b02ed698ac1",
+  "inference_ids": [
+    "2b27faf9-dd53-4f58-ba11-e928f94bcbe5"
+  ],
+  "meaning": "If all contributors were present there, all members would be present by the condition on enablers. The effect would then be true. See docs/notes/endpoint-loss.md.",
+  "definition_ids": [
+    "0671e02a-85d8-4a82-b733-898e4addd3c7",
+    "070437c5-bd65-46e9-958a-c6a2be5c0a0d",
+    "29aabc0d-9921-4105-9fa9-d0024b5e650a",
+    "8601e320-77e3-4768-8e2b-c5a07133e285",
+    "9cf0d91a-6cd2-41cf-900c-0b01a4307540",
+    "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "179d4557-bda1-59c4-938a-b91e9974a27f",
+    "e97e0325-d2be-457a-b502-7361c0aa390e",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d"
+  ],
+  "disambiguation_ids": [
+    "623ddbf6-9683-5361-bae4-e348a00ec680",
+    "79644a0a-db5b-5497-bb47-9f96d14cdae7"
+  ]
+}

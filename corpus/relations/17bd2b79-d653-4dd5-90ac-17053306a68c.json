@@ -1,0 +1,10 @@
+{
+  "id": "17bd2b79-d653-4dd5-90ac-17053306a68c",
+  "label": "Test transmission on the same chain with different inputs",
+  "subject_kind": "argument",
+  "subject_id": "07f15636-a30f-4de4-9bec-3d708324c474",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "e3912d37-19c6-435e-a352-c7c638da4168",
+  "note": "An input at each k for a different contribution can coexist with failure of the condition on existence facts."
+}

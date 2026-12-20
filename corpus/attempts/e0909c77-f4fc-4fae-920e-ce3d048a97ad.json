@@ -1,0 +1,34 @@
+{
+  "id": "e0909c77-f4fc-4fae-920e-ce3d048a97ad",
+  "label": "When does a limit of direct suppliers still supply the same individual?",
+  "date": "2026-12-12",
+  "statement_ids": [
+    "c137c07b-0da4-4dda-af9d-97f50ce1ddca",
+    "37553aef-0c29-47f0-869a-465fa90b9f71",
+    "3a0df423-9658-4093-af9c-37bfb526bf81",
+    "16322f8f-1953-4543-83ed-1274f10ca2e9",
+    "563b7445-5633-4354-af64-d9316a306e64",
+    "64a21961-086a-4462-a1f8-d2828a8dbe18",
+    "fd70e443-69e0-4ee5-aa12-79c255ec2c23",
+    "b19ffd92-01bd-5c0b-9643-e7407137ea5e"
+  ],
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "summary": "Finite coverage by exercised records with closed contributor sets relative to a compact actual population gives compact supplier sets when the records match direct grounds. With open contributor sets and the same match, compact supplier sets imply finite coverage. The infinite models hold the recipient fixed while varying exercise and grounding. See docs/notes/supplier-records.md.",
+  "blocker": "Absence alone cannot distinguish the necessary recipient from its suppliers by closed contributor sets. An application needs independent evidence for the records, their agreement with actual grounding, finite coverage and the same family of open sets.",
+  "evidence": [
+    "e73921cb-5c56-4669-8817-a45c71558737",
+    "16bf8be6-43f2-472e-8ecf-c16944937877",
+    "ef46e1a4-5a04-48ec-9ffa-d5c9c7206b11",
+    "4f407f13-1e87-4ceb-bcb8-7454020ebe18",
+    "e874f6d2-bc3b-4552-86c8-1a9c527341d4"
+  ],
+  "workers": [
+    {
+      "role": "author",
+      "provider": "codex",
+      "model": "gpt-6",
+      "date": "2026-12-12"
+    }
+  ]
+}

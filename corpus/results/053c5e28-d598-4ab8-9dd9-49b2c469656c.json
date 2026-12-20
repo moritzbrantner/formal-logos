@@ -1,0 +1,11 @@
+{
+  "id": "053c5e28-d598-4ab8-9dd9-49b2c469656c",
+  "label": "A token with fixed content witnesses CONTINGENCY_1 under variation of the response",
+  "argument_id": "31c5a570-d6f2-478c-af5c-c70a1d7640c9",
+  "challenge_module": "TruthCore.Results.Causality.ResponseVariation.Challenge",
+  "solution_module": "TruthCore.Results.Causality.ResponseVariation.Solution",
+  "theorem": "TruthCore.Results.Causality.ResponseVariation.contingent",
+  "comparator_config": "results/053c5e28-d598-4ab8-9dd9-49b2c469656c/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation. Attribution deferred. See docs/notes/response-variation.md."
+}

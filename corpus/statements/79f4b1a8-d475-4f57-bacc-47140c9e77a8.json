@@ -1,0 +1,10 @@
+{
+  "id": "79f4b1a8-d475-4f57-bacc-47140c9e77a8",
+  "label": "The difference between judging and preferring a response to a possessed good",
+  "paraphrase": "In any matched comparison where preference respects inclusion, strict preference somewhere is equivalent to `Rest`. For any matched comparison, preference fixed by the resulting possession alone excludes `Rest`. Giving every response zero preserves the match and the judgments, respects inclusion and excludes `Rest`.",
+  "lean_declaration": "TruthCore.Causality.AppraisalInclination.Boundary",
+  "definition_ids": [
+    "99f1191f-fd40-4db2-98a5-b8b976dd2015",
+    "6d10034e-73d2-44b8-85d9-d5f17cf0e5e8"
+  ]
+}

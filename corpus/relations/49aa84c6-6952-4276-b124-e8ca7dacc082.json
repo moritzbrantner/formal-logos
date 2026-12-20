@@ -1,0 +1,10 @@
+{
+  "id": "49aa84c6-6952-4276-b124-e8ca7dacc082",
+  "label": "Test when a name satisfying the full rule must have a bearer",
+  "subject_kind": "argument",
+  "subject_id": "f8b6b192-461d-4fa1-bd9e-b756e2030600",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "1ec205ed-b2a6-5384-bb5f-2565a9d325bf",
+  "note": "Test when a name satisfying the full rule must have a bearer."
+}

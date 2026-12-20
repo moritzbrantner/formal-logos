@@ -1,0 +1,11 @@
+{
+  "id": "505928b2-9eb8-420c-b56c-5dee4b103044",
+  "label": "Test the two possible populations under the same belief relation",
+  "argument_id": "c61e48a2-6960-4a19-9f31-85cd4ae801dd",
+  "challenge_module": "TruthCore.Results.Causality.RootStage.Challenge",
+  "solution_module": "TruthCore.Results.Causality.RootStage.Solution",
+  "theorem": "TruthCore.Results.Causality.RootStage.selective",
+  "comparator_config": "results/505928b2-9eb8-420c-b56c-5dee4b103044/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation for #143. Attribution deferred. See docs/notes/root-judgment.md."
+}

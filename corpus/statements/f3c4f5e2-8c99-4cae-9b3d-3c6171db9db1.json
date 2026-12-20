@@ -1,0 +1,21 @@
+{
+  "id": "f3c4f5e2-8c99-4cae-9b3d-3c6171db9db1",
+  "label": "A reason to avoid harm can reverse a recommendation with a fixed presumption for inclusion",
+  "paraphrase": "Analyst test at code 0. Start with one unit for inclusion. Each distinct episode of pleasure for the companion adds two units for inclusion and each distinct episode of suffering two for omission. The recommendation is omission exactly when the second set is larger. It agrees with the resulting order and gives the unique signal passing `FavouringSelects` under that preference. With one report of each kind the recommendation meets `GuidedByOutweighed` for the weight against inclusion. Treating neither signal as a present input, the profile meets `GoodGeneral`. The two signals themselves suffice as items in the formal realization for a bearer with this profile alone. Every realization by a relation on items at each history must distinguish the signals. Any finite history can be extended so that either signal ranks higher.",
+  "lean_declaration": "TruthCore.Explanation.RecipientReports.Assessment",
+  "definition_ids": [
+    "af6cdca4-77a2-4e26-bc43-d6a47b12fc3a",
+    "aaaad7b2-fd1c-49ad-ac0b-666763ef96df",
+    "45541b02-ec42-4bae-9d45-4c67d2902004",
+    "da7e9520-18d1-4514-8490-186e7b29a56d",
+    "071b24f0-ef72-4012-8c7d-ab3be3335961",
+    "b28d7e04-694b-442b-a42b-65f39190956f",
+    "35ab5a34-4c6a-4327-97a2-a739a4263257",
+    "96f1dfe9-ff9f-41a1-aeec-37746dde1256",
+    "abd8cfa4-1887-47d5-86cc-e0f6092e4ded",
+    "fae7bbb8-931c-4a95-9f44-1d59921d1c83"
+  ],
+  "disambiguation_ids": [
+    "8430c7dc-2972-4f47-87a9-ce4676533cdf"
+  ]
+}

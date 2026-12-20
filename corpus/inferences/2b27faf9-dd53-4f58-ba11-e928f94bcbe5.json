@@ -1,0 +1,10 @@
+{
+  "id": "2b27faf9-dd53-4f58-ba11-e928f94bcbe5",
+  "label": "Find a missing contributor by testing the effect of an actual record (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "e08c31c5-f0fb-46d7-bd78-2b02ed698ac1",
+  "rule": "Test the rule at the comparison world.",
+  "meaning": "If all contributors were present there, all members would be present by the condition on enablers. The effect would then be true. See docs/notes/endpoint-loss.md.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

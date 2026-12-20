@@ -1,0 +1,20 @@
+{
+  "id": "9fbbce8d-452b-4321-851c-166f1d21dceb",
+  "label": "A contingent truth, no existence fact, that is a reason an individual exists is an exercise",
+  "paraphrase": "OPEN producer premise, analyst formulation, attribution deferred: for every fact s and individual x, if s is true at w and false at some accessible world, s is not the existence fact of any individual, and s is a reason at w for the existence fact of x, then for some individual b the existence fact of b is a reason for s at w and b causes the esse of x (CAUSAL_CAPACITY_VERSUS_ACTUAL_EXERCISE_6: s is an exercise by b of causing the esse of x). These two clauses leave open whether the fact describes what b does. Row 12 violates the premise because the only reason for the contingent fact act is a law distinct from every existence fact. Row 11 satisfies it vacuously. The causal premise 4ccb319f-9b7e-41fd-a560-d4affa25816b supplies no bridge from reasons to producers here.",
+  "lean_declaration": "TruthCore.Explanation.AbstractValueFoundation.ContingentExistenceReasonsAreExercisesAt",
+  "definition_ids": [
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "179d4557-bda1-59c4-938a-b91e9974a27f",
+    "070437c5-bd65-46e9-958a-c6a2be5c0a0d",
+    "0671e02a-85d8-4a82-b733-898e4addd3c7",
+    "e8523a80-d3e5-4c00-a168-63ad37471b27",
+    "5cf6b4b5-5189-4ff2-9fcb-57d7a0414323",
+    "211a6432-8b8f-53ed-85e3-75173bb15b24",
+    "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d"
+  ],
+  "disambiguation_ids": [
+    "1da63c28-4572-5787-82a0-51425c0f4b6a"
+  ]
+}

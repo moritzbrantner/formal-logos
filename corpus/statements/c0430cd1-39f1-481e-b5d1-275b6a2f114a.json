@@ -1,0 +1,33 @@
+{
+  "id": "c0430cd1-39f1-481e-b5d1-275b6a2f114a",
+  "label": "When a complete empty list of reasons warrants assent or denial",
+  "paraphrase": "For each x at least 2, check the successive reasons below x and the absence of all reasons at x. The two aims require assent to `DeterminationAt`. If x is absent at b, require denial of ancestry. If x is present at b, require assent to necessary concrete existence. If it is also without an actual ground, require assent to a necessary actual root. Giving no answer has lower maximum loss than either answer and the two aims permit all three for the following questions. Does x persist, before checking b? Is there a necessary actual root, after either answer about b alone? Does ancestry hold, after finding x at b alone?",
+  "lean_declaration": "TruthCore.Explanation.AncestrySearch.TerminalTest",
+  "definition_ids": [
+    "f7d841cf-9014-4651-803a-86144669a33c",
+    "5b19527d-9418-441e-820c-3c659ba7cb12",
+    "7aefc429-5425-44d6-8757-ec8bf55f17fb",
+    "179d4557-bda1-59c4-938a-b91e9974a27f",
+    "070437c5-bd65-46e9-958a-c6a2be5c0a0d",
+    "0671e02a-85d8-4a82-b733-898e4addd3c7",
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "1dff2d68-1348-5e7e-8ee7-248af63c8c53",
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
+    "a1b2e330-388f-4120-bc5c-969642317792",
+    "52352824-6be9-53c6-83d4-82fed9a08cbb",
+    "1b8baf77-84fa-5513-a138-7fa14840dd87",
+    "baddf770-36bf-542f-bb3c-2297342d5452",
+    "e1ff44df-ed97-5990-8424-1abd720f23ea",
+    "ec032589-8b71-4e5d-93b9-19812dc8579d",
+    "4585408e-9bf5-4452-969d-ee9028ca9f90",
+    "c5a0af88-1c8f-4c65-9777-6740a1541e53",
+    "4660e1f3-9ae8-4c25-8fa9-fd4624c2bb6f",
+    "425ae4bc-d5f0-4ebc-99b7-2645c947f497"
+  ],
+  "disambiguation_ids": [
+    "623ddbf6-9683-5361-bae4-e348a00ec680",
+    "7507d645-874d-5434-add8-2f49c2801d36"
+  ]
+}

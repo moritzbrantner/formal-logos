@@ -1,0 +1,10 @@
+{
+  "id": "11575fb3-1c47-49cf-a27c-ea8f5e84a4f4",
+  "label": "Test what a power requirement could add to the matched support comparison",
+  "subject_kind": "argument",
+  "subject_id": "c40b0275-3c05-49e1-8c00-d2984a0bfdbe",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "39a625e4-7838-485f-880d-1d7b4e93443f",
+  "note": "Test what a power requirement could add to the matched support comparison."
+}

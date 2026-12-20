@@ -1,0 +1,25 @@
+{
+  "id": "8eb9ca32-fccd-49fd-973c-73f8ccd00eb6",
+  "label": "Separate joint existence from stability and local uniqueness",
+  "paraphrase": "Analyst test. Check the loss of each premise in turn, including replacement and different roots. A chain can leave a populated world without any concrete root. A necessary individual can be a root here and grounded elsewhere.",
+  "lean_declaration": "TruthCore.Causality.RootCoexistence.Model.Tests",
+  "definition_ids": [
+    "216b85b7-a406-48c4-93af-da75caa05421",
+    "33c7ff2a-d838-4bc0-ae8f-92d6b7a4e43a",
+    "bbdf3dc3-d4ed-43d5-91ea-f1032c525e3c",
+    "9aa95dab-4e15-56e4-b9cf-8ad8aef87540",
+    "c57e2682-08e6-527e-950f-0fa0a7ff11ef",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "a1b2e330-388f-4120-bc5c-969642317792",
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
+    "52352824-6be9-53c6-83d4-82fed9a08cbb",
+    "1620ba7e-edb9-56c4-bd02-3ece55903b1c"
+  ],
+  "disambiguation_ids": [
+    "6e92c6e3-edf0-5d7e-b2b3-788b24b8b768",
+    "c529e8d3-43e3-53a8-a82f-3955e9815265",
+    "6f1d1395-7c1d-5bd5-a45d-03380857aed6",
+    "623ddbf6-9683-5361-bae4-e348a00ec680"
+  ]
+}

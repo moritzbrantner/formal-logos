@@ -1,0 +1,11 @@
+{
+  "id": "f962ea85-a8a8-4e91-b36e-9a80164c7712",
+  "label": "Compare all three answers across cases with a performance",
+  "argument_id": "d9c9463a-4f04-4ada-9a80-0eb59b4167b3",
+  "challenge_module": "TruthCore.Results.Explanation.InquiryPresence.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.InquiryPresence.Solution",
+  "theorem": "TruthCore.Results.Explanation.InquiryPresence.inquiry",
+  "comparator_config": "results/f962ea85-a8a8-4e91-b36e-9a80164c7712/comparator.json",
+  "status": "solution-present",
+  "description": "A correct answer does better than withholding judgment and better than the wrong answer. Where the claim holds in one case and fails in another no fixed answer does better than another in both cases. Apply the rule to the thought supplied by the performance and, given the representation premise, to the claim that the supplied predicate has a member."
+}

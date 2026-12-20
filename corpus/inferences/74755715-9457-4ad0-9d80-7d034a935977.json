@@ -1,0 +1,18 @@
+{
+  "id": "74755715-9457-4ad0-9d80-7d034a935977",
+  "label": "A necessary actual root from reasons for existence and the path premise (inference)",
+  "input_statement_ids": [
+    "dfee0762-9fc0-401b-bdec-11e74a3763d6",
+    "b0a92232-c0e9-4436-a4ed-86b76b131f83",
+    "769f6038-fcfa-481b-9262-c32582aba90b",
+    "9fbbce8d-452b-4321-851c-166f1d21dceb",
+    "82eeeb3c-b96d-5483-b1ac-f6059ff02211",
+    "ef6ba28b-9f42-4798-b939-69429cb34216",
+    "2aa97789-8e53-4662-9e37-3690fbfe19db"
+  ],
+  "output_statement_id": "d516423a-662c-4d37-b3b6-92d4635b787c",
+  "rule": "Select a minimal existence fact under paths of reasons and exclude its contingency and any actual concrete ground.",
+  "meaning": "Among the existence facts true at w that are contingent or are of concrete individuals, choose a minimal fact under paths of reasons of length at least one. The set contains the supplied contingent existence fact. If the chosen fact is contingent, its reason that carries its truth must be contingent too. An existence fact as reason contradicts minimality. Otherwise the producer premise gives a cause of esse whose existence fact is a reason for that reason. The cause is concrete, and factivity supplies the lower true existence fact. So the selected individual is concrete and exists throughout the accessible worlds by coherence and classical reasoning. Any actual concrete ground would give a lower existence fact by the path premise.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

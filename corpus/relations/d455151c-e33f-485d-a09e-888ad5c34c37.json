@@ -1,0 +1,10 @@
+{
+  "id": "d455151c-e33f-485d-a09e-888ad5c34c37",
+  "label": "Compare self identification and identifying the giver of esse",
+  "subject_kind": "argument",
+  "subject_id": "52a46c84-4412-454e-9668-3a48e73d5f4e",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "721c403d-0f4a-46c1-83da-6ce4c402127d",
+  "note": "Test whether identifying the giver of esse by description also identifies the subject as this giver."
+}

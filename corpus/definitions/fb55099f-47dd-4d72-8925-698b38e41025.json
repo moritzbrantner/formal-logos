@@ -1,0 +1,21 @@
+{
+  "id": "fb55099f-47dd-4d72-8925-698b38e41025",
+  "label": "A shared concrete recipient admitting descent at the first world",
+  "term": "A shared concrete recipient admitting descent at the first world",
+  "definition": "Some concrete individual at both worlds has a direct concrete ground in each and admits descent at the first. Descent means Lean `Acc` for existential grounding restricted to concrete individuals present there. Its two direct grounds may differ.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.SharedOrigins.Start",
+  "definition_ids": [
+    "f8948e28-b13a-5244-95f1-41a05cd4fff2",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "1b8baf77-84fa-5513-a138-7fa14840dd87",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "c57e2682-08e6-527e-950f-0fa0a7ff11ef",
+    "a1b2e330-388f-4120-bc5c-969642317792",
+    "58fee8ed-9b44-5399-95c8-5d239bea898d"
+  ],
+  "note": "Analyst formulation. Attribution deferred. See docs/notes/shared-origins.md. The criterion in `Profile.concrete` is a supplied predicate independent of the world. Its application remains open.",
+  "disambiguation_ids": [
+    "623ddbf6-9683-5361-bae4-e348a00ec680"
+  ]
+}

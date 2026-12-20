@@ -1,0 +1,12 @@
+{
+  "id": "179769fa-452f-408d-a514-67d814ca736d",
+  "label": "REALIZATION_LAW_3, threshold: something is realized and whatever is realized meets a standard",
+  "term": "realization law (ThresholdLaw)",
+  "basis": "stipulative",
+  "definition": "`ThresholdLaw V enough`: at every world w some candidate is realized, and every candidate realized at w meets the supplied standard `enough`. The supplied standard may itself depend on the order. Requiring maximality gives the same condition as REALIZATION_LAW_2. Realizing a candidate that fails the standard violates the law.",
+  "note": "Stipulative analyst notion (#2145, rival X1), attribution deferred. See docs/notes/abstract-value-foundation.md. Independently of the standard, with every candidate ranked below some candidate, an asymmetric order and at most one realized candidate at a world, whatever is realized is ranked below a candidate that is not realized there (law 3 of `ValueFoundationProfile`).",
+  "lean_declaration": "TruthCore.Explanation.AbstractValueFoundation.ThresholdLaw",
+  "definition_ids": [
+    "af6cdca4-77a2-4e26-bc43-d6a47b12fc3a"
+  ]
+}

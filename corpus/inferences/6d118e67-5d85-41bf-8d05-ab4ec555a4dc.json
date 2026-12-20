@@ -1,0 +1,10 @@
+{
+  "id": "6d118e67-5d85-41bf-8d05-ab4ec555a4dc",
+  "label": "Compare preference and judgment at fixed possession (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "79f4b1a8-d475-4f57-bacc-47140c9e77a8",
+  "rule": "Bound the two responses by the ends of the comparison",
+  "meaning": "The neutral attitude is below every attitude and the full response above every attitude in the weak order. A strict difference between any two puts the ends in strict order. Both leave possession unchanged. Giving all attitudes zero preserves the judgments.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

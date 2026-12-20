@@ -1,0 +1,10 @@
+{
+  "id": "82b2db11-7f18-4b2c-8f4c-47399f520cec",
+  "label": "Trace the companion through a record for the signal that need not guarantee it (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "e12e9635-7f12-4037-b003-abe6d5d8546a",
+  "rule": "Supply the signal, trace the contributor and change only the signal.",
+  "meaning": "At (0,0) offer the additional preference, the law, the common existence fact and, under the coded rule, code 0. Supply both rows and derive inclusion and necessary actual roothood in this table. At (0,1) every input remains true but the companion is missing. Trace the failure through any proposed derivation preserving truth. See docs/notes/signal-reason.md.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

@@ -1,0 +1,11 @@
+{
+  "id": "d846d2a4-9ac6-42d9-9afb-1336adab0f14",
+  "label": "Compare the signals of two roots at one receiver",
+  "argument_id": "43b075ca-1619-4947-8256-03f2719f1f97",
+  "challenge_module": "TruthCore.Results.Causality.PowerIndividuation.Challenge",
+  "solution_module": "TruthCore.Results.Causality.PowerIndividuation.Solution",
+  "theorem": "TruthCore.Results.Causality.PowerIndividuation.tests",
+  "comparator_config": "results/d846d2a4-9ac6-42d9-9afb-1336adab0f14/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation. See docs/notes/power-individuation.md."
+}

@@ -1,0 +1,34 @@
+{
+  "id": "05917a51-dfd2-4911-a60c-08c594994669",
+  "label": "Value and realization, with a comparison of reasons at the selected world",
+  "date": "2026-12-11",
+  "statement_ids": [
+    "262d3eda-9a05-42c5-b944-277bd11bf987",
+    "4896e084-a966-41cb-8a5d-55fdd3c0135c",
+    "608a262d-08fe-4dfd-9413-67e2ecf35b84",
+    "65805e5a-818a-49a0-ae3c-eba95724500f",
+    "6c6191dc-082d-4417-b675-b32d4fab4573",
+    "769f6038-fcfa-481b-9262-c32582aba90b",
+    "82eeeb3c-b96d-5483-b1ac-f6059ff02211",
+    "8828e960-a161-497d-b5ae-3e6d8608687e",
+    "9fbbce8d-452b-4321-851c-166f1d21dceb",
+    "b19ffd92-01bd-5c0b-9643-e7407137ea5e",
+    "ceeaa4a7-6974-4f80-b922-139c66a442b3"
+  ],
+  "kind": "countermodel",
+  "outcome": "succeeded",
+  "summary": "Analyst comparison for #2145. Under REALIZATION_LAW_1 with existence through realization, no individual is contingent. If every candidate is ranked below some candidate and the relation is asymmetric, this law realizes nothing and REALIZATION_LAW_2 is impossible on a nonempty frame. Under REALIZATION_LAW_2 with existence through realization, a member of every maximal candidate exists everywhere. The first result also tests contingent explanations at world false. Rows 9, 11 and 12 agree on having a reason for every contingent truth there and a contingent stop for which no reason carries its truth to every accessible world. Only the stop displayed in row 9 has an existence fact among its reasons. These fact models encode neither choice nor the value law. The second result gives a necessary concretum from coherence, global factivity and local well-foundedness, a contingent existence fact, a reason for each contingent existence fact that carries its truth, the producer premise and concreteness of causes of esse. Row 12 retains all but the producer premise and lacks a necessary concretum. Row 11 instead drops necessitation for contingent existence. Row 10 drops concreteness of causes. These are formal alternatives. I withhold a preference for a source that chooses on this test. Treating every reason as productive would assume the disputed step. The producer premise and the interpretation of a reason as the law require independent support. See docs/notes/abstract-value-foundation.md for the assessment, rejected arguments and revision conditions.",
+  "evidence": [
+    "af35091a-38ff-416d-8501-5f1c861bde05",
+    "4610af54-3df2-4b66-8241-a5a0034145b7"
+  ],
+  "blocker": "Open: a warrant for the producer premise that does not presuppose a concrete producer; a predicate for choice in the arena that could separate a root that chooses from a concrete root that does not; the bridge from the inclusive reading of underived to the statement 65805e5a-818a-49a0-ae3c-eba95724500f; control rows that delete existence coherence, factivity and well-foundedness; attribution of any version to an author.",
+  "workers": [
+    {
+      "role": "author",
+      "provider": "anthropic",
+      "model": "claude-fable-5-2",
+      "date": "2026-12-11"
+    }
+  ]
+}

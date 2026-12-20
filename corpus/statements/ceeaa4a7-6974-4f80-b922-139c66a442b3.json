@@ -1,0 +1,18 @@
+{
+  "id": "ceeaa4a7-6974-4f80-b922-139c66a442b3",
+  "label": "At w something not concrete causes the esse of every concretum existing at w",
+  "paraphrase": "RIVAL, analyst formulation, attribution deferred: the value foundation with an abstract bearer. At w some concretum exists, and some candidate p that is not concrete causes the esse of every concretum that exists at w (CAUSE_2 at esse). The proposed interpretation takes p to be a value principle. The motivation is to explain why concreta exist without taking an existing concretum as input. The formula requires neither that p exists at w nor any ranking, necessity, uniqueness or absence of choice. Law 6 contradicts the premise that all causes of esse are concrete. The conflict depends on that premise. Reading CONCRETE_AND_ABSTRACT_5 requires a bridge from causing to the ability to cause. Reading CONCRETE_AND_ABSTRACT_6 requires calibration of the supplied predicate to esse in re. Neither bridge follows here.",
+  "lean_declaration": "TruthCore.Explanation.AbstractValueFoundation.AbstractEsseSourceAt",
+  "definition_ids": [
+    "211a6432-8b8f-53ed-85e3-75173bb15b24",
+    "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
+    "179d4557-bda1-59c4-938a-b91e9974a27f"
+  ],
+  "disambiguation_ids": [
+    "00e0d443-eb39-56a3-9179-9c8852ca4a2b",
+    "623ddbf6-9683-5361-bae4-e348a00ec680"
+  ]
+}

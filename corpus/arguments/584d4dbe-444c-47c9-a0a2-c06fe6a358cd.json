@@ -1,0 +1,25 @@
+{
+  "id": "584d4dbe-444c-47c9-a0a2-c06fe6a358cd",
+  "label": "Compare the reasons for both signals as reports of harm change",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "f3c4f5e2-8c99-4cae-9b3d-3c6171db9db1",
+  "inference_ids": [
+    "4e400105-de27-4392-81c8-bd44efb04695"
+  ],
+  "meaning": "At one episode of pleasure the second distinct episode of suffering reverses the order. Apply `guidanceOfTracking` and `favouredIndividuated`. To test incomplete evidence, fill both sets to equality and then add a fresh episode of suffering. See docs/notes/signal-reason.md.",
+  "definition_ids": [
+    "071b24f0-ef72-4012-8c7d-ab3be3335961",
+    "35ab5a34-4c6a-4327-97a2-a739a4263257",
+    "45541b02-ec42-4bae-9d45-4c67d2902004",
+    "96f1dfe9-ff9f-41a1-aeec-37746dde1256",
+    "aaaad7b2-fd1c-49ad-ac0b-666763ef96df",
+    "abd8cfa4-1887-47d5-86cc-e0f6092e4ded",
+    "af6cdca4-77a2-4e26-bc43-d6a47b12fc3a",
+    "b28d7e04-694b-442b-a42b-65f39190956f",
+    "da7e9520-18d1-4514-8490-186e7b29a56d",
+    "fae7bbb8-931c-4a95-9f44-1d59921d1c83"
+  ],
+  "disambiguation_ids": [
+    "8430c7dc-2972-4f47-87a9-ce4676533cdf"
+  ]
+}

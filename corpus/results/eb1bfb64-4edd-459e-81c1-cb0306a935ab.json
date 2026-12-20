@@ -1,0 +1,11 @@
+{
+  "id": "eb1bfb64-4edd-459e-81c1-cb0306a935ab",
+  "label": "Loss of contributor supply gives transmission in every solution",
+  "argument_id": "dc2b8abd-84fb-4ae8-9a90-baa3aa1abeea",
+  "challenge_module": "TruthCore.Results.Causality.ExerciseAlternatives.Challenge",
+  "solution_module": "TruthCore.Results.Causality.ExerciseAlternatives.Solution",
+  "theorem": "TruthCore.Results.Causality.ExerciseAlternatives.contributionOfLoss",
+  "comparator_config": "results/eb1bfb64-4edd-459e-81c1-cb0306a935ab/comparator.json",
+  "status": "solution-present",
+  "description": "With the same bearer and exercise labels, a contributor cut that removes supply gives a nonempty path by pathOfLoss. Every solution marks the endpoint."
+}

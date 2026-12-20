@@ -1,0 +1,11 @@
+{
+  "id": "aad99fe8-8bb8-4e57-b9e4-b35662da6e29",
+  "label": "Eliminate the power assignment by testing for a shared individual",
+  "argument_id": "c40b0275-3c05-49e1-8c00-d2984a0bfdbe",
+  "challenge_module": "TruthCore.Results.Logic.DetectorReturn.Challenge",
+  "solution_module": "TruthCore.Results.Logic.DetectorReturn.Solution",
+  "theorem": "TruthCore.Results.Logic.DetectorReturn.criterion",
+  "comparator_config": "results/aad99fe8-8bb8-4e57-b9e4-b35662da6e29/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst diagnostic. Attribution deferred. See docs/notes/detector-return.md."
+}

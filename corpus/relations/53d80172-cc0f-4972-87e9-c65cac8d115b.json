@@ -1,0 +1,10 @@
+{
+  "id": "53d80172-cc0f-4972-87e9-c65cac8d115b",
+  "label": "Test excluded middle via the uniform existence inference",
+  "subject_kind": "argument",
+  "subject_id": "6f475e74-ac31-415a-88ec-20a62b0b5f59",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "ee4ab504-c8fe-59bc-bc96-7cbeefed6410",
+  "note": "The ten other inputs of 5cfae543 imply the existence conclusion uniformly on all two candidate interpretations with one world and one respect if and only if general excluded middle holds."
+}

@@ -1,0 +1,10 @@
+{
+  "id": "6bb1bed6-44ca-4550-9d03-dc5e313bf924",
+  "label": "Compare an exercised contributor with the same record in reserve (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "f8f300af-3839-4e1e-820c-745f0ac271d1",
+  "rule": "Keep the groups and occurrences fixed and compare two assignments of exercise",
+  "meaning": "The record with existence as enabler remains exercised in both rows and supplies the exercise after the cut. In one row only, the second record for that exercise uses existence as contributor and is exercised as well. The comparison uses distinct PLG presentations and leaves the interpretation of the records open.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

@@ -1,0 +1,22 @@
+{
+  "id": "a9eed088-7f37-401f-8b50-44dc5315a554",
+  "label": "A path of grounds followed by reasons between actual roots",
+  "term": "arrow between actual roots through grounds and reasons",
+  "definition": "Let r and s be actual concrete roots of the selected grounding relation at w. There is an arrow from r to s if and only if some actual concrete y has r as a ground ancestor at w and a path of one or more reasons at w leads from the existence fact of y to that of s. The first path can have length zero, with r equal to y. The same y occurs at the end of one path and the start of the other.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Explanation.RootAlternation.links",
+  "definition_ids": [
+    "a1b2e330-388f-4120-bc5c-969642317792",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "52352824-6be9-53c6-83d4-82fed9a08cbb",
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "179d4557-bda1-59c4-938a-b91e9974a27f",
+    "1dff2d68-1348-5e7e-8ee7-248af63c8c53",
+    "2665e6cb-6cec-4185-a290-ee7f37f662b3"
+  ],
+  "disambiguation_ids": [
+    "623ddbf6-9683-5361-bae4-e348a00ec680"
+  ],
+  "note": "Analyst construction, attribution deferred. The graph itself assumes no order or production and no transmission from grounds to reasons. See docs/notes/root-alternation.md."
+}

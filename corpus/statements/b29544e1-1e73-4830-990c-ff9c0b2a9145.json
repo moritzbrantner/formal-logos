@@ -1,0 +1,11 @@
+{
+  "id": "b29544e1-1e73-4830-990c-ff9c0b2a9145",
+  "label": "Existence follows membership in a realized candidate",
+  "paraphrase": "OPEN analyst premise. An individual exists at a world exactly when it belongs to some candidate realized there.",
+  "lean_declaration": "TruthCore.Explanation.AbstractValueFoundation.ExistenceThroughRealization",
+  "definition_ids": [
+    "af6cdca4-77a2-4e26-bc43-d6a47b12fc3a",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "fb2e89e1-96de-45f2-8e7b-0c5341f13e8c"
+  ]
+}

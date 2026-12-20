@@ -1,0 +1,11 @@
+{
+  "id": "4db75e7e-f4ae-4121-b892-919968301212",
+  "label": "Compare two input policies on the same records for existence",
+  "argument_id": "67b858a6-181f-406a-817f-2256c37bee65",
+  "challenge_module": "TruthCore.Results.Explanation.JointExistence.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.JointExistence.Solution",
+  "theorem": "TruthCore.Results.Explanation.JointExistence.comparison",
+  "comparator_config": "results/4db75e7e-f4ae-4121-b892-919968301212/comparator.json",
+  "status": "solution-present",
+  "description": "Check a closed account and contributor derivation for 2 with left input 0 alone. The requirement on missing inputs excludes a derivation including enablers at every contingent existence fact. With right input 0 also permitted, construct the derivation at 2. See docs/notes/joint-existence.md."
+}

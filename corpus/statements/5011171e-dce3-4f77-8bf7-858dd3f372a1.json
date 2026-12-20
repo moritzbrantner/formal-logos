@@ -1,0 +1,12 @@
+{
+  "id": "5011171e-dce3-4f77-8bf7-858dd3f372a1",
+  "label": "A common assignment for all outcomes preserved under additions to the roster",
+  "paraphrase": "One assignment of PowerFor works everywhere for all roster conditions preserved by adding individuals exactly when each roster accessible from any world and adding anyone new has an extension accessible from that same world with an individual from it. The extension can be the roster itself. The expanded example admits such an assignment but fails the test for the detector without the third individual.",
+  "lean_declaration": "TruthCore.Logic.DetectorReturn.Extensions",
+  "definition_ids": [
+    "8b7a7509-586a-4106-8d74-d01d3ba1519f",
+    "bf7eddca-8291-4744-8470-379babcd7781",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d"
+  ]
+}

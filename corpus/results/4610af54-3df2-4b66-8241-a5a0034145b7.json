@@ -1,0 +1,11 @@
+{
+  "id": "4610af54-3df2-4b66-8241-a5a0034145b7",
+  "label": "A necessary concretum, from exercises that explain contingent existence",
+  "argument_id": "b843d79e-e5e6-4b29-b55c-a1bbd2b6b8b3",
+  "challenge_module": "TruthCore.Results.Explanation.AbstractValueFoundation.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.AbstractValueFoundation.Solution",
+  "theorem": "TruthCore.Results.Explanation.AbstractValueFoundation.necessaryConcreteOfExercises",
+  "comparator_config": "results/4610af54-3df2-4b66-8241-a5a0034145b7/comparator.json",
+  "status": "solution-present",
+  "description": "Conditional support for a necessary concretum in the supplied profile. Given global coherence and factivity, well-founded reasons at w, for each contingent existence fact there a reason that carries its truth, the producer premise, concrete causes of esse and a contingent existence fact at w, the proof obtains a producer whose existence fact holds and is not contingent. Coherence transfers this to existence at w and every accessible world. Row 9 witnesses the premises with choice unspecified. The intended CONCRETE_AND_ABSTRACT_6 interpretation requires separate calibration. The argument supplies no independent warrant for the producer premise."
+}

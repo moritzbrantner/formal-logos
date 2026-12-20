@@ -1,0 +1,10 @@
+{
+  "id": "e91f45ff-f729-4d82-89b4-657eb7b0efd4",
+  "label": "Test whether grasp of an answer requires its truth",
+  "subject_kind": "argument",
+  "subject_id": "b06ed7ab-1353-405b-935e-4e972369f445",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "d41af47e-4252-4843-875c-f4a3cfc6d260",
+  "note": "Test the step from grasp of some content to correct grasp about the same bearer."
+}

@@ -1,0 +1,63 @@
+# Analyst formulations for #143. Attribution deferred.
+[batch]
+vocab = "TruthCore.Causality.DeterminationIdentity"
+results = "TruthCore.Results.Causality.DeterminationIdentity"
+
+[[statement]]
+id = "16b097f4-b5f6-4d87-8743-f8bcdc2fd99f"
+label = "Each attribution of a real determination is stable under double negation"
+lean = "StableFacts"
+definitions = ["74dd6a88-d5fe-469f-bb74-5e4582bb6eff", "3aba5f19-f48d-50db-bc57-93ba2e99f845"]
+disambiguations = []
+paraphrase = "Open analyst premise. For each individual and real determination, double negation of the attribution implies the attribution."
+
+[[argument]]
+id = "0edc273e-4014-4144-b47e-464293b5103e"
+label = "Stable real determinations that individuate give stable identity"
+theorem = "byDeterminations"
+premises = ["abe615df-25ae-5aa9-8611-140ca98ae522", "16b097f4-b5f6-4d87-8743-f8bcdc2fd99f"]
+conclusion = "aede33f4-7c3e-4bd4-a0c9-87bee7576651"
+axioms = []
+rule = "Transport each determination in both directions"
+meaning = "Given the double negation of equality, each determination of one individual holds of the other under double negation. Stability gives the same real determinations in both directions. Apply identity of real indiscernibles."
+description = "Analyst formulation for #143. Attribution deferred. See docs/notes/root-judgment.md."
+
+[[statement]]
+id = "d114e343-44da-4b13-8d38-6b12046c517a"
+label = "Stable identity is compatible with two first movers sharing all real determinations"
+lean = "Plurality"
+definitions = ["a7904c82-eef8-58e4-ac7c-0bb93374cb43", "74dd6a88-d5fe-469f-bb74-5e4582bb6eff", "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1", "16cf8319-84c7-5e24-9d18-5942b99c2e67", "18945900-2de0-5040-bdab-26268f257684", "211a6432-8b8f-53ed-85e3-75173bb15b24", "365e2a20-269f-5f0b-ac67-913e8ff5662a", "3aba5f19-f48d-50db-bc57-93ba2e99f845", "486bb45e-c4a2-5ba5-8b12-498a24eb1678", "53b02c11-a28b-57c2-8d2e-7e013893db7e", "5766de66-8a37-5b04-aa65-9eec53319f50", "5b414b22-7114-4bda-a66f-6233bcd900b9", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72", "65e38ffa-5a1c-55d0-935c-6538d843b780", "9037ecf3-b8f9-5646-bb99-172037dfce21", "956247e3-ca78-5f54-a8b1-6e725735c754", "98ac7aa1-54cb-553c-826b-2a69257f6cbe", "9969dfc2-1f2e-50be-b5e6-1f9cd402c7a6", "9fc4d899-6e47-5537-902d-65606751da68", "a1b2e330-388f-4120-bc5c-969642317792", "a2a8de58-42e0-5481-b7fb-848ae8602036", "ad844320-77ce-5786-96d7-4b02f874269d", "b5ac268c-7497-5780-a154-3f84c34ac709", "bd53bfc6-708a-50ce-9307-1d6662f4ce2f", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "c19faf56-0908-5e6e-8c39-ccba40dce5d1", "c57e2682-08e6-527e-950f-0fa0a7ff11ef", "cc4cc264-0d8f-58d9-b718-cc6684fedb7d", "cfadc1f4-dd30-5f4f-a336-a0b9c1b1182d", "d634b5ce-4e32-4e9e-8add-464fd0d07fea", "eaefcc0d-d2b8-56e3-af67-6144ccec10b4", "efe8fb80-81fc-51c1-89d0-414338fcfe96", "f1457903-8e70-48ec-8263-c5d36a0e740d", "fc6f0e12-470f-5717-8c5b-ece7a450fe59", "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168"]
+disambiguations = ["a59fd0ac-f276-528d-8dc3-c3eddd331ac7", "002f42cb-3015-5644-80b3-d408538394e6", "00e0d443-eb39-56a3-9179-9c8852ca4a2b", "1795a62e-f78b-5f5b-94e7-9e7490824811", "205a39c3-915d-5fe4-8076-a9ff91329e08", "34ddfede-ff4d-59ad-9882-4bcb490df9bb", "3b0d67c5-59e4-5556-a728-26bd567f0fb1", "42948082-5c8f-5dfb-b762-5feb8e6a6fb4", "4822a4f5-a93b-52dc-855a-00b7d57928d5", "4b02d34a-9226-5009-9ac2-3b52f4222b21", "567c3e74-9514-52d9-b3b6-f5a3af078784", "6e92c6e3-edf0-5d7e-b2b3-788b24b8b768", "6f1d1395-7c1d-5bd5-a45d-03380857aed6", "7507d645-874d-5434-add8-2f49c2801d36", "79644a0a-db5b-5497-bb47-9f96d14cdae7", "83264cf5-01fe-52fc-9a00-eeb024f6496e", "89e123bb-17d4-5c95-917f-8b1196e38b96", "92df85d7-aae7-57ac-b84e-3780ade842f1", "9403807f-f7d4-5ce8-a8ba-ca53ed932959", "b1640e51-d7d4-5a80-9992-29fa1ded8048", "b9adce48-6b86-5f58-b2ea-b25f51c70cbd", "be54be36-3ce8-53f9-8168-50d1114e6c76", "c529e8d3-43e3-53a8-a82f-3955e9815265", "d16b94fa-886f-54f3-85a3-7fc0c43d2b58", "dba7b1de-f3a0-57af-9af9-b2a4da3136fa", "dc9c0a1b-1759-5b1c-9ab9-ee7bea8847b7"]
+paraphrase = "On the bare plurality interpretation of 1a0e16f7 the two first movers have the same real determinations. Identity is stable on this domain. The conditional description inference holds for the domain."
+
+[[argument]]
+id = "9cccae82-ad7b-4460-bc05-a3d69c35a418"
+label = "Test stable identity in the bare plurality interpretation"
+theorem = "plurality"
+sense_mixing_control = true
+premises = []
+conclusion = "d114e343-44da-4b13-8d38-6b12046c517a"
+axioms = []
+rule = "Reuse bareRival and identityBoundary"
+meaning = "The finite domain has decidable equality and each determination is settled. Apply the result for this domain while keeping the two distinct first movers."
+description = "Analyst formulation for #143. Attribution deferred. See docs/notes/root-judgment.md."
+
+[[relation]]
+id = "07d1e72a-1026-4103-b059-0eccd3a19e5e"
+label = "Test stable identity on the bare plurality domain"
+subject_kind = "argument"
+subject_id = "9cccae82-ad7b-4460-bc05-a3d69c35a418"
+predicate = "tests"
+object_kind = "statement"
+object_id = "aede33f4-7c3e-4bd4-a0c9-87bee7576651"
+note = "The application is a conditional inference on the domain. No satisfaction of its causal premises by the first movers is assumed."
+
+[[relation]]
+id = "0c67785e-b581-4159-819c-ddbe22828260"
+label = "Test individuation of real indiscernibles on the bare plurality domain"
+subject_kind = "argument"
+subject_id = "9cccae82-ad7b-4460-bc05-a3d69c35a418"
+predicate = "tests"
+object_kind = "statement"
+object_id = "abe615df-25ae-5aa9-8611-140ca98ae522"
+note = "The application is a conditional inference on the domain. No satisfaction of its causal premises by the first movers is assumed."

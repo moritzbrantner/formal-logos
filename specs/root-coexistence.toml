@@ -1,0 +1,96 @@
+[batch]
+vocab = "TruthCore.Causality.RootCoexistence"
+results = "TruthCore.Results.Causality.RootCoexistence"
+
+[[statement]]
+id = "26d6b671-9886-4dd8-8de2-8b88c0531828"
+label = "Exactly one concrete root at each accessible world"
+lean = "Local"
+definitions = ["216b85b7-a406-48c4-93af-da75caa05421", "9aa95dab-4e15-56e4-b9cf-8ad8aef87540", "c57e2682-08e6-527e-950f-0fa0a7ff11ef", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "f1457903-8e70-48ec-8263-c5d36a0e740d", "a1b2e330-388f-4120-bc5c-969642317792", "52352824-6be9-53c6-83d4-82fed9a08cbb"]
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680", "6e92c6e3-edf0-5d7e-b2b3-788b24b8b768", "c529e8d3-43e3-53a8-a82f-3955e9815265", "6f1d1395-7c1d-5bd5-a45d-03380857aed6"]
+paraphrase = "Analyst premise. For each world v accessible from w there is exactly one concrete individual at v with no concrete ground at v. Different worlds may have different roots."
+
+[[statement]]
+id = "3325b2bb-5021-4bb1-8a8e-2bfb2acb75a3"
+label = "A concrete root remains a root wherever it exists among accessible worlds"
+lean = "Stable"
+definitions = ["33c7ff2a-d838-4bc0-ae8f-92d6b7a4e43a", "c57e2682-08e6-527e-950f-0fa0a7ff11ef", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "f1457903-8e70-48ec-8263-c5d36a0e740d", "a1b2e330-388f-4120-bc5c-969642317792", "52352824-6be9-53c6-83d4-82fed9a08cbb"]
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680", "6e92c6e3-edf0-5d7e-b2b3-788b24b8b768", "c529e8d3-43e3-53a8-a82f-3955e9815265", "6f1d1395-7c1d-5bd5-a45d-03380857aed6"]
+paraphrase = "Analyst premise. If an individual is a concrete root at w or at an accessible world it is a concrete root at each world accessible from w where it exists. This does not require the individual to exist at any further world."
+
+[[statement]]
+id = "78da0e12-97ab-4965-b0e7-21a777fd2719"
+label = "A root here and a root at an accessible world can exist together"
+lean = "Together"
+definitions = ["bbdf3dc3-d4ed-43d5-91ea-f1032c525e3c", "c57e2682-08e6-527e-950f-0fa0a7ff11ef", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "f1457903-8e70-48ec-8263-c5d36a0e740d", "a1b2e330-388f-4120-bc5c-969642317792", "52352824-6be9-53c6-83d4-82fed9a08cbb"]
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680", "6e92c6e3-edf0-5d7e-b2b3-788b24b8b768", "c529e8d3-43e3-53a8-a82f-3955e9815265", "6f1d1395-7c1d-5bd5-a45d-03380857aed6"]
+paraphrase = "Analyst premise. For each concrete root at w and each concrete root at a world accessible from w, some world accessible from w contains both individuals. The world can depend on the pair. Neither individual is required to remain a root there."
+
+[[statement]]
+id = "f829bfda-9f0e-4663-9d93-8a74cd8453a3"
+label = "Exact conditions for the same individual to remain a root"
+lean = "Comparison"
+definitions = ["216b85b7-a406-48c4-93af-da75caa05421", "33c7ff2a-d838-4bc0-ae8f-92d6b7a4e43a", "bbdf3dc3-d4ed-43d5-91ea-f1032c525e3c", "9aa95dab-4e15-56e4-b9cf-8ad8aef87540", "c57e2682-08e6-527e-950f-0fa0a7ff11ef", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "f1457903-8e70-48ec-8263-c5d36a0e740d", "a1b2e330-388f-4120-bc5c-969642317792", "38b92bb6-33ae-5817-85c6-b5a1afa63bd1", "52352824-6be9-53c6-83d4-82fed9a08cbb", "1620ba7e-edb9-56c4-bd02-3ece55903b1c"]
+disambiguations = ["6e92c6e3-edf0-5d7e-b2b3-788b24b8b768", "c529e8d3-43e3-53a8-a82f-3955e9815265", "6f1d1395-7c1d-5bd5-a45d-03380857aed6", "623ddbf6-9683-5361-bae4-e348a00ec680"]
+paraphrase = "Analyst test. Given a unique concrete root here and a unique one at each accessible world, stability of root status and possible joint existence are together equivalent to the claim that one individual is a root here and at each accessible world. Under stability, possible joint existence is equivalent to the existence of the actual root at every accessible world."
+
+[[statement]]
+id = "8eb9ca32-fccd-49fd-973c-73f8ccd00eb6"
+label = "Separate joint existence from stability and local uniqueness"
+lean = "Model.Tests"
+definitions = ["216b85b7-a406-48c4-93af-da75caa05421", "33c7ff2a-d838-4bc0-ae8f-92d6b7a4e43a", "bbdf3dc3-d4ed-43d5-91ea-f1032c525e3c", "9aa95dab-4e15-56e4-b9cf-8ad8aef87540", "c57e2682-08e6-527e-950f-0fa0a7ff11ef", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "f1457903-8e70-48ec-8263-c5d36a0e740d", "a1b2e330-388f-4120-bc5c-969642317792", "38b92bb6-33ae-5817-85c6-b5a1afa63bd1", "52352824-6be9-53c6-83d4-82fed9a08cbb", "1620ba7e-edb9-56c4-bd02-3ece55903b1c"]
+disambiguations = ["6e92c6e3-edf0-5d7e-b2b3-788b24b8b768", "c529e8d3-43e3-53a8-a82f-3955e9815265", "6f1d1395-7c1d-5bd5-a45d-03380857aed6", "623ddbf6-9683-5361-bae4-e348a00ec680"]
+paraphrase = "Analyst test. Check the loss of each premise in turn, including replacement and different roots. A chain can leave a populated world without any concrete root. A necessary individual can be a root here and grounded elsewhere."
+
+[[argument]]
+id = "3b21047d-32d4-462e-aa21-f7846436035e"
+label = "Derive necessary existence of an actual root through possible joint existence"
+theorem = "necessary"
+premises = ["dc397705-d727-419e-92f9-65d44e1ff15d", "26d6b671-9886-4dd8-8de2-8b88c0531828", "3325b2bb-5021-4bb1-8a8e-2bfb2acb75a3", "78da0e12-97ab-4965-b0e7-21a777fd2719"]
+conclusion = "d516423a-662c-4d37-b3b6-92d4635b787c"
+axioms = []
+rule = "Compare two roots where both individuals exist"
+meaning = "At a world where both exist they remain roots. Uniqueness there identifies them, so the actual root exists at each accessible world."
+description = "Analyst formulation. See docs/notes/root-coexistence.md."
+
+[[argument]]
+id = "55de7c37-c8a1-4340-ac66-04456366f334"
+label = "Compare necessary existence and continued absence of concrete grounds"
+theorem = "comparison"
+premises = []
+conclusion = "f829bfda-9f0e-4663-9d93-8a74cd8453a3"
+axioms = []
+rule = "Apply local uniqueness at each accessible world"
+meaning = "Use the same root for both witnesses in one direction. For the other direction apply stability to the individual present throughout."
+description = "Analyst formulation. See docs/notes/root-coexistence.md."
+
+[[relation]]
+id = "6855f8b5-4548-4409-91a8-42f06be92749"
+label = "Compare necessary existence and continued absence of concrete grounds"
+subject_kind = "argument"
+subject_id = "55de7c37-c8a1-4340-ac66-04456366f334"
+predicate = "tests"
+object_kind = "statement"
+object_id = "d516423a-662c-4d37-b3b6-92d4635b787c"
+note = "Test a condition for necessary existence of an actual concrete root."
+
+[[argument]]
+id = "5e12138a-1429-44db-9595-d5405256af6c"
+label = "Test replacement and changes of root in the same vocabulary"
+theorem = "tests"
+premises = []
+conclusion = "8eb9ca32-fccd-49fd-973c-73f8ccd00eb6"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Compare concrete populations and their incoming grounds"
+meaning = "Consider disjoint populations, several roots, an individual grounded in only one world, an empty world and a chain of grounds."
+description = "Analyst formulation. See docs/notes/root-coexistence.md."
+
+[[relation]]
+id = "6a2a868d-61e4-4603-be29-1de6264633ad"
+label = "Test replacement and changes of root in the same vocabulary"
+subject_kind = "argument"
+subject_id = "5e12138a-1429-44db-9595-d5405256af6c"
+predicate = "tests"
+object_kind = "statement"
+object_id = "d516423a-662c-4d37-b3b6-92d4635b787c"
+note = "Test a condition for necessary existence of an actual concrete root."

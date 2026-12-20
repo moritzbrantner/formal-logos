@@ -1,0 +1,10 @@
+{
+  "id": "1cbb6c2c-d219-42a7-81cb-ae2091991b1e",
+  "label": "Check the belief of a subject retaining the compatible accounts (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "63ee0795-8871-4b48-971d-3cf622db482b",
+  "rule": "Compare the maximum losses of all three responses on the surviving accounts.",
+  "meaning": "The subject admits exactly the compatible accounts as belief alternatives. In the fixed pair the persistence account always survives. When both survive, each categorical answer is wrong on one of them. A favorable consideration can remain when the subject believes neither answer.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

@@ -1,0 +1,11 @@
+{
+  "id": "ff0e5705-cba9-4dee-b8f4-e678d3b45d56",
+  "label": "Test all roster conditions preserved by adding individuals",
+  "argument_id": "3a2d1b0c-2edc-438d-8470-c9eab68650bd",
+  "challenge_module": "TruthCore.Results.Logic.DetectorReturn.Challenge",
+  "solution_module": "TruthCore.Results.Logic.DetectorReturn.Solution",
+  "theorem": "TruthCore.Results.Logic.DetectorReturn.extensions",
+  "comparator_config": "results/ff0e5705-cba9-4dee-b8f4-e678d3b45d56/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst diagnostic. Attribution deferred. See docs/notes/detector-return.md."
+}

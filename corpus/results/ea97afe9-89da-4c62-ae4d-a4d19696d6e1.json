@@ -1,0 +1,11 @@
+{
+  "id": "ea97afe9-89da-4c62-ae4d-a4d19696d6e1",
+  "label": "Test four omissions from the compactness argument for a maximum",
+  "argument_id": "9eaeda33-4a25-40df-9471-c26dc4f5d7d6",
+  "challenge_module": "TruthCore.Results.Causality.CompactGrades.Challenge",
+  "solution_module": "TruthCore.Results.Causality.CompactGrades.Solution",
+  "theorem": "TruthCore.Results.Causality.CompactGrades.failures",
+  "comparator_config": "results/ea97afe9-89da-4c62-ae4d-a4d19696d6e1/comparator.json",
+  "status": "solution-present",
+  "description": "The models test logical sufficiency only. See docs/notes/compact-grades.md."
+}

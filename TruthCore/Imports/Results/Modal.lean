@@ -61,6 +61,7 @@ public import TruthCore.Results.Modal.OptimalCreationChoice.Solution
 public import TruthCore.Results.Modal.PastSeriality.Solution
 public import TruthCore.Results.Modal.PopulationClosureExactImpliesAmalgamation.Solution
 public import TruthCore.Results.Modal.PopulationClosureSeparation.Solution
+public import TruthCore.Results.Modal.PopulationRequirements.Solution
 public import TruthCore.Results.Modal.PossibilityTransfer.Solution
 public import TruthCore.Results.Modal.PossibleImpossibility.Solution
 public import TruthCore.Results.Modal.ProbabilityUnderdetermination.Solution

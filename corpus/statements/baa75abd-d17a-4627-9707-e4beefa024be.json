@@ -1,0 +1,15 @@
+{
+  "id": "baa75abd-d17a-4627-9707-e4beefa024be",
+  "label": "Open sets of individuals below a fixed individual in esse",
+  "paraphrase": "Analyst premise. For every individual y the set of all x such that y is more in esse than x belongs to the supplied family of open sets.",
+  "lean_declaration": "TruthCore.Causality.CompactGrades.OpenBelow",
+  "definition_ids": [
+    "9f9a1da2-931f-4ca5-a11e-6b067d53d90f",
+    "5766de66-8a37-5b04-aa65-9eec53319f50",
+    "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72"
+  ],
+  "disambiguation_ids": [
+    "d16b94fa-886f-54f3-85a3-7fc0c43d2b58",
+    "dba7b1de-f3a0-57af-9af9-b2a4da3136fa"
+  ]
+}

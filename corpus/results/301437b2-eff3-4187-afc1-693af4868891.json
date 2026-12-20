@@ -1,0 +1,11 @@
+{
+  "id": "301437b2-eff3-4187-afc1-693af4868891",
+  "label": "Actuality implies being from evidence of participation by each bearer",
+  "argument_id": "6171665c-4df5-4850-b58a-244b82514ef3",
+  "challenge_module": "TruthCore.Results.Logic.BearerEvidence.Challenge",
+  "solution_module": "TruthCore.Results.Logic.BearerEvidence.Solution",
+  "theorem": "TruthCore.Results.Logic.BearerEvidence.being",
+  "comparator_config": "results/301437b2-eff3-4187-afc1-693af4868891/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation. Attribution deferred. See docs/notes/bearer-evidence.md."
+}

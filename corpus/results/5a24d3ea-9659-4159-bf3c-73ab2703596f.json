@@ -1,0 +1,11 @@
+{
+  "id": "5a24d3ea-9659-4159-bf3c-73ab2703596f",
+  "label": "Derive a maximum at esse from compactness and open lower sets",
+  "argument_id": "215321f9-f216-468b-8ab3-6d93224b2af2",
+  "challenge_module": "TruthCore.Results.Causality.CompactGrades.Challenge",
+  "solution_module": "TruthCore.Results.Causality.CompactGrades.Solution",
+  "theorem": "TruthCore.Results.Causality.CompactGrades.maximal",
+  "comparator_config": "results/5a24d3ea-9659-4159-bf3c-73ab2703596f/comparator.json",
+  "status": "solution-present",
+  "description": "Applies at esse alone. The higher individual is in act by the comparison premise. See docs/notes/compact-grades.md."
+}

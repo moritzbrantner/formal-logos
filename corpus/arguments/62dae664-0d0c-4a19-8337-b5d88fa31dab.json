@@ -12,6 +12,7 @@
   ],
   "meaning": "Excluded middle decides whether the cause c is x itself. If it is, x's being in act in r is c's. If not, the strict comparative (STMT-CAUSE-OF-QUALITY-IN-ANOTHER-IS-MORE-SUCH) makes c more r than x (MORE_1), and STMT-MORE-SUCH-HAS-THE-PERFECTION gives that c is in act in r. Together with the previous argument this factors the existing four-premise derivation PERFECTION-PREEXISTENCE-FROM-CAUSAL-TRANSFER through respect-wise containment: the containment premise is the hinge between the Aristotelian comparative pair and q.4 a.2. All premises except excluded middle stay open.",
   "definition_ids": [
+    "13580a14-a567-446f-a3a9-989964217a1d",
     "5cbd5a0a-9055-4b69-af39-bd0bff1279fd",
     "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
     "211a6432-8b8f-53ed-85e3-75173bb15b24",

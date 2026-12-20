@@ -1,0 +1,13 @@
+{
+  "challenge_module": "TruthCore.Results.Explanation.AncestryExceptions.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.AncestryExceptions.Solution",
+  "theorem_names": [
+    "TruthCore.Results.Explanation.AncestryExceptions.ofUniversal"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}

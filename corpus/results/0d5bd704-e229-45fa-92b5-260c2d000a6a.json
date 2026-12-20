@@ -1,0 +1,11 @@
+{
+  "id": "0d5bd704-e229-45fa-92b5-260c2d000a6a",
+  "label": "Check the ranking consequences in the original arena",
+  "argument_id": "8c3f8b28-4cb4-4e19-8e4f-80ce4d84eb90",
+  "challenge_module": "TruthCore.Results.Logic.FoundationPreference.Challenge",
+  "solution_module": "TruthCore.Results.Logic.FoundationPreference.Solution",
+  "theorem": "TruthCore.Results.Logic.FoundationPreference.ranking",
+  "comparator_config": "results/0d5bd704-e229-45fa-92b5-260c2d000a6a/comparator.json",
+  "status": "solution-present",
+  "description": "Direct corollary of the original comparisons. This checks the ranking alone and adds no independent support for the criterion."
+}

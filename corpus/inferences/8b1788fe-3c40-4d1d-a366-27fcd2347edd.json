@@ -1,0 +1,10 @@
+{
+  "id": "8b1788fe-3c40-4d1d-a366-27fcd2347edd",
+  "label": "Test which standards can fit under a loss on other reasons (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "c93477ad-ed24-43af-81a2-e806d2ce659d",
+  "rule": "Hold the standard fixed across exercises with equal outcome",
+  "meaning": "A strict gain on the other criteria then improves the pair. If `Loss` fails, some admitted assessment has no such gain, so a constant standard fits when the operation performed is available.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

@@ -1,0 +1,13 @@
+{
+  "id": "5e498589-a0e1-4c33-9ce2-aff5546b0f1c",
+  "label": "No return from the bridge to efficient causes and a ban on mutual causation (inference)",
+  "input_statement_ids": [
+    "e0088de9-28eb-533c-a1e7-662f780cc0e2",
+    "0566122f-9b0c-5325-9d4c-335bcd7124e0"
+  ],
+  "output_statement_id": "8aa21d70-1e89-445e-b8c5-7ed093f7adf9",
+  "rule": "Apply the efficiency bridge to both causal claims",
+  "meaning": "The distinct cause of esse and any cause of a perfection going back to it would be efficient causes of each other. The prohibition covers even two different respects.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

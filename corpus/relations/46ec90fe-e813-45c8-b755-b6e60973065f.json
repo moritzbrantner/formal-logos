@@ -1,0 +1,10 @@
+{
+  "id": "46ec90fe-e813-45c8-b755-b6e60973065f",
+  "label": "Test local token coverage with the same detector and initial bearer",
+  "subject_kind": "result",
+  "subject_id": "34ae8b91-abfa-40bd-8fe0-8ea097944e4e",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "608a262d-08fe-4dfd-9413-67e2ecf35b84",
+  "note": "Test local token coverage with the same detector and initial bearer."
+}

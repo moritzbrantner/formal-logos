@@ -1,0 +1,10 @@
+{
+  "id": "49efae75-0ccb-45c1-9042-0071dafc75e5",
+  "label": "Substitution under a population bound tests a necessary concrete individual",
+  "subject_kind": "argument",
+  "subject_id": "8a2e78ac-7fcf-4249-89b8-0bc39dfd9bce",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "b19ffd92-01bd-5c0b-9643-e7407137ea5e",
+  "note": "The examples separate common membership from presence in every realized population."
+}

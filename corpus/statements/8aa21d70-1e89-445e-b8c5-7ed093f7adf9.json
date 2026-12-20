@@ -1,0 +1,18 @@
+{
+  "id": "8aa21d70-1e89-445e-b8c5-7ed093f7adf9",
+  "label": "No recipient gives a perfection it has back to the universal CAUSE_2 of its esse",
+  "paraphrase": "Open analyst premise. Suppose c causes the esse of every other bearer of esse. For any distinct x whose esse c causes and any respect r in which x is in act, x does not cause c to be in act in r. The respect may be esse. This uses CAUSE_2 throughout. It says nothing about a pair lacking such a c, and asserts no instance of such a source.",
+  "lean_declaration": "TruthCore.Causality.PerfectionReturn.NoReturn",
+  "definition_ids": [
+    "211a6432-8b8f-53ed-85e3-75173bb15b24",
+    "c19faf56-0908-5e6e-8c39-ccba40dce5d1",
+    "5cbd5a0a-9055-4b69-af39-bd0bff1279fd",
+    "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",
+    "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
+    "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1"
+  ],
+  "disambiguation_ids": [
+    "dba7b1de-f3a0-57af-9af9-b2a4da3136fa",
+    "00e0d443-eb39-56a3-9179-9c8852ca4a2b"
+  ]
+}

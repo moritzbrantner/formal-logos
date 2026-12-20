@@ -1,0 +1,10 @@
+{
+  "id": "5ad62b3f-1fb1-4827-946d-cbb25c3510e7",
+  "label": "Test inspection with variable membership",
+  "subject_kind": "argument",
+  "subject_id": "0b8a1ae4-60c6-4943-b0eb-aaab7ea60f49",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "b0c852b2-c07d-4419-a340-f3fcff9885f9",
+  "note": "One individual always exists. The other exists just when P and then grounds the first. The ten other inputs of 5cfae543 hold. Inspection, root existence and the full description naming conclusion each hold exactly when P or its negation holds."
+}

@@ -1,0 +1,10 @@
+{
+  "id": "035dfb83-62ff-4612-a021-427112acba58",
+  "label": "Expose a contribution without changing the original supply of any label (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "02e69a12-e4c1-41fc-a2d0-86607cb59d52",
+  "rule": "Trace loss through effects outside the stops and restrict records along an acyclic path",
+  "meaning": "Removing records that produce stops preserves supply. For the converse retain a chosen record at each path effect. Acyclicity preserves supply of its joint inputs, so each restriction preserves all supplied labels before the cut.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

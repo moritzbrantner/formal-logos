@@ -1,0 +1,9 @@
+{
+  "challenge_module": "TruthCore.Results.Explanation.RootAlternation.Coverage.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.RootAlternation.Coverage.Solution",
+  "theorem_names": [
+    "TruthCore.Results.Explanation.RootAlternation.Coverage.reach"
+  ],
+  "permitted_axioms": [],
+  "enable_nanoda": true
+}

@@ -1,0 +1,18 @@
+{
+  "id": "7cd35001-7815-43fb-a636-c9220a3ad6c3",
+  "label": "Identify paths common in their endpoints across all fitting relations",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "bd3110ca-091e-4f60-9181-49ecb8f45e6c",
+  "inference_ids": [
+    "abf24092-4c69-4b8e-bd9a-f51e96c12dcf"
+  ],
+  "meaning": "For the converse use the relation under which inclusion of the first fact implies inclusion of the second. If a record lacks an included effect it has some contributor that is not included. See docs/notes/endpoint-loss.md.",
+  "definition_ids": [
+    "8601e320-77e3-4768-8e2b-c5a07133e285",
+    "c9d479bb-308a-5a2b-9755-ddc0170d4e35",
+    "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8"
+  ],
+  "disambiguation_ids": [
+    "79644a0a-db5b-5497-bb47-9f96d14cdae7"
+  ]
+}

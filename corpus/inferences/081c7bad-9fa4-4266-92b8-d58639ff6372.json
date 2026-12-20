@@ -1,0 +1,10 @@
+{
+  "id": "081c7bad-9fa4-4266-92b8-d58639ff6372",
+  "label": "Distinguish reversing a preference from specifying it anew (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "b68179ff-7040-48d2-9137-60c487a62f78",
+  "rule": "Compare recommendations across both tasks and test two continuations from each reachable state.",
+  "meaning": "The signal comparison yields the exclusive or of code and preference. Each toggle reverses that bit. A toggle of each kind restores the bit while reversing the preference. Assigning a value instead lets two separate continuations recover both coordinates from any `Program` with `SameBehaviour` as the register. See docs/notes/signal-reason.md.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

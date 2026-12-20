@@ -1,0 +1,11 @@
+{
+  "id": "7986b439-1733-48a8-b27d-2af65ded34bd",
+  "label": "Joining at esse through supply of power for the shared recipient",
+  "argument_id": "0b41e934-942f-4c39-b935-29ea12d06b24",
+  "challenge_module": "TruthCore.Results.Causality.GivenPower.Challenge",
+  "solution_module": "TruthCore.Results.Causality.GivenPower.Solution",
+  "theorem": "TruthCore.Results.Causality.GivenPower.joining",
+  "comparator_config": "results/7986b439-1733-48a8-b27d-2af65ded34bd/comparator.json",
+  "status": "solution-present",
+  "description": "For each of two distinct suppliers follow the supply derivation of its exercise. Stop at a retained power. Otherwise some contributor to the lender record causes the holder's esse and has a smaller derivation. The two paths reach the same bearer by uniqueness for that recipient. An equal pair joins immediately. See docs/notes/given-power.md."
+}

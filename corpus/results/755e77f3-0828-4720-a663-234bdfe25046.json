@@ -1,0 +1,11 @@
+{
+  "id": "755e77f3-0828-4720-a663-234bdfe25046",
+  "label": "The test with no marks withheld gives ordinary determination",
+  "argument_id": "328f71fe-eea7-467f-9364-46f15a72828b",
+  "challenge_module": "TruthCore.Results.Explanation.AncestryExceptions.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.AncestryExceptions.Solution",
+  "theorem": "TruthCore.Results.Explanation.AncestryExceptions.ordinary",
+  "comparator_config": "results/755e77f3-0828-4720-a663-234bdfe25046/comparator.json",
+  "status": "solution-present",
+  "description": "Keep the same target and include every source as an input."
+}

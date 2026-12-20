@@ -1,0 +1,67 @@
+# X1 (#2145), analyst formulations with attribution deferred.
+[batch]
+vocab = "TruthCore.Explanation.ValueSelection.Maxima"
+results = "TruthCore.Results.Explanation.ValueSelection.Maxima"
+
+[[statement]]
+id = "Maximal candidates rank above exactly the same candidates"
+lean = "EqualLowerSets"
+definitions = ["af6cdca4-77a2-4e26-bc43-d6a47b12fc3a", "ceda2436-55df-4e00-9cd2-2f1b19188c80"]
+paraphrase = "OPEN analyst premise. For any two maximal candidates, each ranks above a given candidate exactly when the other does. This asks for agreement about the ranking alone."
+
+[[statement]]
+id = "Agreement of maximal candidates and the exclusion of contingent existence"
+lean = "MaximaCertificate"
+definitions = ["af6cdca4-77a2-4e26-bc43-d6a47b12fc3a", "ceda2436-55df-4e00-9cd2-2f1b19188c80", "2dc3724c-be79-4811-bd7a-3dd559ea4d44", "f1457903-8e70-48ec-8263-c5d36a0e740d", "97f37f5c-7f82-5077-9bb9-6cfc8673631d", "49d330b6-ffef-4e18-b170-3eb1cb0a0191", "578df098-de9e-4e44-86f9-0299825fa7c6", "20cb08ea-64f1-4536-b8d4-6df9fb131052", "fb2e89e1-96de-45f2-8e7b-0c5341f13e8c"]
+paraphrase = "Analyst certificate. If one candidate ranks above another exactly when its value is greater on a single scale with a linear order, then maximal candidates rank above exactly the same candidates. Under this agreement, REALIZATION_LAW_2, exclusivity and invariance, every realized candidate is identical to every maximal candidate. With existence through realization, an individual that exists at one world exists at every world, so no individual is contingent. A finite model satisfies the conditions with a realized population. A second model without the agreement admits the bare value foundation."
+
+[[argument]]
+id = "be8273b5-6753-4bbf-a03b-ce1891a3439d"
+label = "A common member from agreement on lower sets and a populated world"
+theorem = "sharedMemberOfEqualLowerSets"
+premises = ["c5c584d0-e312-45ec-82cc-c27121c92237", "72b709be-c320-4a86-8279-78b4b2235890", "ee77f0af-4426-4018-af11-3e3b1fca0901", "ac744eb8-e561-4443-87aa-43435558a7af", "b29544e1-1e73-4830-990c-ff9c0b2a9145", "56f68b40-9737-59a0-8cac-5610980a1547"]
+conclusion = "3853f342-d041-4c38-8870-3db3077b1ba4"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Exchange maximal candidates and retain the same populated witness"
+meaning = "An exchange of two maximal candidates preserves all comparisons when their lower sets agree. Exclusive invariant realization fixes the realized candidate under that exchange. Under REALIZATION_LAW_2 it is therefore the only maximal candidate. The same concrete individual that exists at the selected world belongs to that candidate by existence through realization."
+description = "Conditional on the agreement of maximal candidates, REALIZATION_LAW_2, exclusive invariant realization, existence through realization and a concrete individual at the selected world. The individual is concrete in the sense CONCRETE_AND_ABSTRACT_6. It is a common member of the fixed maximal candidates."
+
+[[argument]]
+id = "642587c8-3b55-48ad-9b9a-918fc89238f5"
+label = "When equal lower sets exclude variation in existence"
+theorem = "maximaCertificate"
+premises = []
+conclusion = "c38e3d06-20f8-4441-a158-863648358e71"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Exchange the maximal candidates, derive the same membership at every world, and check models with and without agreement"
+meaning = "Maximal candidates agree about all lower candidates when value is given by a single scale with a linear order. Given this agreement and exclusive invariant realization under REALIZATION_LAW_2, the candidate realized at one world must be identical to any candidate realized at another. Given existence through realization, each individual that exists at any world exists at every world."
+description = "In the stated conditions no individual is contingent. This excludes the bare value foundation. A model with a single highest candidate satisfies the conditions. Without agreement about the lower candidates, the bare value foundation can hold even under exclusive invariant realization."
+
+[[argument.research_comparisons]]
+target_statement_id = "b19ffd92-01bd-5c0b-9643-e7407137ea5e"
+rival_statement_id = "8828e960-a161-497d-b5ae-3e6d8608687e"
+sense_definition_id = "2dc3724c-be79-4811-bd7a-3dd559ea4d44"
+outcome = "excluded"
+conditions = "EqualLowerSets, PermissiveLaw, ExclusiveRealization, InvariantRealization and ExistenceThroughRealization on the same account. Only exclusion of the bare version follows here. A concrete population is an additional premise for a necessary concretum."
+scope = "Every world and every supplied concreteness predicate on that account."
+coverage = "Every individual in the fixed roster of that account. No claim of exhaustive coverage of value accounts."
+exclusivity = "At most one realized candidate per world by assumption."
+next_step = "Determine whether the comparison relation among candidate populations gives equal lower sets, and whether the outcome itself must respect the symmetries."
+
+[[relation]]
+id = "Agreement of maximal candidates tests the contingency of an individual"
+subject_kind = "argument"
+subject_id = "642587c8-3b55-48ad-9b9a-918fc89238f5"
+predicate = "tests"
+object_kind = "statement"
+object_id = "c94b5446-e7e7-5b36-9bed-288959725526"
+note = "When the profile has this same roster, ExistsAt and accessibility relation, the conclusion excluding ContingentAt rules out any witness for SomeActualContingentAt. The extra order and realization premises remain open."
+
+[[relation]]
+id = "Agreement of maximal candidates tests the bare value foundation"
+subject_kind = "argument"
+subject_id = "642587c8-3b55-48ad-9b9a-918fc89238f5"
+predicate = "tests"
+object_kind = "statement"
+object_id = "8828e960-a161-497d-b5ae-3e6d8608687e"
+note = "The bare form fails under the displayed conditions and holds in the model without equal lower sets."

@@ -1,0 +1,9 @@
+{
+  "id": "996a16e5-253c-4953-aa7b-0561fd71b707",
+  "label": "Reachable and distinguishable states of a program",
+  "term": "reduced program",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Logic.CorrectionSubject.Reduced",
+  "definition": "Every state is reached from the start by a finite sequence of inputs. Any distinct states differ on acceptance of some further sequence.",
+  "note": "Analyst test for removing differences with no effect on a response. See docs/notes/correction-subject.md."
+}

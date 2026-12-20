@@ -12,6 +12,7 @@ public import TruthCore.Imports.English
 public import TruthCore.Imports.Epistemology
 public import TruthCore.Imports.Ethics
 public import TruthCore.Imports.Explanation
+public import TruthCore.Imports.Floor
 public import TruthCore.Imports.German
 public import TruthCore.Imports.Greek
 public import TruthCore.Imports.Greek.NewTestament
@@ -43,6 +44,7 @@ public import TruthCore.Imports.Results.Discover
 public import TruthCore.Imports.Results.Epistemology
 public import TruthCore.Imports.Results.Ethics
 public import TruthCore.Imports.Results.Explanation
+public import TruthCore.Imports.Results.Floor
 public import TruthCore.Imports.Results.Greek
 public import TruthCore.Imports.Results.Hiddenness
 public import TruthCore.Imports.Results.History

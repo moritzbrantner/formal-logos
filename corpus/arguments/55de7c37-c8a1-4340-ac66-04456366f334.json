@@ -1,0 +1,29 @@
+{
+  "id": "55de7c37-c8a1-4340-ac66-04456366f334",
+  "label": "Compare necessary existence and continued absence of concrete grounds",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "f829bfda-9f0e-4663-9d93-8a74cd8453a3",
+  "inference_ids": [
+    "d08dfbb0-193d-4a65-a177-8eaabe852b82"
+  ],
+  "meaning": "Use the same root for both witnesses in one direction. For the other direction apply stability to the individual present throughout.",
+  "definition_ids": [
+    "216b85b7-a406-48c4-93af-da75caa05421",
+    "33c7ff2a-d838-4bc0-ae8f-92d6b7a4e43a",
+    "1620ba7e-edb9-56c4-bd02-3ece55903b1c",
+    "52352824-6be9-53c6-83d4-82fed9a08cbb",
+    "c57e2682-08e6-527e-950f-0fa0a7ff11ef",
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "9aa95dab-4e15-56e4-b9cf-8ad8aef87540",
+    "a1b2e330-388f-4120-bc5c-969642317792",
+    "bbdf3dc3-d4ed-43d5-91ea-f1032c525e3c",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d"
+  ],
+  "disambiguation_ids": [
+    "6e92c6e3-edf0-5d7e-b2b3-788b24b8b768",
+    "623ddbf6-9683-5361-bae4-e348a00ec680",
+    "6f1d1395-7c1d-5bd5-a45d-03380857aed6",
+    "c529e8d3-43e3-53a8-a82f-3955e9815265"
+  ]
+}

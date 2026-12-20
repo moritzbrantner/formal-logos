@@ -1,0 +1,11 @@
+{
+  "id": "070afa0d-1120-4d96-aeb3-bbd6f5649155",
+  "label": "Local joining from exercise rows for the same recipient at esse",
+  "argument_id": "df643a6c-4802-4005-98b6-b84d63fab9f1",
+  "challenge_module": "TruthCore.Results.Causality.JointSuppliers.Challenge",
+  "solution_module": "TruthCore.Results.Causality.JointSuppliers.Solution",
+  "theorem": "TruthCore.Results.Causality.JointSuppliers.joining",
+  "comparator_config": "results/070afa0d-1120-4d96-aeb3-bbd6f5649155/comparator.json",
+  "status": "solution-present",
+  "description": "Apply the four rules to the same actual graph at esse and the same assignments. Each supplier can be active within its own ancestry. Both such rows deliver the same target. Their intersection succeeds and retains a supplier, so that supplier belongs to both ancestries. See docs/notes/joint-suppliers.md."
+}

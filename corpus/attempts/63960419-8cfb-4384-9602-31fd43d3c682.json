@@ -1,0 +1,34 @@
+{
+  "id": "63960419-8cfb-4384-9602-31fd43d3c682",
+  "label": "A question about the source itself",
+  "date": "2026-12-12",
+  "statement_ids": [
+    "00d02e10-d650-4ef8-a061-1d4b25d15964",
+    "d41af47e-4252-4843-875c-f4a3cfc6d260",
+    "191395d0-e3ac-4aea-bff5-77dd437993b9",
+    "96fd4594-8d6b-4e23-970c-e4a07035488b",
+    "f59b4c5c-cdf2-4965-929c-b56f26db9f06",
+    "f2245181-b0ff-4132-8571-01bdd1425c49",
+    "8bc0c8d1-9fb3-4947-b066-1db84689c3b4",
+    "1e40fc44-ea0d-40f2-82e4-43498cb9baa7",
+    "dd11f911-86cb-44c9-9b50-3f0bae2456b9"
+  ],
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "summary": "A single determination at a recipient can supply the needed instance at a root given the rule for giving esse. The source can apprehend the correct answer about the recipient without apprehending any answer about itself. See docs/notes/self-question.md.",
+  "evidence": [
+    "7baa9e86-5b05-421e-b081-85f271ba60f1",
+    "9f67ce0b-a5c3-4985-bfc6-33c957a12418",
+    "08e442b3-3a5c-41e8-8ff4-9243a964e841",
+    "59689722-3674-4d2b-9cc5-d8c3f2916971"
+  ],
+  "blocker": "The automatic omission search could not represent F.history.now. The direct comparison separates access to the question from a basis for answering it. Test when knowing that one gives esse requires apprehension of oneself as the source.",
+  "workers": [
+    {
+      "role": "author",
+      "provider": "codex",
+      "model": "gpt-6",
+      "date": "2026-12-12"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "2908c82f-0088-406a-b834-c64a2d5d9870",
+  "label": "Can the same evidence correct a mistaken identification of two pains?",
+  "date": "2026-12-12",
+  "statement_ids": [
+    "659c24bd-123c-4e1e-a8fd-afe3c5b2b835",
+    "d61a2a20-a8c0-4f8c-a868-8cc37e421ad1",
+    "548241ee-5bd0-4913-aaf0-12b5a0644897",
+    "3b40009e-1c56-4cce-86ba-1980fd2cb9a7",
+    "d1fb6414-976e-4833-908d-17787cca2502"
+  ],
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "summary": "Analyst comparison for #2145 X1, attribution deferred. Under the rule for pain at both endpoints, a report of no pain between them gives distinct episodes across all compatible traces. After a verdict of one episode, withdrawing one report of pain gives distinct episodes exactly when the older report there said no pain. If the subject endorses exactly the two outputs in turn, CORRECTION_3 also needs a slot without pain in the interval. The fixed rule can reverse the recommendation without receiving a revised map or verdict. The visible readings alone can lose the older evidence. Always reversing on withdrawal fails when older evidence confirms pain or is missing. Both an assessor and a rule can respect these distinctions. See docs/notes/episode-correction.md.",
+  "evidence": [
+    "dadc9cb5-1c88-47d4-81bb-6d8dff6017e2",
+    "674b9920-6095-4ce3-82f6-bc9a52f548c3",
+    "bef3858e-f326-4c4e-82af-decc2bc93483",
+    "9fac4d1b-3449-4d05-8baa-f7a1530d2844",
+    "357244ff-ce2e-43cd-91e4-e6cd8386a604",
+    "0590fe21-edb9-5915-9837-62560c8f40e2"
+  ],
+  "blocker": "The episode and weighting rules remain stipulated. Outputs leave actual endorsement open. Even attributing revision to a subject leaves the question whether the source itself must apprehend its candidate signals. Test ownership of the assessment with complete facts held fixed and without learning.",
+  "workers": [
+    {
+      "role": "author",
+      "provider": "codex",
+      "model": "gpt-6",
+      "date": "2026-12-12"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "a8872155-3c1a-4713-800b-90d7834feedd",
+  "label": "Each maximal candidate has a concrete member",
+  "paraphrase": "OPEN analyst premise. Every maximal candidate has at least one member satisfying the supplied concrete predicate. The member may vary by candidate. This includes maximal candidates that are never realized.",
+  "lean_declaration": "TruthCore.Explanation.ValueOverlap.Populated",
+  "definition_ids": [
+    "37aa5c57-bed1-4d2c-8dbb-6d3d3c1d18ec",
+    "af6cdca4-77a2-4e26-bc43-d6a47b12fc3a",
+    "1b8baf77-84fa-5513-a138-7fa14840dd87"
+  ],
+  "disambiguation_ids": [
+    "623ddbf6-9683-5361-bae4-e348a00ec680"
+  ]
+}

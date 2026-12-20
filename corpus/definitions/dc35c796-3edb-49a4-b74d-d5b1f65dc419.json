@@ -1,0 +1,18 @@
+{
+  "id": "dc35c796-3edb-49a4-b74d-d5b1f65dc419",
+  "label": "Compact sets of worlds of absence",
+  "term": "Compact sets of worlds of absence",
+  "definition": "For each actual concrete individual every open cover of the accessible worlds where it is absent contains a finite cover of the same worlds.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.RootReplacement.CompactLoss",
+  "definition_ids": [
+    "cdbbae1a-5cce-4367-b6b4-d135135a2ecd",
+    "f8948e28-b13a-5244-95f1-41a05cd4fff2",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "1b8baf77-84fa-5513-a138-7fa14840dd87",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "ba85645e-b933-5a7f-a648-b527dea115fa",
+    "3e18234a-b88c-41d1-b532-68f2448feabd"
+  ],
+  "note": "Analyst formulation. See docs/notes/root-replacement.md."
+}

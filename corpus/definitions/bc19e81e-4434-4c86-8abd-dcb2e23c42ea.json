@@ -1,0 +1,20 @@
+{
+  "id": "bc19e81e-4434-4c86-8abd-dcb2e23c42ea",
+  "label": "A distinct CAUSE_2 at esse reaches the actual concretum by a path of actual concrete grounds",
+  "term": "Path from a cause at esse to an actual concrete recipient",
+  "definition": "At w, for every concrete x present there, any distinct c causing the esse of x reaches x by one or more steps of actual concrete grounding at w. Every source along the path, including c, is concrete and exists there.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.DirectRootSupply.EsseCauseHasPath",
+  "definition_ids": [
+    "a1b2e330-388f-4120-bc5c-969642317792",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",
+    "211a6432-8b8f-53ed-85e3-75173bb15b24",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "1b8baf77-84fa-5513-a138-7fa14840dd87"
+  ],
+  "disambiguation_ids": [
+    "623ddbf6-9683-5361-bae4-e348a00ec680"
+  ],
+  "note": "Open analyst bridge. Each step is a selected edge a1b2e330. No transitivity of that edge or converse from paths to causes follows. See docs/notes/direct-root-supply.md."
+}

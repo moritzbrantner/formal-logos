@@ -1,0 +1,10 @@
+{
+  "id": "25893787-6bb7-476c-a639-8410b78e610e",
+  "label": "Compare a withdrawal with actual endorsement and the facts of the interval (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "d61a2a20-a8c0-4f8c-a868-8cc37e421ad1",
+  "rule": "Recover the other readings from the initial answer and inspect the displaced reading.",
+  "meaning": "Every other slot already reports pain. Check the three cases at this slot and apply the endorsement, withdrawal and correctness conditions of CORRECTION_3 to the same subject and question. See docs/notes/episode-correction.md.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

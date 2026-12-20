@@ -1,0 +1,41 @@
+{
+  "id": "67ac9bd8-e03f-4ccd-9d05-08e17ab9e277",
+  "label": "When can two possible absences be combined under alternative requirements?",
+  "date": "2026-12-12",
+  "statement_ids": [
+    "09e9333a-d596-5ee1-99ce-80f1bad4a0ba",
+    "022a9a8e-8ff9-49c1-9002-0b3f742dc31d",
+    "d2c61b91-e521-46bd-afaa-cb5e54440862",
+    "d516423a-662c-4d37-b3b6-92d4635b787c",
+    "0c641ea9-1513-49d3-92fa-d5a6ef198a35",
+    "2c8359f1-85c0-42ab-8685-747bab24f0f0",
+    "6501b38c-d8a4-465f-adb0-836d81568813",
+    "e2e0bca9-f5fa-459e-9bf9-528093e14c6d",
+    "a6e4771c-f4c7-4906-bd81-f2fa916fba3c",
+    "90b8898b-051a-456b-9a3c-e2e2892dae74",
+    "8861d474-3ae9-4b72-96af-e95ace7d6ca4",
+    "6d6de686-89c1-4109-ad63-f080f886f28f",
+    "d404e9c3-6bc2-4c46-82ef-e846bc03f836",
+    "c3df8d6a-8aa6-494c-a6c8-51f1d68957eb"
+  ],
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "summary": "For sound rules with thinning, amalgamation is equivalent to meeting each unconditional menu inside each intersection by a subset satisfying `Viable`. Directed requirements suffice for this test with soundness. For the rules of overlap and retention, given an actual root, directed requirements force uniqueness of the actual root and exactly one actual concrete ground of each other actual concrete individual. With an actual root, reflexivity, overlap and thinning, amalgamation is equivalent to a necessary actual root. See docs/notes/population-requirements.md.",
+  "blocker": "The fork with two alternative grounds of one recipient preserves overlap and retention without thinning. Test which requirements on the recipient permit its absence along with both grounds. The rules for actual grounds alone give no reason to admit that alternative.",
+  "evidence": [
+    "9cdf554b-b642-433c-84c0-c58e477c3049",
+    "fa477cbb-313e-40e1-9937-bc8174a1f8ed",
+    "8d06ff89-39a6-4d44-9790-8c2b39e276c6",
+    "5dc58085-7108-4a51-a9f4-a97720c5959f",
+    "4ea30f2f-e4b2-4b72-8b9d-627b7c422af5",
+    "44435c11-7f14-4eee-91ab-8c1833485624"
+  ],
+  "workers": [
+    {
+      "role": "author",
+      "provider": "codex",
+      "model": "gpt-6",
+      "date": "2026-12-12"
+    }
+  ]
+}

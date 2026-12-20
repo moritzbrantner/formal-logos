@@ -1,0 +1,10 @@
+{
+  "id": "5727071a-9c5a-4062-b718-71ab971b89d9",
+  "label": "Test the converse given stability and uniqueness (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "d707ab70-ca7b-4817-95b0-2713975fce48",
+  "rule": "Compare each content condition with necessary existence",
+  "meaning": "A root present throughout can serve as its own match by stability. Under uniqueness at each accessible world every root there must then be that individual.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "33b42791-5e47-4ff1-92f5-bfc13430072f",
+  "label": "Project the appraisal from the selected form",
+  "premise_statement_ids": [
+    "63d70dc0-bf7b-41ad-9ac6-ed058616060d"
+  ],
+  "conclusion_statement_id": "700215cd-e9b9-465c-9075-fd6583f197eb",
+  "inference_ids": [
+    "068b876e-6666-4ebe-9be5-8ca83678da6a"
+  ],
+  "meaning": "Keep the appraisal and drop the conditions on responses.",
+  "definition_ids": [
+    "99f1191f-fd40-4db2-98a5-b8b976dd2015",
+    "13f88c69-3e85-507f-9e0d-b1f6ca32baed",
+    "88f9f6e8-997b-5f7d-afa1-c501954c3807",
+    "88bc0655-9dd0-5879-ba1b-3fca9f86c1f4",
+    "fb2759f7-aecb-4921-9f82-61de72a45245"
+  ],
+  "weakening": true
+}

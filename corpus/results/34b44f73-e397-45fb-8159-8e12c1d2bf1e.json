@@ -1,0 +1,11 @@
+{
+  "id": "34b44f73-e397-45fb-8159-8e12c1d2bf1e",
+  "label": "Compare a source with a boundary allowance and a permitted input at a recipient",
+  "argument_id": "ce94a2d2-63ec-41e8-885c-bee34c03665a",
+  "challenge_module": "TruthCore.Results.Explanation.BoundaryEvidence.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.BoundaryEvidence.Solution",
+  "theorem": "TruthCore.Results.Explanation.BoundaryEvidence.tests",
+  "comparator_config": "results/34b44f73-e397-45fb-8159-8e12c1d2bf1e/comparator.json",
+  "status": "solution-present",
+  "description": "Use the mixed profile and the chain of reasons in the test of contribution descent. Check the two accounts in each case. The chain with an allowance for outside receipts or stock matches the internal transfers and output. The chain with a permitted input at a recipient also matches the bound on other receipts and stock. See docs/notes/boundary-evidence.md."
+}

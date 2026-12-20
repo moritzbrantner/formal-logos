@@ -1,0 +1,10 @@
+{
+  "id": "d4414da2-bdd9-4052-8d31-fbf5181f0455",
+  "label": "Test belief in GOD_4 existence when some interpretations without ancestry also satisfy it",
+  "subject_kind": "argument",
+  "subject_id": "4598c959-e1b3-46bb-85db-431b9a29b598",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "8626f8a5-9531-5da7-9ebd-f901e74b1129",
+  "note": "The conclusion concerns evidential preference over the same alternatives."
+}

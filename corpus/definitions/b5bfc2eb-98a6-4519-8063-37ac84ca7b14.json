@@ -1,0 +1,13 @@
+{
+  "id": "b5bfc2eb-98a6-4519-8063-37ac84ca7b14",
+  "label": "A score with increasing differences on populations",
+  "term": "a score with increasing differences on populations (Supermodular)",
+  "basis": "stipulative",
+  "definition": "An integer value gives the strict ranking exactly. Every intersection is available. Given any candidates x and y and any candidate for their intersection, some candidate for their union makes the sum of the values of intersection and union at least the sum for x and y.",
+  "note": "Analyst formulation for #2145. Application to the ranking of populations remains open. See docs/notes/value-overlap.md.",
+  "lean_declaration": "TruthCore.Explanation.ValueOverlap.Supermodular",
+  "definition_ids": [
+    "af6cdca4-77a2-4e26-bc43-d6a47b12fc3a",
+    "96b756de-1ba1-594b-ba05-ac63da55f63f"
+  ]
+}

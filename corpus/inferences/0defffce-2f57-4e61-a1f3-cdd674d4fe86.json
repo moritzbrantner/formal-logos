@@ -1,0 +1,14 @@
+{
+  "id": "0defffce-2f57-4e61-a1f3-cdd674d4fe86",
+  "label": "Derive a necessary actual root by locating only contingent individuals (inference)",
+  "input_statement_ids": [
+    "d5770df2-5877-4d04-a3d9-faf0ae525649",
+    "6d526736-79b0-4331-b798-ee4d20b38325",
+    "ee4ab504-c8fe-59bc-bc96-7cbeefed6410"
+  ],
+  "output_statement_id": "d516423a-662c-4d37-b3b6-92d4635b787c",
+  "rule": "Exclude absence at each accessible world",
+  "meaning": "Take the actual root on the path. If it failed to exist at an accessible world it would be contingent and would occupy a region. This contradicts the condition on that root.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

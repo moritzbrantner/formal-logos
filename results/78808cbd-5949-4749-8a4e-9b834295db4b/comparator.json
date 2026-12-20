@@ -1,0 +1,13 @@
+{
+  "challenge_module": "TruthCore.Results.Explanation.ValueSelection.Maxima.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.ValueSelection.Maxima.Solution",
+  "theorem_names": [
+    "TruthCore.Results.Explanation.ValueSelection.Maxima.maximaCertificate"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}

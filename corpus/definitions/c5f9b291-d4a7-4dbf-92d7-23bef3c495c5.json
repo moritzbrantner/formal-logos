@@ -1,0 +1,12 @@
+{
+  "id": "c5f9b291-d4a7-4dbf-92d7-23bef3c495c5",
+  "label": "Withholding on a question in the selected belief frame",
+  "term": "withholding in a belief frame",
+  "definition": "Neither the content nor its negation holds at all alternatives admitted by the investigator.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Logic.Doxastic.Withholds",
+  "definition_ids": [
+    "eb1125b6-816b-4e58-bc27-e810399be48d"
+  ],
+  "note": "Analyst formulation. See docs/notes/root-judgment.md for the open application and limits."
+}

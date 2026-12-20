@@ -1,0 +1,9 @@
+{
+  "id": "115ca31b-be99-4fd3-a948-fdd89a2a6cdf",
+  "label": "REASON_5: FavouringReason V a p, in the floor vocabulary: a REASON_4 that is FAVOURS_1",
+  "term": "epistemic reason (floor vocabulary: favouring sense)",
+  "definition": "`FavouringReason V a p`: a has a REASON_4 to believe p, and what a has counts in favour of a believing p (FAVOURS_1). REASON_5, also EXISTENCE_OF_EPISTEMIC_REASONS_THIN_ENCODING_6, is defined in Lean as `V.reason a p ∧ V.favours a p`. FAVOURS_1 where nothing is called a reason is not a reason in this sense. It is not the older ordinary sense (EXISTENCE_OF_EPISTEMIC_REASONS_THIN_ENCODING_2, 58ca78b4), which builds a bearing on answering correctly into the relation, and it is not REASON_2; no Lean relation to either is stated. `TruthCore.Floor.Adapters.thereAreFavouringReasons_iff` and `noFavouringReasons_iff` prove the older thin statements, with their open relation filled by REASON_5, the same as the floor's statements.",
+  "basis": "stipulative",
+  "note": "Stipulated for the floor vocabulary (owner direction, 2026-12-14). Defined in Lean from the primitives of TruthCore/Floor/Vocabulary.lean.",
+  "lean_declaration": "TruthCore.Floor.FavouringReason"
+}

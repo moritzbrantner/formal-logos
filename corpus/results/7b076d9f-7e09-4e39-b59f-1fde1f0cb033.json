@@ -1,0 +1,11 @@
+{
+  "id": "7b076d9f-7e09-4e39-b59f-1fde1f0cb033",
+  "label": "Separate population paths, overlap and joint absence",
+  "argument_id": "5febec1c-dab1-4179-be4c-7ca7d124f924",
+  "challenge_module": "TruthCore.Results.Causality.PopulationPaths.Challenge",
+  "solution_module": "TruthCore.Results.Causality.PopulationPaths.Solution",
+  "theorem": "TruthCore.Results.Causality.PopulationPaths.tests",
+  "comparator_config": "results/7b076d9f-7e09-4e39-b59f-1fde1f0cb033/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation. Attribution deferred. See docs/notes/population-paths.md."
+}

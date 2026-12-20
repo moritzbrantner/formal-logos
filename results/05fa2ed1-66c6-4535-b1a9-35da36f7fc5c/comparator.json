@@ -1,0 +1,9 @@
+{
+  "challenge_module": "TruthCore.Results.Explanation.ExistenceDesignation.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.ExistenceDesignation.Solution",
+  "theorem_names": [
+    "TruthCore.Results.Explanation.ExistenceDesignation.sound"
+  ],
+  "permitted_axioms": [],
+  "enable_nanoda": true
+}

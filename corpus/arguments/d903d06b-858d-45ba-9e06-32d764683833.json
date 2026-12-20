@@ -1,0 +1,32 @@
+{
+  "id": "d903d06b-858d-45ba-9e06-32d764683833",
+  "label": "Compare joint supply and separate causes on the same grades",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "bdc1a050-40ef-420c-9f52-34d4c7c44712",
+  "inference_ids": [
+    "62d4c560-1c1a-4187-85cb-b7498bd7c3f5"
+  ],
+  "meaning": "The same highest individual and the same grades allow a common cause, independent suppliers of a shared effect, separate pairs, a chain without the composed link and a cause above which the maximum is ranked. Each omission has another individual causing the esse of a bearer whose esse the maximum does not cause.",
+  "definition_ids": [
+    "6a2a5507-835e-455e-a239-bdc97de69f96",
+    "8163859b-95b3-4dd2-8a69-541bd332f32f",
+    "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
+    "211a6432-8b8f-53ed-85e3-75173bb15b24",
+    "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",
+    "822c9912-2313-584b-b2b7-77031da20107",
+    "a2a8de58-42e0-5481-b7fb-848ae8602036",
+    "ad844320-77ce-5786-96d7-4b02f874269d",
+    "5766de66-8a37-5b04-aa65-9eec53319f50",
+    "1dff2d68-1348-5e7e-8ee7-248af63c8c53",
+    "f64856c0-6d2c-5c5d-97ef-9895039d8c27",
+    "a0a9e610-979f-476d-834e-7616343d4863"
+  ],
+  "disambiguation_ids": [
+    "4b02d34a-9226-5009-9ac2-3b52f4222b21",
+    "00e0d443-eb39-56a3-9179-9c8852ca4a2b",
+    "1aef8986-ed29-564f-9803-d812d2ff63e1",
+    "34ddfede-ff4d-59ad-9882-4bcb490df9bb",
+    "54f33165-05df-5205-807a-04154b5fd6ad",
+    "896d4cb9-3c62-5230-a499-f23feae9d204"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "d516423a-662c-4d37-b3b6-92d4635b787c",
+  "label": "Some actual concrete root at w exists throughout the worlds accessible from w",
+  "paraphrase": "Some concrete individual exists at w and every world accessible from w, and no concrete individual existing at w grounds it at w. This leaves open its uniqueness and any grounds at other worlds.",
+  "lean_declaration": "TruthCore.Causality.NecessaryConcreteRouteBridge.NecessaryActualRootAt",
+  "definition_ids": [
+    "a1b2e330-388f-4120-bc5c-969642317792",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
+    "52352824-6be9-53c6-83d4-82fed9a08cbb"
+  ],
+  "disambiguation_ids": [
+    "623ddbf6-9683-5361-bae4-e348a00ec680"
+  ]
+}

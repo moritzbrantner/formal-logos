@@ -1,0 +1,11 @@
+{
+  "id": "dad6babb-6cc3-4471-ad2f-082e9c321aef",
+  "label": "Identify paths common in their endpoints across all fitting relations",
+  "argument_id": "7cd35001-7815-43fb-a636-c9220a3ad6c3",
+  "challenge_module": "TruthCore.Results.Explanation.EndpointLoss.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.EndpointLoss.Solution",
+  "theorem": "TruthCore.Results.Explanation.EndpointLoss.identification",
+  "comparator_config": "results/dad6babb-6cc3-4471-ad2f-082e9c321aef/comparator.json",
+  "status": "solution-present",
+  "description": "For the converse use the relation under which inclusion of the first fact implies inclusion of the second. If a record lacks an included effect it has some contributor that is not included. See docs/notes/endpoint-loss.md."
+}

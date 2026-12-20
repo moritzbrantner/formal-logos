@@ -1,0 +1,13 @@
+{
+  "id": "9f852d74-a5c4-456f-ac64-779e8f211f5e",
+  "label": "Ground contingent individuals through coverage of occupants (inference)",
+  "input_statement_ids": [
+    "6d526736-79b0-4331-b798-ee4d20b38325",
+    "b4f5403f-aaf8-4b9e-97fc-b32f7abac9ee"
+  ],
+  "output_statement_id": "c71c068c-bbae-5ed5-a99d-70b155c8d239",
+  "rule": "Apply coverage to the occupant",
+  "meaning": "For each contingent CONCRETE_6 individual the restriction supplies a region it occupies. Coverage supplies an actual CONCRETE_6 ground of that individual.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

@@ -1,0 +1,11 @@
+{
+  "id": "e947aeb2-bce3-42d7-9e39-49e6d2c73503",
+  "label": "A concrete GOD_4 at every accessible world by naming the same necessary root",
+  "argument_id": "28cc75d3-5b16-4298-8c0f-b175b6ee68a5",
+  "challenge_module": "TruthCore.Results.Causality.WholeDescription.Identification.Challenge",
+  "solution_module": "TruthCore.Results.Causality.WholeDescription.Identification.Solution",
+  "theorem": "TruthCore.Results.Causality.WholeDescription.Identification.necessary",
+  "comparator_config": "results/e947aeb2-bce3-42d7-9e39-49e6d2c73503/comparator.json",
+  "status": "solution-present",
+  "description": "Conditional on the description result and the open naming rule. See docs/notes/whole-description.md."
+}

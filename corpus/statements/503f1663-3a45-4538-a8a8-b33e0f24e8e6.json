@@ -1,0 +1,21 @@
+{
+  "id": "503f1663-3a45-4538-a8a8-b33e0f24e8e6",
+  "label": "Something EXISTS_4 and nothing that EXISTS_4 is CONCRETE_AND_ABSTRACT_10 (floor vocabulary)",
+  "paraphrase": "Something EXISTS_4 at the actual world, and nothing that EXISTS_4 there is concrete in the sense of CONCRETE_AND_ABSTRACT_10. With the concrete fixed by paradigms this says that no stone, animal, particle or thinker exists. It is not the view that such things exist and are abstract structures. Stated in the floor vocabulary. Analyst formulation, not attributed.",
+  "lean_declaration": "TruthCore.Floor.OnlyNonConcreteExist",
+  "definition_ids": [
+    "4cb662c4-152e-4ca7-a64a-9b6e67c8fbe3",
+    "3e7aa438-d334-4234-81f5-84a379d5d93b",
+    "05c2f94c-8445-407b-908c-f38933ad3e6f",
+    "b0899a74-8995-4714-82f8-ba87e2cb4157"
+  ],
+  "disambiguation_ids": [
+    "623ddbf6-9683-5361-bae4-e348a00ec680",
+    "620f1cde-0f67-5ecd-a96c-2851588725d5"
+  ],
+  "connection_plan": {
+    "target_statement_id": "041d5260-f45c-4a20-bee6-1fcabdf727cb",
+    "missing_bridge": "A premise that whatever has its own act of existence (CONCRETE_AND_ABSTRACT_6) is CONCRETE_AND_ABSTRACT_10. Under it this statement gives that nothing that EXISTS_4 has its own act of existence, which is the older rival 041d5260 in the sense its record gives. 2d9807a5 states that direction for the older profile's open predicate, which `TruthCore.Floor.Adapters.profile` fills with CONCRETE_AND_ABSTRACT_10. `TruthCore.Floor.Adapters.onlyNonConcreteExist_iff` already gives the older rival's Lean form at the vocabulary's own predicate, without the sense.",
+    "blocker": "No argument composes 2d9807a5 with this statement, and two earlier reviews (issues #1524 and #2418) hold that the reading of the older statement's open predicate is itself an open question."
+  }
+}

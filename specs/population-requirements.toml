@@ -1,0 +1,117 @@
+[batch]
+vocab = "TruthCore.Modal.PopulationRequirements"
+results = "TruthCore.Results.Modal.PopulationRequirements"
+
+[[statement]]
+id = "6501b38c-d8a4-465f-adb0-836d81568813"
+label = "Accessible populations meet the stipulated requirements"
+lean = "Sound"
+definitions = ["f8ca1285-2747-42b6-82c8-a8d9f6d29ab6", "e1ff44df-ed97-5990-8424-1abd720f23ea", "f8948e28-b13a-5244-95f1-41a05cd4fff2"]
+disambiguations = []
+paraphrase = "Analyst formulation. Every population accessible from the base world is admissible under the supplied rules."
+
+[[statement]]
+id = "e2e0bca9-f5fa-459e-9bf9-528093e14c6d"
+label = "An admissible restriction contains an accessible population"
+lean = "Thinning"
+definitions = ["f8ca1285-2747-42b6-82c8-a8d9f6d29ab6", "e1ff44df-ed97-5990-8424-1abd720f23ea", "f8948e28-b13a-5244-95f1-41a05cd4fff2"]
+disambiguations = []
+paraphrase = "Analyst formulation. For every accessible world and every admissible subset of its population, some accessible world has its population contained in that subset. Accessibility is from the same base world throughout."
+
+[[statement]]
+id = "a6e4771c-f4c7-4906-bd81-f2fa916fba3c"
+label = "Directed menus for unconditional requirements and their further demands"
+lean = "DirectedRequirements"
+definitions = ["01edb61f-9ce7-4fef-80da-b533090ea737", "f8ca1285-2747-42b6-82c8-a8d9f6d29ab6", "e1ff44df-ed97-5990-8424-1abd720f23ea"]
+disambiguations = []
+paraphrase = "Analyst formulation. There is a family of sets including every unconditional menu. Each menu in the family is directed under chains of singleton requirements, and each menu triggered by any of its members also belongs to the family."
+
+[[statement]]
+id = "90b8898b-051a-456b-9a3c-e2e2892dae74"
+label = "Separate viable witnesses for unconditional menus within each intersection"
+lean = "Survival"
+definitions = ["f8ca1285-2747-42b6-82c8-a8d9f6d29ab6", "e1ff44df-ed97-5990-8424-1abd720f23ea", "f8948e28-b13a-5244-95f1-41a05cd4fff2"]
+disambiguations = []
+paraphrase = "Analyst formulation. For each pair of accessible worlds and each unconditional menu there is a subset satisfying `Viable` of their population intersection meeting that menu. The subset can vary with the menu."
+
+[[statement]]
+id = "8861d474-3ae9-4b72-96af-e95ace7d6ca4"
+label = "Converse and tests for a fixed occupant under two kinds of population rules"
+lean = "Audit"
+definitions = ["f8ca1285-2747-42b6-82c8-a8d9f6d29ab6", "01edb61f-9ce7-4fef-80da-b533090ea737", "087f5439-f0ab-466e-8511-4178dff3663b", "e1ff44df-ed97-5990-8424-1abd720f23ea", "f8948e28-b13a-5244-95f1-41a05cd4fff2", "96b756de-1ba1-594b-ba05-ac63da55f63f", "baddf770-36bf-542f-bb3c-2297342d5452", "5dcbf9ee-d1a6-5238-8941-9a116508f291", "d4647944-8735-4bd7-bb7e-aa72ad018f25"]
+disambiguations = ["7507d645-874d-5434-add8-2f49c2801d36", "83264cf5-01fe-52fc-9a00-eeb024f6496e"]
+paraphrase = "Analyst formulation. Under sound rules, amalgamation gives separate witnesses satisfying `Viable`. Under sound rules satisfying `DirectedRequirements` and an accessible successor, every finite unconditional menu has one member present throughout. With a successor and all accessible populations nonempty, `HornClosed` for these populations and thinning for all Horn closed restrictions imply a clause with empty body whose head is present throughout."
+
+[[statement]]
+id = "6d6de686-89c1-4109-ad63-f080f886f28f"
+label = "Vary the compulsory occupants and the accessible populations"
+lean = "Control.Tests"
+definitions = ["f8ca1285-2747-42b6-82c8-a8d9f6d29ab6", "01edb61f-9ce7-4fef-80da-b533090ea737", "e1ff44df-ed97-5990-8424-1abd720f23ea", "f8948e28-b13a-5244-95f1-41a05cd4fff2", "96b756de-1ba1-594b-ba05-ac63da55f63f", "baddf770-36bf-542f-bb3c-2297342d5452", "5dcbf9ee-d1a6-5238-8941-9a116508f291", "d4647944-8735-4bd7-bb7e-aa72ad018f25"]
+disambiguations = ["7507d645-874d-5434-add8-2f49c2801d36", "83264cf5-01fe-52fc-9a00-eeb024f6496e"]
+paraphrase = "Analyst formulation. With b required and c requiring a or d, the populations `abc`, `bcd` and `b` meet soundness, thinning, directed requirements and amalgamation but lack `ExactMeetClosure`. With just the first two accessible and c required as well, soundness and thinning hold without survival or amalgamation. Keeping those two and making c optional again preserves soundness and survival but loses thinning. On the natural number tails, soundness, thinning, directed requirements and `DeDicto` hold without a fixed occupant."
+
+[[argument]]
+id = "89a54574-1c20-4ebe-a79d-1b623be6a740"
+label = "Keep witnesses by following singleton requirements"
+theorem = "survive"
+premises = ["6501b38c-d8a4-465f-adb0-836d81568813", "a6e4771c-f4c7-4906-bd81-f2fa916fba3c"]
+conclusion = "90b8898b-051a-456b-9a3c-e2e2892dae74"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Restrict the intersection to members of the directed menus"
+meaning = "For each relevant menu met on both sides, follow chains of singleton requirements to a common member in that menu. The family includes each further menu triggered by these members, so the restricted intersection satisfies `Viable`."
+description = "Analyst formulation. See docs/notes/population-requirements.md."
+
+[[argument]]
+id = "8a347f6b-b865-4fa5-9fce-76831402e313"
+label = "Combine absences by retaining the greatest viable subset"
+theorem = "amalgamate"
+premises = ["e2e0bca9-f5fa-459e-9bf9-528093e14c6d", "90b8898b-051a-456b-9a3c-e2e2892dae74"]
+conclusion = "09e9333a-d596-5ee1-99ce-80f1bad4a0ba"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Use a greatest fixed subset and apply thinning"
+meaning = "Increasing the input preserves each witness to a triggered requirement. The greatest subset of the intersection satisfying `Viable` contains each separate witness and hence meets every unconditional menu. Apply thinning within the first accessible population."
+description = "Analyst formulation. See docs/notes/population-requirements.md."
+
+[[argument]]
+id = "5a7e39f9-9cde-48e3-bda2-f48cd58a90f0"
+label = "Test what the population rules already imply"
+theorem = "audit"
+disambiguations = ["7507d645-874d-5434-add8-2f49c2801d36", "83264cf5-01fe-52fc-9a00-eeb024f6496e"]
+premises = []
+conclusion = "8861d474-3ae9-4b72-96af-e95ace7d6ca4"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Project a witness and test the finite and Horn cases"
+meaning = "Use the common accessible population for each menu. Directedness gives a common endpoint for a finite unconditional menu. Without an empty body clause the empty population is Horn closed, contradicting `DeDicto` under thinning and access to a successor."
+description = "Analyst formulation. See docs/notes/population-requirements.md."
+
+[[relation]]
+id = "2c5c960c-1d48-44d3-bc9e-18f820c1ce01"
+label = "Test what the population rules already imply"
+subject_kind = "argument"
+subject_id = "5a7e39f9-9cde-48e3-bda2-f48cd58a90f0"
+predicate = "tests"
+object_kind = "statement"
+object_id = "09e9333a-d596-5ee1-99ce-80f1bad4a0ba"
+note = "Test the converse for sound rules and whether particular rules already force a fixed occupant."
+
+[[argument]]
+id = "395fc235-84c1-4f5a-a0dc-6d3082787c2c"
+label = "Test the loss of a shared individual and the case of infinite menus"
+theorem = "tests"
+disambiguations = ["7507d645-874d-5434-add8-2f49c2801d36", "83264cf5-01fe-52fc-9a00-eeb024f6496e"]
+premises = []
+conclusion = "6d6de686-89c1-4109-ad63-f080f886f28f"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Check the populations and the rule tables"
+meaning = "Requiring c forces a choice of a or d missing from the intersection. With c optional, losing the singleton population defeats thinning. On the tails, a member requires its successor and every population must be inhabited."
+description = "Analyst formulation. See docs/notes/population-requirements.md."
+
+[[relation]]
+id = "5b30d78f-37cb-4382-b1b2-dd67cea845dc"
+label = "Test the loss of a shared individual and the case of infinite menus"
+subject_kind = "argument"
+subject_id = "395fc235-84c1-4f5a-a0dc-6d3082787c2c"
+predicate = "tests"
+object_kind = "statement"
+object_id = "09e9333a-d596-5ee1-99ce-80f1bad4a0ba"
+note = "Test amalgamation by varying the requirements and then the available restrictions."

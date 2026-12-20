@@ -1,0 +1,13 @@
+{
+  "challenge_module": "TruthCore.Results.Causality.StableExercise.Challenge",
+  "solution_module": "TruthCore.Results.Causality.StableExercise.Solution",
+  "theorem_names": [
+    "TruthCore.Results.Causality.StableExercise.bySingles"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}

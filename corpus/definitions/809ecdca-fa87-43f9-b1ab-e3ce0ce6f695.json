@@ -1,0 +1,16 @@
+{
+  "id": "809ecdca-fa87-43f9-b1ab-e3ce0ce6f695",
+  "label": "Earlier existence fact: a path of one or more admitted reasons between existence facts (Earlier)",
+  "term": "earlier existence fact (path of reasons)",
+  "definition": "`Earlier A w y x` says that a path of one or more admitted reasons at w leads from the designated fact `A.exist y` to the designated fact `A.exist x` (c83201a5). It is Mathlib's `Relation.TransGen` of `A.explains w` (f37cc983) between those two facts. The path has at least one step. So the relation is not reflexive by definition: x is earlier than x only if a circle of reasons returns to `A.exist x`. Earlier concerns the order of reasons at w only. No order in time and no modal sufficiency is meant, and the relation is not the `Causes` field of the `Ontic` profile. The facts between the two ends of the path need not be of the kind `A.exist z`. Neither the truth at w of the facts on the path nor an end of descent is part of it; those are the separate premises that reasons are factive and that the relation is well-founded.",
+  "basis": "stipulative",
+  "note": "Analyst formulation, attribution deferred. Statement a96fb7a4 (`ContingentExistenceHasAncestor`) writes the same formula without this name, over the arena built from its own parameters, because its module comes before `LocalDescent`. The two formulas agree when the definitions are unfolded; no Lean lemma records that yet. Mathlib's `Relation.TransGen` is reused (invariant 14). It is distinct from `GroundAncestor` (2665e6cb), which relates individuals, not facts, and also admits the path of no steps.",
+  "lean_declaration": "TruthCore.Explanation.LocalDescent.Earlier",
+  "definition_ids": [
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "f37cc983-b29d-41ea-8c20-a4e05e8261c3",
+    "c83201a5-d571-4906-9c77-4420445745a6",
+    "179d4557-bda1-59c4-938a-b91e9974a27f",
+    "070437c5-bd65-46e9-958a-c6a2be5c0a0d"
+  ]
+}

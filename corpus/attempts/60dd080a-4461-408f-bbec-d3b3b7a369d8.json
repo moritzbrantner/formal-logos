@@ -1,0 +1,41 @@
+{
+  "id": "60dd080a-4461-408f-bbec-d3b3b7a369d8",
+  "label": "Can a path of grounds suffice for the description at esse?",
+  "date": "2026-12-12",
+  "statement_ids": [
+    "d516423a-662c-4d37-b3b6-92d4635b787c",
+    "ee4ab504-c8fe-59bc-bc96-7cbeefed6410",
+    "86efed1a-f353-5b5d-9431-df7fc643ace1",
+    "da09703b-0b1e-5dca-9dd7-6c0c8d1610d7",
+    "0436de86-6579-53f2-9ff5-2111ba44ebae",
+    "ba3f021c-9089-4d2c-8d90-841fdf60b4d5",
+    "e4e6b0cd-f61a-5605-a302-573c67cf063a",
+    "7067553d-cad9-5d79-b6b2-912e35051530",
+    "b26c10a0-983d-5a88-aa03-cc601bc1ddc6",
+    "09c6d5f0-d412-5038-85f9-75fffb935727",
+    "1ec205ed-b2a6-5384-bb5f-2565a9d325bf",
+    "8626f8a5-9531-5da7-9ebd-f901e74b1129",
+    "5b33150c-c39a-4f7e-8e68-a0e52cb33c70",
+    "cb1cdea9-eb6c-578c-8008-84e0d4107fd3",
+    "fd70e443-69e0-4ee5-aa12-79c255ec2c23",
+    "b50fb858-ca2e-48fa-a111-84ac761976d3"
+  ],
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "summary": "With excluded middle, a necessary actual root and the grades, actuality and universal cause premises with direct grounding at esse imply necessary immediate supply. Such supply fails on the fork with alternative intermediaries. Replacing just the direct cause rule by a path of one or more steps preserves the conditional description argument for GOD_4 there. Also requiring simple priority of each distinct cause at esse of an actual concrete recipient restores direct grounding if the direct priority rule remains. Limiting causes to immediate grounds can cost universal scope and leave nobody satisfying the name. See docs/notes/direct-root-supply.md.",
+  "evidence": [
+    "8b0977d2-6b5f-4966-be88-dfd54231ff15",
+    "f24293d0-273c-43f4-993c-57fe6d19e42c",
+    "3072e9df-6872-4cd0-ab4e-55f8f03043a0",
+    "7479bde1-ad94-4fb0-9768-bbe9bc52f1fa"
+  ],
+  "blocker": "The path rule supplies no converse. Test whether the source supplies the exercise giving the recipient its esse while holding the existence of the intermediary fixed. Universal scope of the maximum and the naming premise remain open.",
+  "workers": [
+    {
+      "role": "author",
+      "provider": "codex",
+      "model": "gpt-6",
+      "date": "2026-12-12"
+    }
+  ]
+}

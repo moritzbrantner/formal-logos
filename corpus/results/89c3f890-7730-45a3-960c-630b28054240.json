@@ -1,0 +1,11 @@
+{
+  "id": "89c3f890-7730-45a3-960c-630b28054240",
+  "label": "Test the choice of initial probabilities on the same sequence of checks",
+  "argument_id": "a3e2a739-8b3c-40e4-a344-6f1c230ca3fa",
+  "challenge_module": "TruthCore.Results.Explanation.AncestrySearch.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.AncestrySearch.Solution",
+  "theorem": "TruthCore.Results.Explanation.AncestrySearch.weights",
+  "comparator_config": "results/89c3f890-7730-45a3-960c-630b28054240/comparator.json",
+  "status": "solution-present",
+  "description": "Apply the conditional comparison to the two readings, with the distribution `skew`. Under `geometricMeasure` each finite report still includes a point of probability above zero. The condition `DeterminationAt` at every point rules out the joint answer. See docs/notes/ancestry-search.md."
+}

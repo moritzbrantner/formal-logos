@@ -1,0 +1,29 @@
+{
+  "id": "06b83b63-1ccc-4fcc-abe9-1517dcc6b50b",
+  "label": "Can the exercise of intellect reveal a preference at possession?",
+  "date": "2026-12-12",
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "statement_ids": [
+    "b4351980-4d62-4fdb-bbc0-3f22a65049c2",
+    "56d23ba0-b650-43be-9a1d-a524c3ca8cef",
+    "591492fd-0562-450b-8cd4-a6a3089e76ee",
+    "66aecdd7-ea4e-55c6-9377-10db08893854"
+  ],
+  "summary": "Fit to preference and a loss on other criteria imply a strict preference at the selected form. A standard fixed by outcome cannot fit with that loss. Direct appraisal fits the example even when the bearer has no preference. Restricting availability to the operation performed makes zero preference fit. See docs/notes/sustained-attention.md.",
+  "blocker": "The operation performed alone gives no available alternative with the same outcome. What could the source gain elsewhere while keeping the same understanding? What would exclude a direct response to the standard without preference?",
+  "evidence": [
+    "a4be59b3-8bc8-4e14-82d7-ece6265cfe58",
+    "6c34bf2a-ddec-4a31-a303-5cc489638fb8",
+    "a73bf821-ddb8-4e18-90ec-7b9c9552c076",
+    "38639f60-7be8-445c-aa88-7960908a92f0"
+  ],
+  "workers": [
+    {
+      "role": "author",
+      "provider": "codex",
+      "model": "gpt-6",
+      "date": "2026-12-12"
+    }
+  ]
+}

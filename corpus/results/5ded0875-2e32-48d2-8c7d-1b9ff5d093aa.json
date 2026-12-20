@@ -1,0 +1,11 @@
+{
+  "id": "5ded0875-2e32-48d2-8c7d-1b9ff5d093aa",
+  "label": "From joint grasp of who gives esse to NOESIS_2",
+  "argument_id": "5599b191-c1aa-4947-9a89-ec7ca6155f60",
+  "challenge_module": "TruthCore.Results.Causality.GiverAccess.Challenge",
+  "solution_module": "TruthCore.Results.Causality.GiverAccess.Solution",
+  "theorem": "TruthCore.Results.Causality.GiverAccess.roots",
+  "comparator_config": "results/5ded0875-2e32-48d2-8c7d-1b9ff5d093aa/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation. See docs/notes/giver-access.md."
+}

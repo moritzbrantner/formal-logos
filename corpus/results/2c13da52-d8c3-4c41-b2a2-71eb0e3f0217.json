@@ -1,0 +1,25 @@
+{
+  "id": "2c13da52-d8c3-4c41-b2a2-71eb0e3f0217",
+  "label": "Vary lending to a joint supplier while keeping the plural graph at esse",
+  "argument_id": "371bdffb-0ab0-4323-832b-f744d13f7ab1",
+  "challenge_module": "TruthCore.Results.Causality.GivenPower.Challenge",
+  "solution_module": "TruthCore.Results.Causality.GivenPower.Solution",
+  "theorem": "TruthCore.Results.Causality.GivenPower.tests",
+  "comparator_config": "results/2c13da52-d8c3-4c41-b2a2-71eb0e3f0217/comparator.json",
+  "status": "solution-present",
+  "description": "A separate exercise by the first supplier can be required for the second contribution without making the first a cause of the second supplier's esse. Compare withdrawal, persistent availability and retained power. The standing graph satisfies the route with the fixed lender exercise. See docs/notes/given-power.md.",
+  "research_comparisons": [
+    {
+      "target_statement_id": "9cd1588d-4416-439e-ac0c-190d46e6b753",
+      "rival_statement_id": "30f355a4-f4c4-4972-a788-022278442d13",
+      "sense_definition_id": "8163859b-95b3-4dd2-8a69-541bd332f32f",
+      "outcome": "model-witnessed",
+      "conditions": "Inductive supply from actual exercises of retained powers and one bearer of those powers per shared recipient. The loan is required for the second supplier's power.",
+      "scope": "Same plural graph and same two direct contributions to the shared recipient's esse.",
+      "coverage": "Two loan policies with conditional power. The always available power is a separate control.",
+      "exclusivity": "No general partition of lending accounts.",
+      "witness": "Control.Tests with network false and network true under conditionalPower on the plural graph.",
+      "next_step": "Test whether a power for this contribution follows from the holder's own esse across admissible variations."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "cec67d97-5dce-4327-8362-8a5f701a50f8",
+  "label": "Test local descent against two regresses and a false earlier fact (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "26e31bb4-2ed7-4886-97db-8c6cf8194f94",
+  "rule": "Check explicit paths and truth assignments in three profiles.",
+  "meaning": "In the first profile bound descent among existence facts at 2 while tracing an endless chain of other reasons for the same fact and a separate regress of existence facts from 3. Compare a regress without a necessary concrete individual and a well-founded profile where the earlier existence fact is false. See docs/notes/local-descent.md.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

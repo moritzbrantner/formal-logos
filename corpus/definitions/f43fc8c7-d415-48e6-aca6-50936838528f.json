@@ -1,0 +1,21 @@
+{
+  "id": "f43fc8c7-d415-48e6-aca6-50936838528f",
+  "label": "Roots in populations with no newcomer are roots here",
+  "term": "Roots in populations with no newcomer are roots here",
+  "definition": "At each accessible world where every concrete individual present exists here, every concrete root at that world is a concrete root here.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.RootReplacement.Reflected",
+  "definition_ids": [
+    "cdbbae1a-5cce-4367-b6b4-d135135a2ecd",
+    "f8948e28-b13a-5244-95f1-41a05cd4fff2",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "1b8baf77-84fa-5513-a138-7fa14840dd87",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "ba85645e-b933-5a7f-a648-b527dea115fa",
+    "9aa95dab-4e15-56e4-b9cf-8ad8aef87540",
+    "c57e2682-08e6-527e-950f-0fa0a7ff11ef",
+    "a1b2e330-388f-4120-bc5c-969642317792",
+    "52352824-6be9-53c6-83d4-82fed9a08cbb"
+  ],
+  "note": "Analyst formulation. See docs/notes/root-replacement.md."
+}

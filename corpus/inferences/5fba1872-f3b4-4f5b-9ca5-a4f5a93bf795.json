@@ -1,0 +1,13 @@
+{
+  "id": "5fba1872-f3b4-4f5b-9ca5-a4f5a93bf795",
+  "label": "A concrete GOD_4 at every accessible world by naming the same necessary root (inference)",
+  "input_statement_ids": [
+    "9939c857-1e7a-43bc-934d-434ad582d5ca",
+    "1ec205ed-b2a6-5384-bb5f-2565a9d325bf"
+  ],
+  "output_statement_id": "6ff7aeda-82ad-4f80-958a-9f4400463f92",
+  "rule": "Identify the named witness with the root",
+  "meaning": "The naming rule includes the necessary actual root in GOD_4. Keep that individual, its concreteness and its existence here and at every accessible world.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

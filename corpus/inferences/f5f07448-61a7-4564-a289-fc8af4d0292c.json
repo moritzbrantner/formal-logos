@@ -1,0 +1,13 @@
+{
+  "id": "f5f07448-61a7-4564-a289-fc8af4d0292c",
+  "label": "Trace each selected event to the source by the independence of initial bearers (inference)",
+  "input_statement_ids": [
+    "6e766710-8994-410f-abac-4a387903128b",
+    "33a2e818-e766-40cb-bc52-61ab827b270a"
+  ],
+  "output_statement_id": "f481eab0-155e-44e2-94ab-3513a9293b01",
+  "rule": "Exclude the alternative with an initial event of a dependent bearer",
+  "meaning": "A selected event without a source path has an initial event whose bearer has a distinct cause of its esse. The independence premise excludes this case.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

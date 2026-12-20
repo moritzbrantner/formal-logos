@@ -1,0 +1,9 @@
+{
+  "id": "bb03a29d-0ee7-4beb-958a-3a1ab620a773",
+  "label": "Strict preference by maximum loss on the two accounts",
+  "term": "strict comparison by maximum loss",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Logic.CorrectionSubject.Best",
+  "definition": "A correct answer costs zero, giving no answer costs one, a wrong answer costs two. For each different answer there is a retained account where that answer costs more than the proposed answer costs on every retained account. The two accounts are indexed by the answer to the question.",
+  "note": "Only the order is used. This extends the test in `DetectorReturn.Best` to a supplied set, independent of the modal test there. See docs/notes/correction-subject.md."
+}

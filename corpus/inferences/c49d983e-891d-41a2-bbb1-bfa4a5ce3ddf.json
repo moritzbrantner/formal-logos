@@ -1,0 +1,16 @@
+{
+  "id": "c49d983e-891d-41a2-bbb1-bfa4a5ce3ddf",
+  "label": "A necessary concretum from a common member of the fixed maximal candidates (inference)",
+  "input_statement_ids": [
+    "72b709be-c320-4a86-8279-78b4b2235890",
+    "ee77f0af-4426-4018-af11-3e3b1fca0901",
+    "b29544e1-1e73-4830-990c-ff9c0b2a9145",
+    "ac744eb8-e561-4443-87aa-43435558a7af",
+    "3853f342-d041-4c38-8870-3db3077b1ba4"
+  ],
+  "output_statement_id": "b19ffd92-01bd-5c0b-9643-e7407137ea5e",
+  "rule": "Restrict realization to the fixed maximal candidates and apply existence through realization",
+  "meaning": "The image under a symmetry of the value order of a realized candidate is realized and hence is the same candidate by exclusivity. Restrict the candidates to the fixed maximal ones. This preserves realization and existence through realization. The concrete member common to this restricted domain exists at every world.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

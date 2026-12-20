@@ -1,0 +1,44 @@
+{
+  "id": "e8643799-cc25-402e-89c9-ec2e64a8ae71",
+  "label": "Can an actual root be necessary without a reason path from a ground?",
+  "date": "2026-12-12",
+  "statement_ids": [
+    "2aa97789-8e53-4662-9e37-3690fbfe19db",
+    "56f68b40-9737-59a0-8cac-5610980a1547",
+    "dfee0762-9fc0-401b-bdec-11e74a3763d6",
+    "b0a92232-c0e9-4436-a4ed-86b76b131f83",
+    "a96fb7a4-e612-4e87-9df9-aee60b13bb3d",
+    "c23fc3f5-c327-4c68-9d64-f10bd096a412",
+    "ef53fb5e-5185-4a5f-a3a4-92cbe7b77bff",
+    "579534a2-2cfd-4a18-b0f8-738c06d98d2e",
+    "a9a13d38-2b4e-4a0b-9549-875e5af10e20",
+    "d516423a-662c-4d37-b3b6-92d4635b787c",
+    "08658caa-95e0-436a-babb-7cd118885edb",
+    "dc397705-d727-419e-92f9-65d44e1ff15d",
+    "ba3f021c-9089-4d2c-8d90-841fdf60b4d5",
+    "8269797e-4c7b-4c33-8ed6-b1e5262885cc",
+    "8626f8a5-9531-5da7-9ebd-f901e74b1129",
+    "33891bcc-5660-46c9-b879-9b5c131bcab7"
+  ],
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "summary": "A necessary actual root follows by descent among actual roots with finitely many distinct predecessors and no cycle through grounds and reasons. A separate descent for each relation permits both a cycle and a regress through grounds and reasons. A single actual root plus the premises for grades and causes at esse yields common ancestry through paths and thereby the bound on distinct roots. The remaining description and naming rules already give the existential conclusion. On the same roster of producers and causes at esse, the contingent root in the test has an immediate reason given by the existence of its recipient. The rule against such a direct reason at a pair with joint absence yields necessity of the actual root. The omission search could not represent truth in the arena or the grades frame. See docs/notes/root-alternation.md.",
+  "evidence": [
+    "b3e2a09e-42e2-40a2-80ad-6587a6c0b884",
+    "9d9c4917-89ce-4fd8-b2bc-a894a5840793",
+    "1d5904e5-ffe5-4152-8c2d-614b976334c0",
+    "c7422f53-e616-45f3-848b-0420daf2d88d",
+    "d4bbdb09-d468-432e-ac33-2ddffeb645b0",
+    "9f41becb-6b2d-4918-9ac4-6a391791ad53",
+    "3be1ef64-ec77-4102-a09f-27c1fdefceb9"
+  ],
+  "blocker": "A reason given by the existence of a recipient need not supply what accounts for that existence. Determine whether the very same dependence in being governs the two roles. This application remains open even if the description argument is accepted.",
+  "workers": [
+    {
+      "role": "author",
+      "provider": "codex",
+      "model": "gpt-6",
+      "date": "2026-12-12"
+    }
+  ]
+}

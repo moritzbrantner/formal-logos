@@ -1,0 +1,18 @@
+{
+  "id": "6067f961-a2ad-4918-8ffa-feaddb829447",
+  "label": "Local output of a supplier at esse",
+  "term": "local output of a supplier",
+  "definition": "Assign one input to each bearer in the actual graph at esse. For a fixed recipient the output describes the contribution of a supplier. It is local if two assignments agreeing on the supplier and all its ancestors give it the same output. An ancestor reaches the supplier by a finite directed path.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.SupplierEvidence.Local",
+  "note": "Analyst test of the transfer from control of a contribution to ancestry at esse. The inputs and outputs need an interpretation for each application. The condition places no restriction on the number of bearers. See docs/notes/supplier-evidence.md.",
+  "definition_ids": [
+    "211a6432-8b8f-53ed-85e3-75173bb15b24",
+    "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",
+    "8163859b-95b3-4dd2-8a69-541bd332f32f",
+    "f64856c0-6d2c-5c5d-97ef-9895039d8c27",
+    "1dff2d68-1348-5e7e-8ee7-248af63c8c53",
+    "822c9912-2313-584b-b2b7-77031da20107",
+    "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168"
+  ]
+}

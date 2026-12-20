@@ -1,0 +1,11 @@
+{
+  "id": "cd3e56a1-9443-43c8-a528-e0d7969a9374",
+  "label": "Derive the comparative bridge for belief from ordinary attribution and presentation",
+  "argument_id": "2cbc4dcf-d951-4a53-be15-173f33c99af8",
+  "challenge_module": "TruthCore.Results.Logic.FoundationPreference.Challenge",
+  "solution_module": "TruthCore.Results.Logic.FoundationPreference.Solution",
+  "theorem": "TruthCore.Results.Logic.FoundationPreference.license",
+  "comparator_config": "results/cd3e56a1-9443-43c8-a528-e0d7969a9374/comparator.json",
+  "status": "solution-present",
+  "description": "A gain leaves the rival below the winner under every ranking, while the winner stays maximal. Ordinary attribution gives the consideration. Presentation at the same belief supplies the thin `Frame.Reason`. A tie leaves both maximal. The normative force of this calibration is an open application question."
+}

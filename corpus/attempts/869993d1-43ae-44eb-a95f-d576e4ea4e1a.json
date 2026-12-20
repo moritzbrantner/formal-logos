@@ -1,0 +1,31 @@
+{
+  "id": "869993d1-43ae-44eb-a95f-d576e4ea4e1a",
+  "label": "Test compact sets of bearers and strict increases at esse",
+  "date": "2026-12-12",
+  "statement_ids": [
+    "e4e6b0cd-f61a-5605-a302-573c67cf063a",
+    "c11369aa-7c3d-5dea-8421-535d5b4b3104",
+    "4390e7fd-bf1a-4eb1-b3cd-6f2eb646b6b2",
+    "baa75abd-d17a-4627-9707-e4beefa024be",
+    "3c98ad98-5931-45e5-903c-35ef49935c39",
+    "47082626-e04b-49f0-8933-d5e194a6fd81",
+    "1906a8d4-c575-435f-be74-adb1998a74e8"
+  ],
+  "kind": "countermodel",
+  "outcome": "succeeded",
+  "summary": "A compact set of bearers with open lower sets permits an ascent without end. With no cycles and with the higher individual in act the maximum condition follows. Each omission has a model and the example with the added point has an empty CausesIn relation. The application adds causal and naming premises. See docs/notes/compact-grades.md.",
+  "evidence": [
+    "5a24d3ea-9659-4159-bf3c-73ab2703596f",
+    "3d6d41cf-abda-44b8-8717-4580758de2ec",
+    "ea97afe9-89da-4c62-ae4d-a4d19696d6e1"
+  ],
+  "blocker": "Application requires a family of open sets with both properties for the same bearers and comparisons. A bound on a scale alone gives no individual at that bound.",
+  "workers": [
+    {
+      "role": "author",
+      "provider": "codex",
+      "model": "gpt-6",
+      "date": "2026-12-12"
+    }
+  ]
+}

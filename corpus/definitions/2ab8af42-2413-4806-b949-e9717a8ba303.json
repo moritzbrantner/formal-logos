@@ -1,0 +1,13 @@
+{
+  "id": "2ab8af42-2413-4806-b949-e9717a8ba303",
+  "label": "Contributors in one exercised record for the existence of an individual",
+  "term": "bearers of direct contributors in one record",
+  "definition": "For one admitted and exercised group, take the bearers of its contributor events occurring in the actual scenario when the effect also occurs there, belongs to the selected individual and is marked by the supplied esse predicate. Otherwise the set is empty. This retains the group index of ExerciseContribution.Step. The marker selects events interpreted as the existence of their bearers. Whether these events correspond to existence at the selected world and whether the steps correspond to direct grounds need separate justification.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.SupplierRecords.row",
+  "definition_ids": [
+    "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d"
+  ],
+  "note": "Analyst formulation. Interpretation and application remain open. See docs/notes/supplier-records.md."
+}

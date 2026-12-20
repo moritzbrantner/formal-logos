@@ -1,0 +1,17 @@
+{
+  "id": "26b62e87-9c25-4fb4-9b63-40dbfbe75c48",
+  "label": "Power for this detector and persistence of the same bearer",
+  "paraphrase": "In the matched pair, persistence agrees with the account index and with local token coverage. The persistence account always admits an assignment of PowerFor for the detector. The alternative admits one exactly when the test excludes the empty roster. In the expanded model every detector world contains the original bearer. The bearer is absent at the third world. An assignment of PowerFor for the detector is compatible everywhere, while an assignment for the first world itself fails.",
+  "lean_declaration": "TruthCore.Logic.DetectorReturn.Tests",
+  "definition_ids": [
+    "8b7a7509-586a-4106-8d74-d01d3ba1519f",
+    "bf7eddca-8291-4744-8470-379babcd7781",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
+    "e7302a28-f9fc-4961-811f-bf58bd86c28d",
+    "d513fb8a-64ee-5d49-ae56-4d695f93ca71",
+    "fcb346d7-ddd2-50bb-a7c2-3d79d41b8eae",
+    "97f37f5c-7f82-5077-9bb9-6cfc8673631d"
+  ]
+}

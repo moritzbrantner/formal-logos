@@ -1,0 +1,18 @@
+{
+  "id": "29b4b04f-8051-42b2-b663-c07eb5cbba45",
+  "label": "A shared individual admitting descent at each accessible world",
+  "term": "A shared individual admitting descent at each accessible world",
+  "definition": "For each accessible world v some individual satisfying ActualConcrete at w exists at v and satisfies Acc for the relation of grounds in ActualConcreteGround at w. The individual may vary with v.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.RetainedGround.SharedStart",
+  "definition_ids": [
+    "97307656-2977-42e1-9a41-d00307753c0d",
+    "1620ba7e-edb9-56c4-bd02-3ece55903b1c",
+    "c57e2682-08e6-527e-950f-0fa0a7ff11ef",
+    "a1b2e330-388f-4120-bc5c-969642317792",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "58fee8ed-9b44-5399-95c8-5d239bea898d"
+  ],
+  "note": "Analyst formulation. See docs/notes/retained-ground.md."
+}

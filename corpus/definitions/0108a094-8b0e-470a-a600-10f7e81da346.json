@@ -1,0 +1,13 @@
+{
+  "id": "0108a094-8b0e-470a-a600-10f7e81da346",
+  "label": "Compact set of bearers of esse",
+  "term": "Compact set of bearers of esse",
+  "definition": "Every cover of the set of bearers of esse by members of the supplied family of open sets contains a finite cover of the same set.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.CompactGrades.CompactBearers",
+  "definition_ids": [
+    "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
+    "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72"
+  ],
+  "note": "Analyst formulation. See docs/notes/compact-grades.md."
+}

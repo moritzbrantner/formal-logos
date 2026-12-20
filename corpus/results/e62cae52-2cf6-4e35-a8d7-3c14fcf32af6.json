@@ -1,0 +1,11 @@
+{
+  "id": "e62cae52-2cf6-4e35-a8d7-3c14fcf32af6",
+  "label": "Compare the accuracy of answers after successful searches for earlier existence facts",
+  "argument_id": "88572031-ee9b-4e57-9c0a-ff2e72f5677c",
+  "challenge_module": "TruthCore.Results.Explanation.AncestryEvidence.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.AncestryEvidence.Solution",
+  "theorem": "TruthCore.Results.Explanation.AncestryEvidence.evidence",
+  "comparator_config": "results/e62cae52-2cf6-4e35-a8d7-3c14fcf32af6/comparator.json",
+  "status": "solution-present",
+  "description": "An incoming path supplies a last reason. Thus a panel fails coverage in the rival exactly when it reaches the exception. Sum the likelihood differences, apply the update rule for two hypotheses and evaluate the expected squared errors under the conditional assessment. See docs/notes/ancestry-evidence.md."
+}

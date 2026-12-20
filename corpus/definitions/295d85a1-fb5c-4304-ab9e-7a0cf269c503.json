@@ -1,0 +1,18 @@
+{
+  "id": "295d85a1-fb5c-4304-ab9e-7a0cf269c503",
+  "label": "No first productive input has a bearer whose esse has a distinct cause",
+  "term": "independence in esse at productive origins",
+  "definition": "For every selected pair each initial event in its productive history belongs to a bearer with no distinct CAUSE_2 of its esse. This includes each branch even if another branch already carries an input from the source.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.LearningOrigin.IndependentStarts",
+  "definition_ids": [
+    "6df295d5-42f8-4fbc-bb4a-c2a531381893",
+    "211a6432-8b8f-53ed-85e3-75173bb15b24",
+    "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",
+    "7b20df90-a3d9-41c7-be8b-1d2beb5b995a",
+    "c19faf56-0908-5e6e-8c39-ccba40dce5d1",
+    "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
+    "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8"
+  ],
+  "note": "Analyst formulation. See docs/notes/learning-origin.md for the open application and limits."
+}

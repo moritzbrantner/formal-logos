@@ -1,0 +1,42 @@
+{
+  "id": "9c6d1ff9-2307-4379-b02c-8733d790b966",
+  "label": "Does retention of some supplier give one necessary actual supplier?",
+  "date": "2026-12-12",
+  "statement_ids": [
+    "d516423a-662c-4d37-b3b6-92d4635b787c",
+    "b19ffd92-01bd-5c0b-9643-e7407137ea5e",
+    "0c641ea9-1513-49d3-92fa-d5a6ef198a35",
+    "2c8359f1-85c0-42ab-8685-747bab24f0f0",
+    "09e9333a-d596-5ee1-99ce-80f1bad4a0ba",
+    "37553aef-0c29-47f0-869a-465fa90b9f71",
+    "9cb198a1-5f9b-477f-bf32-b2946be5b777",
+    "d2c61b91-e521-46bd-afaa-cb5e54440862",
+    "c137c07b-0da4-4dda-af9d-97f50ce1ddca",
+    "fd70e443-69e0-4ee5-aa12-79c255ec2c23",
+    "4eac680c-3214-4f77-87c9-10150a4b9cff",
+    "e58f1e13-e1a1-435c-a685-a65bddb70293",
+    "b9d111a7-2ae3-4f58-a945-6f61c3a6688d"
+  ],
+  "kind": "countermodel",
+  "outcome": "succeeded",
+  "summary": "With closed accessible populations, a successor and a common accessible population inside each pair, a compact set meeting each population has a member present throughout. Apply this to the actual population with overlap and to sets of actual grounds with retention. Descent between necessary concrete individuals gives a necessary actual root with excluded middle. The extra point in the model can be the necessary recipient while all its grounds vary. See docs/notes/compact-suppliers.md.",
+  "blocker": "The entire actual population can be compact while the set of direct grounds fails to be compact. The extra point can belong to the population without being a supplier. A separate reason for compact sets of suppliers with closed accessible populations remains open.",
+  "evidence": [
+    "ef46e1a4-5a04-48ec-9ffa-d5c9c7206b11",
+    "4f407f13-1e87-4ceb-bcb8-7454020ebe18",
+    "e874f6d2-bc3b-4552-86c8-1a9c527341d4",
+    "671f72c7-9bb3-49d9-94aa-3f9d99ff9f36",
+    "ab94af43-95a5-411a-a905-e23e30a6a080",
+    "e2ff6c87-b954-4d33-b832-c08c91fd9f5a",
+    "f9285315-a1f5-46ee-ba84-0e6b27bda839",
+    "4f082617-1a0c-459c-b114-3a61ec7bbf30"
+  ],
+  "workers": [
+    {
+      "role": "author",
+      "provider": "codex",
+      "model": "gpt-6",
+      "date": "2026-12-12"
+    }
+  ]
+}

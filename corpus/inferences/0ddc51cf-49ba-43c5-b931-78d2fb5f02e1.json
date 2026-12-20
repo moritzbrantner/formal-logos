@@ -1,0 +1,16 @@
+{
+  "id": "0ddc51cf-49ba-43c5-b931-78d2fb5f02e1",
+  "label": "A necessary actual root from transmission allowing omissions (inference)",
+  "input_statement_ids": [
+    "4db4ef5c-d0ea-4ada-b3f1-3285f43f5785",
+    "e3912d37-19c6-435e-a352-c7c638da4168",
+    "a96fb7a4-e612-4e87-9df9-aee60b13bb3d",
+    "ef6ba28b-9f42-4798-b939-69429cb34216",
+    "2aa97789-8e53-4662-9e37-3690fbfe19db"
+  ],
+  "output_statement_id": "d516423a-662c-4d37-b3b6-92d4635b787c",
+  "rule": "Check support in the original profile after transferring positive answers.",
+  "meaning": "The same source is concrete and exists here and throughout the accessible worlds by the one direction of agreement. A concrete ground existing here would give a path of reasons from some such ground by the support path premise. This would give an incoming arrow at the source.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

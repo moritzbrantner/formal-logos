@@ -1,0 +1,16 @@
+{
+  "id": "aaef086f-422e-4925-8cbc-8066c120f8a5",
+  "label": "One inclusive reading of act",
+  "term": "One inclusive reading of act",
+  "definition": "The act predicate of the argument holds exactly for the disjunction of formal possession and virtual possession in the supplied frame. Virtual possession is read as higher productive ability without formal possession of that respect. The proof does not use this exclusion.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.CapacityModes.Inclusive",
+  "definition_ids": [
+    "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
+    "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1",
+    "a5bda545-3e76-5240-808d-25f897a07be5",
+    "f7833666-c764-5624-a766-708949d9feee",
+    "115f23e3-2a19-5dcb-bc7f-96408004f110"
+  ],
+  "note": "Analyst formulation. See docs/notes/capacity-modes.md."
+}

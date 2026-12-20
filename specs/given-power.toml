@@ -1,0 +1,98 @@
+[batch]
+vocab = "TruthCore.Causality.GivenPower"
+results = "TruthCore.Results.Causality.GivenPower"
+
+[[statement]]
+id = "Supply of the exercises of each contributor to a shared esse"
+lean = "Supplied"
+definitions = ["d8b19b8f-08eb-4161-80ad-2349813d19a1", "211a6432-8b8f-53ed-85e3-75173bb15b24", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72", "8163859b-95b3-4dd2-8a69-541bd332f32f", "f64856c0-6d2c-5c5d-97ef-9895039d8c27", "1dff2d68-1348-5e7e-8ee7-248af63c8c53", "822c9912-2313-584b-b2b7-77031da20107", "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168", "df1369a5-8710-57be-97ca-08ccb49f3314", "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8", "c9d479bb-308a-5a2b-9755-ddc0170d4e35"]
+disambiguations = ["1aef8986-ed29-564f-9803-d812d2ff63e1", "54f33165-05df-5205-807a-04154b5fd6ad", "34ddfede-ff4d-59ad-9882-4bcb490df9bb", "4b02d34a-9226-5009-9ac2-3b52f4222b21", "a375e21b-420a-5ee5-9e64-c816eacd74d4", "1da63c28-4572-5787-82a0-51425c0f4b6a"]
+paraphrase = "At each bearer x with two distinct suppliers at esse, each supplier has an actual exercise in the network for x with inductive supply from actual exercises of retained powers through actual lender records. A retained power is available in some allowed row without a lender for the exercise."
+
+[[statement]]
+id = "At most one bearer exercises retained powers for a shared esse"
+lean = "OneBearer"
+definitions = ["d8b19b8f-08eb-4161-80ad-2349813d19a1", "211a6432-8b8f-53ed-85e3-75173bb15b24", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72", "8163859b-95b3-4dd2-8a69-541bd332f32f", "f64856c0-6d2c-5c5d-97ef-9895039d8c27", "1dff2d68-1348-5e7e-8ee7-248af63c8c53", "822c9912-2313-584b-b2b7-77031da20107", "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168", "df1369a5-8710-57be-97ca-08ccb49f3314", "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8"]
+disambiguations = ["1aef8986-ed29-564f-9803-d812d2ff63e1", "54f33165-05df-5205-807a-04154b5fd6ad", "34ddfede-ff4d-59ad-9882-4bcb490df9bb", "4b02d34a-9226-5009-9ac2-3b52f4222b21", "a375e21b-420a-5ee5-9e64-c816eacd74d4", "1da63c28-4572-5787-82a0-51425c0f4b6a"]
+paraphrase = "At each bearer with two distinct suppliers at esse, any two actual exercises in its network whose powers are each available in some allowed row without a lender for that exercise have the same bearer. The rows may differ."
+
+[[statement]]
+id = "Some contributor to each actual loan of BORROWED_1 power causes the holder's esse"
+lean = "LenderCause"
+definitions = ["d8b19b8f-08eb-4161-80ad-2349813d19a1", "211a6432-8b8f-53ed-85e3-75173bb15b24", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72", "8163859b-95b3-4dd2-8a69-541bd332f32f", "f64856c0-6d2c-5c5d-97ef-9895039d8c27", "1dff2d68-1348-5e7e-8ee7-248af63c8c53", "822c9912-2313-584b-b2b7-77031da20107", "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168", "df1369a5-8710-57be-97ca-08ccb49f3314", "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8"]
+disambiguations = ["1aef8986-ed29-564f-9803-d812d2ff63e1", "54f33165-05df-5205-807a-04154b5fd6ad", "34ddfede-ff4d-59ad-9882-4bcb490df9bb", "4b02d34a-9226-5009-9ac2-3b52f4222b21", "a375e21b-420a-5ee5-9e64-c816eacd74d4", "1da63c28-4572-5787-82a0-51425c0f4b6a"]
+paraphrase = "At each bearer with two distinct suppliers at esse, for every actual lender record in its network whose effect has borrowed power, some contributor to that record has a bearer that is a distinct actual cause of the esse of the effect's bearer."
+
+[[statement]]
+id = "Powers for exercises under actual lenders remain available across the allowed rows"
+lean = "Stable"
+definitions = ["d8b19b8f-08eb-4161-80ad-2349813d19a1", "211a6432-8b8f-53ed-85e3-75173bb15b24", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72", "8163859b-95b3-4dd2-8a69-541bd332f32f", "f64856c0-6d2c-5c5d-97ef-9895039d8c27", "1dff2d68-1348-5e7e-8ee7-248af63c8c53", "822c9912-2313-584b-b2b7-77031da20107", "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168", "df1369a5-8710-57be-97ca-08ccb49f3314", "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8"]
+disambiguations = ["1aef8986-ed29-564f-9803-d812d2ff63e1", "54f33165-05df-5205-807a-04154b5fd6ad", "34ddfede-ff4d-59ad-9882-4bcb490df9bb", "4b02d34a-9226-5009-9ac2-3b52f4222b21", "a375e21b-420a-5ee5-9e64-c816eacd74d4", "1da63c28-4572-5787-82a0-51425c0f4b6a"]
+paraphrase = "At each bearer with two distinct suppliers at esse, the power for the effect of every actual lender record in its network is available in every allowed row."
+
+[[statement]]
+id = "Withdrawal of lending when no contributor to the loan causes the holder's esse"
+lean = "Withdrawal"
+definitions = ["d8b19b8f-08eb-4161-80ad-2349813d19a1", "211a6432-8b8f-53ed-85e3-75173bb15b24", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72", "8163859b-95b3-4dd2-8a69-541bd332f32f", "f64856c0-6d2c-5c5d-97ef-9895039d8c27", "1dff2d68-1348-5e7e-8ee7-248af63c8c53", "822c9912-2313-584b-b2b7-77031da20107", "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168", "df1369a5-8710-57be-97ca-08ccb49f3314", "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8"]
+disambiguations = ["1aef8986-ed29-564f-9803-d812d2ff63e1", "54f33165-05df-5205-807a-04154b5fd6ad", "34ddfede-ff4d-59ad-9882-4bcb490df9bb", "4b02d34a-9226-5009-9ac2-3b52f4222b21", "a375e21b-420a-5ee5-9e64-c816eacd74d4", "1da63c28-4572-5787-82a0-51425c0f4b6a"]
+paraphrase = "At each bearer with two distinct suppliers at esse, take any actual lender record in its network. If no contributor has a bearer that is a distinct actual cause of the esse of the effect's bearer, some allowed row has no lender for that exercise."
+
+[[statement]]
+id = "A loan to a supplier can leave that supplier's own esse uncaused by the lender"
+lean = "Control.Tests"
+definitions = ["d8b19b8f-08eb-4161-80ad-2349813d19a1", "800637b5-8f4b-54ea-865d-c4fd444d1632", "a2a8de58-42e0-5481-b7fb-848ae8602036", "ad844320-77ce-5786-96d7-4b02f874269d", "211a6432-8b8f-53ed-85e3-75173bb15b24", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72", "8163859b-95b3-4dd2-8a69-541bd332f32f", "a0a9e610-979f-476d-834e-7616343d4863", "f64856c0-6d2c-5c5d-97ef-9895039d8c27", "1dff2d68-1348-5e7e-8ee7-248af63c8c53", "822c9912-2313-584b-b2b7-77031da20107", "6a2a5507-835e-455e-a239-bdc97de69f96", "5766de66-8a37-5b04-aa65-9eec53319f50", "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168", "df1369a5-8710-57be-97ca-08ccb49f3314", "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8", "c9d479bb-308a-5a2b-9755-ddc0170d4e35"]
+disambiguations = ["00e0d443-eb39-56a3-9179-9c8852ca4a2b", "1aef8986-ed29-564f-9803-d812d2ff63e1", "54f33165-05df-5205-807a-04154b5fd6ad", "34ddfede-ff4d-59ad-9882-4bcb490df9bb", "4b02d34a-9226-5009-9ac2-3b52f4222b21", "a375e21b-420a-5ee5-9e64-c816eacd74d4", "1da63c28-4572-5787-82a0-51425c0f4b6a"]
+paraphrase = "On the plural graph at esse both direct contributions remain indispensable in the joint test. Every row extends to a scenario for the lender. In both tests the second supplier exercises a borrowed power and only the first exercises retained powers for the shared recipient. Both have inductive supply. The variable lender exercise permits withdrawal and the fixed lender exercise preserves power across rows. Neither makes a contributor to the lender record a cause of the holder's esse. With power always available and the lender exercise variable, both exercise retained powers. The standing graph with the fixed lender exercise meets all the premises and has joining."
+
+[[argument]]
+id = "From stable power and withdrawal to a cause of the holder's esse"
+theorem = "cause"
+premises = ["Powers for exercises under actual lenders remain available across the allowed rows", "Withdrawal of lending when no contributor to the loan causes the holder's esse"]
+conclusion = "Some contributor to each actual loan of BORROWED_1 power causes the holder's esse"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Exclude withdrawal for a power requiring a lender"
+meaning = "If none of the contributors to this lender record causes the holder's esse, some allowed row has no lender for the exercise. Stable power in this row contradicts the requirement of a lender whenever the power is available."
+description = "If none of the contributors to this lender record causes the holder's esse, some allowed row has no lender for the exercise. Stable power in this row contradicts the requirement of a lender whenever the power is available. See docs/notes/given-power.md."
+
+[[argument]]
+id = "Joining at esse through supply of power for the shared recipient"
+theorem = "joining"
+sense_bridges = [{term = "INSTRUMENT_MOVED_MOVER_AND_SECONDARY_CAUSE", from = "INSTRUMENT_MOVED_MOVER_AND_SECONDARY_CAUSE_1", to = "INSTRUMENT_MOVED_MOVER_AND_SECONDARY_CAUSE_3", statement_id = "Supply of the exercises of each contributor to a shared esse", role = "premise"}]
+premises = ["Supply of the exercises of each contributor to a shared esse", "At most one bearer exercises retained powers for a shared esse", "Some contributor to each actual loan of BORROWED_1 power causes the holder's esse"]
+conclusion = "9cd1588d-4416-439e-ac0c-190d46e6b753"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Follow one contributor per loan until a retained power is reached"
+meaning = "For each of two distinct suppliers follow the supply derivation of its exercise. Stop at a retained power. Otherwise some contributor to the lender record causes the holder's esse and has a smaller derivation. The two paths reach the same bearer by uniqueness for that recipient. An equal pair joins immediately."
+description = "For each of two distinct suppliers follow the supply derivation of its exercise. Stop at a retained power. Otherwise some contributor to the lender record causes the holder's esse and has a smaller derivation. The two paths reach the same bearer by uniqueness for that recipient. An equal pair joins immediately. See docs/notes/given-power.md."
+
+[[argument]]
+id = "Vary lending to a joint supplier while keeping the plural graph at esse"
+theorem = "tests"
+sense_mixing_control = true
+premises = []
+conclusion = "A loan to a supplier can leave that supplier's own esse uncaused by the lender"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Project lending scenarios to the joint exercise rows"
+meaning = "A separate exercise by the first supplier can be required for the second contribution without making the first a cause of the second supplier's esse. Compare withdrawal, persistent availability and retained power. The standing graph satisfies the route with the fixed lender exercise."
+description = "A separate exercise by the first supplier can be required for the second contribution without making the first a cause of the second supplier's esse. Compare withdrawal, persistent availability and retained power. The standing graph satisfies the route with the fixed lender exercise. See docs/notes/given-power.md."
+
+[[argument.research_comparisons]]
+target_statement_id = "9cd1588d-4416-439e-ac0c-190d46e6b753"
+rival_statement_id = "30f355a4-f4c4-4972-a788-022278442d13"
+sense_definition_id = "8163859b-95b3-4dd2-8a69-541bd332f32f"
+outcome = "model-witnessed"
+conditions = "Inductive supply from actual exercises of retained powers and one bearer of those powers per shared recipient. The loan is required for the second supplier's power."
+scope = "Same plural graph and same two direct contributions to the shared recipient's esse."
+coverage = "Two loan policies with conditional power. The always available power is a separate control."
+exclusivity = "No general partition of lending accounts."
+witness = "Control.Tests with network false and network true under conditionalPower on the plural graph."
+next_step = "Test whether a power for this contribution follows from the holder's own esse across admissible variations."
+
+[[relation]]
+id = "Testing joining at esse with lending to a joint supplier"
+subject_kind = "argument"
+subject_id = "Vary lending to a joint supplier while keeping the plural graph at esse"
+predicate = "tests"
+object_kind = "statement"
+object_id = "9cd1588d-4416-439e-ac0c-190d46e6b753"
+note = "Power for this effect can require a lender while the suppliers lack common ancestry."

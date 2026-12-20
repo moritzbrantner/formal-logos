@@ -1,0 +1,10 @@
+{
+  "id": "f96ec3bc-3f07-4591-807f-2eca61f1674d",
+  "label": "Test selective absence of proof in the undecided stage reading",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "7de452c3-c3b4-4927-b2fe-d3c52e25dbea",
+  "inference_ids": [
+    "ea0e905f-cdb1-4e40-a605-d44a17e9af5a"
+  ],
+  "meaning": "If any proof were present, splitting on both contents in a proof of contradiction would give a proof of one side. Equal propositions cannot differ in proof status at the same stage."
+}

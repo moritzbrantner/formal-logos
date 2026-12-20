@@ -1,0 +1,10 @@
+{
+  "id": "a87f9c6c-a1ae-4db6-924e-b66f47fc13f5",
+  "label": "Test the contribution of the common member under REALIZATION_LAW_2",
+  "subject_kind": "argument",
+  "subject_id": "e83e60b0-007b-4053-9164-3e1f661f5c58",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "e3912d37-19c6-435e-a352-c7c638da4168",
+  "note": "Inclusion in every solution with earlier truths holds even when full supply from the same inputs fails."
+}

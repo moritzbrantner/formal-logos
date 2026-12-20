@@ -1,0 +1,10 @@
+{
+  "id": "8e4e96af-6bad-489f-bc50-f417668fcd53",
+  "label": "The selection input tests bare X1 under equal lower sets",
+  "subject_kind": "argument",
+  "subject_id": "88312197-0d0d-49da-bd01-c88a341011a3",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "8828e960-a161-497d-b5ae-3e6d8608687e",
+  "note": "Assume bare X1, equal lower sets and a selector equivariant under every ranking symmetry with its supplied input permutation. For each input giving a maximal candidate, some symmetry sends the candidate to a different candidate and its permutation sends the input to a different input."
+}

@@ -1,0 +1,22 @@
+{
+  "id": "b87a1eba-450c-41a9-8fa4-762352755581",
+  "label": "Recover universal ancestry by checking the possible exceptions",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "ca38bdd3-500f-4569-8ce1-2e510ea7c8f5",
+  "inference_ids": [
+    "e494dae1-aa60-406a-b616-9cfc8e240077"
+  ],
+  "meaning": "Any member of that set belongs to the union of permitted exceptions. At all other individuals the original coverage test suffices. This comparison uses the arena built from the given profile, facts and reasons.",
+  "definition_ids": [
+    "0671e02a-85d8-4a82-b733-898e4addd3c7",
+    "070437c5-bd65-46e9-958a-c6a2be5c0a0d",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "179d4557-bda1-59c4-938a-b91e9974a27f",
+    "1dff2d68-1348-5e7e-8ee7-248af63c8c53",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d"
+  ],
+  "disambiguation_ids": [
+    "623ddbf6-9683-5361-bae4-e348a00ec680"
+  ]
+}

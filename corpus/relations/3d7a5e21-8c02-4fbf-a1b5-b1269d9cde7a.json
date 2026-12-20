@@ -1,0 +1,10 @@
+{
+  "id": "3d7a5e21-8c02-4fbf-a1b5-b1269d9cde7a",
+  "label": "Test the population rules with the two intermediaries of the fork",
+  "subject_kind": "argument",
+  "subject_id": "fd9f6886-f872-408b-9527-296234c9a0ef",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "09e9333a-d596-5ee1-99ce-80f1bad4a0ba",
+  "note": "Test the demand for a common accessible population on a grounding profile with a necessary actual root."
+}

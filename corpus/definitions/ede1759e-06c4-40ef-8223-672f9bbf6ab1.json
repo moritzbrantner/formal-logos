@@ -1,0 +1,13 @@
+{
+  "id": "ede1759e-06c4-40ef-8223-672f9bbf6ab1",
+  "label": "Adding an individual improves the population whenever there is room",
+  "term": "Adding an individual improves the population whenever there is room (Positive)",
+  "basis": "stipulative",
+  "definition": "If a population has fewer than k members, inserting any individual outside it gives a strictly higher rank to the resulting population. This leaves the ranking of replacements open.",
+  "note": "Analyst test for #2145 X1, attribution deferred. Its application to whole populations remains open. See docs/notes/value-capacity.md.",
+  "lean_declaration": "TruthCore.Explanation.ValueCapacity.Positive",
+  "definition_ids": [
+    "f465dde2-6b6b-4cdd-bd2a-b664c321bbc4",
+    "af6cdca4-77a2-4e26-bc43-d6a47b12fc3a"
+  ]
+}

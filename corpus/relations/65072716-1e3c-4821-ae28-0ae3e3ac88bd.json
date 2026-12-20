@@ -1,0 +1,12 @@
+{
+  "id": "65072716-1e3c-4821-ae28-0ae3e3ac88bd",
+  "label": "Full agreement strengthens correctness of positive existence answers",
+  "subject_kind": "statement",
+  "subject_id": "dfee0762-9fc0-401b-bdec-11e74a3763d6",
+  "predicate": "strengthens",
+  "object_kind": "statement",
+  "object_id": "4db4ef5c-d0ea-4ada-b3f1-3285f43f5785",
+  "verification_result_id": "05fa2ed1-66c6-4535-b1a9-35da36f7fc5c",
+  "strictness_result_id": "bb2e729e-ab08-4705-829e-96a65a0ea3ef",
+  "note": "At any chosen world. The profile with every individual necessary separates the converse."
+}

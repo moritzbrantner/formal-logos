@@ -1,0 +1,11 @@
+{
+  "id": "a7cba7fd-abcb-4c5b-8322-ad905bef487a",
+  "label": "Access to who gives esse by testing which instruction sets the end",
+  "argument_id": "99f9ac5a-05d8-4942-9087-9a36b6ea39ab",
+  "challenge_module": "TruthCore.Results.Causality.EndSetting.Challenge",
+  "solution_module": "TruthCore.Results.Causality.EndSetting.Solution",
+  "theorem": "TruthCore.Results.Causality.EndSetting.accessFromDirection",
+  "comparator_config": "results/a7cba7fd-abcb-4c5b-8322-ad905bef487a/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation. See docs/notes/end-setting.md."
+}

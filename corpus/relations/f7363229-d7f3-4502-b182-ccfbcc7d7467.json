@@ -1,0 +1,10 @@
+{
+  "id": "f7363229-d7f3-4502-b182-ccfbcc7d7467",
+  "label": "Test the finite list and the modal assumptions",
+  "subject_kind": "argument",
+  "subject_id": "d4514a78-9add-4ddf-896f-cfeac0c50f0c",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "d516423a-662c-4d37-b3b6-92d4635b787c",
+  "note": "Test the inference to a necessary actual root by variation of accessible populations."
+}

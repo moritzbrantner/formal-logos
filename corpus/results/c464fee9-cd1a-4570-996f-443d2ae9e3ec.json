@@ -1,0 +1,11 @@
+{
+  "id": "c464fee9-cd1a-4570-996f-443d2ae9e3ec",
+  "label": "Compare retention with root existence and test both directions for act",
+  "argument_id": "0aebf118-5c76-43d2-8492-71cfe6c9aa12",
+  "challenge_module": "TruthCore.Results.Causality.RetainedGround.Challenge",
+  "solution_module": "TruthCore.Results.Causality.RetainedGround.Solution",
+  "theorem": "TruthCore.Results.Causality.RetainedGround.comparisons",
+  "comparator_config": "results/c464fee9-cd1a-4570-996f-443d2ae9e3ec/comparator.json",
+  "status": "solution-present",
+  "description": "A common root need not be supplied by a primitive premise. See docs/notes/retained-ground.md."
+}

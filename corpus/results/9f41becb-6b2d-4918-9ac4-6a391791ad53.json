@@ -1,0 +1,11 @@
+{
+  "id": "9f41becb-6b2d-4918-9ac4-6a391791ad53",
+  "label": "GOD_4 exists from an actual root and grounding paths at esse",
+  "argument_id": "6f171628-c302-46be-ac67-14a7e954b077",
+  "challenge_module": "TruthCore.Results.Explanation.RootAlternation.Coverage.Naming.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.RootAlternation.Coverage.Naming.Solution",
+  "theorem": "TruthCore.Results.Explanation.RootAlternation.Coverage.Naming.godExists",
+  "comparator_config": "results/9f41becb-6b2d-4918-9ac4-6a391791ad53/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation, attribution deferred. The conclusion asserts only that some individual satisfies the naming predicate. No necessity of the root is assumed. See docs/notes/root-alternation.md."
+}

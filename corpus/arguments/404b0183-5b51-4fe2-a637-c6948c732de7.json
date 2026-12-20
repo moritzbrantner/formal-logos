@@ -1,0 +1,44 @@
+{
+  "id": "404b0183-5b51-4fe2-a637-c6948c732de7",
+  "label": "Locate a correction by the producer and test two criteria at the source",
+  "premise_statement_ids": [
+    "d1aba851-6b4c-4ed7-8c9e-130abdfc3c09"
+  ],
+  "conclusion_statement_id": "cea49ebd-3baa-4c15-98d0-5abc7162cad7",
+  "inference_ids": [
+    "c016dddd-9574-4957-9308-4522a27b46b1"
+  ],
+  "meaning": "Test the producer against the restored evidence and the interval itself. When the source has the same reduced procedure, transfer under `ProgramFixesUnderstanding` conflicts with denying UNDERSTANDING_1 in the source. Only the producer has the selected profile in `CausalPowerExclusion`.",
+  "definition_ids": [
+    "0b5f78ee-7f72-4717-ada4-55d9dd87300c",
+    "19deb631-a8e0-48e1-ac5e-c755c94762b7",
+    "2d12e637-4a2b-44a9-8178-52272554eaf4",
+    "407fa557-69d8-4b03-a677-3a03f51ae0d2",
+    "60cf069c-9263-431d-a343-f299b4146499",
+    "73eb4475-e00d-41bb-80d6-6656823d5b16",
+    "782834c1-4ddf-4fec-bef2-9380af4c914f",
+    "890e241e-09a2-4d12-bd1d-eeb8f19dfa37",
+    "9938f07f-b490-43de-9b75-e45bc9d147d4",
+    "996a16e5-253c-4953-aa7b-0561fd71b707",
+    "dace8e73-8b5b-5378-8e62-17d534413168",
+    "211a6432-8b8f-53ed-85e3-75173bb15b24",
+    "98ac7aa1-54cb-553c-826b-2a69257f6cbe",
+    "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",
+    "88bc0655-9dd0-5879-ba1b-3fca9f86c1f4",
+    "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1",
+    "ec66dff1-81d6-4fbd-beaa-de1845a871ec"
+  ],
+  "disambiguation_ids": [
+    "0dfbd449-6bba-4263-b6d4-3fd5891562a5",
+    "ba252369-e99e-5c09-b776-5cbc5dd33147",
+    "bc22fb73-65d6-4489-a6f5-ff2c8042a7a0"
+  ],
+  "sense_bridges": [
+    {
+      "term": "SAME_FORMAL_STRUCTURE",
+      "from": "40e8da42-c0b9-4b36-8115-d57792bd3ef1",
+      "to": "6e46862b-33de-4827-96e8-e1be9953978b",
+      "statement_id": "d1aba851-6b4c-4ed7-8c9e-130abdfc3c09"
+    }
+  ]
+}

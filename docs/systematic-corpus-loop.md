@@ -1,39 +1,268 @@
 # Systematic corpus loop
 
+**Superseded in part (owner decision, 2026-12-14).** The [method of investigation](method.md) is now the research method. It governs how a question is selected, decided and reported. This document still binds for the procedures `AGENTS.md` cites from it: worker ownership, lanes, issues and PRs, the independent semantic challenge and committed reviews.
+
 This is the canonical research-loop policy. Investigate the owner-scoped question and its connection to the [root goal](https://github.com/moritzbrantner/truth-core/issues/143), without presuming a preferred answer. Build a graph of meaningful arguments, implications, incompatibilities and open dependencies, and issue reasoned **overall provisional judgments** as the evidence develops. `AGENTS.md` and [agent operations](agent-operations.md) govern repository operations, source fidelity and formal verification; the configuration and source workflows below are methods selected within this loop. A rule this document cites by link is governed by the linked text (#2335).
 
 ## Bounded investigations and integration
 
 The coordinator maintains priorities and one current handoff. Give fresh workers a target, existing evidence, live uncertainty, explicit ownership and expected useful change. [Research continuation and stopping](../AGENTS.md#research-continuation-and-stopping) governs budget, reporting and stopping: there is no default budget, and workers report resolved or stalled branches for master reassessment. Independent investigations run concurrently under the [parallel-lane policy](#parallel-lanes).
 
+**The unit of assessment is a decision about a parent argument.** A
+definition, a proof or a countermodel can complete a worker assignment.
+The coordinator still owes an answer about the parent. Keep that question
+active across assignments, PRs and changes of context. Start with the
+existing evidence, including work in other argument families.
+
 ```mermaid
 flowchart TD
-    Q[Select independent questions] --> W[Scoped investigations]
-    W --> D[Draft findings and handoff]
-    D --> C{Final assessment reviewed?}
-    C -->|Accepted| I[Integrate reviewed version]
-    C -->|Concrete defect| F[Repair affected claims]
-    F --> C
-    C -->|Precise unresolved blocker| O[Keep disputed claims open]
-    O --> I
-    I -->|Useful work remains| Q
-    I -->|Resolved, blocked or owner stop| H[Persist current handoff]
+    Q[Parent conclusion and current reasons] --> P[Compare a pivotal premise and its denial]
+    P --> J[Combine each account with other commitments]
+    J --> W[Compare warrant and test the strongest repairs]
+    W --> R[Reassess the premise and the whole argument]
+    R -->|Specific missing test could change the answer| T[Investigate that difference]
+    T --> J
+    R -->|Ready for challenge| C[Review the verdict and the strongest rival]
+    C -->|Missed alternative or inference| P
+    C -->|Accepted or precisely limited| H[Update affected routes and handoff]
 ```
 
-1. **Retrieve and fix the question.** Inspect `context <ARGUMENT-OR-RESULT-ID>`, `related <STMT-ID>` and the relevant `dossier <STMT-ID>`. Reuse definitions, senses, exact theorems, sources and failed attempts. State the chosen reading, logical background, domain and model class. Preserve consequential alternatives; a complete map of every interpretation is not a prerequisite. If a proposed generalization already follows by instantiating or composing an existing theorem, return that dependency or a short reuse lemma rather than a duplicate campaign.
-2. **Investigate flexibly.** Pursue the most informative support, rival, implication, necessary precondition, incompatibility, source or connection. Work [Lean first](../AGENTS.md#lean-first-and-encode-first): encode load-bearing definitions, distinctions, rival commitments, defeaters and deductions in reusable Lean declarations and typed records wherever practical, prove or check their consequences, and test revealing models where useful; keep prose for what remains. Prose is not the default medium with Lean as an afterthought. A rival should be represented by its strongest relevant commitments; a local objection need not first supply an entire worldview. Explore conditional consequences without first proving every primitive.
-3. **Decompose only where useful.** Follow disputed premises and load-bearing terms as deeply as the current question requires. Split records for consequential inference, substantive warrant, rival discrimination or reuse. Identify honest primitives and open bridges; neither a new predicate name nor a definition settles its applicability. Reuse shared [definition dependencies](corpus-model.md#definition-dependencies-and-formal-meaning). Do not expand ordinary vocabulary just for a larger count; useful coverage of distinct questions and rival views is welcome.
-4. **Report substantive reassessment points.** Report a branch, persist before reporting and descend into surviving rivals and open premises as [Research continuation and stopping](../AGENTS.md#research-continuation-and-stopping) specifies; the persisted delta also carries the changed uncertainty, exact assumptions and provisional assessment.
-5. **Draft, challenge and repair.** The coordinator prepares the complete proposed outcome: record/graph changes, overall judgments, diagrams and handoff. Apply the [final outcome review](#final-outcome-review-and-repair) before relying on new consequential assertions as reviewed support. A review of worker outputs does not cover a stronger coordinator summary.
-6. **Integrate and requeue.** Integrate the reviewed version under the [PR completion contract](#pr-completion-contract), connect findings to their parent questions, update priorities and assign the next fresh worker. Requeue unfinished work with a specific next step or reopening condition, not an instruction to repeat the same unsuccessful search. Continuing across PR checkpoints, stopping and resumable handoffs follow [Research continuation and stopping](../AGENTS.md#research-continuation-and-stopping).
+### Check the assignment before starting
 
-Keep the readable case, judgments and rivals in the existing issue or linked case note; keep proofs, sources, countermodels and substantive attempts in their canonical records/dossiers. The current handoff links them. This policy adds no tracker, schema, truth-status field or numerical confidence score. Attempt outcomes describe work, not truth; their `evidence` field retains its existing result/claim/PR reference rules ([attempt format](premise-dossiers.md)).
+Apply this check to a proposition or a group of propositions in a
+**particular parent inference**, even on a single route. Use the existing
+[brief](../AGENTS.md#worker-brief-and-handoff) in the issue or handoff.
+The coordinator tries the proposed result before assigning it. The
+worker checks that choice against the actual proof and reports a
+repeat as soon as it is recognized.
+
+1. **Recover the last answer.** Use [retrieval](agent-operations.md#retrieval-before-research),
+   including local findings with their revision and publication status.
+   Follow the [comparison commands](../truth/README.md#statement-synthesis)
+   from the statement to its exact consumer. Read the scopes indexed by
+   `truth synthesis ARGUMENT_ID --compare-premises --json`, including
+   shared and conflicting judgments. Check the original attempt, later
+   work and closest Lean proof or failure case. An example in the summary,
+   a date or a shared ID cannot select the applicable next test. If no
+   assessment fits, reconstruct the baseline from the evidence.
+2. **Try the proposed success now.** Keep the same senses, witnesses and
+   other inputs. Substitute it into the parent and work through the
+   consequence for the case for God. Use `--without ID` once per input
+   in **one command** to check joint withdrawal. Check the denial separately.
+   Read the actual proof of any alternative route. Graph reachability
+   alone cannot supply a matching witness. If the result already follows,
+   compose it and address the remaining question.
+3. **Let the rival grant it.** Try to preserve the strongest rival's
+   explanation with that very result. Can another candidate or a repaired
+   account fit the same observations? Which commitment would force the
+   difference? Check for a converse that obtains the proposed evidence
+   from the disputed conclusion itself. Seek a reason for the distinguishing
+   assumption available without that inference. Apply the same challenge
+   to the preferred view. Test coverage before extending a verdict about
+   one witness or pair of models to a whole family.
+4. **Check the proposed assignment itself.** Work the decisive step on
+   the actual inputs before recommending more work. For a model, keep
+   the reported case intact and check every universal condition across
+   the domain, including new witnesses and other pairs. Give a general
+   reason or check the cases. For a substitution, produce the witness
+   and pass it to the consumer. Remove the proposed new evidence and
+   check whether the other inputs already suffice. A list of alternative
+   routes establishes no usable substitute without their inputs.
+   Use Lean when expressible. Label unchecked sketches and missing
+   premises precisely. Commission a missing check when it matters,
+   without treating its hoped-for outcome as a result.
+
+Use this short instruction for the worker. Point to existing evidence
+instead of copying it.
+
+> At revision ___ the closest result ___ left ___ undecided in argument
+> ___ because ___. Even granting ___ the rival can still ___. Test ___
+> using ___ that was missing before. If it succeeds ___ changes for the
+> parent. Otherwise ___ survives or fails. Check this prediction first
+> and return any mistaken assignment with the evidence.
+
+**Decide whether to proceed.** Reuse a completed answer immediately.
+Reopen an investigation when a recorded condition is met or a materially
+different test is available. Say what changed in evidence, assumptions,
+rival, inference or application and why it matters. A fresh worker,
+renaming, or a finer partition with the same obstacle cannot justify
+repetition. A shared premise may still supply a missing witness, defeat
+an objection or yield a weaker sufficient bundle. Identify that benefit
+and its limits. If neither outcome would advance the comparison, take
+the next consequential difference, including another argument family.
+Keep necessary meaning repairs and explicit replication distinct from
+fresh support. See the [failure cases and trial](notes/research-review-calibration.md#choosing-work-that-could-change-an-answer).
+No new form, score or proof quota is required.
+
+### From a disputed premise to a conclusion
+
+Use the [assignment check](#check-the-assignment-before-starting)
+before subdividing or resuming a comparison. The coordinator keeps
+the parent question active while workers investigate distinct parts.
+
+1. **Start at the conclusion.** Write the parent inference with all its
+   jointly needed inputs and the strongest other route, if any.
+   Recover the current verdict and why it was reached. Fix the question,
+   senses, witness, domain, logic and evidence revision. Pick a premise
+   whose reversal could change the case. Spell out what accepting,
+   denying or withholding it would do to that route and what other routes
+   would remain. If the decision would be unchanged, explain the value
+   of this question or choose one with more leverage.
+2. **Build the alternatives before descending.** State `P`, its exact
+   negation and the strongest positive accounts on either side. A single
+   counterinstance can deny a universal. Ruling out one proposed exception
+   settles the denial only if it covers all possible exceptions. Include
+   alternatives that accept the premise but challenge a later inference
+   or explain the same evidence differently. Keep suspension of belief
+   distinct from a claim about reality.
+   Record any uncovered cases and any justified reason to exclude a case.
+   Apply the [objection standard](../AGENTS.md#substantive-objection-standard)
+   symmetrically. Do not invent a rival to fill a row.
+3. **Combine before subdividing.** Run the [joint tests](#joint-tests)
+   below on the actual commitments of each live account. Seek implications
+   and conflicts outside the immediate proof tree. First try to compose
+   existing Lean results. If a necessary bridge is missing, identify the
+   two ends and test what happens with and without it. Use the
+   [Lean and typed record rules](../AGENTS.md#lean-first-and-encode-first)
+   for definitions, senses, rivals, inferences and defeaters. Conditional
+   exploration can proceed with declared open premises. A useful subquestion
+   specifies which answers would separate which accounts and how the
+   result will be used. Defer refinements that make no such difference
+   unless needed for faithful meaning or an independently valuable task.
+4. **Judge the reasons on both sides.** Apply the [warrant standards](#provisional-judgments-and-premise-warrant)
+   to the premise, denial and any assumption doing the discriminating.
+   Give the best direct reason, supporting argument, substantive objection
+   and strongest reply where available. Which observations or practices
+   favor one side, which fit both, and why? What would count against the
+   favored account by its own standard? If the standard is disputed, defend
+   its relevance to truth or understanding and retry with the strongest
+   competing standard. Formalize the conditional comparison in Lean where
+   expressible, including its application to these accounts. Identify
+   what remains of the verdict when the standard changes.
+5. **Return to the parent after each material finding.** Replace or
+   withdraw the affected input in the original inference. Recompute the
+   consequences, surviving alternatives and case for belief in the
+   conclusion. A route can fail while its conclusion survives elsewhere.
+   If the proposed conclusion fails, recover the strongest useful
+   consequence you can justify. Does it suffice for the downstream
+   inference? If that inference requires more, name the exact gap.
+   Favoring each premise separately can still leave their conjunction
+   doubtful. Check joint warrant, overlapping evidence and live objections
+   to the inference itself. Report what changed from the prior assessment
+   and what still stands. A tie on one test does not erase other reasons.
+   Also work backwards from the denial of the parent. Which premise or inference
+   would a successful alternative have to give up on **each** surviving route?
+
+### Joint tests
+
+Keep the common background separate from the disputed premises, each
+account's own commitments and any extra assumption proposed by a critic.
+Audit the background for inconsistency. Retrieve the other uses of the
+premise, consequences of the rival's replacement, and established or
+defended claims elsewhere bearing on the same witness. Select combinations
+because they share a consequence, entail opposing predictions, or rely
+on the same assumption. Record which interaction was tested and why.
+Where several conflicts share a premise, test proposed repairs against
+all of them together. Removing a premise from one argument may also
+remove the support for a different conclusion. Recheck the surviving
+bundle before claiming that the repair works.
+If no relevant combination can be made, name the missing content or
+mismatch and its effect on the verdict.
+
+| Test | What to seek in Lean | How to use the result |
+| --- | --- | --- |
+| Consequences | Under the same background, derive what each account requires, allows or excludes. Compose with another argument's inputs or outputs. | A common consequence may give a route around the dispute. A difference suggests evidence to seek. |
+| Conflict | Combine the account with its other commitments and derive `False`, or exhibit a joint model. Include combinations that are harmless in pairs. | Identify the exact conflicting set. Distinguish an internal contradiction from conflict with a disputed outside premise. Test dropping or weakening each plausible point of retreat and defend any preference among repairs. |
+| Dilemma | Establish coverage under explicit assumptions. Derive a consequence on every branch, or contradictions on the excluded branches. | Carry the common conclusion back to the parent. Without coverage retain the remainder. Prove exclusivity only if used. |
+| Survival | Check the strongest repair against the same evidence and across every place the altered commitment was doing work. Try the corresponding repair for the other side. | Distinguish a viable interpretation, an explanatory loss, and an unresolved search. Separate models for each part do not witness the conjunction. |
+
+#### Rehearsal with abstract propositions
+
+One route to the parent conclusion `C` uses `P`. Two rivals to `P`,
+`R` and `S`, each imply `X` by results from different arguments.
+Try two compositions in the [Lean rehearsal](../scripts/testdata/ArgumentComparison.lean).
+Run it with `lean scripts/testdata/ArgumentComparison.lean`. These
+abstract tests create no research records.
+
+1. Establish coverage (`¬P → R ∨ S`). With `R → X` and `S → X`,
+   denial of `P` yields `X`. A further commitment `¬X` (`exclude`)
+   gives a contradiction. Classical reasoning then yields `P`.
+2. Drop `exclude`. Keep coverage and both implications to `X`.
+   Given `P → C` (`viaP`) and `X → C` (`viaX`), use cases on `P`
+   to conclude `C` even if the critic can maintain `¬P`.
+
+Now challenge the result. Who accepts `exclude` and why? If only our
+side accepts it, the first proof identifies a disagreement. If the
+critic abandons it, reassess whatever else depended on it. If both
+sides accept the remaining inputs to the second proof, they can agree
+on `C` while continuing to dispute `P`. The latter proof drops
+`exclude` and needs `viaX`. Check the warrant for that new route
+before presenting the trade as an improvement.
+
+Remove `cover` from both tests. Set all five propositions to false.
+The remaining implications and even `¬X` hold while both conclusions
+fail. An unexamined alternative can undo the entire inference.
+In a real case recover the actual coverage proof or retain the
+uncovered branch. Naming two opposing schools supplies no such proof.
+
+For a selected configuration comparison use the [configuration procedure](configuration-elimination-loop.md#search-certify-and-propagate)
+for certification and propagation. In every comparison apply the
+[revision boundaries](#revision-boundaries). Record checked consequences,
+countermodels, failed attempts and unresolved applications separately.
+No exhaustive search of unrelated combinations is required.
+
+### When the parent question has been answered
+
+Write the following short account in the existing case note or issue.
+Link it from the handoff. The reviewer tries to overturn it by restoring
+an omitted alternative, withdrawing a contested assumption or applying
+the same test to the preferred view.
+
+- **Formal consequence.** Which combinations force which conclusions,
+  which conflict, and which remain witnessed, unresolved or untested?
+- **Comparative judgment.** What should an investigator provisionally
+  accept, reject, prefer or withhold, by which standard and why? Name
+  the strongest surviving account, its positive case and its cost.
+  Distinguish a reason for preference from sufficient warrant for assent.
+  State the actual verdict under the defended standard, including the
+  direction of preference even if outright assent is premature.
+- **Effect on the argument.** Which parent inference and downstream
+  judgment change or remain intact, and why? Give the evidence links
+  and the specific finding that would reverse or strengthen the verdict.
+
+**Incomplete work and supported suspension differ.** If a serious
+rival was left undeveloped, a decisive joint test was skipped, or
+a preference rests on an unassessed assumption, mark the comparison
+unfinished. Put that missing test ahead of further subdivision of
+this route. If it is blocked, give the reason and reopening condition.
+A warranted suspension explains why the strongest reasons examined
+leave the choice unsettled and what difference would matter. A technical
+blocker describes work status.
+Neither a failed search nor a surviving model supplies that assessment.
+
+**Compare the promised change with the actual one.** The coordinator
+replays the original inference with and without the finding. Name the
+gap closed, moved or left in place, the rival that still survives and
+the effect on the case for God. If the answer concerns a different
+question, preserve the original target. A narrower result needs its
+own scope and a check of whether it suffices. Distinguish a conditional
+gain from a new reason to believe a premise. Keep a useful negative
+finding and apply the [assignment check](#check-the-assignment-before-starting)
+to the next test. When none is available, state what evidence would
+justify reopening and move to another consequential question.
+
+Keep the existing rules for
+[continuation](../AGENTS.md#research-continuation-and-stopping),
+[review](#final-outcome-review-and-repair) and [integration](#pr-completion-contract).
+A partial checkpoint can merge with its unfinished parent clearly identified.
+Keep evidence in the existing graph and [attempts](premise-dossiers.md).
+An attempt records work status. Add no separate register or score.
 
 ### When several arguments stop at the same premise
 
 Use `truth synthesis PREMISE_ID` to read the judgments about that premise and see which arguments use it. If you have the question but lack its statement ID, `truth synthesis --question "…"` retrieves prior findings and their associated statements.
 
-When distinct arguments have been decomposed and still depend on the same open premise, make its **negation** the next research question. Name the arguments and the exact premise each uses. Retrieve earlier work on both sides, including the strongest surviving objection and its recorded reopening condition. If the routes use different senses or witnesses, investigate the bridge between them first.
+When distinct arguments still depend on the same open premise, apply the [assignment check](#check-the-assignment-before-starting) to its **negation**. Resume at the unresolved difference if that denial has already been tested. Name the arguments and the exact premise each uses. Retrieve earlier work on both sides, including the strongest surviving objection and its recorded reopening condition. If the routes use different senses or witnesses, investigate the bridge between them first.
 
 Write the denial with its original scope. For example, a single exception would defeat the claim that the giver of a recipient’s existence contributes productively to each of its operations. A rival can grant the gift of existence and claim that a secondary cause supplies one operation without that further contribution. The issue is whether the giver also contributes to that very operation. Evidence that the secondary cause is active fits both accounts.
 
@@ -94,6 +323,8 @@ Keep these assessments separate in existing records and reports; do not collapse
 
 ### Final outcome review and repair
 
+For a claimed argument assessment the challenger also tests the [return to the parent](#when-the-parent-question-has-been-answered). An unfinished comparison may be reported as partial work.
+
 The coordinator owns a bounded correction loop. Use the existing PR, case note and current handoff; this is a publication procedure, not another tracker or proof-status registry. Review each returned cluster as it becomes ready while other investigations continue. A complete proposed outcome means the cluster being integrated; it does not require a whole-run barrier. At the run's close, review only new synthesis claims and reuse unchanged reviews.
 
 1. **Prepare the actual draft.** Give the challenger the proposed record/graph changes and the complete judgment, diagram and handoff text, with the evidence revision. Identify each consequential assertion by its existing record or a heading in the draft. Keep its assumptions, interpretation/scope, exact theorem/model/source locator, verification status and limitations together, either in the linked record or a compact draft table. An open interpretation bridge must remain visible in the summary. Run the existing reference and binding checks for changed records; a valid identifier does not establish that the cited definition or source is relevant.
@@ -114,6 +345,12 @@ Before a consequential definition, bridge, claimed defeat or influential judgmen
 4. **Compare readings and warrant.** Preserve meaningful alternatives and compare their consequences under explicit assumptions without forcing a winner. Logical weakening can improve a sufficient premise set; it does not by itself establish equal or greater warrant or applicability. Check claimed novelty against the exact prior theorems and dependencies.
 
 An automated pass, such as an `@codex review` returning "no major issues", is a bug review. It does not replace this challenge for a research PR, and it does not make such a PR ready to merge.
+
+For a parent comparison, also challenge the [promised effect](#when-the-parent-question-has-been-answered).
+Grant the finding and try to restore the rival, including a different
+witness satisfying the same observations. Check the final recommendation
+against the closest completed test. Correct an overclaim even when the
+underlying theorem is valid.
 
 #### Recurring semantic defects (pre-push checklist)
 
@@ -201,7 +438,7 @@ Select work by the importance of the live question, the expected value of discri
 
 Default to reserving at least one of every five worker starts for a neglected plausible interpretation or a challenge to influential support. Record a reason when no such target is available, and raise the priority of repeatedly deferred relevant work. The coordinator may adjust this allocation to current research needs with an explicit rationale in the existing handoff; do not silently remove exploration capacity.
 
-After ten completed turns, at a substantive stopping point, or after a consequential revision, give a brief synthesis of the central question: what is now favored and why, which combinations were excluded, which bridges gained or lost support, and which shared dependencies remain decisive. Adjust the interval for short runs. Count broader meaningful coverage, alternative conditional support bundles, clearer distinctions, informative results, weakened assumptions, exposed dependencies and precise exhausted approaches as progress, regardless of formal closure. Counts and route cost follow the [progress-report rule](../AGENTS.md#argument-breadth-and-cumulative-warrant): scale and explicitly selected diagnostics, never a quality score, quota, recurring complaint or routine progress figure. Assess throughput by accepted meaningful findings per elapsed run, with their time/resource costs and dominant review, build or CI waits recorded in existing logs or the current handoff. Claim and PR counts are not substitutes for this evidence. Convergence means improving the assessment and locating remaining disagreement; it does not promise a final foundation or a monotonic increase in certainty.
+At each [return to the parent](#when-the-parent-question-has-been-answered), update its assessment. After ten completed turns, at a substantive stopping point, or after a consequential revision, give a broader synthesis across the case: what is now favored and why, which combinations were excluded, which bridges gained or lost support, and which shared dependencies remain decisive. Adjust the interval for short runs. Count broader meaningful coverage, alternative conditional support bundles, clearer distinctions, informative results, weakened assumptions, exposed dependencies and precise exhausted approaches as progress, regardless of formal closure. Counts and route cost follow the [progress-report rule](../AGENTS.md#argument-breadth-and-cumulative-warrant): scale and explicitly selected diagnostics, never a quality score, quota, recurring complaint or routine progress figure. Assess throughput by accepted meaningful findings per elapsed run, with their time/resource costs and dominant review, build or CI waits recorded in existing logs or the current handoff. Claim and PR counts are not substitutes for this evidence. Convergence means improving the assessment and locating remaining disagreement; it does not promise a final foundation or a monotonic increase in certainty.
 
 The [configuration elimination method](configuration-elimination-loop.md#certified-forks-for-selected-investigations) and [#565 pilot note](notes/argument-first-pilots-565.md) supply particular proof tactics, not mandatory preliminary stages for every turn.
 
@@ -548,8 +785,10 @@ This is a scoped author/reviewer requirement, not a new automatic proof gate.
 1. **Requested versus delivered scope.** Link the issue or owner request and
    identify the acceptance items delivered, partly delivered or still open.
    Distinguish canonical changes from issue-comment research and proposed work.
-   A partial PR may merge, but references rather than automatically closes an
-   unfinished issue. Close only the scope actually delivered on `main`.
+   For argument research, link the [parent assessment](#when-the-parent-question-has-been-answered)
+   or name the unfinished comparison and its next test. A partial PR may
+   merge while leaving the parent question open. Reference unfinished
+   issues without closing them. Close only the scope delivered on `main`.
 2. **Evidence for claimed connections.** For each claimed new or revised formal
    connection, identify its source and destination statement IDs, argument/result
    and bound theorem, the complete jointly required premise bundle, and the
@@ -577,7 +816,12 @@ This is a scoped author/reviewer requirement, not a new automatic proof gate.
    must not ask for the completed test again. Reconcile the linked subject note,
    issue's visible current status and designated handoff. Preserve historical
    findings, valid earlier proofs and assessments of other scopes, including
-   disagreements. A later note or GitHub comment alone does not replace this
+   disagreements. Replay the original statement lookup and the parent
+   comparison on the proposed head. Can a fresh worker recover the answer,
+   surviving rival and reopening condition from both ends? If a completed
+   test still looks actionable, repair the scoped record or add a precise
+   cross-reference to the existing handoff before redispatch. Give the
+   lookup and outcome in the PR. A later note or GitHub comment alone does not replace this
    scoped reconciliation. Declare `revisions` and assess affected downstream
    uses only for actual changes of meaning, warrant or influential judgment;
    ordinary completion/publication bookkeeping does not require them.

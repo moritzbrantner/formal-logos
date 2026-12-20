@@ -1,0 +1,10 @@
+{
+  "id": "8b4e6ac2-e039-49d7-84cb-c691316c0e3c",
+  "label": "Test omission of the cause restriction at the necessary root",
+  "subject_kind": "argument",
+  "subject_id": "14311046-188b-4038-9ca1-edb515d89dcd",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "aeeacbf7-4059-4d0a-96e2-7a6cfd0c2ff9",
+  "note": "Test omission of the cause restriction at the necessary root."
+}

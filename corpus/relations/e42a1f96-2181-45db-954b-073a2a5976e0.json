@@ -1,0 +1,10 @@
+{
+  "id": "e42a1f96-2181-45db-954b-073a2a5976e0",
+  "label": "Compare preservation of wisdom with actual self knowledge",
+  "subject_kind": "argument",
+  "subject_id": "50bf4c0d-15b2-47d1-bb3f-fb64e8262093",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "00d02e10-d650-4ef8-a061-1d4b25d15964",
+  "note": "Test the step from grasp of some content to correct grasp about the same bearer."
+}

@@ -1,0 +1,21 @@
+{
+  "id": "49086609-0fb3-4ce3-bac2-c19ee5b6acf8",
+  "label": "Some thing that is CONCRETE_AND_ABSTRACT_10 EXISTS_4 at the actual world (floor vocabulary)",
+  "paraphrase": "Some concrete thing exists: some thing is concrete in the sense of CONCRETE_AND_ABSTRACT_10, fixed by paradigms, and EXISTS_4 at the actual world. Stated in the floor vocabulary. Analyst formulation.",
+  "lean_declaration": "TruthCore.Floor.SomethingConcreteExists",
+  "definition_ids": [
+    "4cb662c4-152e-4ca7-a64a-9b6e67c8fbe3",
+    "3e7aa438-d334-4234-81f5-84a379d5d93b",
+    "05c2f94c-8445-407b-908c-f38933ad3e6f",
+    "b0899a74-8995-4714-82f8-ba87e2cb4157"
+  ],
+  "disambiguation_ids": [
+    "623ddbf6-9683-5361-bae4-e348a00ec680",
+    "620f1cde-0f67-5ecd-a96c-2851588725d5"
+  ],
+  "connection_plan": {
+    "target_statement_id": "56f68b40-9737-59a0-8cac-5610980a1547",
+    "missing_bridge": "A premise that whatever is CONCRETE_AND_ABSTRACT_10 has its own act of existence (CONCRETE_AND_ABSTRACT_6). Under it this statement gives the older statement 56f68b40 in the sense its record gives. `TruthCore.Floor.Adapters.somethingConcreteExists_iff` already gives the older statement's Lean form at the vocabulary's own predicate, without the sense.",
+    "blocker": "No record supplies the premise: 2d9807a5 states the other direction only. Two earlier reviews (issues #1524 and #2418) hold that whether the older statement's open predicate has the reading CONCRETE_AND_ABSTRACT_6 is itself an open question."
+  }
+}

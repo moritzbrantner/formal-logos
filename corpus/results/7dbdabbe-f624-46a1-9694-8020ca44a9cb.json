@@ -1,0 +1,11 @@
+{
+  "id": "7dbdabbe-f624-46a1-9694-8020ca44a9cb",
+  "label": "Local descent from factivity and well-founded reasons",
+  "argument_id": "33d355de-746d-4c9c-a129-1b1ab5dc1a07",
+  "challenge_module": "TruthCore.Results.Explanation.LocalDescent.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.LocalDescent.Solution",
+  "theorem": "TruthCore.Results.Explanation.LocalDescent.ofGlobal",
+  "comparator_config": "results/7dbdabbe-f624-46a1-9694-8020ca44a9cb/comparator.json",
+  "status": "solution-present",
+  "description": "Well-foundedness of reasons at w gives accessibility under nonempty paths between existence facts at each individual. Factivity on the first step of a path gives truth at w of its first fact."
+}

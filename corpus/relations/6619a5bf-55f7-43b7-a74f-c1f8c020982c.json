@@ -1,0 +1,10 @@
+{
+  "id": "6619a5bf-55f7-43b7-a74f-c1f8c020982c",
+  "label": "The two histories test the existence of the full description witness",
+  "subject_kind": "argument",
+  "subject_id": "c18901d3-6d21-4dd0-a573-100a7425970f",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "0b0d4c5e-0a9e-5eab-9f7d-6f2d5c3cc82f",
+  "note": "The histories use the same bearers and the same order of grades. They differ over a contribution to a secondary producer."
+}

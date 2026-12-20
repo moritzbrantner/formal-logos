@@ -1,0 +1,10 @@
+{
+  "id": "862c7bbf-0148-441d-9849-ccd36d65bf97",
+  "label": "Compare the instructions of the source and the supporter",
+  "subject_kind": "argument",
+  "subject_id": "132fbd1b-01d5-408c-8644-39fec49b8b34",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "721c403d-0f4a-46c1-83da-6ce4c402127d",
+  "note": "Test the step from understanding what sets the end to identifying the giver of esse."
+}

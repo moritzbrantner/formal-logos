@@ -1,0 +1,11 @@
+{
+  "id": "3072e9df-6872-4cd0-ab4e-55f8f03043a0",
+  "label": "GOD_4 exists from a necessary actual root and grounding paths at esse",
+  "argument_id": "4fa57ac9-9bb8-4f3d-bad8-fa49d71e194a",
+  "challenge_module": "TruthCore.Results.Causality.DirectRootSupply.Challenge",
+  "solution_module": "TruthCore.Results.Causality.DirectRootSupply.Solution",
+  "theorem": "TruthCore.Results.Causality.DirectRootSupply.godExists",
+  "comparator_config": "results/3072e9df-6872-4cd0-ab4e-55f8f03043a0/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation. Attribution deferred. See docs/notes/direct-root-supply.md."
+}

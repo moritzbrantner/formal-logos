@@ -1,0 +1,805 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The case for God’s existence · Truth Core</title>
+<style>
+:root{--ink:#172e32;--sub:#506368;--line:#d3dcd9;--wire:#698686;--yes:#076956;--mint:#e1f3eb;--wait:#90520c;--sand:#fff0d6;--no:#9e3b32;--paper:#f6f7f3;--blue:#384e94;--sky:#eaeefb;--serif:Georgia,'Liberation Serif',serif;--mono:'SFMono-Regular',Consolas,'Liberation Mono',monospace}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.45 Lato,system-ui,sans-serif}
+h1,h2,h3,p{margin:0}
+button,select{font:inherit;color:inherit;cursor:pointer}
+button{border:none;background:none;padding:0}
+button:hover{color:var(--yes)}
+button:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #4898db;outline-offset:3px}
+[hidden]{display:none!important}
+main,header>div{max-width:1536px;margin:auto;padding:0 clamp(16px,4vw,70px)}
+header{border-bottom:1px solid var(--line);background:#fff}
+header>div,.row,.brand,nav,.legend,.panelTop,.action,.tabs{display:flex;align-items:center;gap:12px}
+header>div,.row,.panelTop{justify-content:space-between}
+header>div{min-height:62px}
+.brand{font-size:17px;font-weight:800;letter-spacing:-.3px;white-space:nowrap}
+.brand svg{color:var(--yes)}
+.brand small{font-size:13px;border-left:1px solid var(--line);padding-left:14px;color:var(--sub);font-weight:500;letter-spacing:.1px}
+nav,.tabs{background:#edf1ef;padding:4px;gap:3px;border-radius:9px}
+nav button,.tabs button{padding:7px 15px;border-radius:6px;color:var(--sub);font-size:14px;font-weight:700}
+nav button[aria-pressed=true],.tabs button[aria-pressed=true]{color:var(--ink);background:white;box-shadow:0 1px 5px #0b312119}
+.intro{padding:26px 0 23px;align-items:end;flex-wrap:wrap}
+h1{font:normal clamp(31px,3vw,49px)/1.13 var(--serif);letter-spacing:-.032em}
+.intro p{margin-top:7px;color:var(--sub)}
+.action{font-size:14px;font-weight:700;justify-content:center;gap:9px;border-radius:8px;padding:10px 15px;background:#fff;border:1px solid #c9d6d1}
+.action:hover{border-color:var(--yes);background:#f2fbf6}
+.glyph{font:600 16px var(--mono);letter-spacing:-.1em}
+.layout{display:grid;grid-template-columns: minmax(0,1.78fr) minmax(405px,1fr);gap:22px;align-items:start}
+.map,.inspector,.compare article,dialog{border:1px solid var(--line);border-radius:16px;background:#fff;box-shadow:0 3px 8px #112c2310;min-width:0}
+.map{background-color:#edf2ef;background-image:radial-gradient(#9fb7b74a .9px, transparent .9px);background-size:15px 15px;padding:21px clamp(16px,2vw,34px) 18px}
+.kicker,.status,.stamp,.kind,.tag{font-size:11.5px;line-height:1.35;font-weight:800;letter-spacing:1.5px;text-transform:uppercase}
+.kicker,.stamp,.kind{color:var(--sub)}
+.map>.row{margin-bottom:19px}
+.hint,.legend,footer,.sub{font-size:14px;color:var(--sub)}
+.diagram{position:relative;isolation:isolate}
+#wires{position:absolute;inset:0;pointer-events:none;z-index:-1;width:100%;height:100%;color:var(--wire)}
+.three,.two,.compare{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.two{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.node{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:6px;background:white;border-radius:11px;padding:14px 12px;border:1.5px solid #c4d2cc;box-shadow:0 2px 3px #18312a08;position:relative;line-height:1.28}
+.node b{font-size:clamp(16px,1.27vw,20px);letter-spacing:-.25px}
+.node:hover{border-color:var(--yes);box-shadow:0 3px 12px #163a3014}
+.node[aria-pressed=true]{border-color:var(--yes);box-shadow:0 0 0 2px var(--yes),0 0 0 6px #0d775213}
+.three .node{align-items:flex-start;text-align:left;justify-content:flex-start;gap:12px;padding:16px}
+.three b{max-width:20ch}
+.three .row{width:100%;gap:5px}
+.letter{display:inline-grid;place-items:center;flex:none;width:32px;height:32px;background:var(--mint);color:var(--yes);font:700 21px var(--serif);border-radius:8px}
+.status{color:var(--yes);letter-spacing:.85px}
+[data-tone=wait] .letter,.wait{background:var(--sand);color:var(--wait)}
+[data-tone=wait] .status{color:var(--wait)}
+[data-tone=no] .letter,.no{background:#fff0ed;color:var(--no)}
+[data-tone=no] .status{color:var(--no)}
+.node .sub{font-size:14px}
+.three .sub{margin-top:auto}
+.joint,.full{margin:43px auto 0;flex-direction:row;gap:14px;width:fit-content;padding:12px 20px;max-width:100%;background:#fafcfb;border-style:dashed;border-color:#79918b}
+.joint b,.full b{font-size:16px}
+.and{background:#e5ebe8;border-radius:5px;padding:4px 7px;font:700 13px var(--mono);white-space:nowrap}
+.mid{margin-top:42px}
+.mid button,.ends button{padding:16px 10px}
+.mid .kind,.ends .kind{color:var(--blue)}
+.full{margin-top:45px}
+.ends{margin-top:46px}
+.ends .node{background:#f6f8ff;border-color:#b3bfdc}
+.ends .node b{font:normal clamp(21px,1.67vw,28px) var(--serif);letter-spacing:-.4px}
+.ends .node[aria-pressed=true]{border-color:var(--yes)}
+.ends .sub{color:#45598e}
+.legend{border-top:1px solid #ccd9d5;gap:10px 20px;margin-top:13px;padding-top:12px;flex-wrap:wrap;justify-content:center;font-size:13px}
+.legend span{display:inline-flex;gap:7px;align-items:center}
+.key{display:inline-block;width:25px;border-top:2px solid var(--wire);position:relative}
+.key:after{content:'';position:absolute;right:0;top:-5px;border:4px solid transparent;border-left:6px solid var(--wire);border-right:none}
+.dashed{border-top-style:dashed}
+.inspector{padding:23px 25px;scroll-margin-top:12px}
+.stamp,code{font:13px var(--mono);letter-spacing:0;text-transform:none}
+.stamp{color:var(--sub)}
+h2{font:normal 29px/1.13 var(--serif);letter-spacing:-.4px}
+.inspector h2{margin:12px 0 15px}
+.pair{display:grid;grid-template-columns:auto 1fr;gap:10px 12px;align-items:baseline;margin:12px 0 16px;font-size:15.5px}
+.pair b{font:700 18px var(--serif);color:var(--yes);text-align:center}
+.pair b:nth-of-type(2){color:#74504b}
+.tabs{margin:12px 0}
+.tabs button{flex:1;padding:8px 5px;font-size:13.5px}
+.panelText{font-size:15.5px}
+.panelText p+p{margin-top:10px}
+.panelText strong{font-weight:800}
+.call{margin-top:15px;background:var(--mint);color:#125644;padding:13px 15px;border-radius:9px;font-size:15px}
+.call.wait{color:#794308;background:var(--sand)}
+.call.no{color:#823a2b;background:#ffede7}
+.call b{display:block;font-size:16.5px;margin-bottom:3px}
+table{width:100%;border-collapse:collapse;font-size:14px;margin:12px 0 0;font-variant-numeric:tabular-nums}
+th,td{text-align:center;padding:6px 3px;border-bottom:1px solid #e1e8e5}
+th{font-size:13px;color:var(--sub);font-weight:600}
+th:first-child,td:first-child{text-align:left}
+tr.win td{color:var(--yes);font-weight:800}
+.divider{margin-top:16px;border-top:1px solid var(--line);padding-top:14px}
+.link{color:var(--yes);font-size:14px;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.prove{width:100%;background:var(--ink);border-color:var(--ink);color:#fff;margin-top:18px}
+.prove:hover{background:#285450;color:white}
+.back{display:none}
+footer{padding:18px 0 26px;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:13px}
+.compare article{padding:24px;display:flex;gap:13px;flex-direction:column}
+.compare article h2{font-size:25px}
+.compare article p,.compare article .pair{margin:0;font-size:15px}
+@supports (grid-template-rows:subgrid){
+ @media(min-width:1051px){
+  .compare article{display:grid;grid-template-rows:subgrid;grid-row:span 11;align-items:start}
+  .compare .call{align-self:stretch}
+ }
+}
+#effect{font-size:14.5px;border-left:3px solid #bf7a27;background:#fffbf2;color:#70420f;padding:9px 13px;margin-top:18px;border-radius:0 6px 6px 0}
+#effect.ready{border-color:var(--yes);color:#144f43;background:#f8fffb}
+.compare .action{margin-top:auto}
+.compare .call{margin-top:0}
+dialog{max-width:min(980px,94vw);width:100%;padding:0;max-height:90vh;color:var(--ink)}
+dialog::backdrop{background:#051f29a3}
+.dialogTop{padding:16px 22px;position:sticky;top:0;background:#fff;border-bottom:1px solid var(--line)}
+.dialogTop h2{font-size:24px}
+.dialogTop button{font-size:22px;min-width:38px;min-height:38px;border-radius:8px;background:var(--paper)}
+#details{padding:20px 24px}
+details{border:1px solid var(--line);border-radius:8px;margin:12px auto;overflow:hidden}
+summary{padding:12px;cursor:pointer;overflow-wrap:anywhere;font-weight:bold}
+summary:hover{background:var(--paper)}
+details div{padding:0 14px 12px;overflow-wrap:anywhere}
+details p{margin-bottom:8px}
+pre{margin:0;padding:16px;background:#152e32;color:#e3f2e9;white-space:pre-wrap;overflow-wrap:anywhere;font:13px/1.55 var(--mono);tab-size:2}
+.dialogTop .action{font-size:14px}
+.panelText ul{padding-left:20px;margin:12px 0}
+li+li{margin-top:6px}
+@media(min-width:1051px){.map{position:sticky;top:10px}}
+@media(max-width:1230px){main,header>div{padding-inline:22px}.layout{gap:16px;grid-template-columns:minmax(0,1.5fr) minmax(365px,1fr)}.map,.inspector{padding:17px}.three .node{padding:12px}.status{font-size:11px}.three{gap:11px}.two{gap:14px}.letter{width:27px;height:27px;font-size:18px}}
+@media(max-width:1050px){.layout,.compare{grid-template-columns:1fr}.back{display:block;margin:15px auto 0}.map{scroll-margin-top:12px}.compare .action{margin-top:5px}.intro{gap:14px}.three b{font-size:18px}.inspector{padding:24px}.inspector .panelText{font-size:17px}.intro p{font-size:15px}.brand small{display:none}.node{min-height:48px}}
+@media(max-width:650px){main,header>div{padding-inline:12px}header>div{gap:6px;min-height:58px}.brand{gap:6px;font-size:15px}.brand svg{width:22px}nav button{padding:7px;font-size:13px}.intro{padding:19px 2px}.intro .action{padding:7px 10px}.map{padding:14px 10px}.inspector{padding:17px}.map>.row{margin-bottom:14px}.hint{font-size:12px}.three,.two{gap:7px}.three .node,.mid .node,.ends .node{padding:10px 5px;text-align:center;align-items:center;gap:8px}.three .row{flex-direction:column}.three b,.node b,.joint b,.full b{font-size:14px;letter-spacing:0}.node .sub{font-size:12px}.three .sub{display:none}.status,.kind{font-size:10px;letter-spacing:.45px}.joint,.full{padding:10px 8px;gap:7px;flex-wrap:wrap}.and{font-size:11px}.ends .node b{font-size:19px}.legend{gap:8px 15px}.tabs button{min-height:44px}.compare article{padding:17px}#details{padding:14px}.dialogTop{padding:10px 14px}.dialogTop h2{font-size:20px}pre{padding:10px;font-size:12px}.kicker{font-size:10.5px}.three .node{overflow-wrap:anywhere}.map .hint{max-width:55%;text-align:right}}
+@media(max-width:390px){.brand svg{display:none}.map{padding-inline:7px}.three b{font-size:13px}.three .node{padding-inline:2px}.status{letter-spacing:0}.three .node[aria-pressed=true]{box-shadow:0 0 0 1px var(--yes)}}
+.risk{display:grid;grid-template-columns:repeat(20,minmax(0,1fr));gap:3px;margin:6px 0 12px}
+.risk span{height:20px;background:var(--mint);border-radius:3px;text-align:center;line-height:20px;font-size:12px}
+.risk .fault{background:#ffdfd6;color:#702410;font-weight:bold}
+.experiment{margin:14px auto 0;display:block}
+</style>
+</head>
+<body>
+<header><div>
+<div class="brand"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><path d="M5 5L15 15L25 5M15 5V25" fill="none" stroke="currentColor" stroke-width="2"/><g fill="currentColor"><circle cx="5" cy="5" r="3"/><circle cx="15" cy="5" r="3"/><circle cx="25" cy="5" r="3"/><circle cx="15" cy="15" r="3"/><circle cx="15" cy="25" r="4"/></g></svg>Truth Core <small>Argument explorer</small></div>
+<nav aria-label="View"><button id="graph" aria-pressed="true">Argument map</button><button id="compare" aria-pressed="false">Compare A–C</button></nav>
+</div></header>
+<main>
+<section class="row intro">
+<div><h1>The case for God’s existence</h1><p>Follow one route from present inquiry to a necessary source and the claim that God exists.</p></div>
+<button class="action" data-proof="all"><span class="glyph" aria-hidden="true">⟨/⟩</span> End-to-end Lean proof</button>
+</section>
+<section class="layout" id="layout" aria-label="Argument map">
+<div class="map" id="map">
+<div class="row"><span class="kicker">Premises in the proof</span><span class="hint">Select any step to inspect it</span></div>
+<div class="diagram" id="diagram">
+<svg id="wires" aria-hidden="true"><defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path fill="currentColor" d="M0 0L6 3L0 6Z"/></marker></defs><g></g></svg>
+<div class="three">
+<button class="node" id="A"><span class="row"><span class="letter">A</span><span class="status">Prefer A</span></span><b>Something concrete exists here</b><span class="sub">Present inquiry</span></button>
+<button class="node" id="B"><span class="row"><span class="letter">B</span><span class="status">Prefer B</span></span><b>Existence facts track each individual</b><span class="sub">Faithful designation</span></button>
+<button class="node" id="C" data-tone="wait"><span class="row"><span class="letter">C</span><span class="status">Suspend</span></span><b>Every contingent existence fact has an eligible ancestor</b><span class="sub">Downstream evidence</span></button>
+</div>
+<button class="node joint" id="joint"><span class="and">A ∧ B ∧ C</span><b>+ Excluded middle &amp; determination</b></button>
+<div class="two mid">
+<button class="node" id="necessary"><span class="kind">Consequence</span><b>A necessary individual exists</b><span class="sub">The same concrete individual in every accessible world</span></button>
+<button class="node" id="root"><span class="kind">Requires two more conditions</span><b>A necessary root exists here</b><span class="sub">No actual concrete ground of its own</span></button>
+</div>
+<button class="node full" id="full"><span class="and">11 inputs</span><b>Root + logic, causation, attributes &amp; naming</b><span aria-hidden="true">↗</span></button>
+<div class="two ends">
+<button class="node" id="god"><span class="kind">Conditional entailment</span><b>God exists</b><span class="sub">If the inputs hold together</span></button>
+<button class="node" id="belief"><span class="kind">Defeasible warrant</span><b>A reason to believe</b><span class="sub">If the risk and reason tests pass</span></button>
+</div>
+</div>
+<p id="effect" role="status"></p>
+<div class="legend"><span><i class="key"></i>Logical dependency</span><span><i class="key dashed"></i>Additional warrant test</span></div>
+<button class="link experiment" data-go="risk">If each input wins separately, should I believe the conclusion? →</button>
+</div>
+<aside id="inspector" class="inspector" aria-label="Selected step"></aside>
+</section>
+<section id="comparison" class="compare" aria-label="Three premise tests" hidden></section>
+<footer><span>God-existence stage · The later identification with Catholicism lies outside this route.</span><span>Lean 4 · Snapshot <code>accf70d79</code></span></footer>
+</main>
+<dialog id="dialog" aria-labelledby="modalTitle">
+<div class="row dialogTop"><h2 id="modalTitle"></h2><button aria-label="Close" onclick="this.closest('dialog').close()">×</button></div>
+<div id="details"></div>
+</dialog>
+<script id="data" type="application/json">{
+ "inputs": [
+  [
+   "d516423a",
+   "Some concrete individual exists at w and every world accessible from w, and no concrete individual existing at w grounds it at w. This leaves open its uniqueness and any grounds at other worlds.",
+   "TruthCore.Causality.NecessaryConcreteRouteBridge.NecessaryActualRootAt"
+  ],
+  [
+   "ee4ab504",
+   "Excluded middle as a general principle: every proposition either holds or does not hold (∀ p, p ∨ ¬p).",
+   "TruthCore.Logic.ExcludedMiddle"
+  ],
+  [
+   "86efed1a",
+   "Open bridge, not attributed to any source: at the reading world w, whatever is simply prior to something other than itself is concrete, exists at w and stands in the profile's selected relation at w to it. A non-concrete or absent simply prior thing would falsify it.",
+   "TruthCore.Causality.NecessaryConcreteRouteBridge.SimplyPriorIsActualConcreteGround"
+  ],
+  [
+   "da09703b",
+   "The genus principle at being only: whatever is maximal in being causes the being of every other being.",
+   "TruthCore.Latin.Aquinas.SummaTheologiae.MaximumInBeingCausesAllBeingsReading"
+  ],
+  [
+   "0436de86",
+   "Selected-world one-way contract: each individual represented as existent in re is in act in the supplied esse respect. Adopted for the intended esse-profile specialization (owner #1113), but not asserted for arbitrary Ontic assignments. No converse, all-perfection claim or source attribution is asserted.",
+   "TruthCore.Causality.ExistenceActuality.ExistingInActAt"
+  ],
+  [
+   "ba3f021c",
+   "Open analyst premise. At w, for every concrete x present there, any distinct c causing the esse of x reaches x by one or more steps of actual concrete grounding at w. Every source along the path, including c, is concrete and exists there.",
+   "TruthCore.Causality.DirectRootSupply.EsseCauseHasPath"
+  ],
+  [
+   "e4e6b0cd",
+   "OPEN fixed-esse interface: if some pair compares in the supplied esse respect, some in-act individual has no greater individual in that respect. No requirement is imposed at other respects.",
+   "TruthCore.Causality.DirectEsseRootUniquenessAtBeing.GradesToMaximumAtBeing"
+  ],
+  [
+   "7067553d",
+   "Nothing has actuality except insofar as it is: whatever is in act in some respect has being.",
+   "TruthCore.Latin.Aquinas.SummaTheologiae.ActualityOnlyInsofarAsBeingReading"
+  ],
+  [
+   "b26c10a0",
+   "Open premise: a cause of every other actual being transfers causation of a distinct effect’s esse to each of its actual perfections. The esse-cause antecedent remains explicit. No God predicate, firstness, maximality or existence assertion occurs in this principle.",
+   "TruthCore.Case.Catholicism.UniversalCauseTransfersPerfections"
+  ],
+  [
+   "09c6d5f0",
+   "No component of anything (part, matter or form) is the first being: no part of a composite can be simply first among beings.",
+   "TruthCore.Latin.Aquinas.SummaTheologiae.NoComponentIsFirstBeingReading"
+  ],
+  [
+   "1ec205ed",
+   "Open premise, the fuller nominal profile under the adopted component-remoteness reading: the name 'God' applies in its proper sense to the only being maximal in being (above all), causing the being and every perfection of every other being (principle/cause of all), and entering into the composition of nothing (remote from all). This retains the encoded source conditions under that stated reading and is formally weaker than STMT-GOD-NAMES-THE-UNIQUE-MAXIME-ENS. It neither identifies component exclusion with genus transcendence nor claims to exhaust every interpretation of q.13 a.8 ad 2.",
+   "TruthCore.Case.Catholicism.GodNamesTheFullyDescribedPrinciple"
+  ]
+ ],
+ "lean": {
+  "criterion": [
+   "TruthCore/Results/Logic/JointAssent/Solution.lean",
+   20,
+   "theorem criterion : Criterion := by\n  intro Ω W B V T R _ _ _ m w G part name μ prob A J C pair loss missed\n  have cover : A 3 ∪ A 10 = univ := by\n    apply eq_univ_of_forall\n    intro s\n    by_cases h : s ∈ A 3\n    · exact Or.inl h\n    right\n    intro x _ all _ _ unique\n    apply False.elim\n    apply h\n    intro y hy\n    exact (unique y hy).symm ▸ all\n  have reach : J ⊆ C := by\n    intro s hs\n    have a := mem_iInter.mp hs\n    exact TruthCore.Results.Causality.DirectRootSupply.godExists (m s) (w s) (G s)\n      (part s) (name s) (a 0) (a 1) (a 2) (a 3) (a 4) (a 5) (a 6) (a 7) (a 8) (a 9) (a 10)\n  have both : 1 - μ.real (A 3 ∩ A 10) = pair := by\n    have add := measureReal_union_add_inter (μ := μ) (s := A 3) (Set.toFinite (A 10)).measurableSet\n    rw [cover, probReal_univ] at add\n    unfold pair\n    linarith only [add]\n  have sub : J ⊆ A 3 ∩ A 10 := subset_inter (iInter_subset A 3) (iInter_subset A 10)\n  have joint : 1 - μ.real J = loss := by\n    unfold loss\n    rw [measureReal_sdiff sub (Set.toFinite J).measurableSet, ← both]\n    ring\n  have result : 1 - μ.real C = missed := by\n    unfold missed\n    rw [measureReal_sdiff reach (Set.toFinite J).measurableSet, ← joint]\n    ring\n  refine ⟨cover, reach, both, joint, result, ?_⟩\n  intro k f a r aims code here hk cap std ord goal\n  have need (E : Set Ω) (h : ForBelief f a r code E) : 1 - μ.real E \u003c k := by\n    have e := ((std.2 E).2.2.2.mp h.1.2.2.2).2\n    simpa [error] using e\n  have enough (h : loss \u003c k) : Verdict μ k f a r code here A C := by\n    apply InvestigatorAssent.assent m w G part name μ k J f a r aims code here _ std ord goal\n    refine ⟨prob, hk, cap, ?_⟩\n    have zero (i) : 1 - μ.real (A i ∪ Jᶜ) = 0 := by\n      have full : A i ∪ Jᶜ = univ := by\n        apply eq_univ_of_forall\n        intro s\n        exact or_iff_not_imp_right.mpr fun hn => iInter_subset A i (not_not.mp hn)\n      rw [full, probReal_univ, sub_self]\n    change 1 - μ.real J + ∑ i, (1 - μ.real (A i ∪ Jᶜ)) \u003c k\n    simpa only [zero, Finset.sum_const_zero, add_zero, joint] using h\n  have negative : 1 - μ.real Cᶜ = 1 - missed := by\n    rw [measureReal_compl (Set.toFinite C).measurableSet, probReal_univ, result]\n  refine ⟨⟨fun h => joint ▸ need J h.2.1, enough⟩,\n    ⟨fun h => joint ▸ need J h, fun h => (enough h).2.1⟩,\n    ⟨fun h => result ▸ need C h, fun h =>\n      InvestigatorAssent.reason std ord goal C (InvestigatorAssent.wins cap (result.symm ▸ h))⟩,\n    ⟨fun h => negative ▸ need Cᶜ h, fun h =>\n      InvestigatorAssent.reason std ord goal Cᶜ (InvestigatorAssent.wins cap (negative.symm ▸ h))⟩, ?_⟩\n  rw [← result]\n  simp [error]"
+  ],
+  "trials": [
+   "TruthCore/Results/Logic/JointAssent/Solution.lean",
+   175,
+   "theorem trials : Trials := by\n  unfold Trials\n  intro A C J k f\n  obtain ⟨gen, naming, rest, same, first, second⟩ := table\n  change A 3 = _ at gen\n  change A 10 = _ at naming\n  change ∀ i, i ≠ 3 → i ≠ 10 → A i = univ at rest\n  change C = _ at first\n  have pair : A 3 ∩ A 10 = C := by\n    rw [gen, naming, first]\n    ext s\n    rcases s with _ | (_ | _) \u003c;> decide\n  have joint : J = C := by\n    rw [← pair]\n    apply Subset.antisymm (subset_inter (iInter_subset A 3) (iInter_subset A 10))\n    intro s h\n    apply mem_iInter.mpr\n    intro i\n    by_cases hi : i = 3\n    · exact hi.symm ▸ h.1\n    by_cases hn : i = 10\n    · exact hn.symm ▸ h.2\n    exact (rest i hi hn).symm ▸ mem_univ s\n  have hk : 0 \u003c k := by norm_num [k]\n  have cap : k ≤ 1/2 := by norm_num [k]\n  obtain ⟨prob, pos, a, b, std, ord, goal⟩ := data k hk cap\n  let := prob\n  have a10 : sample.real (A 10) = 19/20 := by rw [naming, a]\n  have c : sample.real C = 9/10 := by rw [first, b]\n  obtain ⟨_, _, two, risk, miss, rule⟩ := criterion Row _ _ _ _ _ (fun _ => fork)\n    (fun _ => none) grades (fun _ => part) (names false) sample\n  change 1 - sample.real (A 3 ∩ A 10) = 1 - sample.real (A 3) + (1 - sample.real (A 10)) at two\n  rw [pair, c, a10] at two\n  have a3 : sample.real (A 3) = 19/20 := by linarith only [two]\n  have every (i : Fin 11) : ForBelief f () () id (A i) ∧ Wins (sample.real (A i)) k := by\n    suffices h : Wins (sample.real (A i)) k from ⟨InvestigatorAssent.reason std ord goal _ h, h⟩\n    apply InvestigatorAssent.wins cap\n    by_cases hi : i = 3\n    · norm_num [hi, a3, k]\n    by_cases hn : i = 10\n    · norm_num [hn, a10, k]\n    have full : A i = univ := rest i hi hn\n    rw [full, probReal_univ, sub_self]\n    exact hk\n  have sum : 1 - sample.real J = 1/10 := by rw [joint, c]; norm_num\n  have total : 1 - sample.real C = 1/10 := by rw [c]; norm_num\n  have allK := risk.symm.trans sum\n  have endK := miss.symm.trans total\n  obtain ⟨v, _, y, n, s⟩ := rule k f () () accuracyAim id (some false) hk cap std ord goal\n  have low : ¬ ForBelief f () () id C := y.not.mpr (by rw [endK]; norm_num [k])\n  have noJoint : ¬ ForBelief f () () id J := by rw [joint]; exact low\n  have restore : question true = A 10 := second.trans naming.symm\n  refine ⟨prob, pos, gen, naming, rest, joint, first, a3, a10, c, std, ord, goal, every,\n    s.mpr (by rw [endK]; norm_num [k]), noJoint, low, n.not.mpr (by rw [endK]; norm_num [k]),\n    v.not.mpr (by rw [allK]; norm_num [k]), ?_, ?_,\n    ⟨same, restore, by rw [restore]; exact (every 10).1, ?_⟩,\n    ?_, by rw [first]; decide, ?_⟩\n  · intro i\n    have result := InvestigatorAssent.stableAnswer sample pos (some false) (fun s => s ∈ A i)\n    rw [TruthCore.Results.Explanation.InquiryPresence.inquiry.1 Row univ _ Set.univ_nonempty] at result\n    simp only [ofPred_mem_eq] at result\n    rw [← result]\n    constructor\n    · intro h\n      constructor\n      · rintro rfl\n        have m := h (some false) (mem_univ _)\n        rw [gen] at m\n        exact m rfl\n      · rintro rfl\n        have m := h none (mem_univ _)\n        rw [naming] at m\n        exact m rfl\n    · rintro ⟨h, g⟩ s hs\n      exact (rest i h g).symm ▸ hs\n  · intro E he\n    apply TruthCore.Results.Explanation.InquiryPresence.inquiry.2.1\n    · refine ⟨some true, mem_univ _, ?_⟩\n      rw [gen, naming, first] at he\n      rcases he with rfl | rfl | rfl \u003c;> decide\n    · rw [gen, naming, first] at he\n      rcases he with rfl | rfl | rfl\n      · exact ⟨some false, mem_univ _, by decide⟩\n      · exact ⟨none, mem_univ _, by decide⟩\n      · exact ⟨none, mem_univ _, by decide⟩\n  · rw [same]\n    exact fun h => noJoint h.2.1\n  · obtain ⟨_, _, _, _, newStd, newOrd, newGoal⟩ := data (1/8) (by norm_num) (by norm_num)\n    exact (rule (1/8) (subject sample (1/8)) () () accuracyAim id (some false) (by norm_num) (by norm_num)\n      newStd newOrd newGoal).1.mpr (by rw [allK]; norm_num)\n  · intro ν p ratio\n    have add := (criterion Row _ _ _ _ _ (fun _ => fork)\n      (fun _ => none) grades (fun _ => part) (names false) ν).2.2.1\n    change 1 - ν.real (A 3 ∩ A 10) = 1 - ν.real (A 3) + (1 - ν.real (A 10)) at add\n    rw [pair] at add\n    have ratio' : ν.real C = 18 * (1 - ν.real (A 10)) := by\n      rw [first, naming, measureReal_compl (measurableSet_singleton _), probReal_univ]\n      simpa using ratio\n    refine ⟨by linarith only [add, ratio'], ?_, ?_⟩\n    · norm_num [k, Wins, error]\n      constructor\n      · rintro ⟨_, h⟩\n        linarith only [h, ratio', add]\n      · intro h\n        constructor \u003c;> linarith only [h, ratio', add]\n    · intro t price win\n      have upper := measureReal_mono (μ := ν) (subset_univ (A 3))\n      rw [probReal_univ] at upper\n      have small := win.2\n      norm_num [error] at small\n      linarith only [small, price, upper, add, ratio']"
+  ],
+  "Trials": [
+   "TruthCore/Logic/JointAssent.lean",
+   72,
+   "def Trials : Prop :=\n  let A := events false\n  let C := question false\n  let J := ⋂ i, A i\n  let k : ℝ := 3/40\n  let f := subject sample k\n  IsProbabilityMeasure sample ∧ (∀ s, 0 \u003c sample.real {s}) ∧\n  A 3 = {some false}ᶜ ∧ A 10 = {none}ᶜ ∧\n  (∀ i, i ≠ 3 → i ≠ 10 → A i = univ) ∧ J = C ∧ C = {some true} ∧\n  sample.real (A 3) = 19/20 ∧ sample.real (A 10) = 19/20 ∧ sample.real C = 9/10 ∧\n  Standard sample k f () () accuracyAim id (some false) ∧\n  OrdinaryDefinition f ∧ GoalRelativeForce f accuracyAim ∧\n  (∀ i, ForBelief f () () id (A i) ∧ Wins (sample.real (A i)) k) ∧\n  (k \u003c error (sample.real C) 1 ∧ k \u003c error (sample.real C) 0) ∧\n  ¬ ForBelief f () () id J ∧ ¬ ForBelief f () () id C ∧ ¬ ForBelief f () () id Cᶜ ∧\n  ¬ Verdict sample k f () () id (some false) A C ∧\n  (∀ i, (∀ t : ℝ, 0 \u003c t → t ≤ 1/2 → Wins (sample.real (A i)) t) ↔ i ≠ 3 ∧ i ≠ 10) ∧\n  (∀ E ∈ ({A 3, A 10, C} : Set (Set Row)), ∀ b, Permitted univ (fun s => s ∈ E) b) ∧\n  (events true = A ∧ question true = A 10 ∧ ForBelief f () () id (question true) ∧\n    ¬ Verdict sample k f () () id (some false) (events true) (question true)) ∧\n  Verdict sample (1/8) (subject sample (1/8)) () () id (some false) A C ∧\n  some false ∉ C ∧\n  ∀ (ν : Measure Row) [IsProbabilityMeasure ν],\n    ν.real {some true} = 18 * ν.real {none} →\n    ν.real (A 10) = 1 - ν.real (A 3) / 19 ∧\n    (Wins (ν.real C) k ↔ 703/720 \u003c ν.real (A 3)) ∧\n    ∀ t : ℝ, t ≤ 1/19 → ¬ Wins (ν.real C) t"
+  ],
+  "Criterion": [
+   "TruthCore/Logic/JointAssent.lean",
+   24,
+   "def Criterion : Prop :=\n  ∀ (Ω W B V T R : Type) [Fintype Ω] [MeasurableSpace Ω] [MeasurableSingletonClass Ω]\n    (m : Ω → Profile W B) (w : Ω → W) (G : Ω → GradesFrame V B T R)\n    (part : Ω → B → B → Prop) (name : Ω → B → Prop)\n    (μ : Measure Ω) [IsProbabilityMeasure μ],\n    let A := inputs m w G part name\n    let J := ⋂ i, A i\n    let C := {s | GodExists (name s)}\n    let pair := (1 - μ.real (A 3)) + (1 - μ.real (A 10))\n    let loss := pair + μ.real ((A 3 ∩ A 10) \\ J)\n    let missed := loss - μ.real (C \\ J)\n    A 3 ∪ A 10 = univ ∧ J ⊆ C ∧\n    1 - μ.real (A 3 ∩ A 10) = pair ∧ 1 - μ.real J = loss ∧ 1 - μ.real C = missed ∧\n    ∀ (k : ℝ) (f : Frame) (a : f.Agent) (r : f.Consideration)\n      (aims : f.Preference → Prop) (code : Set Ω → f.Content) (here : Ω),\n      0 \u003c k → k ≤ 1/2 → Standard μ k f a r aims code here →\n      OrdinaryDefinition f → GoalRelativeForce f aims →\n      (Verdict μ k f a r code here A C ↔ loss \u003c k) ∧\n      (ForBelief f a r code J ↔ loss \u003c k) ∧\n      (ForBelief f a r code C ↔ missed \u003c k) ∧\n      (ForBelief f a r code Cᶜ ↔ 1 - missed \u003c k) ∧\n      ((k \u003c error (μ.real C) 1 ∧ k \u003c error (μ.real C) 0) ↔\n        k \u003c missed ∧ k \u003c 1 - missed)"
+  ],
+  "sample": [
+   "TruthCore/Logic/JointAssent.lean",
+   70,
+   "noncomputable def sample : Measure Row := weights (19/20) (18/19)"
+  ],
+  "names": [
+   "TruthCore/Logic/JointAssent.lean",
+   59,
+   "def names (restore : Bool) : Row → Role → Prop\n  | none => emptyName\n  | some b => if b || restore then named else emptyName"
+  ],
+  "events": [
+   "TruthCore/Logic/JointAssent.lean",
+   63,
+   "def events (restore : Bool) :=\n  inputs (fun _ => fork) (fun _ => none) grades (fun _ => part) (names restore)"
+  ],
+  "question": [
+   "TruthCore/Logic/JointAssent.lean",
+   66,
+   "def question (restore : Bool) : Set Row := {s | GodExists (names restore s)}"
+  ],
+  "stages": [
+   "TruthCore/Results/Logic/InvestigatorAssent/Applications.lean",
+   118,
+   "theorem stages {Ω E W B V T R F : Type}\n    (actual : Ω) (occurs performs : Ω → E → Prop)\n    (o : Ω → Ontic W B) (w : Ω → W) (g : Ω → W → B → B → Prop)\n    (G : Ω → GradesFrame V B T R) (rep : Ω → E → B) (holds : Ω → W → F → Prop)\n    (why : Ω → W → (ExistenceFact B ⊕ F) → (ExistenceFact B ⊕ F) → Prop)\n    (retained : ∀ s, ∃ e, performs s e)\n    (counts : ∀ s e, performs s e → occurs s e)\n    (represented : ∀ s, OccurringThoughtIsRepresentedAsExisting (occurs s)\n      ((o s).ExistsAt (w s)) (rep s))\n    (contract : ∀ s, ExistingInActAt (o s) (G s).InAct (G s).esse (w s)) :\n    let m := fun s => profile (o s) (g s) (G s).InAct (G s).esse\n    let A := fun s => tagged (m s) (holds s) (why s)\n    let pop := fun s => InhabitedConcreteAt (o s) (m s).concrete (w s)\n    let H := {s | ContingentExistenceHasAncestor (m s) (taggedHolds (m s) (holds s))\n      tag (why s) (w s)}\n    AssentRequired univ pop ∧ AssentRequired univ (fun s => Coherent (A s)) ∧\n    ∀ [Fintype Ω] [MeasurableSpace Ω] [MeasurableSingletonClass Ω]\n      (μ : Measure Ω) [IsProbabilityMeasure μ] (k : ℝ) (c : Comparison)\n      (f : Frame) (a : f.Agent) (r : f.Consideration) (aims : f.Preference → Prop)\n      (code : Set Ω → f.Content),\n      0 \u003c k → k ≤ 1/2 → Standard μ k f a r aims code actual →\n      OrdinaryDefinition f → GoalRelativeForce f aims →\n      ForBelief f a r code {s | pop s} ∧ ForBelief f a r code {s | Coherent (A s)} ∧\n      (μ.real H = (posteriorW c : ℝ) → 1 - k \u003c (posteriorW c : ℝ) →\n       ForBelief f a r code H ∧\n       (ExcludedMiddle → (∀ s ∈ H, DeterminationAt (A s) (w s) (m s).concrete) →\n        ForBelief f a r code {s | NecessaryConcreteAt (m s) (w s)} ∧\n        ((∀ s ∈ H, NecessarySupportHasReasonPath (m s) (w s) tag (why s)) →\n         (∀ s ∈ H, pop s → EveryActualConcreteNecessaryAt (m s) (w s) →\n           ActualConcreteSupply (m s) (w s)) →\n         ∀ (part : Ω → B → B → Prop) (name : Ω → B → Prop),\n           (∀ i : Fin 11, i ≠ 0 → H ⊆ inputs m w G part name i) →\n           Verdict μ k f a r code actual (inputs m w G part name)\n             {s | GodExists (name s)}))) := by\n  intro m A pop H\n  have ne : (univ : Set Ω).Nonempty := ⟨actual, mem_univ _⟩\n  have live : {s | ∃ e, performs s e} = univ := eq_univ_of_forall retained\n  have existsReason := (InquiryPresence.inquiry.2.2 Ω E occurs performs actual\n    (retained actual) counts).2.2 B (fun s => (o s).ExistsAt (w s)) rep\n      (fun s _ => represented s)\n  rw [live] at existsReason\n  have accepted : AssentRequired univ pop :=\n    (InquiryPresence.population Ω W B Unit univ o g\n      (fun s x _ => (G s).InAct x (G s).esse) () w ne existsReason\n      (fun s _ => contract s)).1\n  have present (s : Ω) : pop s :=\n    (InquiryPresence.inquiry.1 Ω univ pop ne).mp accepted s (mem_univ _)\n  have faithful (s : Ω) : Coherent (A s) :=\n    ExistenceDesignation.taggedCoherent (m s) (holds s) (why s)\n  refine ⟨accepted, (InquiryPresence.inquiry.1 Ω univ _ ne).mpr (fun s _ => faithful s), ?_⟩\n  intro inst meas single μ prob k c f a r aims code hk cap std ord goal\n  have sure (D : Set Ω) (d : ∀ s, s ∈ D) : ForBelief f a r code D := by\n    apply reason std ord goal D\n    apply wins cap\n    rw [eq_univ_of_forall d, probReal_univ, sub_self]\n    exact hk\n  refine ⟨sure _ present, sure _ faithful, ?_⟩\n  intro calibration threshold\n  have win : Wins (μ.real H) k := by\n    rw [calibration]\n    exact (AncestryEvidence.answerCosts c k cap).1.mpr threshold\n  refine ⟨reason std ord goal H win, ?_⟩\n  intro em det\n  have sufficient : H ⊆ {s | NecessaryConcreteAt (m s) (w s)} := by\n    intro s hs\n    exact InquiryPresence.fromPresence (m s) (taggedHolds (m s) (holds s)) tag (why s)\n      (w s) (present s) em (faithful s) (det s hs) hs\n  have margin : 1 - μ.real H \u003c k := by rw [calibration]; linarith\n  refine ⟨reason std ord goal _ (wins cap\n    (lt_of_le_of_lt (sub_le_sub_left (measureReal_mono (μ := μ) sufficient) 1) margin)), ?_⟩\n  intro path supply part name rest\n  have all (i : Fin 11) : H ⊆ inputs m w G part name i := by\n    by_cases h : i = 0\n    · subst i\n      intro s hs\n      exact (InquiryPresence.roots.1 W B (ExistenceFact B ⊕ F) (m s) (w s) (taggedHolds (m s) (holds s)) tag\n        (why s) em (faithful s) (det s hs) hs (path s hs)).1.mpr (supply s hs (present s))\n    · exact rest i h\n  apply assent m w G part name μ k H f a r aims code actual _ std ord goal\n  refine ⟨prob, hk, cap, ?_⟩\n  have zero (i : Fin 11) : 1 - μ.real (inputs m w G part name i ∪ Hᶜ) = 0 := by\n    have top : inputs m w G part name i ∪ Hᶜ = univ := by\n      apply eq_univ_of_forall\n      intro s\n      by_cases h : s ∈ H\n      · exact Or.inl (all i h)\n      · exact Or.inr h\n    rw [top, probReal_univ, sub_self]\n  simpa only [zero, Finset.sum_const_zero, add_zero] using margin"
+  ],
+  "preferFaithful": [
+   "TruthCore/Results/Logic/InvestigatorAssent/Applications.lean",
+   246,
+   "theorem preferFaithful {W B F : Type}\n    (m : TruthCore.Causality.BruteFoundationBoundary.Profile W B)\n    (holds : W → F → Prop) (exist : B → F) (explains : W → F → F → Prop) :\n    let A := arenaOn m holds exist explains\n    let T := tagged m holds (TruthCore.Explanation.ExistenceDesignation.retain explains)\n    let given := correctAnswers m.ontic (fun w x => A.holds w (A.exist x))\n    let fixed := correctAnswers m.ontic (fun w x => T.holds w (T.exist x))\n    (¬ Coherent A ↔ StrictlyDominates fixed given) ∧\n    (¬ Coherent A → ∀ {R : Type} [Preorder R] (rank : Set (W × B × Bool) → R),\n       StrictRanking rank → rank given \u003c rank fixed) := by\n  intro A T given fixed\n  have gold : Coherent T := ExistenceDesignation.taggedCoherent _ _ _\n  have subset : given ⊆ fixed := by\n    rintro ⟨w, x, b⟩ h\n    cases b\n    · exact ⟨(gold w x).not.mpr h.2, h.2⟩\n    · exact ⟨(gold w x).mpr h.2, h.2⟩\n  have back : fixed ⊆ given ↔ Coherent A := by\n    constructor\n    · intro sub w x\n      constructor\n      · intro recorded\n        by_contra absent\n        have h : (w, x, false) ∈ fixed := ⟨(gold w x).not.mpr absent, absent⟩\n        exact (sub h).1 recorded\n      · intro present\n        have h : (w, x, true) ∈ fixed := ⟨(gold w x).mpr present, present⟩\n        exact (sub h).1\n    · rintro coh ⟨w, x, b⟩ h\n      cases b\n      · exact ⟨(coh w x).not.mpr h.2, h.2⟩\n      · exact ⟨(coh w x).mpr h.2, h.2⟩\n  have result : ¬ Coherent A ↔ StrictlyDominates fixed given :=\n    ⟨fun h => ⟨subset, fun rev => h (back.mp rev)⟩, fun h c => h.2 (back.mpr c)⟩\n  exact ⟨result, fun h _ _ _ mono => rank_lt_of_dominates mono (result.mp h)⟩"
+  ],
+  "correctAnswers": [
+   "TruthCore/Results/Logic/InvestigatorAssent/Applications.lean",
+   237,
+   "def correctAnswers {W B : Type} (o : Ontic W B) (report : W → B → Prop) :\n    Set (W × B × Bool) :=\n  {z | match z.2.2 with\n    | true => report z.1 z.2.1 ∧ o.ExistsAt z.1 z.2.1\n    | false => ¬ report z.1 z.2.1 ∧ ¬ o.ExistsAt z.1 z.2.1}"
+  ],
+  "localAgreement": [
+   "TruthCore/Results/Logic/InvestigatorAssent/Applications.lean",
+   286,
+   "theorem localAgreement :\n    let table := fun b : Bool => if b then correct else wrong\n    (∀ b x, (table b).holds false ((table b).exist x) ↔\n      (table b).ontic.ExistsAt false x) ∧\n    ∀ a, TruthCore.Explanation.InquiryPresence.Permitted univ\n      (fun b => Coherent (table b)) a := by\n  intro table\n  obtain ⟨yes, no, here, _⟩ := ExistenceDesignation.checks\n  constructor\n  · intro b x\n    cases b\n    · exact here x\n    · exact yes false x\n  · exact InquiryPresence.inquiry.2.1 Bool univ (fun b => Coherent (table b))\n      ⟨true, mem_univ _, yes⟩ ⟨false, mem_univ _, no⟩"
+  ],
+  "threeAnswers": [
+   "TruthCore/Results/Logic/InvestigatorAssent/Applications.lean",
+   213,
+   "theorem threeAnswers :\n    let narrow : ℝ := posteriorW (comparison false)\n    let wide : ℝ := posteriorW (comparison true)\n    let skeptical : Comparison := { comparison true with\n      prior := 1/10, prior_pos := by norm_num, prior_lt_one := by norm_num }\n    let low : ℝ := posteriorW skeptical\n    (1/3 \u003c error narrow 1 ∧ 1/3 \u003c error narrow 0) ∧\n    Wins wide (1/3) ∧ 1 - 1/3 \u003c wide ∧\n    (error low 0 \u003c error low 1 ∧ error low 0 \u003c 1/3) := by\n  intro narrow wide skeptical low\n  obtain ⟨eqs, yes, _, _, no, _⟩ := AncestryEvidence.workedCosts (1/3) (by norm_num)\n  have win : Wins wide (1/3) := yes.mpr (by norm_num)\n  refine ⟨?_, win, (AncestryEvidence.answerCosts (comparison true) (1/3)\n    (by norm_num)).1.mp win, no.mpr (by norm_num)⟩\n  unfold narrow\n  rw [eqs.1, eqs.2]\n  norm_num"
+  ],
+  "stableAnswer": [
+   "TruthCore/Results/Logic/InvestigatorAssent/Applications.lean",
+   48,
+   "theorem stableAnswer {Ω : Type} [Fintype Ω] [MeasurableSpace Ω]\n    [MeasurableSingletonClass Ω] (μ : Measure Ω) [IsProbabilityMeasure μ]\n    (weight : ∀ s, 0 \u003c μ.real {s}) (actual : Ω) (p : Ω → Prop) :\n    AssentRequired univ p ↔ ∀ k : ℝ, 0 \u003c k → k ≤ 1/2 → Wins (μ.real {s | p s}) k := by\n  rw [InquiryPresence.inquiry.1 Ω univ p ⟨actual, mem_univ _⟩]\n  constructor\n  · intro yes k hk cap\n    apply wins cap\n    rw [eq_univ_of_forall (fun s => show s ∈ {s | p s} from yes s (mem_univ _)),\n      probReal_univ, sub_self]\n    exact hk\n  · intro all s _\n    let k : ℝ := min (μ.real {s} / 2) (1/2)\n    have small : k \u003c μ.real {s} :=\n      lt_of_le_of_lt (min_le_left _ _) (half_lt_self (weight s))\n    have win := (all k (lt_min (half_pos (weight s)) (by norm_num)) (min_le_right _ _)).2\n    have core : s ∈ TruthCore.Logic.ThresholdBelief.HeavyCore μ (1-k) := by\n      change 1 - (1-k) \u003c μ.real {s}\n      linarith\n    apply (ThresholdBelief.coreMembership μ (1-k) s).mp core {s | p s}\n    unfold TruthCore.Logic.ThresholdBelief.Accepted\n    norm_num [TruthCore.Logic.EpistemicAccuracy.error] at win\n    linarith"
+  ],
+  "scopeTest": [
+   "TruthCore/Results/Logic/InvestigatorAssent/Applications.lean",
+   97,
+   "theorem scopeTest (μ : Measure Bool) [IsProbabilityMeasure μ]\n    (weight : ∀ b, 0 \u003c μ.real {b}) :\n    (∀ i, (∀ k : ℝ, 0 \u003c k → k ≤ 1/2 → Wins (μ.real (events i)) k) ↔ i ≠ 3) ∧\n    (∀ k : ℝ, 0 \u003c k → k \u003c min (μ.real {true}) (μ.real {false}) →\n      k \u003c TruthCore.Logic.EpistemicAccuracy.error (μ.real question) 1 ∧\n      k \u003c TruthCore.Logic.EpistemicAccuracy.error (μ.real question) 0) := by\n  obtain ⟨single, inputs, _⟩ := tests\n  constructor\n  · intro i\n    have result := stableAnswer μ weight true (fun s => s ∈ events i)\n    rw [InquiryPresence.inquiry.1 Bool univ _ Set.univ_nonempty] at result\n    simp only [ofPred_mem_eq] at result\n    rw [← result, inputs i, single]\n    by_cases h : i = 3 \u003c;> simp [h]\n  · exact (cheapSuspension μ (fun b => b ∈ question) true false\n      (by rw [single]; simp) (by rw [single]; simp) (weight true) (weight false)).2"
+  ],
+  "Wins": [
+   "TruthCore/Logic/InvestigatorAssent.lean",
+   48,
+   "def Wins (q k : ℝ) : Prop := error q 1 \u003c error q 0 ∧ error q 1 \u003c k"
+  ],
+  "inputs": [
+   "TruthCore/Logic/InvestigatorAssent.lean",
+   29,
+   "def inputs {Ω W B V T R : Type} (m : Ω → Profile W B) (w : Ω → W)\n    (G : Ω → GradesFrame V B T R) (part : Ω → B → B → Prop) (name : Ω → B → Prop) :\n    Fin 11 → Set Ω :=\n  ![{s | NecessaryActualRootAt (m s) (w s)},\n    {_s | ExcludedMiddle},\n    {s | SimplyPriorIsActualConcreteGround (m s) (w s) (G s).PriorSimply},\n    {s | MaximumInBeingCausesAllBeingsReading\n      (G s).InAct (G s).MoreIn (G s).CausesIn (G s).esse},\n    {s | ExistingInActAt (m s).ontic (G s).InAct (G s).esse (w s)},\n    {s | EsseCauseHasPath (m s) (w s) (G s)},\n    {s | GradesToMaximumAtBeing (G s).InAct (G s).MoreIn (G s).esse},\n    {s | ActualityOnlyInsofarAsBeingReading (G s).InAct (G s).esse},\n    {s | UniversalCauseTransfersPerfections (G s).InAct (G s).CausesIn (G s).esse},\n    {s | NoComponentIsFirstBeingReading (part s) (G s).PriorSimply},\n    {s | GodNamesTheFullyDescribedPrinciple (G s).InAct (G s).MoreIn\n      (G s).CausesIn (G s).esse (part s) (name s)}]"
+  ],
+  "Budget": [
+   "TruthCore/Logic/InvestigatorAssent.lean",
+   52,
+   "def Budget {Ω I : Type} [MeasurableSpace Ω] [Fintype I] (μ : Measure Ω)\n    (k : ℝ) (S : Set Ω) (A : I → Set Ω) : Prop :=\n  IsProbabilityMeasure μ ∧ 0 \u003c k ∧ k ≤ 1/2 ∧\n  (1 - μ.real S) + ∑ i, (1 - μ.real (A i ∪ Sᶜ)) \u003c k"
+  ],
+  "Standard": [
+   "TruthCore/Logic/InvestigatorAssent.lean",
+   60,
+   "def Standard {Ω : Type} [MeasurableSpace Ω] (μ : Measure Ω) (k : ℝ)\n    (f : Frame) (a : f.Agent) (r : f.Consideration) (aims : f.Preference → Prop)\n    (code : Set Ω → f.Content) (actual : Ω) : Prop :=\n  aims (f.actualPreference a) ∧ ∀ E, (f.Holds (code E) ↔ actual ∈ E) ∧\n    f.assessable (code E) ∧ f.applies a r (f.believe (code E)) ∧\n    (f.favors a r (f.believe (code E)) ↔ Wins (μ.real E) k)"
+  ],
+  "ForBelief": [
+   "TruthCore/Logic/InvestigatorAssent.lean",
+   69,
+   "def ForBelief {Ω : Type} (f : Frame) (a : f.Agent) (r : f.Consideration)\n    (code : Set Ω → f.Content) (E : Set Ω) : Prop :=\n  OrdinaryInstance f a r (f.believe (code E)) ∧\n  f.force a r (f.believe (code E)) (f.actualPreference a) ∧\n  ¬ f.force a r (f.believe (code Eᶜ)) (f.actualPreference a)"
+  ],
+  "Verdict": [
+   "TruthCore/Logic/InvestigatorAssent.lean",
+   75,
+   "def Verdict {Ω I : Type} [MeasurableSpace Ω] (μ : Measure Ω) (k : ℝ)\n    (f : Frame) (a : f.Agent) (r : f.Consideration) (code : Set Ω → f.Content)\n    (actual : Ω) (A : I → Set Ω) (C : Set Ω) : Prop :=\n  (∀ i, ForBelief f a r code (A i)) ∧ ForBelief f a r code (⋂ i, A i) ∧\n  ForBelief f a r code C ∧ Wins (μ.real C) k ∧ (f.Holds (code C) ↔ actual ∈ C) ∧\n  (μ.real C \u003c 1 → error (μ.real C) (μ.real C) \u003c error (μ.real C) 1)"
+  ],
+  "assent": [
+   "TruthCore/Results/Logic/InvestigatorAssent/Solution.lean",
+   64,
+   "theorem assent {Ω W B V T R : Type} [Fintype Ω] [MeasurableSpace Ω]\n    [MeasurableSingletonClass Ω] (m : Ω → Profile W B) (w : Ω → W)\n    (G : Ω → GradesFrame V B T R) (part : Ω → B → B → Prop) (name : Ω → B → Prop)\n    (μ : Measure Ω) (k : ℝ) (S : Set Ω)\n    (f : Frame) (a : f.Agent) (r : f.Consideration) (aims : f.Preference → Prop)\n    (code : Set Ω → f.Content) (actual : Ω)\n    (bound : Budget μ k S (inputs m w G part name))\n    (standard : Standard μ k f a r aims code actual)\n    (ordinary : OrdinaryDefinition f) (goal : GoalRelativeForce f aims) :\n    Verdict μ k f a r code actual (inputs m w G part name) {s | GodExists (name s)} := by\n  let A := inputs m w G part name\n  let C := {s | GodExists (name s)}\n  have reach : (⋂ i, A i) ⊆ C := by\n    intro s hs\n    have h := mem_iInter.mp hs\n    exact TruthCore.Results.Causality.DirectRootSupply.godExists (m s) (w s) (G s)\n      (part s) (name s) (h 0) (h 1) (h 2) (h 3) (h 4) (h 5) (h 6) (h 7) (h 8) (h 9) (h 10)\n  let := bound.1\n  have all := joint μ k S A bound\n  have better (E : Set Ω) (sub : (⋂ i, A i) ⊆ E) : Wins (μ.real E) k :=\n    wins bound.2.2.1 (lt_of_le_of_lt (sub_le_sub_left (measureReal_mono sub) 1) all)\n  have favor := reason standard ordinary goal\n  refine ⟨fun i => favor _ (better _ (iInter_subset A i)),\n    favor _ (better _ (Subset.refl _)), favor C (better C reach), better C reach,\n    (standard.2 C).1, ?_⟩\n  intro less\n  change μ.real C \u003c 1 at less\n  have gap := EpistemicAccuracy.regret (μ.real C) 1\n  apply sub_pos.mp\n  rw [gap]\n  exact sq_pos_of_pos (sub_pos.mpr less)"
+  ],
+  "reason": [
+   "TruthCore/Results/Logic/InvestigatorAssent/Solution.lean",
+   45,
+   "theorem reason {Ω : Type} [Fintype Ω] [MeasurableSpace Ω] [MeasurableSingletonClass Ω]\n    {μ : Measure Ω} [IsProbabilityMeasure μ] {k : ℝ}\n    {f : Frame} {a : f.Agent} {r : f.Consideration} {aims : f.Preference → Prop}\n    {code : Set Ω → f.Content} {actual : Ω}\n    (standard : Standard μ k f a r aims code actual)\n    (ordinary : OrdinaryDefinition f) (goal : GoalRelativeForce f aims)\n    (E : Set Ω) (win : Wins (μ.real E) k) : ForBelief f a r code E := by\n  obtain ⟨_, assess, applies, favors⟩ := standard.2 E\n  have role : EpistemicRole f a r (f.believe (code E)) :=\n    ⟨by rw [f.beliefAbout]; exact assess, applies, favors.mpr win⟩\n  refine ⟨⟨(ordinary a r _).mpr role, role⟩, (goal a r _ _).mpr ⟨role, standard.1⟩, ?_⟩\n  intro h\n  have opposite := (standard.2 Eᶜ).2.2.2.mp ((goal a r _ _).mp h).1.2.2\n  rw [measureReal_compl (Set.toFinite E).measurableSet, probReal_univ] at opposite\n  have yes := win.1\n  have no := opposite.1\n  norm_num [error] at yes no\n  linarith only [yes, no]"
+  ],
+  "tests": [
+   "TruthCore/Results/Logic/InvestigatorAssent/Solution.lean",
+   145,
+   "theorem tests : Control.Tests := by\n  obtain ⟨prob, heavy, _, _, _, _, light, _⟩ := ThresholdBelief.skewSurvivor\n  let := prob\n  obtain ⟨q, ev⟩ := controlEvents\n  have bound : Budget skew (1/10) univ events := by\n    refine ⟨prob, by norm_num, by norm_num, ?_⟩\n    have loss (i : Fin 11) : 1 - skew.real (events i ∪ univᶜ) =\n        if i = 3 then (1:ℝ)/20 else 0 := by\n      rw [ev i, compl_univ, union_empty]\n      split\n      · rw [q, heavy]\n        norm_num\n      · rw [probReal_univ, sub_self]\n    simp_rw [loss]\n    rw [probReal_univ]\n    norm_num\n  have ordinary : OrdinaryDefinition (investigator (1/10)) := by\n    intro _ _ _\n    exact ⟨fun h => ⟨trivial, trivial, h⟩, fun h => h.2.2⟩\n  have goal : GoalRelativeForce (investigator (1/10)) accuracyAim := by\n    intro _ _ _ _\n    exact ⟨fun h => ⟨⟨trivial, trivial, h.1⟩, h.2⟩, fun h => ⟨h.1.2.2, h.2⟩⟩\n  have std : Standard skew (1/10) (investigator (1/10)) () () accuracyAim id false :=\n    ⟨rfl, fun _ => ⟨Iff.rfl, trivial, trivial, Iff.rfl⟩⟩\n  have verdict := assent (fun _ => fork) (fun _ => none) (fun b => frame b false)\n    (fun _ => part) names skew (1/10) univ (investigator (1/10)) () () accuracyAim id false\n    bound std ordinary goal\n  refine ⟨q, ev, bound, ordinary, goal, std, verdict, by rw [q]; decide, light, ?_, ?_, ?_⟩\n  · have swap : ({b | GodExists (names (!b))} : Set Bool)ᶜ = question := by\n      ext b\n      change ((!b) ∉ question) ↔ b ∈ question\n      rw [q]\n      cases b \u003c;> decide\n    rw [swap]\n    exact verdict.2.2.1\n  · intro k _ h\n    norm_num [q, heavy, error]\n    constructor \u003c;> linarith\n  · intro k pos cap\n    obtain ⟨N, size, _, tickets, impossible⟩ :=\n      ThresholdBelief.uniformBoundary.2 (1-k/2) (by linarith) (by linarith)\n    refine ⟨N, size, ?_, impossible⟩\n    intro i\n    have h := tickets i\n    unfold Accepted at h\n    exact wins cap (by linarith)"
+  ],
+  "accuracy": [
+   "TruthCore/Explanation/InquiryPresence.lean",
+   38,
+   "def accuracy (p : Prop) : Option Bool → Bool → Prop\n  | none => fun i => i = false\n  | some true => fun _ => p\n  | some false => fun _ => ¬ p"
+  ],
+  "Permitted": [
+   "TruthCore/Explanation/InquiryPresence.lean",
+   45,
+   "def Permitted {S : Type} (live : Set S) (p : S → Prop) (a : Option Bool) : Prop :=\n  ¬ CertifiedDominated live (fun s => accuracy (p s)) Set.univ a"
+  ],
+  "AssentRequired": [
+   "TruthCore/Explanation/InquiryPresence.lean",
+   48,
+   "def AssentRequired {S : Type} (live : Set S) (p : S → Prop) : Prop :=\n  ∀ a, Permitted live p a ↔ a = some true"
+  ],
+  "InquiryTest": [
+   "TruthCore/Explanation/InquiryPresence.lean",
+   53,
+   "def InquiryTest : Prop :=\n  (∀ (S : Type) (live : Set S) (p : S → Prop), live.Nonempty →\n    (AssentRequired live p ↔ ∀ s ∈ live, p s)) ∧\n  (∀ (S : Type) (live : Set S) (p : S → Prop),\n    (∃ s ∈ live, p s) → (∃ s ∈ live, ¬ p s) → ∀ a, Permitted live p a) ∧\n  (∀ (S E : Type) (Occurs Performs : S → E → Prop) (s₀ : S),\n    (∃ e, Performs s₀ e) → (∀ s e, Performs s e → Occurs s e) →\n    let live := {s | ∃ e, Performs s e}\n    ThoughtOccurs (Occurs s₀) ∧ AssentRequired live (fun s => ThoughtOccurs (Occurs s)) ∧\n    ∀ (B : Type) (present : S → B → Prop) (rep : S → E → B),\n      (∀ s ∈ live, OccurringThoughtIsRepresentedAsExisting (Occurs s) (present s) (rep s)) →\n      AssentRequired live (fun s => SomeExistent (present s)))"
+  ],
+  "PopulationTest": [
+   "TruthCore/Explanation/InquiryPresence.lean",
+   68,
+   "def PopulationTest : Prop :=\n  ∀ (S W B R : Type) (live : Set S) (o : S → TruthCore.German.Kant.CosmologicalInference.Ontic W B)\n    (g : S → W → B → B → Prop) (act : S → B → R → Prop) (esse : R) (w : S → W),\n      live.Nonempty → AssentRequired live (fun s => SomeExistent ((o s).ExistsAt (w s))) →\n      (∀ s ∈ live, ExistingInActAt (o s) (act s) esse (w s)) →\n      let m := fun s => profile (o s) (g s) (act s) esse\n      AssentRequired live (fun s => InhabitedConcreteAt (o s) (m s).concrete (w s)) ∧\n      ∀ (F : Type) (holds : S → W → F → Prop) (exist : S → B → F)\n        (explains : S → W → F → F → Prop), ExcludedMiddle →\n        (∀ s ∈ live, Coherent (arenaOn (m s) (holds s) (exist s) (explains s))) →\n        (∀ s ∈ live, DeterminationAt (arenaOn (m s) (holds s) (exist s) (explains s))\n          (w s) (m s).concrete) →\n        (∀ s ∈ live, ContingentExistenceHasAncestor (m s) (holds s) (exist s)\n          (explains s) (w s)) →\n        AssentRequired live (fun s => NecessaryConcreteAt (m s) (w s))"
+  ],
+  "RootTest": [
+   "TruthCore/Explanation/InquiryPresence.lean",
+   88,
+   "def RootTest : Prop :=\n  (∀ (W B F : Type) (m : Profile W B) (w : W) (holds : W → F → Prop)\n    (exist : B → F) (explains : W → F → F → Prop), ExcludedMiddle →\n    Coherent (arenaOn m holds exist explains) →\n    DeterminationAt (arenaOn m holds exist explains) w m.concrete →\n    ContingentExistenceHasAncestor m holds exist explains w →\n    NecessarySupportHasReasonPath m w exist explains →\n    (NecessaryActualRootAt m w ↔\n      (EveryActualConcreteNecessaryAt m w → ActualConcreteSupply m w)) ∧\n    (¬ NecessaryActualRootAt m w →\n      ¬ SomeContingentExistenceAt (arenaOn m holds exist explains) w ∧\n      EveryActualConcreteNecessaryAt m w ∧\n      (ActualConcreteGroundingAcyclicAt m w → ∀ x, AnchoredConcreteGroundingRegress m w x))) ∧\n  (let m := successorProfile\n   let A := arenaOn m m.ontic.ExistsAt id m.grounds\n   Coherent A ∧ Factive A ∧ DeterminationAt A () m.concrete ∧\n   ContingentExistenceHasAncestor m m.ontic.ExistsAt id m.grounds () ∧\n   NecessarySupportHasReasonPath m () id m.grounds ∧\n   ActualConcreteGroundingAcyclicAt m () ∧\n   EveryActualConcreteNecessaryAt m () ∧ NecessaryConcreteAt m () ∧\n   ¬ NecessaryActualRootAt m () ∧ ¬ ActualConcreteSupply m () ∧\n   (∀ x, AnchoredConcreteGroundingRegress m () x))"
+  ],
+  "inquiry": [
+   "TruthCore/Results/Explanation/InquiryPresence/Solution.lean",
+   108,
+   "theorem inquiry : InquiryTest := by\n  refine ⟨criterion, mixed, ?_⟩\n  intro S E Occurs Performs s₀ actual counts live\n  have hne : live.Nonempty := ⟨s₀, actual⟩\n  have occ (s : S) (hs : s ∈ live) : ThoughtOccurs (Occurs s) :=\n    (TruthCore.Logic.InquiryPresuppositions.observedEpisodeOccurs Occurs Performs s hs counts).1\n  refine ⟨occ s₀ actual, (criterion S live _ hne).mpr occ, ?_⟩\n  intro B present rep hRep\n  exact (criterion S live _ hne).mpr fun s hs =>\n    TruthCore.Results.Logic.AssertionRetorsion.existenceFromOccurrence\n      (Occurs s) (present s) (rep s) (occ s hs) (hRep s hs)"
+  ],
+  "population": [
+   "TruthCore/Results/Explanation/InquiryPresence/Solution.lean",
+   120,
+   "theorem population : PopulationTest := by\n  intro S W B R live o g act esse w hne hPresent hAct m\n  have pop (s : S) (hs : s ∈ live) : InhabitedConcreteAt (o s) (m s).concrete (w s) := by\n    let model : TruthCore.Explanation.ExistencePSR.Model W B :=\n      ⟨o s, fun _ _ _ => False⟩\n    have existsHere := (inquiry.1 S live _ hne).mp hPresent s hs\n    exact RepresentedOccurrence.concretePopulation model (w s) (act s) esse\n      (RepresentedOccurrence.population model (w s) existsHere) (hAct s hs)\n  refine ⟨(inquiry.1 S live _ hne).mpr pop, ?_⟩\n  intro F holds exist explains hEM hCoh hDet hEarlier\n  exact (inquiry.1 S live _ hne).mpr fun s hs =>\n    fromPresence (m s) (holds s) (exist s) (explains s) (w s) (pop s hs) hEM\n      (hCoh s hs) (hDet s hs) (hEarlier s hs)"
+  ],
+  "preferYes": [
+   "TruthCore/Results/Explanation/InquiryPresence/Solution.lean",
+   62,
+   "theorem preferYes {S : Type} {live : Set S} {p : S → Prop}\n    (h : ∀ s ∈ live, p s) (a : Option Bool) (hn : a ≠ some true) :\n    StrictInEvery live (fun s => accuracy (p s)) (some true) a := by\n  intro s hs\n  refine ⟨fun _ _ => h s hs, ?_⟩\n  intro hle\n  have right : accuracy (p s) a true := hle true (h s hs)\n  cases a with\n  | none => exact Bool.noConfusion right\n  | some b =>\n    cases b with\n    | false => exact right (h s hs)\n    | true => exact hn rfl"
+  ],
+  "fromPresence": [
+   "TruthCore/Results/Explanation/InquiryPresence/Solution.lean",
+   41,
+   "theorem fromPresence {W B F : Type} (m : Profile W B)\n    (holds : W → F → Prop) (exist : B → F) (explains : W → F → F → Prop) (w : W)\n    (hPop : InhabitedConcreteAt m.ontic m.concrete w)\n    (hEM : ExcludedMiddle)\n    (hCoh : Coherent (arenaOn m holds exist explains))\n    (hDet : DeterminationAt (arenaOn m holds exist explains) w m.concrete)\n    (hEarlier : ContingentExistenceHasAncestor m holds exist explains w) :\n    NecessaryConcreteAt m w := by\n  rcases necessaryOrContingentFromActual m w hPop hEM with hn | ⟨x, _, hx⟩\n  · exact hn\n  · exact ContributionDescent.necessaryConcrete m holds exist explains w hCoh hDet hEarlier\n      (existenceFact m holds exist explains w hCoh x hx)"
+  ],
+  "roots": [
+   "TruthCore/Results/Explanation/InquiryPresence/Solution.lean",
+   147,
+   "theorem roots : RootTest := by\n  have supply := TruthCore.Results.Causality.ConcreteExistentialSupply.supplyRootEquivalence\n  constructor\n  · intro W B F m w holds exist explains hEM hCoh hDet hEarlier hPath\n    have noFact (h : ¬ NecessaryActualRootAt m w) :\n        ¬ SomeContingentExistenceAt (arenaOn m holds exist explains) w :=\n      fun hi => h (ContributionDescent.actualRoot m holds exist explains w\n        hCoh hDet hEarlier hi hPath)\n    have allNecessary (h : ¬ NecessaryActualRootAt m w) : EveryActualConcreteNecessaryAt m w :=\n      fun x hc he => necessaryOfActualNoncontingent (arenaOn m holds exist explains)\n        m.concrete w x hEM\n        (fun y _ hy => noFact h (existenceFact m holds exist explains w hCoh y hy)) hc he\n    refine ⟨⟨?_, ?_⟩, fun h => ⟨noFact h, allNecessary h, regress m w (allNecessary h) h⟩⟩\n    · rintro ⟨x, hx, _⟩ _\n      exact (supply W B m w).mpr ⟨x, hx⟩\n    · intro h\n      rcases hEM (NecessaryActualRootAt m w) with hr | hr\n      · exact hr\n      · have hn := allNecessary hr\n        obtain ⟨x, hx⟩ := (supply W B m w).mp (h hn)\n        exact ⟨x, hx, hn x hx.1.1 hx.1.2⟩\n  · intro m A\n    obtain ⟨hNat, hCover, hac, _⟩ :=\n      TruthCore.Results.Causality.GroundedOccupantRegress.successorControl\n    have hn : EveryActualConcreteNecessaryAt m () := fun _ _ _ _ _ => trivial\n    have hnot : ¬ NecessaryActualRootAt m () := by\n      rintro ⟨x, hx, _⟩\n      obtain ⟨y, hy⟩ := hCover x hx.1 (hNat x hx.1.2 hx.1.1)\n      exact hx.2 y hy\n    have noFact : ¬ SomeContingentExistenceAt A () := by\n      rintro ⟨_, _, _, _, h⟩\n      exact h trivial\n    refine ⟨fun _ _ => Iff.rfl, fun _ _ _ _ => ⟨trivial, trivial⟩,\n      fun h => (noFact h).elim, fun x h => (noFact ⟨x, h⟩).elim, ?_, hac, hn,\n      ⟨0, trivial, trivial, hn 0 trivial trivial⟩, hnot, ?_, regress m () hn hnot hac⟩\n    · rintro _ _ _ ⟨y, hy⟩\n      exact ⟨y, hy, .single hy.2.2⟩\n    · intro h\n      obtain ⟨x, hx⟩ := (supply Unit Nat m ()).mp h\n      exact hnot ⟨x, hx, hn x hx.1.1 hx.1.2⟩"
+  ],
+  "representationTest": [
+   "TruthCore/Results/Explanation/InquiryPresence/Applications.lean",
+   129,
+   "theorem representationTest :\n    ∃ (Occurs P : Unit → Prop) (rep : Unit → Unit),\n      let m := inventory P\n      AssentRequired (Set.univ : Set Bool) (fun _ => ThoughtOccurs Occurs) ∧\n      (∀ s, OccurringThoughtIsRepresentedAsExisting Occurs ((m s).ontic.ExistsAt ()) rep ↔\n        s = true) ∧\n      (∀ s, ExistingInActAt (m s).ontic (fun _ _ : Unit => s = true ∨ P ()) () () ∧\n        Coherent (arenaOn (m s) (m s).ontic.ExistsAt id (m s).grounds) ∧\n        DeterminationAt (arenaOn (m s) (m s).ontic.ExistsAt id (m s).grounds) () (m s).concrete ∧\n        ContingentExistenceHasAncestor (m s) (m s).ontic.ExistsAt id (m s).grounds ()) ∧\n      (∀ a, Permitted Set.univ (fun s => InhabitedConcreteAt (m s).ontic (m s).concrete ()) a) ∧\n      (∀ a, Permitted Set.univ (fun s => NecessaryConcreteAt (m s) ()) a) := by\n  obtain ⟨_, _, _, _, ⟨Occurs, P, rep, occurs, empty, _⟩⟩ :=\n    TruthCore.Results.Logic.AssertionRetorsion.controls\n  refine ⟨Occurs, P, rep, ?_⟩\n  intro m\n  have absent (x : Unit) : ¬ (m false).ontic.ExistsAt () x :=\n    fun h => empty ⟨(), h.resolve_left (by decide)⟩\n  refine ⟨(inquiry.1 Bool Set.univ _ Set.univ_nonempty).mpr (fun _ _ => occurs),\n    ?_, ?_, ?_, ?_⟩\n  · intro s\n    constructor\n    · intro h\n      obtain ⟨e, he⟩ := occurs\n      exact (h e he).resolve_right (fun hp => empty ⟨(), hp⟩)\n    · exact fun hs _ _ => Or.inl hs\n  · intro s\n    have noFact :\n        ¬ SomeContingentExistenceAt (arenaOn (m s) (m s).ontic.ExistsAt id (m s).grounds) () := by\n      rintro ⟨_, h, ⟨⟩, _, hn⟩\n      exact hn h\n    exact ⟨fun _ h => h, fun _ _ => Iff.rfl, fun h => (noFact h).elim,\n      fun x h => (noFact ⟨x, h⟩).elim⟩\n  · exact inquiry.2.1 Bool Set.univ _ ⟨true, trivial, (), Or.inl rfl, Or.inl rfl⟩\n      ⟨false, trivial, fun ⟨x, _, h⟩ => absent x h⟩\n  · exact inquiry.2.1 Bool Set.univ _\n      ⟨true, trivial, (), Or.inl rfl, Or.inl rfl, fun _ _ => Or.inl rfl⟩\n      ⟨false, trivial, fun ⟨x, _, h, _⟩ => absent x h⟩"
+  ],
+  "fromInquiry": [
+   "TruthCore/Results/Explanation/InquiryPresence/Applications.lean",
+   34,
+   "theorem fromInquiry {S E W B R : Type} (Occurs Performs : S → E → Prop) (s₀ : S)\n    (o : S → Ontic W B) (g : S → W → B → B → Prop) (act : S → B → R → Prop)\n    (esse : R) (w : S → W) (rep : S → E → B)\n    (actual : ∃ e, Performs s₀ e) (counts : ∀ s e, Performs s e → Occurs s e)\n    (represented : ∀ s, (∃ e, Performs s e) →\n      OccurringThoughtIsRepresentedAsExisting (Occurs s) ((o s).ExistsAt (w s)) (rep s))\n    (contract : ∀ s, (∃ e, Performs s e) → ExistingInActAt (o s) (act s) esse (w s)) :\n    let live := {s | ∃ e, Performs s e}\n    let m := fun s => profile (o s) (g s) (act s) esse\n    let prefer := fun p : S → Prop =>\n      ∀ a, a ≠ some true → StrictInEvery live (fun s => accuracy (p s)) (some true) a\n    prefer (fun s => InhabitedConcreteAt (o s) (m s).concrete (w s)) ∧\n    ∀ (F : Type) (holds : S → W → F → Prop) (exist : S → B → F)\n      (explains : S → W → F → F → Prop), ExcludedMiddle →\n      (∀ s ∈ live, Coherent (arenaOn (m s) (holds s) (exist s) (explains s))) →\n      (∀ s ∈ live, DeterminationAt (arenaOn (m s) (holds s) (exist s) (explains s))\n        (w s) (m s).concrete) →\n      (∀ s ∈ live, ContingentExistenceHasAncestor (m s) (holds s) (exist s)\n        (explains s) (w s)) →\n      prefer (fun s => NecessaryConcreteAt (m s) (w s)) := by\n  intro live m prefer\n  have hne : live.Nonempty := ⟨s₀, actual⟩\n  have presence := (inquiry.2.2 S E Occurs Performs s₀ actual counts).2.2\n    B (fun s => (o s).ExistsAt (w s)) rep represented\n  obtain ⟨pop, nec⟩ := population S W B R live o g act esse w hne presence contract\n  refine ⟨preferYes ((inquiry.1 S live _ hne).mp pop), ?_⟩\n  intro F holds exist explains hEM hCoh hDet hEarlier\n  exact preferYes ((inquiry.1 S live _ hne).mp\n    (nec F holds exist explains hEM hCoh hDet hEarlier))"
+  ],
+  "sharedInquiry": [
+   "TruthCore/Results/Explanation/InquiryPresence/Applications.lean",
+   81,
+   "theorem sharedInquiry (hEM : ExcludedMiddle) :\n    (∀ s, ¬ EveryThoughtHasSubject (performs s) (fun (_ : Nat) _ => False)) ∧\n    AssentRequired live (fun s => ThoughtOccurs (performs s)) ∧\n    AssentRequired live (fun s => InhabitedConcreteAt (scene s).ontic (scene s).concrete ()) ∧\n    AssentRequired live (fun s => NecessaryConcreteAt (scene s) ()) ∧\n    (∀ s, Coherent (arena s) ∧ DeterminationAt (arena s) () (scene s).concrete ∧\n      ContingentExistenceHasAncestor (scene s) successorProfile.ontic.ExistsAt id (edge s) () ∧\n      NecessarySupportHasReasonPath (scene s) () id (edge s)) ∧\n    NecessaryActualRootAt (scene true) () ∧ ¬ NecessaryActualRootAt (scene false) () ∧\n    ∀ a, Permitted live (fun s => NecessaryActualRootAt (scene s) ()) a := by\n  have both (s : Bool) : s ∈ live := ⟨(), trivial⟩\n  obtain ⟨_, thought, rep⟩ :=\n    inquiry.2.2 Bool Unit performs performs false (both false) (fun _ _ h => h)\n  have present := rep Nat (fun _ => successorProfile.ontic.ExistsAt ())\n    (fun _ _ => 0) (fun _ _ _ _ => trivial)\n  obtain ⟨pop, necessary⟩ := population Bool Unit Nat Unit live\n    (fun _ => successorProfile.ontic) edge (fun _ => act) () (fun _ => ())\n    ⟨false, both false⟩ present (fun _ _ _ _ => trivial)\n  have coh (s : Bool) : Coherent (arena s) := fun _ _ => Iff.rfl\n  have noFact (s : Bool) : ¬ SomeContingentExistenceAt (arena s) () := by\n    rintro ⟨_, _, _, _, h⟩\n    exact h trivial\n  have det (s : Bool) : DeterminationAt (arena s) () (scene s).concrete :=\n    fun h => (noFact s h).elim\n  have anc (s : Bool) :\n      ContingentExistenceHasAncestor (scene s) successorProfile.ontic.ExistsAt id (edge s) () :=\n    fun x h => (noFact s ⟨x, h⟩).elim\n  have yes : NecessaryActualRootAt (scene true) () :=\n    ⟨0, ⟨⟨trivial, trivial⟩, fun _ h => h.2.2.2 rfl⟩, fun _ _ => trivial⟩\n  have no : ¬ NecessaryActualRootAt (scene false) () := roots.2.2.2.2.2.2.2.2.2.1\n  refine ⟨?_, thought, pop, necessary Nat (fun _ => successorProfile.ontic.ExistsAt)\n    (fun _ => id) edge hEM (fun s _ => coh s) (fun s _ => det s) (fun s _ => anc s),\n    fun s => ⟨coh s, det s, anc s, ?_⟩, yes, no, ?_⟩\n  · intro _ h\n    obtain ⟨_, hFalse⟩ := h () trivial\n    exact hFalse\n  · rintro _ _ _ ⟨y, hy⟩\n    exact ⟨y, hy, .single hy.2.2⟩\n  · exact inquiry.2.1 Bool live _ ⟨true, both true, yes⟩ ⟨false, both false, no⟩"
+  ],
+  "taggedCoherent": [
+   "TruthCore/Results/Explanation/ExistenceDesignation/Solution.lean",
+   25,
+   "theorem taggedCoherent {W B F : Type} (m : Profile W B) (holds : W → F → Prop)\n    (explains : W → (ExistenceFact B ⊕ F) → (ExistenceFact B ⊕ F) → Prop) :\n    Coherent (tagged m holds explains) :=\n  fun _ _ => Iff.rfl"
+  ],
+  "ContingentExistenceHasAncestor": [
+   "TruthCore/Explanation/ExistenceAncestry.lean",
+   31,
+   "def ContingentExistenceHasAncestor {W B F : Type} (m : Profile W B)\n    (holds : W → F → Prop) (exist : B → F) (explains : W → F → F → Prop) (w : W) : Prop :=\n  ∀ x, Contingent (arenaOn m holds exist explains) w (exist x) →\n    ∃ y, Relation.TransGen (explains w) (exist y) (exist x) ∧\n      (m.concrete y ∨ Contingent (arenaOn m holds exist explains) w (exist y))"
+  ],
+  "denial": [
+   "TruthCore/Results/Explanation/AncestryEvidence/Applications.lean",
+   32,
+   "theorem denial (m : Profile W B) (h : W → F → Prop) (e : B → F)\n    (r : W → F → F → Prop) (w : W) :\n    ¬ ContingentExistenceHasAncestor m h e r w ↔\n      ∃ x, Contingent (arenaOn m h e r) w (e x) ∧\n        (graph (arenaOn m h e r) w m.concrete).Source x := by\n  unfold ContingentExistenceHasAncestor\n  rw [not_forall]\n  apply exists_congr\n  intro x\n  rw [Classical.not_imp]\n  rfl"
+  ],
+  "againstDenial": [
+   "TruthCore/Results/Explanation/AncestryEvidence/Applications.lean",
+   66,
+   "theorem againstDenial [Fintype I] [Fintype J]\n    (m : Profile W B) (h : W → F → Prop) (e : B → F) (r : W → F → F → Prop)\n    (n : J → Profile W B) (t : J → W → F → Prop) (f : J → B → F)\n    (s : J → W → F → F → Prop) (w : W)\n    (panel : I → Set B) (mass good bad : I → ℚ) (weight : J → ℚ) (c : Comparison)\n    (yes : ContingentExistenceHasAncestor m h e r w)\n    (no : ∀ j, ¬ ContingentExistenceHasAncestor (n j) (t j) (f j) (s j) w)\n    (scope : ∀ i, ∀ x ∈ panel i, Contingent (arenaOn m h e r) w (e x) ∧\n      ∀ j, Contingent (arenaOn (n j) (t j) (f j) (s j)) w (f j x))\n    (hm : ∀ i, 0 ≤ mass i) (rates : ∀ i, bad i ≤ good i)\n    (hw : ∀ j, 0 ≤ weight j) (total : (∑ j, weight j) = 1)\n    (hW : c.likelihoodW = likelihood panel mass good bad (arenaOn m h e r) w m.concrete)\n    (hV : c.likelihoodV = ∑ j, weight j * likelihood panel mass good bad\n      (arenaOn (n j) (t j) (f j) (s j)) w (n j).concrete) :\n    let V := fun j => arenaOn (n j) (t j) (f j) (s j)\n    (∀ j, ∃ x, Contingent (V j) w (f j x) ∧ (graph (V j) w (n j).concrete).Source x) ∧\n    c.prior ≤ posteriorW c ∧\n    (c.prior \u003c posteriorW c ↔ ∃ j i x,\n      0 \u003c weight j ∧ 0 \u003c mass i ∧ bad i \u003c good i ∧ x ∈ panel i ∧\n      Contingent (V j) w (f j x) ∧ (graph (V j) w (n j).concrete).Source x) := by\n  intro V\n  let L := fun j => likelihood panel mass good bad (V j) w (n j).concrete\n  have full : ∀ i, Covered (arenaOn m h e r) w m.concrete (panel i) :=\n    fun i x hx => yes x (scope i x hx).1\n  have base : c.likelihoodW = ∑ i, mass i * good i := by\n    simp only [hW, likelihood, full, ite_true]\n  have atJ (j : J) : L j ≤ c.likelihoodW ∧ (L j \u003c c.likelihoodW ↔\n      ∃ i, 0 \u003c mass i ∧ bad i \u003c good i ∧ ¬ Covered (V j) w (n j).concrete (panel i)) := by\n    let a := fun i => if Covered (V j) w (n j).concrete (panel i) then good i else bad i\n    have le (i : I) : a i ≤ good i := by\n      unfold a\n      split\n      · exact le_rfl\n      · exact rates i\n    obtain ⟨hle, hlt⟩ := weighted mass a good hm le\n    rw [base]\n    refine ⟨hle, hlt.trans ?_⟩\n    apply exists_congr\n    intro i\n    by_cases hcov : Covered (V j) w (n j).concrete (panel i) \u003c;> simp [a, hcov]\n  have whole := weighted weight L (fun _ => c.likelihoodW) hw (fun j => (atJ j).1)\n  change c.likelihoodV = ∑ j, weight j * L j at hV\n  rw [← hV, ← Finset.sum_mul, total, one_mul] at whole\n  obtain ⟨_, _, _, tie, gain, _⟩ := TruthCore.Results.Logic.ContrastiveWorldview.updateConstraints c\n  refine ⟨fun j => (denial _ _ _ _ _).mp (no j), ?_, ?_⟩\n  · rcases whole.1.eq_or_lt with he | hl\n    · exact (tie he.symm).symm.le\n    · exact (gain.mpr hl).le\n  · rw [gain, whole.2]\n    constructor\n    · rintro ⟨j, hj, hlt⟩\n      obtain ⟨i, hi, hg, hn⟩ := (atJ j).2.mp hlt\n      unfold Covered at hn\n      obtain ⟨x, hn⟩ := not_forall.mp hn\n      obtain ⟨hx, hgap⟩ := Classical.not_imp.mp hn\n      exact ⟨j, i, x, hj, hi, hg, hx, (scope i x hx).2 j, hgap⟩\n    · rintro ⟨j, i, x, hj, hi, hg, hx, _, hgap⟩\n      exact ⟨j, hj, (atJ j).2.mpr ⟨i, hi, hg, fun hc => hgap (hc x hx)⟩⟩"
+  ],
+  "workedCosts": [
+   "TruthCore/Results/Explanation/AncestryEvidence/Applications.lean",
+   142,
+   "theorem workedCosts (k : ℝ) (hk : k ≤ 1/2) :\n    let narrow : ℝ := posteriorW (comparison false)\n    let wide : ℝ := posteriorW (comparison true)\n    let skeptical : Comparison := { comparison true with\n      prior := 1/10, prior_pos := by norm_num, prior_lt_one := by norm_num }\n    let low : ℝ := posteriorW skeptical\n    (error narrow 1 = 1/2 ∧ error narrow 0 = 1/2) ∧\n    ((error wide 1 \u003c error wide 0 ∧ error wide 1 \u003c k) ↔ 1/5 \u003c k) ∧\n    ((k \u003c error wide 1 ∧ k \u003c error wide 0) ↔ k \u003c 1/5) ∧\n    low = 4/13 ∧\n    ((error low 0 \u003c error low 1 ∧ error low 0 \u003c k) ↔ 4/13 \u003c k) ∧\n    ((k \u003c error low 1 ∧ k \u003c error low 0) ↔ k \u003c 4/13) := by\n  intro narrow wide skeptical low\n  obtain ⟨hw, _, sw⟩ := answerCosts (comparison true) k hk\n  obtain ⟨_, hl, sl⟩ := answerCosts skeptical k hk\n  refine ⟨by norm_num [narrow, posteriorW, normalizer, comparison, error],\n    hw.trans ?_, sw.trans ?_, ?_, hl.trans ?_, sl.trans ?_⟩\n  all_goals norm_num [low, posteriorW, normalizer, skeptical, comparison]\n  all_goals first | (intro h; linarith) | (constructor \u003c;> intro h \u003c;> first | linarith | exact ⟨by linarith, by linarith⟩)"
+  ],
+  "answerCosts": [
+   "TruthCore/Results/Explanation/AncestryEvidence/Applications.lean",
+   127,
+   "theorem answerCosts (c : Comparison) (k : ℝ) (hk : k ≤ 1/2) :\n    let q : ℝ := posteriorW c\n    ((error q 1 \u003c error q 0 ∧ error q 1 \u003c k) ↔ 1 - k \u003c q) ∧\n    ((error q 0 \u003c error q 1 ∧ error q 0 \u003c k) ↔ q \u003c k) ∧\n    ((k \u003c error q 1 ∧ k \u003c error q 0) ↔ k \u003c q ∧ q \u003c 1 - k) := by\n  intro q\n  have h1 : error q 1 = 1 - q := by unfold error; ring\n  have h0 : error q 0 = q := by unfold error; ring\n  rw [h1, h0]\n  exact ⟨⟨fun h => by linarith [h.2], fun h => ⟨by linarith, by linarith⟩⟩,\n    ⟨And.right, fun h => ⟨by linarith, h⟩⟩,\n    ⟨fun h => ⟨h.2, by linarith [h.1]⟩, fun h => ⟨by linarith [h.2], h.1⟩⟩⟩"
+  ],
+  "DeterminationAt": [
+   "TruthCore/Explanation/ContributionDescent.lean",
+   42,
+   "def DeterminationAt {W B F : Type} (A : Arena W B F) (w : W) (concrete : B → Prop) : Prop :=\n  SomeContingentExistenceAt A w →\n    ∃ z, Contingent A w (A.exist z) ∧\n      (∀ y, Earlier A w y z → A.holds w (A.exist y)) ∧\n      Forced (graph A w concrete) (graph A w concrete).Source z"
+  ],
+  "Forced": [
+   "TruthCore/Explanation/ContributionDescent.lean",
+   31,
+   "def Forced {B : Type} (G : Graph B) (input : B → Prop) (x : B) : Prop :=\n  ∀ S : Set B, G.transmission input S = S → x ∈ S"
+  ],
+  "forced_iff_path": [
+   "TruthCore/Results/Explanation/ContributionDescent/Solution.lean",
+   30,
+   "theorem forced_iff_path (B : Type) (G : Graph B) (x : B) :\n    Forced G G.Source x ↔ SourcePath G x := by\n  constructor\n  · intro h\n    have least := h _ (G.transmission G.Source).map_lfp\n    rw [← G.grounded_eq_lfp] at least\n    exact TruthCore.Results.Causality.FiniteGroundingHasSource.finiteGroundingHasSource\n      B G.edge G.Source x least\n  · rintro ⟨s, path, hs⟩ S hS\n    induction path with\n    | same => rw [← hS]; exact Or.inl hs\n    | link e _ ih => rw [← hS]; exact Or.inr ⟨_, e, ih hs⟩"
+  ],
+  "sourceOnPath": [
+   "TruthCore/Results/Explanation/ContributionDescent/Solution.lean",
+   62,
+   "theorem sourceOnPath {W B F : Type} (m : Profile W B)\n    (holds : W → F → Prop) (exist : B → F) (explains : W → F → F → Prop) (w : W)\n    (hCoh : Coherent (arenaOn m holds exist explains))\n    (hDet : DeterminationAt (arenaOn m holds exist explains) w m.concrete)\n    (hEarlier : ContingentExistenceHasAncestor m holds exist explains w)\n    (hSome : SomeContingentExistenceAt (arenaOn m holds exist explains) w) :\n    ∃ z x, Contingent (arenaOn m holds exist explains) w (exist z) ∧\n      Earlier (arenaOn m holds exist explains) w x z ∧\n      m.concrete x ∧ m.ontic.ExistsAt w x ∧ NecessaryAt m.ontic w x ∧\n      (graph (arenaOn m holds exist explains) w m.concrete).Source x := by\n  let A := arenaOn m holds exist explains\n  obtain ⟨z, hz, ht, hd⟩ := hDet hSome\n  obtain ⟨x, path, hs⟩ := (forced_iff_path _ _ _).mp hd\n  have hnc : ¬ Contingent A w (exist x) := by\n    intro hc\n    obtain ⟨y, hy⟩ := hEarlier x hc\n    exact hs ⟨y, hy⟩\n  have e := (endpoints A w m.concrete path).resolve_left (fun h => hnc (h ▸ hz))\n  have hx := ht x e.1\n  refine ⟨z, x, hz, e.1, e.2.resolve_right hnc, (hCoh w x).mp hx, ?_, hs⟩\n  intro v hv\n  by_contra hn\n  exact hnc ⟨hx, v, hv, fun h => hn ((hCoh v x).mp h)⟩"
+  ],
+  "necessaryConcrete": [
+   "TruthCore/Results/Explanation/ContributionDescent/Solution.lean",
+   86,
+   "theorem necessaryConcrete {W B F : Type} (m : Profile W B)\n    (holds : W → F → Prop) (exist : B → F) (explains : W → F → F → Prop) (w : W)\n    (hCoh : Coherent (arenaOn m holds exist explains))\n    (hDet : DeterminationAt (arenaOn m holds exist explains) w m.concrete)\n    (hEarlier : ContingentExistenceHasAncestor m holds exist explains w)\n    (hSome : SomeContingentExistenceAt (arenaOn m holds exist explains) w) :\n    NecessaryConcreteAt m w := by\n  obtain ⟨_, x, _, _, hc, he, hn, _⟩ :=\n    sourceOnPath m holds exist explains w hCoh hDet hEarlier hSome\n  exact ⟨x, hc, he, hn⟩"
+  ],
+  "actualRoot": [
+   "TruthCore/Results/Explanation/ContributionDescent/Solution.lean",
+   97,
+   "theorem actualRoot {W B F : Type} (m : Profile W B)\n    (holds : W → F → Prop) (exist : B → F) (explains : W → F → F → Prop) (w : W)\n    (hCoh : Coherent (arenaOn m holds exist explains))\n    (hDet : DeterminationAt (arenaOn m holds exist explains) w m.concrete)\n    (hEarlier : ContingentExistenceHasAncestor m holds exist explains w)\n    (hSome : SomeContingentExistenceAt (arenaOn m holds exist explains) w)\n    (hPath : NecessarySupportHasReasonPath m w exist explains) :\n    NecessaryActualRootAt m w := by\n  obtain ⟨_, x, _, _, hc, he, hn, hs⟩ :=\n    sourceOnPath m holds exist explains w hCoh hDet hEarlier hSome\n  refine ⟨x, ⟨⟨hc, he⟩, ?_⟩, hn⟩\n  intro y hy\n  obtain ⟨b, hb, path⟩ := hPath x ⟨hc, he⟩ hn ⟨y, hy⟩\n  exact hs ⟨b, path, Or.inl hb.1⟩"
+  ],
+  "ActualConcreteSupply": [
+   "TruthCore/Causality/ConcreteExistentialSupply.lean",
+   34,
+   "def ActualConcreteSupply (m : Profile W B) (w : W) : Prop :=\n  ∃ target, Supply (recorded (graph m w)) (graph m w).Source target"
+  ],
+  "viaPaths": [
+   "TruthCore/Results/Causality/DirectRootSupply/Solution.lean",
+   62,
+   "theorem viaPaths {W B V T R : Type} (m : Profile W B) (w : W) (G : GradesFrame V B T R)\n    (ComponentOf : B → B → Prop) (IsGod : B → Prop)\n    (hRoot : NecessaryActualRootAt m w) (hEM : ExcludedMiddle)\n    (hPrior : SimplyPriorIsActualConcreteGround (paths m) w G.PriorSimply)\n    (hGenus : MaximumInBeingCausesAllBeingsReading G.InAct G.MoreIn G.CausesIn G.esse)\n    (hExisting : ExistingInActAt m.ontic G.InAct G.esse w)\n    (hEsse : EsseCauseHasPath m w G)\n    (hApproach : GradesToMaximumAtBeing G.InAct G.MoreIn G.esse)\n    (hBeing : ActualityOnlyInsofarAsBeingReading G.InAct G.esse)\n    (hTransfer : UniversalCauseTransfersPerfections G.InAct G.CausesIn G.esse)\n    (hNoComponent : NoComponentIsFirstBeingReading ComponentOf G.PriorSimply)\n    (hFull : GodNamesTheFullyDescribedPrinciple G.InAct G.MoreIn G.CausesIn G.esse\n      ComponentOf IsGod) :\n    GodExists IsGod := by\n  obtain ⟨n, hr, hn⟩ := hRoot\n  refine TruthCore.Results.Explanation.ProducerRoot.godExists (paths m) w\n    G.InAct G.MoreIn G.CausesIn G.esse G.PriorSimply ComponentOf IsGod\n    ⟨n, (rootIff m w n).mpr hr, hn⟩ hEM hPrior hGenus hExisting ?_ hApproach\n    hBeing hTransfer hNoComponent hFull\n  intro c x ne hx hc\n  have p := hEsse c x ne hx hc\n  have a := TruthCore.Results.Causality.ThinkingRootFork.actualOfPositiveGroundPath m w p\n  exact ⟨a.1, a.2, p⟩"
+  ],
+  "godExists": [
+   "TruthCore/Results/Causality/DirectRootSupply/Solution.lean",
+   86,
+   "theorem godExists {W B V T R : Type} (m : Profile W B) (w : W) (G : GradesFrame V B T R)\n    (ComponentOf : B → B → Prop) (IsGod : B → Prop)\n    (hRoot : NecessaryActualRootAt m w) (hEM : ExcludedMiddle)\n    (hPrior : SimplyPriorIsActualConcreteGround m w G.PriorSimply)\n    (hGenus : MaximumInBeingCausesAllBeingsReading G.InAct G.MoreIn G.CausesIn G.esse)\n    (hExisting : ExistingInActAt m.ontic G.InAct G.esse w)\n    (hEsse : EsseCauseHasPath m w G)\n    (hApproach : GradesToMaximumAtBeing G.InAct G.MoreIn G.esse)\n    (hBeing : ActualityOnlyInsofarAsBeingReading G.InAct G.esse)\n    (hTransfer : UniversalCauseTransfersPerfections G.InAct G.CausesIn G.esse)\n    (hNoComponent : NoComponentIsFirstBeingReading ComponentOf G.PriorSimply)\n    (hFull : GodNamesTheFullyDescribedPrinciple G.InAct G.MoreIn G.CausesIn G.esse\n      ComponentOf IsGod) :\n    GodExists IsGod := by\n  refine viaPaths m w G ComponentOf IsGod hRoot hEM ?_ hGenus hExisting hEsse hApproach\n    hBeing hTransfer hNoComponent hFull\n  intro y x ne hy\n  have edge := hPrior y x ne hy\n  exact ⟨edge.1, edge.2.1, .single edge⟩"
+  ],
+  "TrialAnswers": [
+   "TruthCore/Logic/AncestryTransfer.lean",
+   183,
+   "def TrialAnswers : Prop :=\n  let run := fun t : ℝ => weights (posteriorW trial) t\n  let f := fun t => subject (run t) (1/10)\n  let common := fun t p => (run t).real H = 19/20 ∧ (run t).real C = p ∧\n    (weights trial.prior t).real C \u003c (run t).real C ∧ ForBelief (f t) () () id H\n  common (99/100) (1881/2000) ∧ common (1/2) (19/40) ∧ common (1/10) (19/200) ∧\n  Verdict (run (99/100)) (1/10) (f (99/100)) () () id (some false) A C ∧\n  (1/10 \u003c error ((run (1/2)).real C) 1 ∧ 1/10 \u003c error ((run (1/2)).real C) 0) ∧\n  ForBelief (f (1/10)) () () id Cᶜ"
+  ],
+  "ThreeWay": [
+   "TruthCore/Logic/AncestryTransfer.lean",
+   128,
+   "def ThreeWay : Prop :=\n  H = {none}ᶜ ∧ C = {some true} ∧\n  (∀ s, Contingent (facts s) none (tag target)) ∧\n  OneBrute (facts none) none (model none).concrete target ∧\n  (∀ b i, some b ∈ A i ↔ i ≠ 3 ∨ b = true) ∧\n  ∀ (c : Comparison) (t k : ℝ), c.likelihoodV ≤ c.likelihoodW →\n    0 \u003c t → t \u003c 1 → 0 \u003c k → k ≤ 1/2 →\n    let q : ℝ := posteriorW c\n    let π := weights c.prior t\n    let μ := weights q t\n    let f := subject μ k\n    IsProbabilityMeasure π ∧ IsProbabilityMeasure μ ∧\n    (∀ s, 0 \u003c μ.real {s} ∧\n      μ.real {s} = π.real {s} * (report c s : ℝ) / (normalizer c : ℝ)) ∧\n    π.real H = c.prior ∧ μ.real H = q ∧ π.real C = c.prior * t ∧ μ.real C = q * t ∧\n    (μ.real C > π.real C ↔ c.likelihoodV \u003c c.likelihoodW) ∧\n    Standard μ k f () () accuracyAim id (some false) ∧\n    OrdinaryDefinition f ∧ GoalRelativeForce f accuracyAim ∧\n    (1 - k \u003c q →\n      ForBelief f () () id H ∧ ForBelief f () () id {s | NecessaryConcreteAt (model s) none}) ∧\n    (Verdict μ k f () () id (some false) A C ↔ 1 - k \u003c q * t) ∧\n    (ForBelief f () () id C ↔ 1 - k \u003c q * t) ∧\n    (ForBelief f () () id Cᶜ ↔ q * t \u003c k) ∧\n    ((k \u003c error (μ.real C) 1 ∧ k \u003c error (μ.real C) 0) ↔ k \u003c q * t ∧ q * t \u003c 1 - k)"
+  ],
+  "AcrossProfiles": [
+   "TruthCore/Logic/AncestryTransfer.lean",
+   156,
+   "def AcrossProfiles : Prop :=\n  ∀ (Ω W B F : Type) [Fintype Ω] [MeasurableSpace Ω] [MeasurableSingletonClass Ω]\n    (m : Ω → TruthCore.Causality.BruteFoundationBoundary.Profile W B)\n    (holds : Ω → W → F → Prop) (exist : Ω → B → F) (explains : Ω → W → F → F → Prop)\n    (w : Ω → W) (applies : Ω → B → Prop)\n    (π μ : Measure Ω) [IsProbabilityMeasure π] [IsProbabilityMeasure μ]\n    (c : Comparison) (t u k : ℝ) (f : Frame) (a : f.Agent) (r : f.Consideration)\n    (code : Set Ω → f.Content) (here : Ω) (aims : f.Preference → Prop),\n    let D := {s | ContingentExistenceHasAncestor (m s) (holds s) (exist s) (explains s) (w s)}\n    let E := {s | GodExists (applies s)}\n    let p : ℝ := c.prior\n    let q : ℝ := posteriorW c\n    c.likelihoodV \u003c c.likelihoodW →\n    π.real D = p → μ.real D = q →\n    π.real (E ∩ D) = p * t → π.real (E \\ D) = (1-p) * u →\n    μ.real (E ∩ D) = q * t → μ.real (E \\ D) = (1-q) * u →\n    μ.real E - π.real E = (q-p)*(t-u) ∧\n    (π.real E \u003c μ.real E ↔ u \u003c t) ∧\n    (π.real E = μ.real E ↔ u = t) ∧\n    (μ.real E \u003c π.real E ↔ t \u003c u) ∧\n    (0 \u003c k → k ≤ 1/2 → Standard μ k f a r aims code here →\n      OrdinaryDefinition f → GoalRelativeForce f aims →\n      (ForBelief f a r code E ↔ 1-k \u003c q*t + (1-q)*u) ∧\n      (ForBelief f a r code Eᶜ ↔ q*t + (1-q)*u \u003c k))"
+  ],
+  "trialAnswers": [
+   "TruthCore/Results/Logic/AncestryTransfer/Solution.lean",
+   432,
+   "theorem trialAnswers (rule : ThreeWay) : TrialAnswers := by\n  unfold TrialAnswers\n  intro run f common\n  have high : (posteriorW trial : ℝ) = 19/20 := by\n    norm_num [trial, posteriorW, normalizer]\n  have atShare (t : ℝ) (ht : 0 \u003c t) (ht' : t \u003c 1) :\n      common t (19/20 * t) ∧\n      (1-1/10 \u003c (19:ℝ)/20*t → Verdict (run t) (1/10) (f t) () () id (some false) A C) ∧\n      (1/10 \u003c (19:ℝ)/20*t ∧ (19:ℝ)/20*t \u003c 1-1/10 →\n        1/10 \u003c error ((run t).real C) 1 ∧ 1/10 \u003c error ((run t).real C) 0) ∧\n      ((19:ℝ)/20*t \u003c 1/10 → ForBelief (f t) () () id Cᶜ) := by\n    obtain ⟨_, _, _, _, mh, _, mc, gain, _, _, _, yes, valid, _, no, abstain⟩ :=\n      rule.2.2.2.2.2 trial t (1/10) (by norm_num [trial]) ht ht' (by norm_num) (by norm_num)\n    refine ⟨⟨mh.trans high, mc.trans (by rw [high]), gain.mpr (by norm_num [trial]),\n      (yes (by rw [high]; norm_num)).1⟩, ?_, ?_, ?_⟩\n    · intro h\n      exact valid.mpr (by rw [high]; exact h)\n    · intro h\n      exact abstain.mpr (by rw [high]; exact h)\n    · intro h\n      exact no.mpr (by rw [high]; exact h)\n  obtain ⟨a, y, _⟩ := atShare (99/100) (by norm_num) (by norm_num)\n  obtain ⟨b, _, s, _⟩ := atShare (1/2) (by norm_num) (by norm_num)\n  obtain ⟨c, _, _, n⟩ := atShare (1/10) (by norm_num) (by norm_num)\n  exact ⟨by convert a using 1; norm_num, by convert b using 1; norm_num,\n    by convert c using 1; norm_num, y (by norm_num), s (by norm_num), n (by norm_num)⟩"
+  ],
+  "threeWay": [
+   "TruthCore/Results/Logic/AncestryTransfer/Solution.lean",
+   401,
+   "theorem threeWay : ThreeWay := by\n  refine ⟨ancestry, question, contingent, gap, rest, ?_⟩\n  intro c t k _ ht ht' hk cap q π μ f\n  obtain ⟨p, m, bayes, ph, mh, pc, mc, gain, mf⟩ := update c t ht ht'\n  let : IsProbabilityMeasure μ := m\n  have std : Standard μ k f () () accuracyAim id (some false) :=\n    ⟨rfl, fun _ => ⟨Iff.rfl, trivial, trivial, Iff.rfl⟩⟩\n  have ord : OrdinaryDefinition f :=\n    fun _ _ _ => ⟨fun h => ⟨trivial, trivial, h⟩, fun h => h.2.2⟩\n  have goal : GoalRelativeForce f accuracyAim :=\n    fun _ _ _ _ => ⟨fun h => ⟨⟨trivial, trivial, h.1⟩, h.2⟩, fun h => ⟨h.1.2.2, h.2⟩⟩\n  have force := forceIff cap std ord goal\n  change μ.real C = q*t at mc\n  change μ.real H = q at mh\n  have yes := force C\n  rw [mc] at yes\n  refine ⟨p, m, bayes, ph, mh, pc, mc, gain, std, ord, goal, ?_, ?_, yes, ?_, ?_⟩\n  · intro high\n    obtain ⟨_, _, anc, nec, _⟩ := staged id μ k c f () () id (some false)\n      accuracyAim hk cap std ord goal mh high\n    exact ⟨anc, nec⟩\n  · exact ⟨fun h => yes.mp h.2.2.1, fun high =>\n      InvestigatorAssent.assent model (fun _ => none) grades (fun _ => part) name\n        μ k H f () () accuracyAim id (some false) (budget μ q t k mh mf hk cap high) std ord goal⟩\n  · rw [force, measureReal_compl (Set.toFinite C).measurableSet, probReal_univ, mc]\n    constructor \u003c;> intro h \u003c;> linarith\n  · rw [mc]\n    norm_num [error]\n    constructor \u003c;> intro h \u003c;> constructor \u003c;> linarith"
+  ],
+  "acrossProfiles": [
+   "TruthCore/Results/Logic/AncestryTransfer/Solution.lean",
+   294,
+   "theorem acrossProfiles : AcrossProfiles := by\n  intro Ω W B F fin meas sing m holds exist explains w applies π μ prob prior\n    c t u k f a r code here aims D E p q strict _ _ pt pu qt qu\n  have riseQ := (ContrastiveWorldview.updateConstraints c).2.2.2.2.1.mpr strict\n  have rise : 0 \u003c q-p := by\n    apply sub_pos.mpr\n    unfold q p\n    exact_mod_cast riseQ\n  have before := measureReal_inter_add_sdiff (μ := π) (s := E) (Set.toFinite D).measurableSet\n  have after := measureReal_inter_add_sdiff (μ := μ) (s := E) (Set.toFinite D).measurableSet\n  rw [pt, pu] at before\n  rw [qt, qu] at after\n  have diff : μ.real E - π.real E = (q-p)*(t-u) := by\n    rw [← before, ← after]\n    ring\n  refine ⟨diff, ?_, ?_, ?_, ?_⟩\n  · rw [← sub_pos, diff, mul_pos_iff_of_pos_left rise, sub_pos]\n  · rw [eq_comm, ← sub_eq_zero, diff, mul_eq_zero, or_iff_right rise.ne', sub_eq_zero, eq_comm]\n  · rw [← sub_neg, diff, ← neg_pos, ← mul_neg, mul_pos_iff_of_pos_left rise, neg_pos, sub_neg]\n  · intro _ cap std ord goal\n    rw [forceIff cap std ord goal, forceIff cap std ord goal,\n      measureReal_compl (Set.toFinite E).measurableSet, probReal_univ, ← after]\n    exact ⟨Iff.rfl, by constructor \u003c;> intro h \u003c;> linarith⟩"
+  ]
+ }
+}</script>
+<script>
+const $=id=>document.getElementById(id)
+const data=JSON.parse($('data').textContent)
+const cases={
+ A:{
+ title:'Is anything concrete present?',id:'56f68b40',
+ yes:'At least one concrete individual exists here.',
+ no:'No concrete individual exists here.',
+ why:'Even a mistaken inquiry is an occurrence. Include the episode among what exists. If existence here implies being in act and that counts as concrete, the episode supplies a witness.',
+ rule:'Avoid error and give a correct answer. Prefer an answer if it does at least as well on both aims and better on one in every live interpretation.',
+ limit:'Let the inventory omit the episode and even an occurring thought can leave all three answers open.',
+ options:['Present inquiry','Allow omission'],captions:['Present inquiry','Representation open'],
+ proofs:'preferYes accuracy Permitted AssentRequired InquiryTest inquiry PopulationTest population representationTest fromInquiry stableAnswer'
+ },
+ B:{
+ title:'Which existence facts should we use?',id:'dfee0762',
+ yes:'At every world, each individual’s existence fact holds exactly when that individual exists there.',
+ no:'At least one fact reports a presence or an absence incorrectly at some world.',
+ why:'Ask about the same individual throughout. Give each a dedicated fact that reports exactly its presence. Any mismatch loses a correct answer and gains none.',
+ rule:'Prefer a scheme that preserves every correct yes and no answer while recovering at least one more. Every ranking that strictly rewards such gains agrees.',
+ limit:'Two records can agree on every answer here while one fails elsewhere. Choosing a meaning cannot certify an unknown record or supply explanations.',
+ options:['Choose a scheme','Check here only'],captions:['Faithful designation','Local agreement only'],
+ proofs:'preferFaithful correctAnswers taggedCoherent localAgreement'
+ },
+ C:{
+ title:'Must every contingent existence have a reason of this kind?',id:'a96fb7a4',
+ yes:'Each contingent existence fact has a path of one or more reasons from a contingent existence fact or the existence of a concrete individual.',
+ no:'At least one contingent existence fact lacks such a path. Other explanations may survive.',
+ why:'A rival can leave one starting fact brute and explain everything downstream. A search confined to shared successes cannot distinguish the two accounts.',
+ rule:'Choose the least expected loss. A correct answer costs 0, an error costs 1 and suspension costs ⅓ in these examples.',
+ limit:'A successful test that can reach the exception can favor C. Both the prior and the ability to detect a gap need justification in a real investigation.',
+ options:['Downstream','Reach gap','Low prior'],captions:['Downstream evidence','Test reaches the gap','Test with low prior'],
+ proofs:'threeAnswers ContingentExistenceHasAncestor denial againstDenial workedCosts answerCosts'
+ }
+}
+const steps={
+ joint:{title:'What is doing the work?',kind:'Shared assumptions',id:'A ∧ B ∧ C',
+ body:`<p>Take A, B and C as premises for the deduction. An investigator who suspends on C can still check what follows if C holds.</p>
+ <p><strong>Excluded middle · ee4ab504</strong><br>Either there is already a necessary concrete individual, or an actual concrete witness can be taken as contingent.</p>
+ <p><strong>Determination · e3912d37</strong><br>Draw an arrow from each eligible explanatory ancestor to its target. A source has no incoming arrow. In a solution, members are exactly the sources and those receiving an arrow from a member.</p>
+ <p>If there are contingent existence facts, require one whose earlier existence facts are true and whose bearer belongs to every solution of that transmission rule. Lean shows this forces a path from a source.</p>`,
+ call:['Why C needs help','An endless chain can give each member an ancestor. With no source the empty set solves the rule, so determination can fail.'],
+ proofs:'DeterminationAt Forced forced_iff_path sourceOnPath fromPresence'},
+ necessary:{title:'A necessary concrete individual',kind:'Conditional result',id:'b19ffd92',
+ body:`<p>One and the same individual exists here and in every accessible world. Which worlds count as accessible depends on the model.</p>
+ <p><strong>First case.</strong> If an actual concrete individual is already necessary, we have the conclusion.</p>
+ <p><strong>Second case.</strong> Otherwise A supplies a contingent individual. B gives its contingent existence fact. Determination gives a path from a source to a contingent fact with true predecessors.</p>
+ <p>By C a contingent source would have an incoming arrow. So the source must be concrete and its existence fact true and noncontingent. B transfers this to that individual.</p>`,
+ call:['What remains open','Even if every individual is necessary, each could have another as its ground. The root proof uses the shared premises again.'],
+ proofs:'fromPresence sourceOnPath necessaryConcrete sharedInquiry'},
+ root:{title:'A necessary ungrounded source',kind:'Conditional result',id:'d516423a',
+ body:`<p>The same concrete individual exists here and in every accessible world, and no actual concrete individual grounds it here.</p>
+ <p><strong>1 · Connect grounds to reasons.</strong> If any actual concrete ground supports a necessary concrete individual, some such ground must explain its existence along a path. This would give an incoming arrow to the source found in the contingent case. <code>2aa97789</code></p>
+ <p><strong>2 · Cover the all-necessary case.</strong> If the actual concrete population is nonempty and entirely necessary, require at least one member with supply built from ungrounded sources. A source itself qualifies.</p>`,
+ call:['The second condition carries real weight','Under the other premises this supply condition is equivalent to having the root. A chain where each necessary member depends on its successor shows the gap.'],
+ proofs:'RootTest roots actualRoot ActualConcreteSupply sharedInquiry stages'},
+ full:{title:'From a root to classical theism',kind:'Argument',id:'4fa57ac9',
+ body:`<p>The proof needs all of the following inputs. Excluded middle and the existence rule reappear from earlier steps.</p>
+ <p><strong>Which causes count?</strong> If a source produces a recipient through intermediaries, does it also cause the recipient’s being? Counting only immediate causes can preserve the root while losing input 3.</p>
+ <p><strong>Which description warrants the name?</strong> Input 10 must connect the full description to God in the sense of classical theism. This identification remains a premise.</p>`,
+ call:['A shared root can leave the answer open','In a Lean example the other ten inputs hold in both interpretations. Input 3 and the God-existence conclusion vary together in this example.'],
+ proofs:'inputs godExists scopeTest tests'},
+ god:{title:'God exists',kind:'Conditional result',id:'8626f8a5',
+ body:`<p>The target is the existence of a bearer of the name “God” in the sense of classical theism (<code>GOD_4</code>).</p>
+ <p><strong>Exclude a rival maximum.</strong> A distinct maximum would cause the root’s being under input 3. That would give a grounding path into the root, whose last step is impossible. The grade and actuality rules secure maximality.</p>
+ <p><strong>Establish the description.</strong> The same source uniquely qualifies as maximal in being, causes the being and actual perfections of all others, and enters into nothing as a component.</p>
+ <p><strong>Apply the naming premise.</strong> Input 10 says the name applies to that source. This yields an existential witness.</p>`,
+ call:['What Lean verifies','If these inputs hold together, the conclusion follows. The proof leaves the causal, perfection and naming principles open.'],
+ proofs:'godExists viaPaths inputs stages'},
+ belief:{title:'When does the argument favor belief?',kind:'Reason for belief',id:'2b155dfb',
+ body:`<p>Weight whole interpretations of the argument. Use a single truth-directed consideration that favors the strictly lower-loss answer. Assume the stated rules connecting favor to a reason with force for this investigator.</p>
+ <p><strong>Joint test.</strong> With error costing 1 and suspension costing k between 0 and ½, excluding 0, a sufficient condition is that the risk of any input failing is below k. Count a shared failure once and bound remaining risks together.</p>
+ <p><strong>Worked route.</strong> Calibrate the weight of C to the search evidence. If it exceeds 1 − k and the other conditions hold throughout the C cases, the reason reaches the conclusion.</p>`,
+ call:['A reason can be outweighed','This consideration favors belief under the stated assumptions. It does not settle all other reasons or guarantee truth.'],
+ proofs:'assent Standard Budget ForBelief Verdict reason stages TrialAnswers trialAnswers ThreeWay threeWay AcrossProfiles acrossProfiles'}
+}
+steps.risk={title:'When each premise wins separately',kind:'Joint verdict',id:'738792eb',proofs:'Trials trials Criterion criterion sample names events question Standard Verdict'}
+const mode={A:0,B:0,C:0,belief:0,risk:0}
+function combinedRisk(){
+ const costly=mode.risk===1, restored=mode.risk===2
+ const bar=(label,failures)=>`<div class="row"><strong>${label}</strong><span>${20-failures.length}/20</span></div><div class="risk" aria-hidden="true">${Array.from({length:20},(_,i)=>failures.includes(i)?'<span class="fault">×</span>':'<span></span>').join('')}</div>`
+ return `<div class="panelText">
+ <p>This separate example assumes the other nine inputs always hold. Each square represents 5% of an illustrative probability assignment. Crosses mark failures.</p>
+ <div class="divider">${bar('3 · Causal reach',[18])}${bar('10 · Naming rule',[19])}${bar('All eleven together',[18,19])}${bar('God exists',restored?[19]:[18,19])}</div>
+ <p>In the first failure, only immediate causes count. In the second, the source causes through intermediaries but the name “God” applies to no one. For input 10 to fail, one source must fit the full description yet lack the name. That description already entails input 3 because the unique maximum causes the being of all others.</p>
+ ${options('risk',['Baseline','Higher cost','Extend name'])}
+ <p>${restored?'Apply the name to the source even in the immediate case. Every input keeps its truth value. This tests the freedom of the naming predicate.':'Compare expected losses. An error costs 1. A correct answer costs 0.'} Suspension costs ${costly?'0.125':'0.075'}.</p>
+ ${table(['Claim','Affirm','Deny','Best'],[['3, 10 each','0.05','0.95','Affirm'],['All eleven','0.10','0.90',costly?'Affirm':'Suspend'],['God exists',restored?'0.05':'0.10',restored?'0.95':'0.90',costly||restored?'Affirm':'Suspend']],-1)}
+ </div>`+call(...(costly?['Affirm both','The combined risk is lower than the new cost of suspension. The evidence stayed fixed.']:restored?['Affirm the conclusion alone','It now holds even in one case where the argument loses a premise. The whole bundle still favors suspension.']:['Suspend on the conclusion','Each disputed premise wins at 5% risk. Their errors occur in different cases, so the joint risk is 10%. In this example the conclusion fails in those same cases.','wait']))+listButton
+}
+let active='A'
+const pair=k=>`<div class="pair"><b>${k}</b><span>${cases[k].yes}</span><b>¬${k}</b><span>${cases[k].no}</span></div>`
+const options=(k,labels)=>`<div class="tabs" role="group" aria-label="Comparison conditions">${labels.map((v,i)=>`<button data-index="${i}" aria-pressed="${mode[k]===i}">${v}</button>`).join('')}</div>`
+const call=(title,body,tone='')=>`<div class="call ${tone}" aria-live="polite"><b>${title}</b>${body}</div>`
+const link=(k,s)=>`<button class="link" data-go="${k}">${s} →</button>`
+const proofButton=(k,s)=>`<button class="action prove" data-proof="${k}"><span class="glyph" aria-hidden="true">⟨/⟩</span> ${s}</button>`
+const panel=(kind,id,title)=>`<div class="panelTop"><span class="kicker">${kind}</span><span class="stamp">${id}</span></div><h2>${title}</h2>`
+const listButton='<button class="action divider" data-inputs>Inspect all 11 inputs ↗</button>'
+function table(headers,rows,winner){
+ return '<table><thead><tr>'+headers.map(x=>'<th scope="col">'+x+'</th>').join('')+'</tr></thead><tbody>'+rows.map((r,i)=>`<tr class="${i===winner?'win':''}">${r.map(x=>'<td>'+x+'</td>').join('')}</tr>`).join('')+'</tbody></table>'
+}
+const verdicts={
+ A:[['Prefer A','Affirming A alone meets both aims in every interpretation that retains the episode and these rules.',''],['All three answers remain permitted','Both interpretations retain a thought. Only one includes a concrete witness. No fixed answer strictly improves on either rival throughout.','wait']],
+ B:[['Prefer the faithful scheme','Every incoherent scheme loses at least one correct answer. This settles the choice of designation, leaving explanatory links open.',''],['Local checks leave B open','Both schemes are right here. Affirmation, denial and suspension about global coherence all survive this evidence.','wait']],
+ C:[['Suspend on C','The report is equally likely either way, so equal prior odds stay equal. Withholding costs less than either answer.','wait'],['Prefer C in this example','The success is four times as likely under C. At equal prior odds the resulting risk of affirming is below ⅓.',''],['Prefer ¬C in this example','The same report raises confidence in C from 1/10 to 4/13. Denial still costs less than suspension or affirmation.','no']]
+}
+function scenario(k){
+ const test=cases[k],i=mode[k]
+ if(k==='A')return i?
+ `<p><strong>Change one assumption.</strong> Keep the inquiry but let the inventory leave out the episode. Can the investigator still establish A?</p>
+ <p>In the Lean control, a thought occurs in both interpretations. In one, nothing in the domain is present. The rule that existing things are in act still holds there because it has no instance.</p>`:
+ `<p><strong>Evidence.</strong> I am considering this question now. Even if I am wrong about its subject, the act of considering it occurs.</p>
+ <p><strong>Bridge.</strong> Count the episode among what exists. Take whatever exists here to be in act, which counts as concrete in this model. The episode witnesses A without assuming an enduring self.</p>
+ <p><strong>Standard.</strong> ${test.rule}</p>`+
+ table(['Response','Avoids error','Answers correctly'],[['Affirm A','Yes','Yes'],['Deny A','No','No'],['Suspend','Yes','No']],0)
+ if(k==='B')return i?
+ `<p><strong>Change the task.</strong> Examine an existing record. Both candidate assignments get every individual right in the current world.</p>
+ <p>One also says an individual is present in another world where it is absent. A survey here cannot reveal that false positive.</p>`+
+ table(['Assignment','Here','Elsewhere'],[['Faithful','Correct','Correct'],['Rival','Correct','False positive']],-1):
+ `<p><strong>Task.</strong> ${test.why}</p><p><strong>Standard.</strong> ${test.rule}</p>`+
+ table(['Scheme','Keeps all correct answers','Recovers errors'],[['Faithful','Yes','All'],['Incoherent','No','—']],0)
+ return `<p>${i===0?test.why:'The search can detect the disputed exception. In this example a successful report is four times as likely under C as under its denial.'}</p>
+ <p><strong>Standard.</strong> ${test.rule}</p>`+
+ table(['Prior for C','Likelihood ratio','Updated'],[[i===2?'1/10':'1/2',i===0?'1 ∶ 1':'4 ∶ 1',['1/2','4/5','4/13'][i]]],-1)+
+ table(['Response','Expected loss'],[['Affirm C',['1/2','1/5','9/13'][i]],['Deny C',['1/2','4/5','4/13'][i]],['Suspend','1/3']],[2,0,1][i])
+}
+function trial(){
+ const i=mode.belief
+ return `<div class="divider"><strong>A separate Lean example</strong><p>A report raises confidence in C to 19/20. Among C cases, vary the share counting mediated causes and naming the source God. The gap case has no such bearer. Suspension costs 1/10.</p>
+ ${options('belief',['99% share','50% share','10% share'])}
+ ${table(['P(C)','P(God | C)','P(God)'],[['19/20',['99/100','1/2','1/10'][i],['1881/2000','19/40','19/200'][i]]],-1)}
+ ${call(['Affirm','Suspend','Deny'][i]+' in this example','The same search cannot distinguish immediate from mediated causation. The shares are illustrative assumptions.',['','wait','no'][i])}</div>`
+}
+function effect(){
+ const pending=['A','B','C'].filter(k=>verdicts[k][mode[k]][2])
+ const names=pending.length===3?'A, B and C':pending.join(' and ')
+ $('effect').classList.toggle('ready',pending.length===0)
+ $('effect').innerHTML=pending.length
+  ? '<strong>Where support stops.</strong> The selected tests do not justify affirming '+names+'. The proof still assumes all three.'
+  : '<strong>All three tests favor assent.</strong> Combining them still requires a common interpretation, calibrated evidence and the additional premises shown above.'
+}
+function render(){
+ effect()
+ const k=active,t=cases[k]||steps[k]
+ let html=panel(cases[k]?'Premise '+k+' · Comparison':t.kind,t.id,t.title)
+ if(cases[k]){
+  html+=pair(k)+options(k,t.options)+'<div class="panelText">'+scenario(k)+'</div>'+call(...verdicts[k][mode[k]])
+  if(k==='C')html+='<p class="sub divider">Illustrative inputs only. C allows cycles. An actual investigation needs justified prior odds and detection rates.</p>'
+  html+=proofButton(k,'Inspect the Lean comparison')
+ }else if(k==='risk'){
+  html+=combinedRisk()+proofButton(k,'Inspect the joint Lean test')
+ }else{
+  html+='<div class="panelText">'+t.body+'</div>'+call(...t.call,'wait')
+  if(['god','full','belief'].includes(k))html+=listButton
+  if(k==='belief')html+=trial()
+  html+=proofButton(k,'Inspect the Lean proof')
+ }
+ const next={A:'B',B:'C',C:'joint',joint:'necessary',necessary:'root',root:'full',full:'god',god:'belief',belief:'risk',risk:'A'}[k]
+ const labels={A:'Return to A',B:'Next premise · B',C:'Next premise · C',joint:'Use all three premises',necessary:'See the necessary individual',root:'See the extra root conditions',full:'Inspect the remaining inputs',god:'See the conclusion',belief:'Test the reason to believe'}
+ labels.risk='Test separate and joint assent'
+ $('inspector').innerHTML=html+'<div class="divider">'+link(next,labels[next])+'</div><button class="link back" data-back>↑ Back to the map</button>'
+ document.querySelector('.experiment').setAttribute('aria-pressed',k==='risk')
+ for(const el of document.querySelectorAll('.node')){
+  el.setAttribute('aria-pressed',el.id===k)
+  if(cases[el.id]){
+   const j=mode[el.id],tone=verdicts[el.id][j][2]
+   el.dataset.tone=tone
+   el.querySelector('.status').textContent=tone==='no'?'Prefer ¬C':tone==='wait'?(el.id==='C'?'Suspend':'Open'):'Prefer '+el.id
+   el.querySelector('.sub').textContent=cases[el.id].captions[j]
+  }
+ }
+}
+function compare(){
+ $('comparison').innerHTML=Object.entries(cases).map(([k,t])=>`<article>
+ <div class="row"><span class="letter">${k}</span><span class="stamp">${t.id}</span></div>
+ <h2>${t.title}</h2>${pair(k)}
+ <span class="kicker">Evidence or task</span><p>${t.why}</p>
+ <span class="kicker">Standard</span><p>${t.rule}</p>
+ ${call(...verdicts[k][0])}
+ <span class="kicker">What changes the answer?</span><p>${t.limit}</p>
+ <button class="action" data-go="${k}" data-default>Explore ${k} and its Lean proof →</button>
+ </article>`).join('')
+}
+function wires(){
+ const box=$('diagram').getBoundingClientRect()
+ if(!box.width)return
+ function pt(id,from){
+  const b=$(id).getBoundingClientRect()
+  return [(b.left+b.right)/2-box.left,(from?b.bottom:b.top)-box.top]
+ }
+ function edge(a,b,fromX,toX,dashed=false){
+  let [x,y]=pt(a,true),[u,v]=pt(b,false)
+  x+=fromX;u+=toX
+  const m=(y+v)/2,r=Math.min(10,Math.abs(u-x)/2),s=Math.sign(u-x)
+  const d=r<1?`M${x} ${y}V${v-2}`:`M${x} ${y}V${m-r}Q${x} ${m} ${x+s*r} ${m}H${u-s*r}Q${u} ${m} ${u} ${m+r}V${v-2}`
+  return `<path fill="none" stroke="currentColor" stroke-width="1.7" ${dashed?'stroke-dasharray="5 4"':''} d="${d}" marker-end="url(#arrow)"/>`
+ }
+ const gap=id=>$(id).offsetWidth*.31
+ $('wires').querySelector('g').innerHTML=
+ ['A','B','C'].map((a,i)=>edge(a,'joint',0,(i-1)*gap('joint'))).join('')+
+ edge('joint','necessary',-gap('joint'),0)+edge('joint','root',gap('joint'),0)+
+ edge('root','full',0,gap('full'))+edge('full','god',-gap('full'),0)+edge('full','belief',gap('full'),0,true)
+}
+function esc(s){return s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')}
+function modal(title,html){
+ $('modalTitle').textContent=title
+ $('details').innerHTML=html
+ $('dialog').showModal()
+ $('dialog').scrollTop=0
+}
+function proofs(k){
+ const all=k==='all', t=cases[k]||steps[k]
+ const keys=all?'stages godExists assent reason Standard Wins Budget Verdict inputs fromPresence preferYes preferFaithful threeAnswers':t.proofs
+ const html=keys.split(' ').map((name,i)=>{
+  const [file,line,src]=data.lean[name]
+  return `<details ${i===0?'open':''}><summary><code>${name}</code></summary><div class="sub">${file} · line ${line}</div><pre>${esc(src)}</pre></details>`
+ }).join('')
+ modal(all?'One proof across the stages':t.title,`<p>${all?'In <code>stages</code>, pop is A, coherence of the tagged facts is B, and H is the set of interpretations satisfying C. The final <code>Verdict</code> concerns reasons for belief. <code>godExists</code> proves the separate implication from the eleven inputs.':'Selected declarations for this step. Expand a name to read its source.'}</p><p class="sub divider">Lean 4 · accf70d79 · Source excerpts use the imports and context of the files shown.</p>${html}`)
+}
+function inputs(){
+ const names=['A necessary actual root exists','Excluded middle','Simple priority gives actual concrete grounding','Each maximum causes the being of every other being','Each existent here is in act in being','A distinct cause of being provides a grounding path','Comparison in being implies a maximum','Actuality in any respect implies actuality in being','Universal causation extends to actual perfections','No component is first','The fully described source qualifies as God']
+ modal('The eleven inputs to godExists','<p>Argument <code>4fa57ac9</code> uses all eleven. Expand each to see the recorded formulation and its Lean name. Input numbers follow the proof, starting at zero.</p>'+data.inputs.map(([id,text,name],i)=>
+ `<details ${i===3||i===10?'open':''}><summary>${i} · ${names[i]} <code class="stamp">${id}</code></summary><div><p>${esc(text)}</p><code>${esc(name)}</code></div></details>`).join(''))
+}
+function view(comparing){
+ $('layout').hidden=comparing
+ $('comparison').hidden=!comparing
+ $('compare').setAttribute('aria-pressed',comparing)
+ $('graph').setAttribute('aria-pressed',!comparing)
+ if(!comparing)wires()
+ document.querySelector('.intro p').textContent=comparing?'Baseline comparisons for each premise, its exact denial and the option to suspend judgment.':'Follow one route from present inquiry to a necessary source and the claim that God exists.'
+}
+function choose(k){
+ active=k
+ render()
+ view(false)
+ if(matchMedia('(max-width:1050px)').matches)$('inspector').scrollIntoView({block:'start'})
+ else if($('map').getBoundingClientRect().top<0||$('inspector').getBoundingClientRect().top<0)$('layout').scrollIntoView({block:'start'})
+}
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button')
+ if(!b)return
+ const d=b.dataset
+ if(b.id==='compare'||b.id==='graph'){view(b.id==='compare');return}
+ if(b.classList.contains('node'))choose(b.id)
+ else if('go' in d){if('default' in d)mode[d.go]=0;choose(d.go)}
+ else if('index' in d){
+  mode[active]=Number(d.index)
+  render()
+  $('inspector').querySelectorAll('[data-index]')[mode[active]].focus({preventScroll:true})
+ }else if('proof' in d)proofs(d.proof)
+ else if('inputs' in d)inputs()
+ else if('back' in d){$('map').scrollIntoView();(active==='risk'?document.querySelector('.experiment'):$(active)).focus({preventScroll:true})}
+})
+$('dialog').addEventListener('click',e=>{if(e.target===$('dialog'))$('dialog').close()})
+compare()
+render()
+new ResizeObserver(wires).observe($('diagram'))
+wires()
+</script>
+</body>
+</html>

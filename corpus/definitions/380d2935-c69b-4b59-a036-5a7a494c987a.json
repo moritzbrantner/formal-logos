@@ -1,0 +1,13 @@
+{
+  "id": "380d2935-c69b-4b59-a036-5a7a494c987a",
+  "label": "Two levels of value for all sets of individuals",
+  "term": "two levels of value for all sets of individuals (Test.binary)",
+  "basis": "stipulative",
+  "definition": "A candidate is a set of individuals and its members are exactly its elements. A candidate ranks above another exactly when the first satisfies the supplied condition and the other fails it. At each world exactly the supplied set is realized. No link to existence is assumed.",
+  "note": "Analyst formulation for #2145. Application to the ranking of populations remains open. See docs/notes/value-overlap.md.",
+  "lean_declaration": "TruthCore.Explanation.ValueOverlap.Test.binary",
+  "definition_ids": [
+    "af6cdca4-77a2-4e26-bc43-d6a47b12fc3a",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d"
+  ]
+}

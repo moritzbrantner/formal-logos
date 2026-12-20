@@ -1,0 +1,31 @@
+{
+  "id": "ce62fd68-4ea8-418c-99b7-78ff4ddb286f",
+  "label": "Test the path premise while holding the facts and reasons fixed",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "8978549c-8a8b-4ca5-821a-a16a71ece10f",
+  "inference_ids": [
+    "ee6f542d-1a98-4be0-a04a-b187e50cc593"
+  ],
+  "meaning": "The middle individual supports one necessary individual in the first profile and both necessary individuals in the second. Its existence explains that of the first target. The path premise holds in the first profile. In the second there is no necessary actual root, which also excludes the path premise given the other inputs.",
+  "definition_ids": [
+    "0671e02a-85d8-4a82-b733-898e4addd3c7",
+    "070437c5-bd65-46e9-958a-c6a2be5c0a0d",
+    "5cf6b4b5-5189-4ff2-9fcb-57d7a0414323",
+    "7266f604-f0bc-4aac-89b9-0f4cc7be5f33",
+    "58fee8ed-9b44-5399-95c8-5d239bea898d",
+    "52352824-6be9-53c6-83d4-82fed9a08cbb",
+    "211a6432-8b8f-53ed-85e3-75173bb15b24",
+    "9146789d-5b36-572f-baa1-7eef28967793",
+    "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "47033c70-0aca-565d-9473-8399577fea54",
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "179d4557-bda1-59c4-938a-b91e9974a27f",
+    "a1b2e330-388f-4120-bc5c-969642317792",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d"
+  ],
+  "disambiguation_ids": [
+    "623ddbf6-9683-5361-bae4-e348a00ec680"
+  ]
+}

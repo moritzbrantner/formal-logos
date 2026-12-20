@@ -1,0 +1,10 @@
+{
+  "id": "e58241c7-8cbd-4816-b030-7edd3c5e847f",
+  "label": "The choice of probabilities and the case for determination",
+  "subject_kind": "argument",
+  "subject_id": "a3e2a739-8b3c-40e4-a344-6f1c230ca3fa",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "e3912d37-19c6-435e-a352-c7c638da4168",
+  "note": "Apply the conditional comparison to the two readings, with the distribution `skew`. Under `geometricMeasure` each finite report still includes a point of probability above zero. The condition `DeterminationAt` at every point rules out the joint answer."
+}

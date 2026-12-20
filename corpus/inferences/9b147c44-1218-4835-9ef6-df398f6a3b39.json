@@ -1,0 +1,12 @@
+{
+  "id": "9b147c44-1218-4835-9ef6-df398f6a3b39",
+  "label": "Vary the share of mediated interpretations with evidence for ancestry held fixed (inference)",
+  "input_statement_ids": [
+    "3198fca0-e341-4c54-9c86-b93931f05c91"
+  ],
+  "output_statement_id": "3b9e0cd1-7d85-4586-9a59-be49db259fde",
+  "rule": "Apply the three interpretation result at three allocations within ancestry",
+  "meaning": "Keep the same cost and success report. Compare the three posterior probabilities of the conclusion with both thresholds.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

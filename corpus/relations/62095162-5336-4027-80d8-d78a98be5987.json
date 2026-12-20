@@ -1,0 +1,10 @@
+{
+  "id": "62095162-5336-4027-80d8-d78a98be5987",
+  "label": "Agreement of maximal candidates tests the contingency of an individual",
+  "subject_kind": "argument",
+  "subject_id": "642587c8-3b55-48ad-9b9a-918fc89238f5",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "c94b5446-e7e7-5b36-9bed-288959725526",
+  "note": "When the profile has this same roster, ExistsAt and accessibility relation, the conclusion excluding ContingentAt rules out any witness for SomeActualContingentAt. The extra order and realization premises remain open."
+}

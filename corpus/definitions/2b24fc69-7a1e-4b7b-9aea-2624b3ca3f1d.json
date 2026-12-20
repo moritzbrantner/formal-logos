@@ -1,0 +1,12 @@
+{
+  "id": "2b24fc69-7a1e-4b7b-9aea-2624b3ca3f1d",
+  "label": "The governing end switches in my comparison",
+  "term": "The governing end switches in my comparison",
+  "definition": "For a fixed recipient, test number and candidate carrying out the instruction, consider the set of subjects whose comparison has the first end governing in the second assignment and the other end in the first. Evaluate the same content at each subject by using that subject’s comparison. This is the intended first-person interpretation.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.SelfLocation.response",
+  "definition_ids": [
+    "61425443-99f7-4ded-8d42-01797e50231a"
+  ],
+  "note": "Analyst formulation. See docs/notes/self-location.md."
+}

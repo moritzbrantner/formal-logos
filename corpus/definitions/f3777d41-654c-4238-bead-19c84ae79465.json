@@ -1,0 +1,15 @@
+{
+  "id": "f3777d41-654c-4238-bead-19c84ae79465",
+  "label": "EXISTS_3: the supplied existence predicate has a member (SomeExistent)",
+  "term": "exists",
+  "definition": "`SomeExistent ExistsIn` says that something exists in the supplied interpretation: the predicate `ExistsIn` has a member, ∃ b, ExistsIn b. `ExistsIn` is a predicate on the candidates of one interpretation that says which of them exist in it, with no world index. The interpretation supplies it and Lean fixes nothing about it; that the candidate type has a member does not give the predicate a member. It differs from EXISTS_1, which asks for a candidate that satisfies some condition P and does not say that the candidate exists, and from EXISTS_2, which asks for a witness that satisfies a world-indexed predicate at a selected world together with P. `NothingExistsIn ExistsIn` is its negation. No further condition on the member is part of it, and no application of the interpretation to the real world.",
+  "basis": "stipulative",
+  "note": "Analyst formulation, attribution deferred. Appended as EXISTS_3 of 620f1cde because statements 43253cd8 and 82441670 linked only the bridge definition e9d86382, which is no sense of the term. The formula is that of EXISTS_1 with `ExistsIn` as its condition, and with `ExistsIn` read as the predicate of EXISTS_2 at one fixed world it says what EXISTS_2 says there with a trivial condition. No Lean lemma records either relation, so neither is used as a bridge. `ExistsIn` stays a parameter with no definition record of its own: which relation an application supplies for it is open, as the note of e9d86382 says.",
+  "lean_declaration": "TruthCore.Logic.AssertionRetorsion.SomeExistent",
+  "definition_ids": [
+    "e9d86382-0aa2-4b87-b721-461ec85ed0f1"
+  ],
+  "disambiguation_ids": [
+    "620f1cde-0f67-5ecd-a96c-2851588725d5"
+  ]
+}

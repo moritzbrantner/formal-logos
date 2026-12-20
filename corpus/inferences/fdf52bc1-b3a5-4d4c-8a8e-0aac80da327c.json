@@ -1,0 +1,10 @@
+{
+  "id": "fdf52bc1-b3a5-4d4c-8a8e-0aac80da327c",
+  "label": "Compare positive contributions under substitutions and a joint benefit (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "998da545-2d61-401b-b711-6536b09f6651",
+  "rule": "Count equally ranked replacements and test whether their populations are realized",
+  "meaning": "If the bound fails for a member of a maximal population, some individual outside that population has an equal or higher rank. `Priority` rules out a higher rank. An exchange preserving comparisons gives a maximum without that member. Under exclusive realization and existence through realization, an accessible exchange of equals gives a world of absence.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

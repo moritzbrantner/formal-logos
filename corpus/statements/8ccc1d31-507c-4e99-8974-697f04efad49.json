@@ -1,0 +1,11 @@
+{
+  "id": "8ccc1d31-507c-4e99-8974-697f04efad49",
+  "label": "The selected signal covers accessible realizations",
+  "paraphrase": "OPEN analyst premise. For each world v accessible from w there is a world u, either w or accessible from w, with the signal value at w. Every candidate realized at u is realized at v.",
+  "lean_declaration": "TruthCore.Explanation.ValueSelection.Signal.SignalCoverageAt",
+  "definition_ids": [
+    "07908337-d9a4-4176-82ee-71b09384d80e",
+    "af6cdca4-77a2-4e26-bc43-d6a47b12fc3a",
+    "f8948e28-b13a-5244-95f1-41a05cd4fff2"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "4390e7fd-bf1a-4eb1-b3cd-6f2eb646b6b2",
+  "label": "Compact set of bearers of esse",
+  "paraphrase": "Analyst premise. Every cover of the set of bearers of esse by members of the supplied family of open sets contains a finite cover of the same set.",
+  "lean_declaration": "TruthCore.Causality.CompactGrades.CompactBearers",
+  "definition_ids": [
+    "0108a094-8b0e-470a-a600-10f7e81da346",
+    "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
+    "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72"
+  ],
+  "disambiguation_ids": [
+    "d16b94fa-886f-54f3-85a3-7fc0c43d2b58",
+    "dba7b1de-f3a0-57af-9af9-b2a4da3136fa"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "cea9f80e-fdb8-42ba-8e66-be77a3cfe936",
+  "label": "Derive the comparative belief reason for the initial bearer",
+  "argument_id": "de80d91a-9a89-4c3b-a8ed-439759c66c44",
+  "challenge_module": "TruthCore.Results.Logic.FoundationPreference.Challenge",
+  "solution_module": "TruthCore.Results.Logic.FoundationPreference.Solution",
+  "theorem": "TruthCore.Results.Logic.FoundationPreference.preference",
+  "comparator_config": "results/cea9f80e-fdb8-42ba-8e66-be77a3cfe936/comparator.json",
+  "status": "solution-present",
+  "description": "The gain and the open application of Survey together yield a comparative consideration under the licensed bridge. The conclusion leaves accuracy, action, full belief and independent grounds for the rival open."
+}

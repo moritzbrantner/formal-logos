@@ -1,0 +1,69 @@
+{
+  "id": "cf43e197-24f2-4ac7-ab05-37bc0c99cd27",
+  "label": "Does a possible difference in the response require any actual individual to be contingent?",
+  "date": "2026-12-12",
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "statement_ids": [
+    "a34cc00d-0a61-4d37-9b93-ccce4a08f0c8",
+    "1121aacf-a578-4bfd-8bf4-8ee817af3161",
+    "185ce448-0297-51f9-95f6-e272dba93156",
+    "c94b5446-e7e7-5b36-9bed-288959725526",
+    "adb5020c-f115-5a26-a736-343ec2fc9d68",
+    "602246df-ec76-55f5-b9af-b285d02ab96f",
+    "65d98476-da20-551b-ba5b-eb15f9279de1",
+    "124f9e6d-3184-4d8e-a32e-df4337a406e5",
+    "56f68b40-9737-59a0-8cac-5610980a1547"
+  ],
+  "summary": "An accessible alternative with the subject present and the actual response absent excludes full modal collapse. If existence of an actual token requires the response there, this token is contingent. The other account keeps all individuals present with a different value. Both admit the description argument with the same actual transfer assignment. See ResponseVariation.parentInBoth. Analyst comparison, attribution deferred.",
+  "blocker": "The two interpretations agree on the response at each world. The tests alone give no accessible alternative and do not require a fixed content for the token.",
+  "evidence": [
+    "b41a96d9-b69b-4aef-8e1d-03a5e09e4a5c",
+    "053c5e28-d598-4ab8-9dd9-49b2c469656c",
+    "a46ba0fd-2e3a-407e-87aa-7abba50b54c9",
+    "4fa5cf30-d40c-5550-9a48-de01e75770ed",
+    "207805c8-fc0b-53e9-bcc5-611e0b9bbe5f",
+    "867097e2-d82f-4506-9faa-6fc684fbde53",
+    "f962ea85-a8a8-4e91-b36e-9a80164c7712"
+  ],
+  "workers": [
+    {
+      "role": "author",
+      "provider": "claude",
+      "model": "claude-opus-5-5",
+      "effort": "high",
+      "date": "2026-12-12"
+    },
+    {
+      "role": "author",
+      "provider": "codex",
+      "model": "gpt-6",
+      "date": "2026-12-12"
+    },
+    {
+      "role": "review",
+      "provider": "claude",
+      "model": "claude-opus-5-5",
+      "effort": "high",
+      "date": "2026-12-12"
+    }
+  ],
+  "current_assessment": {
+    "date": "2026-12-12",
+    "statement_ids": [
+      "a34cc00d-0a61-4d37-9b93-ccce4a08f0c8",
+      "1121aacf-a578-4bfd-8bf4-8ee817af3161",
+      "185ce448-0297-51f9-95f6-e272dba93156",
+      "c94b5446-e7e7-5b36-9bed-288959725526"
+    ],
+    "scope": "Modal variation of a response with its bearer present",
+    "assessment": "I favor content fixation for a particular positive registration. Whether such a token belongs in the concrete inventory is open. If the modal variation is granted, full collapse fails on both readings. Only the content-specific example defeats a necessary act strictly guaranteeing every actual concrete individual. That leaves a necessary source with variable effects available.",
+    "next_test": "Seek independent grounds for a concrete token individuated by its content and for the accessible alternative. Keep the exercise table separate from modal evidence.",
+    "note": "docs/notes/response-variation.md",
+    "reviewed_revision": "935785bbfd372dae64fa23f16b83187c451f0981",
+    "review": "accepted_qualified",
+    "publication": "unpublished",
+    "evidence": "Local challenge in docs/notes/foundation-comparison-review.md#response-variation. Lean checked parentInBoth, device, investigation, sourceInBoth and restriction. The four registered results passed Comparator and NanoDa. The trials and the modal alternatives are stipulated separately.",
+    "supersedes": "None. This concerns the episode comparison. The earlier power and mirror alternatives have different scope."
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "id": "a0f92be3-d229-4db2-ab94-ee73b15c200b",
+  "label": "Compare loss for belief that GOD_4 exists with loss for accepting the mediated argument",
+  "subject_kind": "argument",
+  "subject_id": "bc94a248-743c-4571-8376-15346219a604",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "8626f8a5-9531-5da7-9ebd-f901e74b1129",
+  "note": "Separate the cases where this holds outside the conjunction."
+}

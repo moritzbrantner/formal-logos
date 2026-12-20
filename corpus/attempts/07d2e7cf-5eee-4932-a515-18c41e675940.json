@@ -1,0 +1,34 @@
+{
+  "id": "07d2e7cf-5eee-4932-a515-18c41e675940",
+  "label": "Can the giver locate itself among subjects with the same descriptions",
+  "date": "2026-12-12",
+  "statement_ids": [
+    "00d02e10-d650-4ef8-a061-1d4b25d15964",
+    "721c403d-0f4a-46c1-83da-6ce4c402127d",
+    "298dc2a1-2b8f-4ca0-a24e-10911dd6ccd0",
+    "253d59dc-1f4c-4c18-a245-994068671355",
+    "27459598-75a4-48ae-87ce-a45d74812c83",
+    "9687af07-f101-46ab-97e1-9d57710e0dd1",
+    "81780eaf-671b-48a2-88f9-199053209110",
+    "8b7162f6-71e6-4660-86c1-deffb7f656a3"
+  ],
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "summary": "The instructions that switch together in the giver’s own comparisons can identify the giver by description. Locating the subject also depends on which other subjects’ comparisons switch the giver’s instruction. With the same descriptions and both answers, repetition can defeat identification even with NOESIS_2. Adding whether the same candidates switch in both comparisons restores exact classification in this case. Without repetition an exact criterion can work when the source has grounded apprehension of just the first answer and cannot yet distinguish itself by those answers. See docs/notes/self-location.md.",
+  "evidence": [
+    "3a73b930-dfb5-48c2-b2b3-4da62211d800",
+    "f6f4bdd6-97e6-407e-ad55-0fa73183b5d5",
+    "603c9040-a841-4181-a40b-339c54f76729",
+    "a7cba7fd-abcb-4c5b-8322-ad905bef487a",
+    "5ded0875-2e32-48d2-8c7d-1b9ff5d093aa"
+  ],
+  "blocker": "The route to descriptive access in 3a73b930 takes direction, admissible variations of instruction, a test distinguishing the candidate and actual grounded apprehension. Exact classification in f6f4bdd6 leaves apprehension open. What licenses taking information as concerning my own comparison and reaching a conclusion about myself remains open. Test a duty to correct an instruction that differs between taking responsibility and passing it to another while all descriptions stay fixed.",
+  "workers": [
+    {
+      "role": "author",
+      "provider": "codex",
+      "model": "gpt-6",
+      "date": "2026-12-12"
+    }
+  ]
+}

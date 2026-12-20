@@ -1,0 +1,12 @@
+{
+  "id": "e9e8ab9c-1f48-4845-a271-c7ddc528d9e9",
+  "label": "Only the affirmative answer passes the test",
+  "term": "unique permission for assent",
+  "definition": "An answer passes the test of absence of a strictly better answer exactly when it is affirmative.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Explanation.InquiryPresence.AssentRequired",
+  "definition_ids": [
+    "8f677b55-ed28-46e6-9bdf-b0f356639a0f"
+  ],
+  "note": "Analyst formulation. See docs/notes/root-judgment.md for the open application and limits."
+}

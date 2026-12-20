@@ -1,0 +1,25 @@
+{
+  "id": "08a7f9d8-2b58-498a-8925-6648eeedb4fb",
+  "label": "Compare a shared member with changing populations at the same value",
+  "argument_id": "2a34eff3-2b1d-4352-be7a-3866811bd8f1",
+  "challenge_module": "TruthCore.Results.Explanation.ValueOverlap.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.ValueOverlap.Solution",
+  "theorem": "TruthCore.Results.Explanation.ValueOverlap.certificate",
+  "comparator_config": "results/08a7f9d8-2b58-498a-8925-6648eeedb4fb/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst tests of the population assumptions. In one account a common member and a contingent companion coexist. The bare account can survive when one member is as good as both, when the empty population is maximal, when it is unavailable or when no maximal population is finite. See docs/notes/value-overlap.md.",
+  "research_comparisons": [
+    {
+      "target_statement_id": "b19ffd92-01bd-5c0b-9643-e7407137ea5e",
+      "rival_statement_id": "8828e960-a161-497d-b5ae-3e6d8608687e",
+      "sense_definition_id": "2dc3724c-be79-4811-bd7a-3dd559ea4d44",
+      "outcome": "model-witnessed",
+      "conditions": "REALIZATION_LAW_2 and existence through realization with a higher rank for any nonempty population than for the empty population.",
+      "scope": "All sets of two concrete individuals. Every world is accessible.",
+      "coverage": "The substitution example alone. No claim that it covers all rankings.",
+      "exclusivity": "A single population is realized at each world.",
+      "witness": "In table Set.Nonempty each world realizes a different singleton and neither member is necessary. A strict improvement from no member to one fails to give an improvement from one to both.",
+      "next_step": "Test whether the value of the second contribution persists when the first already supplies the good."
+    }
+  ]
+}

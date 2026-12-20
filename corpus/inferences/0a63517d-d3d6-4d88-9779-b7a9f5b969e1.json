@@ -1,0 +1,12 @@
+{
+  "id": "0a63517d-d3d6-4d88-9779-b7a9f5b969e1",
+  "label": "Local uniqueness with existence supplies a root in populations with no newcomer (inference)",
+  "input_statement_ids": [
+    "26d6b671-9886-4dd8-8de2-8b88c0531828"
+  ],
+  "output_statement_id": "a2f4b6f0-3d86-45f4-845d-1aa4b1808f7d",
+  "rule": "Use local existence",
+  "meaning": "Use the unique local root at each accessible world where no concrete individual is new.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

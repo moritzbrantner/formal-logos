@@ -1,0 +1,30 @@
+{
+  "id": "6e864ed1-cebe-4132-a5c8-bcebe013e968",
+  "label": "Can a record distinguish two rules for selecting the same population?",
+  "date": "2026-12-12",
+  "statement_ids": [
+    "8828e960-a161-497d-b5ae-3e6d8608687e",
+    "3db8c255-66b5-4f09-8f36-bcbe0673a81f",
+    "5b667776-d813-4bc2-ad36-173c55f24ca0",
+    "b29544e1-1e73-4830-990c-ff9c0b2a9145",
+    "8ccc1d31-507c-4e99-8974-697f04efad49",
+    "edafca99-b82d-46f6-a1bb-129f8ab7ce9a",
+    "b19ffd92-01bd-5c0b-9643-e7407137ea5e"
+  ],
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "summary": "Analyst comparison. For uniform inputs any common report from code and outcome gives the same distribution of observations for the two rules. Reporting the signal itself gives different distributions. With existence through realization, coverage and shared presence at one signal imply a necessary concretum. The omission search could not handle the concrete predicate on the supplied profile. The three omission models and the joint example are given directly in Lean. See docs/notes/selection-signal.md.",
+  "blocker": "The input table supplies no independent record or evidence for its source. A decision and a random selection can each use either rule. Reopen with a report calibrated independently of the result, a reason to require the same bearer when the signal is fixed and evidence for the scope of accessible alternatives.",
+  "evidence": [
+    "54bfe76c-dadd-44b1-af38-f39a9f079db9",
+    "d1e7539e-d43a-48ef-a178-ae3c9caa2cac"
+  ],
+  "workers": [
+    {
+      "role": "author",
+      "provider": "codex",
+      "model": "gpt-6",
+      "date": "2026-12-12"
+    }
+  ]
+}

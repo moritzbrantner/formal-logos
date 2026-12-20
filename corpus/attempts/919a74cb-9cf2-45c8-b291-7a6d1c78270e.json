@@ -1,0 +1,38 @@
+{
+  "id": "919a74cb-9cf2-45c8-b291-7a6d1c78270e",
+  "label": "What does loss of the intermediary's exercise tell us about the source?",
+  "date": "2026-12-12",
+  "statement_ids": [
+    "da09703b-0b1e-5dca-9dd7-6c0c8d1610d7",
+    "d71b5b60-486f-4cf2-ab40-54f3d614b815",
+    "cc23e417-f39a-4537-99fc-f7dc1275780d",
+    "8626f8a5-9531-5da7-9ebd-f901e74b1129",
+    "4b73eb6b-a0fe-412c-9b81-838f9029d8b2"
+  ],
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "summary": "Under joint sufficiency and the retained inputs in `Matched`, loss of a supplied stroke forces loss of its derivation on removing uses of the selected input. An exercised step from the stroke to the result gives a productive path from the source. Holding the gate open distinguishes one local account. A second enabling role for the drive fits every occurrence while denying the productive path. The worked load test supports contribution through the stroke when useful output exceeds the opening stock and other receipts together under the stated accounting assumptions. A deficit only after including losses permits both mechanisms in the lower-load example. At esse the two accuracy aims select assent to the universal law for `relay` under attribution through intermediaries. They select its negation under immediate attribution in every row and under attribution through intermediaries for `doubleLatch`. They permit assent, denial and no answer (`none`) in two comparisons. One retains both attribution policies for `relay`. The other retains `relay` and `doubleLatch` under attribution through intermediaries. See docs/notes/matched-exercise.md.",
+  "evidence": [
+    "0d0d7d9b-d9d4-4ab1-a4d0-b3631ed58ed5",
+    "7e263213-93a4-40bc-847b-233239a0cf00",
+    "d0fc0d2b-6ee8-429e-bd85-e829a0dd1534",
+    "c426cd19-a73f-4b57-bb0f-074b32814011",
+    "3072e9df-6872-4cd0-ab4e-55f8f03043a0",
+    "18548e6e-ac9e-4fad-87cd-64feef80384a"
+  ],
+  "blocker": "Check `Window.balanced` for that stroke, separating loss from remaining stock. This test has no automatic application to a power not consumed in use. Identify an effect as the recipient's esse and defend the attribution policy and coverage of the terminal record for that effect. In the fork that recipient cannot be absent at any world. The existing weights and rule for naming remain open.",
+  "workers": [
+    {
+      "role": "author",
+      "provider": "codex",
+      "model": "gpt-6",
+      "date": "2026-12-12"
+    },
+    {
+      "role": "repair",
+      "provider": "codex",
+      "model": "gpt-6",
+      "date": "2026-12-12"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "4bdbd849-fd88-4ef6-93c7-4618f6346162",
+  "label": "Can the exceptions to ancestry account for every trace?",
+  "date": "2026-12-12",
+  "statement_ids": [
+    "a96fb7a4-e612-4e87-9df9-aee60b13bb3d",
+    "e3912d37-19c6-435e-a352-c7c638da4168",
+    "336f7f4b-3bc0-4274-8288-b0995bd76b21",
+    "38751201-1736-4861-9820-98fd937cd67f",
+    "7c4ddcba-e3ae-41d8-a210-f808122e4f95",
+    "9a6c5ae7-d060-4edd-b49d-184bd227cf20",
+    "565d7e0f-8347-4a3a-8c74-a1fe48e065ef",
+    "b19ffd92-01bd-5c0b-9643-e7407137ea5e",
+    "d516423a-662c-4d37-b3b6-92d4635b787c"
+  ],
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "summary": "Allow one set of exceptions to ancestry. Test the same contingent target with starting marks withheld from each allowed set in turn. This exchange preserves the arguments from presence to a necessary concrete individual and from a contingent existence fact to a necessary actual root with their other premises. With at most one exception in a region and no restriction outside, the test at a target amounts to two paths to it from distinct sources in the region. The same arrows and population sizes allow both one exception and two. Under the two aims of accuracy all three answers to the root question survive this evidence. See docs/notes/ancestry-exceptions.md.",
+  "evidence": [
+    "2eeec085-486b-4065-ab7d-e97d57f7afd8",
+    "755e77f3-0828-4720-a663-234bdfe25046",
+    "cc16bc55-640b-4a19-ba74-59402344b780",
+    "fed44164-ca9c-459d-9515-08f90c787af8",
+    "3b5b575e-3be2-4507-aa68-0d7c509cebe2",
+    "5fd9b8e5-2676-46d7-917e-55c280f2fb8d",
+    "6b1b9e0a-cb31-4e6e-98a3-52acc0bc6dc4"
+  ],
+  "blocker": "Test whether the paths among contingent existence facts in the selected region must meet upstream. In the two profiles that condition already amounts to the bound. Applying it requires evidence beyond the observed arrows and the number of individuals at each world.",
+  "workers": [
+    { "role": "author", "provider": "codex", "model": "gpt-6", "date": "2026-12-12" }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "95df9d5f-a0f0-4741-bf51-5854f26c569e",
+  "label": "The selected appraisal adds a comparison of attitudes",
+  "subject_kind": "statement",
+  "subject_id": "63d70dc0-bf7b-41ad-9ac6-ed058616060d",
+  "predicate": "strengthens",
+  "object_kind": "statement",
+  "object_id": "700215cd-e9b9-465c-9075-fd6583f197eb",
+  "verification_result_id": "b9f5b28a-ce04-4ceb-9f9a-76f0a3406b33",
+  "note": "The selected form witnesses the appraisal. The stronger premise also matches the comparison at that form."
+}

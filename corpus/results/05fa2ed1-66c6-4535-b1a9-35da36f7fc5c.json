@@ -1,0 +1,11 @@
+{
+  "id": "05fa2ed1-66c6-4535-b1a9-35da36f7fc5c",
+  "label": "Agreement gives correct positive answers here and at accessible worlds",
+  "argument_id": "f694e726-84eb-47db-8fc4-e20b862a5786",
+  "challenge_module": "TruthCore.Results.Explanation.ExistenceDesignation.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.ExistenceDesignation.Solution",
+  "theorem": "TruthCore.Results.Explanation.ExistenceDesignation.sound",
+  "comparator_config": "results/05fa2ed1-66c6-4535-b1a9-35da36f7fc5c/comparator.json",
+  "status": "solution-present",
+  "description": "Full agreement gives existence of the individual whenever its designated fact holds at the selected world or one accessible from it."
+}

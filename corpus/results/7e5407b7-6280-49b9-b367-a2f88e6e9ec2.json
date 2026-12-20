@@ -1,0 +1,11 @@
+{
+  "id": "7e5407b7-6280-49b9-b367-a2f88e6e9ec2",
+  "label": "Identify a root by the constitutive content of its nature",
+  "argument_id": "15a1cbd9-8935-43ea-b1d3-f48eda687702",
+  "challenge_module": "TruthCore.Results.Causality.RootIndividuation.Challenge",
+  "solution_module": "TruthCore.Results.Causality.RootIndividuation.Solution",
+  "theorem": "TruthCore.Results.Causality.RootIndividuation.necessary",
+  "comparator_config": "results/7e5407b7-6280-49b9-b367-a2f88e6e9ec2/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation. See docs/notes/root-individuation.md."
+}

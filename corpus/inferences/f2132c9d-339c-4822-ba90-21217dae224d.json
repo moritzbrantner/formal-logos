@@ -1,0 +1,10 @@
+{
+  "id": "f2132c9d-339c-4822-ba90-21217dae224d",
+  "label": "Test stable identity in the bare plurality interpretation (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "d114e343-44da-4b13-8d38-6b12046c517a",
+  "rule": "Reuse bareRival and identityBoundary",
+  "meaning": "The finite domain has decidable equality and each determination is settled. Apply the result for this domain while keeping the two distinct first movers.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

@@ -1,0 +1,10 @@
+{
+  "id": "5b30d78f-37cb-4382-b1b2-dd67cea845dc",
+  "label": "Test the loss of a shared individual and the case of infinite menus",
+  "subject_kind": "argument",
+  "subject_id": "395fc235-84c1-4f5a-a0dc-6d3082787c2c",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "09e9333a-d596-5ee1-99ce-80f1bad4a0ba",
+  "note": "Test amalgamation by varying the requirements and then the available restrictions."
+}

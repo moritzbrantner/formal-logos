@@ -1,0 +1,10 @@
+{
+  "id": "d9aa3415-506e-40ef-bb8b-5e6d1c6ad892",
+  "label": "Entry with supply independent of contributors in the selected set",
+  "term": "entry in a set of contributions",
+  "definition": "A member of the set has inductive supply after removing every record with a contributor in the set. The same initial inputs remain. An enabler in the set does not remove a record.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.BorrowedRegionEntry.Entry",
+  "definition_ids": ["c9d479bb-308a-5a2b-9755-ddc0170d4e35", "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8"],
+  "note": "Analyst definition. The cut tests derivations. It does not remove any individual or occurrence. See docs/notes/exercise-composition.md for its use with exercised records."
+}

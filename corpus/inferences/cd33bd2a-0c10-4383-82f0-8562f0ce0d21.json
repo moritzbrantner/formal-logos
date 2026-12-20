@@ -1,0 +1,10 @@
+{
+  "id": "cd33bd2a-0c10-4383-82f0-8562f0ce0d21",
+  "label": "Test three accounts on the same finite search for earlier existence facts (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "815fdd79-9989-45aa-bc71-27382d005c24",
+  "rule": "Choose an ending above every checked index.",
+  "meaning": "The two accounts ending at x agree on every reported link with the endless account. In both, a source reaches individual 0. Only one ending keeps that source throughout. Apply the two aims of accuracy and compare losses on the same readings. See docs/notes/ancestry-search.md.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

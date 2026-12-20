@@ -1,0 +1,13 @@
+{
+  "id": "654bff62-f296-4374-919e-8db5e1331b1b",
+  "label": "Assess GOD_4 under each criterion and with both accounts retained (inference)",
+  "input_statement_ids": [
+    "cea49ebd-3baa-4c15-98d0-5abc7162cad7",
+    "602f76ef-97d3-4956-9333-a77f35915181"
+  ],
+  "output_statement_id": "24aaa79c-a965-450d-850c-b2f4bac5789a",
+  "rule": "Use the same two accounts for naming, intellect and the three answers",
+  "meaning": "Apply the earlier naming test and identify the affirmative account with UNDERSTANDING_1 of the selected content in the source. Compare the answers on the accounts each criterion retains and on their union. One mistaken answer costs more than giving no answer.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

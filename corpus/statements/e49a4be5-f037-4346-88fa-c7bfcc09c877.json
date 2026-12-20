@@ -1,0 +1,19 @@
+{
+  "id": "e49a4be5-f037-4346-88fa-c7bfcc09c877",
+  "label": "Ranking the original stopping options under two rules",
+  "paraphrase": "Every strictly increasing ranking places the proposal labelled `np` above the unexplained contingent proposal under the contingent-only rule and ties `np` and `ni` under that rule. With each account judged by its own criterion it ties `np` with the unexplained contingent proposal.",
+  "lean_declaration": "TruthCore.Logic.FoundationPreference.OriginalRanks",
+  "definition_ids": [
+    "c5a0af88-1c8f-4c65-9777-6740a1541e53",
+    "f0fb4822-e1a2-4ecb-9c85-29f4486f4492",
+    "0d1a9e8f-9c28-4228-ac42-727c9e9251c3",
+    "92bfafb7-b7c7-4998-8ec7-5eb397725b03",
+    "070437c5-bd65-46e9-958a-c6a2be5c0a0d",
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "4669119e-8bb3-5586-8ecb-6b3eba599efe",
+    "0c3c8234-269b-55f6-8c96-34522dda62bf",
+    "fad6a806-713b-5318-8309-488af704d614",
+    "6c7d2b21-8446-5e8c-bb10-ef1a58a8d735",
+    "0671e02a-85d8-4a82-b733-898e4addd3c7"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "b5e51341-1156-453b-a7e1-cb52aa8cc3c6",
+  "label": "Get a shared start from well-founded grounding and concrete overlap (inference)",
+  "input_statement_ids": [
+    "0c641ea9-1513-49d3-92fa-d5a6ef198a35",
+    "82cfaf26-fc86-54ab-8328-9a7b2bdbbe21"
+  ],
+  "output_statement_id": "25dc7fac-d98a-47b5-81b6-4b51977c4ba6",
+  "rule": "Apply well-foundedness at the shared individual",
+  "meaning": "The individual present at both worlds admits descent because all actual concrete individuals admit descent.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

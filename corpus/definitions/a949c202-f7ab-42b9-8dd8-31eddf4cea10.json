@@ -1,0 +1,9 @@
+{
+  "id": "a949c202-f7ab-42b9-8dd8-31eddf4cea10",
+  "term": "calibration of favoring by expected loss",
+  "label": "One consideration bears on all event questions under the same standard",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Logic.InvestigatorAssent.Standard",
+  "definition": "The investigator has the accuracy aim at the current preference. At the selected alternative each event holds exactly when it contains that alternative. Each event has content open to assessment and the consideration applies to belief in it. The consideration has favorable bearing on that attitude exactly when assent has lower expected loss than denial and giving no answer.",
+  "note": "Open analyst bridge for one investigator and one body of evidence. Whether this standard fits the evidence is a separate question. See docs/notes/investigator-assent.md."
+}

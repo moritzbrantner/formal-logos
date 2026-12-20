@@ -1,0 +1,10 @@
+{
+  "id": "aac75f4e-6438-4c7c-a469-8f7e0624089e",
+  "label": "Floor: nothing changes alternative to floor: something changes",
+  "subject_kind": "statement",
+  "subject_id": "934e0fdc-35ef-4c42-81eb-f97092faf36c",
+  "predicate": "alternative_to",
+  "object_kind": "statement",
+  "object_id": "b551b3f5-b7ee-4164-9cfd-87380a79f53f",
+  "note": "The denial: `TruthCore.Floor.nothingChanges_iff`. `TruthCore.Floor.Models.nothingChanges_has_model` shows that the vocabulary does not refute it. McTaggart's two theses on change entail the older statement cc003313, to which `TruthCore.Floor.Adapters.nothingChanges_iff` relates this one (verified result 7d5ed3b2); he is committed to it by those theses and does not state it as a thesis of its own. Registered: result 3365119e checks `TruthCore.Results.Floor.VocabularyChecks.nothingChanges_iff`, `TruthCore.Results.Floor.VocabularyChecks.nothingChanges_has_model`, `TruthCore.Results.Floor.VocabularyChecks.adapter_nothingChanges_iff`, each a restatement proved by the theorem named here."
+}

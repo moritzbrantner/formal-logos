@@ -1,0 +1,10 @@
+{
+  "id": "87a034cf-cbd4-4587-95a1-ef63d32a808b",
+  "label": "Test the population rules with the two intermediaries of the fork (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "c3df8d6a-8aa6-494c-a6c8-51f1d68957eb",
+  "rule": "Apply the calibration and test the intersection",
+  "meaning": "In the fork, the recipient has two actual grounds. Every accessible population has a middle individual and the two populations with one middle individual have none in common among those intermediaries.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

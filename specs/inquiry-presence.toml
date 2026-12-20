@@ -1,0 +1,106 @@
+# Analyst formulations for #143. Attribution deferred.
+[batch]
+vocab = "TruthCore.Explanation.InquiryPresence"
+results = "TruthCore.Results.Explanation.InquiryPresence"
+
+[[statement]]
+id = "What to affirm when considering whether any thought occurs"
+lean = "InquiryTest"
+definitions = ["4585408e-9bf5-4452-969d-ee9028ca9f90", "c5a0af88-1c8f-4c65-9777-6740a1541e53", "4660e1f3-9ae8-4c25-8fa9-fd4624c2bb6f", "c0cbef1c-060a-54d4-bb49-8d59da40caf3", "e9d86382-0aa2-4b87-b721-461ec85ed0f1"]
+paraphrase = "On any nonempty set of admitted assessments the two aims require assent exactly when the answer is yes throughout. Where the claim holds in one case and fails in another, all three answers are permitted. Suppose the selected assessment includes a performance of inquiry and every such performance is an occurring thought. Some thought occurs there. Keeping all assessments with a performance requires assent to the occurrence of some thought. If every occurring thought has an existing representative in each such assessment, the rule also requires assent to the claim that the supplied predicate has a member."
+
+[[statement]]
+id = "Assent to actual and NECESSARY_2 CONCRETE_6 existence"
+lean = "PopulationTest"
+definitions = ["4585408e-9bf5-4452-969d-ee9028ca9f90", "c5a0af88-1c8f-4c65-9777-6740a1541e53", "4660e1f3-9ae8-4c25-8fa9-fd4624c2bb6f", "fd4d20b9-e6a1-5890-a2f5-f10d6c7441de", "e9d86382-0aa2-4b87-b721-461ec85ed0f1", "fc6f0e12-470f-5717-8c5b-ece7a450fe59", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72", "f1457903-8e70-48ec-8263-c5d36a0e740d", "1b8baf77-84fa-5513-a138-7fa14840dd87", "008cb21a-256c-5a90-822c-acd4591d699a", "d8e2ed12-8089-5202-ae51-e807cf611c76", "e8523a80-d3e5-4c00-a168-63ad37471b27", "fe4b7da0-cbd6-5d1f-b589-953f9def12b7", "179d4557-bda1-59c4-938a-b91e9974a27f", "070437c5-bd65-46e9-958a-c6a2be5c0a0d", "0671e02a-85d8-4a82-b733-898e4addd3c7", "1dff2d68-1348-5e7e-8ee7-248af63c8c53", "baddf770-36bf-542f-bb3c-2297342d5452", "e1ff44df-ed97-5990-8424-1abd720f23ea", "38b92bb6-33ae-5817-85c6-b5a1afa63bd1"]
+disambiguations = ["6f1d1395-7c1d-5bd5-a45d-03380857aed6", "dba7b1de-f3a0-57af-9af9-b2a4da3136fa", "623ddbf6-9683-5361-bae4-e348a00ec680", "7507d645-874d-5434-add8-2f49c2801d36"]
+paraphrase = "For any nonempty set of admitted assessments suppose the two aims require assent to the existence of some individual at the selected world. With the local contract of existence in act at esse throughout the assessments, the rule requires assent to concrete population there on that reading. With excluded middle, agreement of existence facts, the condition on earlier truths and inclusion in every solution and ancestry throughout the assessments, the rule also requires assent to some concrete individual existing there and at all accessible worlds. The individual can differ between assessments."
+
+[[statement]]
+id = "What the absence of a NECESSARY_2 actual root would require"
+lean = "RootTest"
+definitions = ["f825624c-78af-5df8-ba76-c9ef691eb9af", "e8523a80-d3e5-4c00-a168-63ad37471b27", "fe4b7da0-cbd6-5d1f-b589-953f9def12b7", "179d4557-bda1-59c4-938a-b91e9974a27f", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "f1457903-8e70-48ec-8263-c5d36a0e740d", "070437c5-bd65-46e9-958a-c6a2be5c0a0d", "0671e02a-85d8-4a82-b733-898e4addd3c7", "1dff2d68-1348-5e7e-8ee7-248af63c8c53", "a1b2e330-388f-4120-bc5c-969642317792", "38b92bb6-33ae-5817-85c6-b5a1afa63bd1", "d8e2ed12-8089-5202-ae51-e807cf611c76", "52352824-6be9-53c6-83d4-82fed9a08cbb", "1b8baf77-84fa-5513-a138-7fa14840dd87", "baddf770-36bf-542f-bb3c-2297342d5452", "e1ff44df-ed97-5990-8424-1abd720f23ea"]
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680", "83264cf5-01fe-52fc-9a00-eeb024f6496e", "7507d645-874d-5434-add8-2f49c2801d36"]
+paraphrase = "Assume excluded middle, agreement of existence facts, the condition on earlier truths and inclusion in every solution, ancestry and the support path premise. A necessary actual root exists exactly when the necessity of every actual concrete individual implies actual concrete supply. If there is no such root, no existence fact is contingent, every actual concrete individual is necessary and, if actual concrete grounding is acyclic, a regress of distinct grounds starts at each such individual. In the one-world successor profile, grounds also give the reasons for existence. Reasons are factive and the four premises about facts and paths hold. Grounding is acyclic, every actual concrete individual is necessary, at least one such individual exists, each starts such a regress and neither supply nor a necessary actual root obtains."
+
+[[argument]]
+id = "NECESSARY_2 CONCRETE_6 existence from presence, ancestry and determination"
+theorem = "fromPresence"
+strong_version_needed = { "ee4ab504-c8fe-59bc-bc96-7cbeefed6410" = "The split in necessaryOrContingentFromActual concerns absence at some accessible world and existence at each accessible world. The local equality rules of ca432e24 do not cover those propositions. No claim of minimality." }
+premises = ["56f68b40-9737-59a0-8cac-5610980a1547", "ee4ab504-c8fe-59bc-bc96-7cbeefed6410", "dfee0762-9fc0-401b-bdec-11e74a3763d6", "e3912d37-19c6-435e-a352-c7c638da4168", "a96fb7a4-e612-4e87-9df9-aee60b13bb3d"]
+conclusion = "b19ffd92-01bd-5c0b-9643-e7407137ea5e"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Split on necessity or contingency of an actual witness."
+meaning = "Take an actual concrete individual. If it exists throughout the accessible worlds it already suffices. Otherwise agreement transfers the accessible failure to its existence fact. Apply the result from ancestry and inclusion in every solution, which can select a different individual."
+
+[[argument]]
+id = "Compare all three answers across cases with a performance"
+theorem = "inquiry"
+premises = []
+conclusion = "What to affirm when considering whether any thought occurs"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Compare correct judgment and avoidance of error in each case."
+meaning = "A correct answer does better than withholding judgment and better than the wrong answer. Where the claim holds in one case and fails in another no fixed answer does better than another in both cases. Apply the rule to the thought supplied by the performance and, given the representation premise, to the claim that the supplied predicate has a member."
+
+[[argument]]
+id = "Apply the rule for assent to actual and NECESSARY_2 CONCRETE_6 existence"
+theorem = "population"
+premises = []
+conclusion = "Assent to actual and NECESSARY_2 CONCRETE_6 existence"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Apply the condition for assent to each question on the same set."
+meaning = "Recover existence throughout the admitted assessments. Apply the local contract to each witness. Apply the modal argument from actual concrete population in each assessment under the added premises."
+
+[[argument]]
+id = "Test the need for a ground premise when all actual concreta are NECESSARY_2"
+theorem = "roots"
+premises = []
+conclusion = "What the absence of a NECESSARY_2 actual root would require"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Separate the case of no contingent existence facts and test the successor interpretation."
+meaning = "With a contingent existence fact the support path premise excludes a ground at the source found by ancestry and inclusion in every solution. Otherwise every actual concrete individual is necessary. Supply gives a root and a root gives supply. In an acyclic graph without roots every actual concrete recipient starts a regress. The successor profile meets this description."
+
+[[relation]]
+id = "Test whether actual inquiry calls for assent to thought occurrence"
+subject_kind = "argument"
+subject_id = "Compare all three answers across cases with a performance"
+predicate = "tests"
+object_kind = "statement"
+object_id = "e81971f1-601c-57f5-be2d-c4b0624d0cad"
+note = "Test whether actual inquiry calls for assent to thought occurrence."
+
+[[relation]]
+id = "Test how the representation of episodes bears on assent to existence"
+subject_kind = "argument"
+subject_id = "Compare all three answers across cases with a performance"
+predicate = "tests"
+object_kind = "statement"
+object_id = "43253cd8-62be-4528-85e4-54806bd3fac0"
+note = "Test how the representation of episodes bears on assent to existence."
+
+[[relation]]
+id = "Test assent to concrete population with the selected existence contract"
+subject_kind = "argument"
+subject_id = "Apply the rule for assent to actual and NECESSARY_2 CONCRETE_6 existence"
+predicate = "tests"
+object_kind = "statement"
+object_id = "56f68b40-9737-59a0-8cac-5610980a1547"
+note = "Test assent to concrete population with the selected existence contract."
+
+[[relation]]
+id = "Test assent to necessary existence under the additional premises"
+subject_kind = "argument"
+subject_id = "Apply the rule for assent to actual and NECESSARY_2 CONCRETE_6 existence"
+predicate = "tests"
+object_kind = "statement"
+object_id = "b19ffd92-01bd-5c0b-9643-e7407137ea5e"
+note = "Test assent to necessary existence under the additional premises."
+
+[[relation]]
+id = "Test for an actual root when the existence facts are all noncontingent"
+subject_kind = "argument"
+subject_id = "Test the need for a ground premise when all actual concreta are NECESSARY_2"
+predicate = "tests"
+object_kind = "statement"
+object_id = "d516423a-662c-4d37-b3b6-92d4635b787c"
+note = "Test for an actual root when the existence facts are all noncontingent."

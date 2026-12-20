@@ -1,0 +1,22 @@
+{
+  "id": "faeb48dd-fb39-4176-a20e-e1a404512040",
+  "label": "A finite list of actual roots meeting every accessible population with no newcomer",
+  "term": "A finite list of actual roots meeting every accessible population with no newcomer",
+  "definition": "There is a finite list of actual concrete roots such that at each accessible world where every concrete individual present exists here, at least one listed individual exists. The individual may vary with the world.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.RootPanel.Panel",
+  "definition_ids": [
+    "5722df5d-e9f6-439b-b89b-c0561a1d01c1",
+    "cdbbae1a-5cce-4367-b6b4-d135135a2ecd",
+    "6f1b9a55-01d5-5894-95fc-f067077e2bda",
+    "e1ff44df-ed97-5990-8424-1abd720f23ea",
+    "f8948e28-b13a-5244-95f1-41a05cd4fff2",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "1b8baf77-84fa-5513-a138-7fa14840dd87",
+    "ba85645e-b933-5a7f-a648-b527dea115fa",
+    "a1b2e330-388f-4120-bc5c-969642317792",
+    "52352824-6be9-53c6-83d4-82fed9a08cbb"
+  ],
+  "note": "Analyst formulation. See docs/notes/root-panel.md."
+}

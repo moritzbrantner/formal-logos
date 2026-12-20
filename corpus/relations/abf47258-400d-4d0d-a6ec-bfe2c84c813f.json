@@ -1,0 +1,10 @@
+{
+  "id": "abf47258-400d-4d0d-a6ec-bfe2c84c813f",
+  "label": "Floor: no irreducibly normative reasons alternative to floor: irreducibly normative reasons exist",
+  "subject_kind": "statement",
+  "subject_id": "ad5c865a-27a2-48c0-b167-d850231e42ad",
+  "predicate": "alternative_to",
+  "object_kind": "statement",
+  "object_id": "c5289e4a-5a12-49dc-afce-b5a915df7fe8",
+  "note": "The denial: `TruthCore.Floor.noNormativeReasons_iff_not`. It covers exactly two positions, `TruthCore.Floor.noNormativeReasons_iff`: that nothing called a reason favours, or that there are favouring reasons and none is irreducibly normative. Registered: result 3365119e checks `TruthCore.Results.Floor.VocabularyChecks.noNormativeReasons_iff_not`; result b9728994 checks `TruthCore.Results.Floor.VocabularyChecks.noNormativeReasons_iff`, each a restatement proved by the theorem named here."
+}

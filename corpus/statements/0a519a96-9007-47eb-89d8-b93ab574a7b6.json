@@ -1,0 +1,16 @@
+{
+  "id": "0a519a96-9007-47eb-89d8-b93ab574a7b6",
+  "label": "Two cases with NOESIS_2 and the same appraisal but different preferences",
+  "paraphrase": "Both assignments have NOESIS_2 at `true`, a strict difference in respects met, the same assessments, representation and available responses. Both meet the intellect, appraisal, inclusion and recognition conditions. In one, the preference premise fails and a GOD_4 with HAS_INTELLECT_1 lacks HAS_WILL_1. In the other, the premise and GOD_4 HAS_WILL_1 hold while `AppraisedFormInclines` fails.",
+  "lean_declaration": "TruthCore.Causality.AppraisalInclination.Control.Tests",
+  "definition_ids": [
+    "88f9f6e8-997b-5f7d-afa1-c501954c3807",
+    "88bc0655-9dd0-5879-ba1b-3fca9f86c1f4",
+    "7c64b499-6dba-5e03-bdf3-5acea95d8836",
+    "13f88c69-3e85-507f-9e0d-b1f6ca32baed",
+    "fb2759f7-aecb-4921-9f82-61de72a45245",
+    "99f1191f-fd40-4db2-98a5-b8b976dd2015",
+    "6d10034e-73d2-44b8-85d9-d5f17cf0e5e8",
+    "e1c85e81-7fb9-41c3-83c9-970ce40fa2d5"
+  ]
+}

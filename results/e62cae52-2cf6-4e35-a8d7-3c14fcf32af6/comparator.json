@@ -1,0 +1,13 @@
+{
+  "challenge_module": "TruthCore.Results.Explanation.AncestryEvidence.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.AncestryEvidence.Solution",
+  "theorem_names": [
+    "TruthCore.Results.Explanation.AncestryEvidence.evidence"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}

@@ -428,4 +428,20 @@ warrant: build on it or say why you depart from it.
 | 2428 | full | REPAIR (delta review of f60115671) | Unbundle the Ontic profile and PSR arena into sense-level definitions for exist, actual, cause and true |
 | 2430 | full | ACCEPT_QUALIFIED (re-check of e312ad0a4; was ACCEPT_AFTER_REPAIR at 4e86e3a67) | Rivals to non-contradiction and excluded middle stated in NEGATION_2, with controls |
 | 2431 | full | ACCEPT AFTER ONE REPAIR (re-check of 187bd691e): R1 and R2 done as stated; new P2 RC1, 8 failing fields dropped from corpus/lexicon-allowlist.json, contrary to the 3cf1eedf note and the PR body | Retire the bundled Ontic senses, rebind purity reception, and backfill GIVER_OF_BEING and contingency links on root paths |
+| 2450 | full | ACCEPT (delta) | Test whether explaining contingent existence requires a concrete producer |
+| 2452 | full | ACCEPT (qualified, delta at 09686c9ea) | Test when an exercise depends on its bearer’s existence |
+| 2453 | full | ACCEPT (re-check and delta) | A comparative reason to believe in a necessary foundation under a declared standard |
+| 2454 | full | ACCEPT (re-check and consolidation review) | From the producer premises to a necessary actual root and GOD_4 |
+| 2455 | full | ACCEPT (consolidation recheck at 6c8b45729) | Compare explanatory ancestry with selection of whole populations by value |
+| 2457 | full | ACCEPT WITH QUALIFICATIONS (re-check) | Test whether a first source can be part of its effects (#143) |
+| 2458 | full | ACCEPT WITH QUALIFICATIONS (re-check) | Test whether a gapless whole can include the first source (#143) |
+| 2460 | full | ACCEPT WITH QUALIFICATIONS (re-check) | When does excluding denial give reason to believe GOD_4 exists? (#143) |
+| 2461 | full | ACCEPT WITH QUALIFICATIONS (re-check), ACCEPT (final delta) | Does the source of a teacher's existence contribute to the pupil's skill? (#143) |
+| 2464 | summary | both pilots CORRECTED (challenge); meaning repairs and Lean module NOT CHALLENGED | Make the method of investigation binding, check it in Lean, and land the foundation-comparison branch |
+| 2465 | full | CORRECT BEFORE MERGE (challenge); CORRECT TWO WORDINGS BEFORE MERGE (re-check of 873301dc5); the wording corrections are NOT RE-CHECKED | Repair the basic terms, compute their state from Lean, and write the five self-undermining tests |
+| 2466 | full | CORRECT BEFORE MERGE (challenge of the first draft); ACCEPT WITH P2 CORRECTIONS (re-check of f4c268cac); the corrections in f45a6a7bd are NOT RE-CHECKED | Add the floor vocabulary in Lean and the rule for translating rivals |
+| 2468 | full | CORRECT BEFORE MERGE (challenge of fb6e99a22); CORRECT BEFORE MERGE (re-check of 34d1d0926: one P1, a wrong count, and ten P2); the corrections made after the re-check are NOT RE-CHECKED | Record the floor vocabulary in the corpus and register its theorems as results |
+| 2470 | full | CORRECT BEFORE MERGE (challenge of 138f0e5fc: three P1); CORRECT BEFORE MERGE (re-check of 2c378497a: two P1); the corrections made after the re-check are NOT RE-CHECKED | Move the question about epistemic reasons in the thin sense to the floor vocabulary |
+| 2471 | full | CORRECT BEFORE MERGE (challenge of c68cfd968: eight P1); CORRECT BEFORE MERGE (re-check of 9bf3cd791: two P1, both of wording); the corrections made after the re-check are NOT RE-CHECKED | A calibration set for the method |
+| 2473 | full | CORRECT BEFORE MERGE (challenge of 848368c94: three P1); CORRECT BEFORE MERGE (re-check of 56b5b587c: two P1, both of wording); the corrections made after the re-check are NOT RE-CHECKED | A failure without bridges makes the verdict hold without the bridges of earlier failures |
 <!-- END GENERATED -->

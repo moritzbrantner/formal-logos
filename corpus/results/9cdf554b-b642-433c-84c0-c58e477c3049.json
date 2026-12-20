@@ -1,0 +1,11 @@
+{
+  "id": "9cdf554b-b642-433c-84c0-c58e477c3049",
+  "label": "Keep witnesses by following singleton requirements",
+  "argument_id": "89a54574-1c20-4ebe-a79d-1b623be6a740",
+  "challenge_module": "TruthCore.Results.Modal.PopulationRequirements.Challenge",
+  "solution_module": "TruthCore.Results.Modal.PopulationRequirements.Solution",
+  "theorem": "TruthCore.Results.Modal.PopulationRequirements.survive",
+  "comparator_config": "results/9cdf554b-b642-433c-84c0-c58e477c3049/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation. See docs/notes/population-requirements.md."
+}

@@ -25,4 +25,16 @@ A-series change nor reduction from potency to act. -/
 def SomethingChangesReading {Being : Sort u} (Changes : Being → Prop) : Prop :=
   ∃ x, Changes x
 
+/-- CHANGE_2 as a declared primitive (`DEF-CHANGE-GENERAL`): a domain together
+with the supplied predicate "x changes" in the general sense, that is, x varies
+in some characteristic, quality or relation. Lean fixes nothing about the
+predicate beyond its type. No statement takes a `ChangeFrame`: the readings in
+this module, in `TruthCore.Observation.ChangeRivalCoverage` and in
+`TruthCore.Alternatives.McTaggart` take the same predicate as a free parameter
+`Changes`. The structure exists so that the sense has a declaration that is the
+predicate and not a thesis about it. -/
+structure ChangeFrame where
+  Being : Sort u
+  Changes : Being → Prop
+
 end TruthCore.Observation.Change

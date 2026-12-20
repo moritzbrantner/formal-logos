@@ -1,0 +1,11 @@
+{
+  "id": "1b1d7f5d-2cf2-4da6-8e8c-b6daf413d353",
+  "label": "Test denial and permission under the two aims",
+  "argument_id": "47d7af60-a323-4639-a385-6f3bad2f2dbf",
+  "challenge_module": "TruthCore.Results.Causality.RootAccuracy.Challenge",
+  "solution_module": "TruthCore.Results.Causality.RootAccuracy.Solution",
+  "theorem": "TruthCore.Results.Causality.RootAccuracy.againstDenial",
+  "comparator_config": "results/1b1d7f5d-2cf2-4da6-8e8c-b6daf413d353/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation for #143. Attribution deferred. See docs/notes/root-judgment.md."
+}

@@ -1,0 +1,10 @@
+{
+  "id": "aa4e1e3c-db7a-4409-8b54-b8cbbc807dfc",
+  "label": "Floor: triviality alternative to floor: non-contradiction",
+  "subject_kind": "statement",
+  "subject_id": "3c0b0860-0fd3-474f-b774-bcb57dd7aaef",
+  "predicate": "alternative_to",
+  "object_kind": "statement",
+  "object_id": "be437d2f-7b9a-427a-a9b3-c6bbf769b470",
+  "note": "Not the denial. Every content has a negation in the vocabulary, so if some content exists, triviality gives a content that is true together with its negation; no theorem states this step. The dialetheist holds the latter and denies the former, and `TruthCore.Floor.Models.dialetheism_has_nontrivial_model` shows the two apart. Registered: result 3365119e checks `TruthCore.Results.Floor.VocabularyChecks.dialetheism_has_nontrivial_model`, each a restatement proved by the theorem named here."
+}

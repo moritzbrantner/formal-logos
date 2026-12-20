@@ -1,0 +1,10 @@
+{
+  "id": "baa61f42-d095-4ebc-8131-2d0a1f805316",
+  "label": "Floor: contingent existence has an ancestor logically equivalent to older ancestry premise",
+  "subject_kind": "statement",
+  "subject_id": "e8ef7ff4-95dd-479e-a21b-1da6673c1b62",
+  "predicate": "logically_equivalent_to",
+  "object_kind": "statement",
+  "object_id": "a96fb7a4-e612-4e87-9df9-aee60b13bb3d",
+  "note": "With the older statement taken at the profile built from V, V's truth, existence facts and reasons, and V's actual world, the older statement is this one: `TruthCore.Floor.Adapters.contingentExistenceHasAncestor_iff`, by unfolding. The profile's open predicate for the concrete is filled by V.concrete; the older record links no sense for that predicate. The relation holds for this filling only. The adapter shows that the older statement with this filling is the floor's statement. It does not show that the older record meant this sense. Registered: result 3365119e checks `TruthCore.Results.Floor.VocabularyChecks.adapter_contingentExistenceHasAncestor_iff`, each a restatement proved by the theorem named here."
+}

@@ -1,0 +1,10 @@
+{
+  "id": "3c6efa50-690e-46c0-a346-e1076548c17f",
+  "label": "The two causal tables test the passage to GOD_4",
+  "subject_kind": "argument",
+  "subject_id": "3175448a-2170-4178-bbe9-aff8b01ef45c",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "8626f8a5-9531-5da7-9ebd-f901e74b1129",
+  "note": "Check the producer argument and the transfer premise together on a profile with a contingent recipient. The control does not establish the premises."
+}

@@ -1,0 +1,12 @@
+{
+  "id": "c93477ad-ed24-43af-81a2-e806d2ce659d",
+  "label": "When indifference fits an intellectual exercise",
+  "paraphrase": "Given availability of the operation performed, equal preference at zero fits exactly when `Loss` fails. Any standard fixed by outcome also excludes `Loss` if it fits. `Loss` fails when some assessment is admitted and only the operation performed is available at its outcome. One available alternative at that outcome with `StrictlyDominates` on the other criteria under every admitted assessment suffices for `Loss`.",
+  "lean_declaration": "TruthCore.Causality.SustainedAttention.Limits",
+  "definition_ids": [
+    "1500b939-272a-4c1b-9a6c-8ced4a1bc925",
+    "0ad280b1-1a7e-4ad8-b3f2-ecbc06785ecb",
+    "99f1191f-fd40-4db2-98a5-b8b976dd2015",
+    "4660e1f3-9ae8-4c25-8fa9-fd4624c2bb6f"
+  ]
+}

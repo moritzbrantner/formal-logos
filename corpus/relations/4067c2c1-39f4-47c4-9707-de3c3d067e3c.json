@@ -1,0 +1,10 @@
+{
+  "id": "4067c2c1-39f4-47c4-9707-de3c3d067e3c",
+  "label": "Test the two clauses of local descent",
+  "subject_kind": "argument",
+  "subject_id": "22816e09-3344-41fc-9385-5ab527cf01da",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "9429cd6e-f55c-4acf-98a7-b6606d3584cb",
+  "note": "Compare failure of accessibility with failure of truth of an earlier existence fact."
+}

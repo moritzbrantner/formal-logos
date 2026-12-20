@@ -1,0 +1,10 @@
+{
+  "id": "2c5c960c-1d48-44d3-bc9e-18f820c1ce01",
+  "label": "Test what the population rules already imply",
+  "subject_kind": "argument",
+  "subject_id": "5a7e39f9-9cde-48e3-bda2-f48cd58a90f0",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "09e9333a-d596-5ee1-99ce-80f1bad4a0ba",
+  "note": "Test the converse for sound rules and whether particular rules already force a fixed occupant."
+}

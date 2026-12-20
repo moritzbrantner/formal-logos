@@ -1,0 +1,11 @@
+{
+  "id": "3d6d41cf-abda-44b8-8717-4580758de2ec",
+  "label": "Test the maximum despite endless ascent and no cause",
+  "argument_id": "7b3f6698-aa53-4005-86fa-ce9abf9f08e6",
+  "challenge_module": "TruthCore.Results.Causality.CompactGrades.Challenge",
+  "solution_module": "TruthCore.Results.Causality.CompactGrades.Solution",
+  "theorem": "TruthCore.Results.Causality.CompactGrades.limitTest",
+  "comparator_config": "results/3d6d41cf-abda-44b8-8717-4580758de2ec/comparator.json",
+  "status": "solution-present",
+  "description": "The model leaves CausesIn empty. See docs/notes/compact-grades.md."
+}

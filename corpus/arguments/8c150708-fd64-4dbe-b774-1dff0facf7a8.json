@@ -1,0 +1,33 @@
+{
+  "id": "8c150708-fd64-4dbe-b774-1dff0facf7a8",
+  "label": "Locate the failure of priority on the same belief and warrant data",
+  "premise_statement_ids": [
+    "6280fbf0-551a-46f5-8e0a-a65410c86a64",
+    "0e2bbd59-2b4c-438d-b792-0ca401eaf862",
+    "6b4e3331-01ca-484b-bda1-460ebff1df35",
+    "1b74e22c-3e2e-5328-b587-6dc2517f5e3f",
+    "ffb08b22-4304-472d-b9e7-a49d8d34fbd3",
+    "89607c0b-af1e-4dbd-ad30-a32bf0303261",
+    "ee4ab504-c8fe-59bc-bc96-7cbeefed6410"
+  ],
+  "conclusion_statement_id": "eddb255b-e6a6-4387-925f-7a9660a6aef5",
+  "inference_ids": [
+    "7642a476-e605-4b62-9c18-ac71f0ca5476"
+  ],
+  "meaning": "The subject, content, belief and warrant data are shared. Denying the witness excludes every active instance by induction. At each step the certifying content has an attributed consideration by the two support conditions and presentation. Every earlier active instance is already excluded. Warranted acceptance supplies an active instance by b3ddb7c4 and presentation, giving a contradiction. The final passage to a witness uses e2d8d9a4 with excluded middle.",
+  "definition_ids": [
+    "13580a14-a567-446f-a3a9-989964217a1d",
+    "15160f9d-a231-4a9f-834f-cc78a7523dc3",
+    "26cbf25d-f3d5-46ea-91e8-e2140a57b04d",
+    "70ab36ea-a14c-413b-8f51-adfad1f01b3c",
+    "d13c0241-320a-5d56-8927-341e46063e05",
+    "dcbd9590-2c87-5550-a69c-b4af6e272fa4",
+    "d8e2ed12-8089-5202-ae51-e807cf611c76"
+  ],
+  "disambiguation_ids": [
+    "339c6bf8-37f1-5d5e-9f26-3258957443cc"
+  ],
+  "strong_version_needed": {
+    "ee4ab504-c8fe-59bc-bc96-7cbeefed6410": "The proof uses double negation elimination from excluded middle at the claim that there is such a credential. The first six premises alone give its double negation in the companion proof. No need for the full principle is claimed."
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "id": "0f00c08d-7cc4-496f-884d-75105c4ef66f",
+  "label": "Compare a source below the sum with a source identical to it in the fusion model",
+  "argument_id": "143723f8-3292-4fbf-bd7c-dc8092ce1583",
+  "challenge_module": "TruthCore.Results.Causality.ComponentDependence.Challenge",
+  "solution_module": "TruthCore.Results.Causality.ComponentDependence.Solution",
+  "theorem": "TruthCore.Results.Causality.ComponentDependence.comparison",
+  "comparator_config": "results/0f00c08d-7cc4-496f-884d-75105c4ef66f/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation. Attribution deferred. See docs/notes/component-dependence.md."
+}

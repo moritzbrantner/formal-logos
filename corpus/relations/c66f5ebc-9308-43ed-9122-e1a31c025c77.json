@@ -1,0 +1,10 @@
+{
+  "id": "c66f5ebc-9308-43ed-9122-e1a31c025c77",
+  "label": "Test the judgment about the exception bound",
+  "subject_kind": "argument",
+  "subject_id": "b9407324-12b5-4fc5-8a42-abeba58ada82",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "336f7f4b-3bc0-4274-8288-b0995bd76b21",
+  "note": "Keep the observed fork fixed."
+}

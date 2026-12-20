@@ -12,6 +12,7 @@
   ],
   "meaning": "Well-foundedness passes to nonempty paths. Apply induction to each bearer of the pair. Excluded middle tests the two directional paths. If neither exists, the induction hypotheses and path composition show that either bearer's ancestors are ancestors of the other. The identity criterion then identifies the pair. No assumption makes each immediate contribution transitive or implies that actual existence satisfies this criterion.",
   "definition_ids": [
+    "13580a14-a567-446f-a3a9-989964217a1d",
     "d8e2ed12-8089-5202-ae51-e807cf611c76",
     "822c9912-2313-584b-b2b7-77031da20107",
     "1dff2d68-1348-5e7e-8ee7-248af63c8c53",

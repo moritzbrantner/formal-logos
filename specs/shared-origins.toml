@@ -1,0 +1,84 @@
+[batch]
+vocab = "TruthCore.Causality.SharedOrigins"
+results = "TruthCore.Results.Causality.SharedOrigins"
+
+[[statement]]
+id = "09f39a68-81c8-45e4-8cb3-3206e3fed9d7"
+label = "Paths with a shared concrete ground at each shared dependent"
+lean = "Active"
+definitions = ["3fd8bc9e-cece-45f4-a2b6-9be1162de1ef", "fb55099f-47dd-4d72-8925-698b38e41025", "21a1d3bb-4802-45ec-a61f-ce6b67c27ee5", "e4fb4838-c864-4a6a-8109-b6ac9a0602aa", "f8948e28-b13a-5244-95f1-41a05cd4fff2", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "1b8baf77-84fa-5513-a138-7fa14840dd87", "f1457903-8e70-48ec-8263-c5d36a0e740d", "c57e2682-08e6-527e-950f-0fa0a7ff11ef", "a1b2e330-388f-4120-bc5c-969642317792", "58fee8ed-9b44-5399-95c8-5d239bea898d"]
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680", "6e92c6e3-edf0-5d7e-b2b3-788b24b8b768", "c529e8d3-43e3-53a8-a82f-3955e9815265", "6f1d1395-7c1d-5bd5-a45d-03380857aed6", "83264cf5-01fe-52fc-9a00-eeb024f6496e"]
+paraphrase = "Analyst formulation. Any two worlds accessible from the base can be joined by a finite sequence of accessible worlds. A step satisfies `Start` and `Keep` for the specified test in one direction. Steps can be traversed either way and the empty path is allowed. Some concrete individual at both worlds has a direct concrete ground in each and admits descent at the first. Descent means Lean `Acc` for existential grounding restricted to concrete individuals present there. Its two direct grounds may differ. For each concrete individual present at both worlds and grounded by a concrete individual at either, some direct concrete ground at the first passes the given test at the second for this recipient. The test in `Paths` is that the selected ground directly grounds the same recipient at the second world as well."
+
+[[statement]]
+id = "140d8257-3e16-4eae-8575-36e3e480f3c7"
+label = "Paths retaining some concrete ground from the first side of each step"
+lean = "Available"
+definitions = ["b597f23d-aabc-45ca-90f9-733e27d94014", "fb55099f-47dd-4d72-8925-698b38e41025", "21a1d3bb-4802-45ec-a61f-ce6b67c27ee5", "e4fb4838-c864-4a6a-8109-b6ac9a0602aa", "f8948e28-b13a-5244-95f1-41a05cd4fff2", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "1b8baf77-84fa-5513-a138-7fa14840dd87", "f1457903-8e70-48ec-8263-c5d36a0e740d", "c57e2682-08e6-527e-950f-0fa0a7ff11ef", "a1b2e330-388f-4120-bc5c-969642317792", "58fee8ed-9b44-5399-95c8-5d239bea898d"]
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680", "6e92c6e3-edf0-5d7e-b2b3-788b24b8b768", "c529e8d3-43e3-53a8-a82f-3955e9815265", "6f1d1395-7c1d-5bd5-a45d-03380857aed6", "83264cf5-01fe-52fc-9a00-eeb024f6496e"]
+paraphrase = "Analyst formulation. Any two worlds accessible from the base can be joined by a finite sequence of accessible worlds. A step satisfies `Start` and `Keep` for the specified test in one direction. Steps can be traversed either way and the empty path is allowed. Some concrete individual at both worlds has a direct concrete ground in each and admits descent at the first. Descent means Lean `Acc` for existential grounding restricted to concrete individuals present there. Its two direct grounds may differ. For each concrete individual present at both worlds and grounded by a concrete individual at either, some direct concrete ground at the first passes the given test at the second for this recipient. The test in `Paths` is that the selected ground exists at the second world. A shared recipient grounded at the second must still have a ground at the first."
+
+[[statement]]
+id = "0fef09d9-4a10-46e3-905b-ff4763b4f3f5"
+label = "Compare replacement of concrete grounds with and without a single root throughout"
+lean = "Control.Tests"
+definitions = ["fb55099f-47dd-4d72-8925-698b38e41025", "21a1d3bb-4802-45ec-a61f-ce6b67c27ee5", "e4fb4838-c864-4a6a-8109-b6ac9a0602aa", "3fd8bc9e-cece-45f4-a2b6-9be1162de1ef", "b597f23d-aabc-45ca-90f9-733e27d94014", "f8948e28-b13a-5244-95f1-41a05cd4fff2", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "1b8baf77-84fa-5513-a138-7fa14840dd87", "f1457903-8e70-48ec-8263-c5d36a0e740d", "c57e2682-08e6-527e-950f-0fa0a7ff11ef", "a1b2e330-388f-4120-bc5c-969642317792", "58fee8ed-9b44-5399-95c8-5d239bea898d", "35bff721-d19d-4727-8198-9dcab6ef8b37", "cdbbae1a-5cce-4367-b6b4-d135135a2ecd", "ba85645e-b933-5a7f-a648-b527dea115fa", "52352824-6be9-53c6-83d4-82fed9a08cbb", "e1ff44df-ed97-5990-8424-1abd720f23ea", "216b85b7-a406-48c4-93af-da75caa05421", "9aa95dab-4e15-56e4-b9cf-8ad8aef87540", "38b92bb6-33ae-5817-85c6-b5a1afa63bd1", "ab37eef3-2d52-4be1-b0dc-aa3540563903"]
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680", "6e92c6e3-edf0-5d7e-b2b3-788b24b8b768", "c529e8d3-43e3-53a8-a82f-3955e9815265", "6f1d1395-7c1d-5bd5-a45d-03380857aed6", "83264cf5-01fe-52fc-9a00-eeb024f6496e", "dba7b1de-f3a0-57af-9af9-b2a4da3136fa"]
+paraphrase = "Analyst formulation. A recipient can lose all its initial direct grounds across a sequence of steps preserving a shared ground at each shared dependent. In a fixed population the first ground can persist without grounding the recipient. In another model a shared recipient keeps the same ground while that ground has a different supplier in the other world and no actual root exists throughout."
+
+[[argument]]
+id = "95f1bb39-2359-4636-9c11-765485bdb306"
+label = "Pass from shared concrete grounds to retained individuals"
+theorem = "available"
+premises = ["09f39a68-81c8-45e4-8cb3-3206e3fed9d7"]
+conclusion = "140d8257-3e16-4eae-8575-36e3e480f3c7"
+axioms = []
+rule = "Preserve each step of the path"
+meaning = "A concrete ground active at the second world exists there."
+description = "Analyst formulation. Attribution deferred. See docs/notes/shared-origins.md."
+strong_version_needed = {"09f39a68-81c8-45e4-8cb3-3206e3fed9d7" = "This derives the weaker condition."}
+
+[[argument]]
+id = "5257253b-f14e-4a0b-84d1-650b276e15a1"
+label = "Identify a necessary actual root through shared recipients"
+theorem = "necessary"
+premises = ["2b20b5af-d653-56ba-8001-35903fb3d1ea", "26d6b671-9886-4dd8-8de2-8b88c0531828", "140d8257-3e16-4eae-8575-36e3e480f3c7"]
+conclusion = "d516423a-662c-4d37-b3b6-92d4635b787c"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Descend among shared individuals and apply local uniqueness"
+meaning = "At each step use descent to reach a shared individual with no shared predecessor at the first world. The retention test excludes a concrete ground at either world. Local uniqueness carries root status along paths from the accessible base."
+description = "Analyst formulation. Attribution deferred. See docs/notes/shared-origins.md."
+strong_version_needed = {"26d6b671-9886-4dd8-8de2-8b88c0531828" = "This uses uniqueness at both ends of each step and existence at the base. Supply in populations with no newcomers does not give this."}
+
+[[argument]]
+id = "668ac47f-b3c4-4b9b-8426-3c95530eb0eb"
+label = "Separate paths through shared suppliers from overlap at one recipient"
+theorem = "tests"
+premises = []
+conclusion = "0fef09d9-4a10-46e3-905b-ff4763b4f3f5"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Check three grounding assignments"
+meaning = "Vary two suppliers separately, vary which of two present suppliers grounds the recipient, then replace the supplier of a fixed intermediary."
+description = "Analyst formulation. Attribution deferred. See docs/notes/shared-origins.md."
+
+[[relation]]
+id = "8b5617df-4f13-4036-bd63-67da6a50acfc"
+label = "Keeping a concrete ground active implies retaining it"
+subject_kind = "statement"
+subject_id = "09f39a68-81c8-45e4-8cb3-3206e3fed9d7"
+predicate = "strengthens"
+object_kind = "statement"
+object_id = "140d8257-3e16-4eae-8575-36e3e480f3c7"
+verification_result_id = "95f1bb39-2359-4636-9c11-765485bdb306"
+strictness_result_id = "668ac47f-b3c4-4b9b-8426-3c95530eb0eb"
+note = "In the fixed population the active intermediary changes, and no path can keep a shared ground for the recipient."
+
+[[relation]]
+id = "479fb7e1-914b-4f6a-92df-581bb689ba9e"
+label = "Test the necessary actual root route through shared recipients"
+subject_kind = "argument"
+subject_id = "668ac47f-b3c4-4b9b-8426-3c95530eb0eb"
+predicate = "tests"
+object_kind = "statement"
+object_id = "d516423a-662c-4d37-b3b6-92d4635b787c"
+note = "Test paths with incomparable populations, changes of supplier and a shared intermediary."

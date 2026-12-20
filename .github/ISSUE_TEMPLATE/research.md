@@ -28,7 +28,10 @@ Mark any proposed bridge OPEN and name its exact missing step. -->
 
 <!-- What remains unresolved? For research, state the strongest relevant rival
 and a discriminating test, or why no substantive objection is identified.
-Suggest useful paths without a proof quota or a fixed depth. -->
+For argument research, name the parent decision, the premise and its exact
+denial, the strongest replacement and another commitment to test jointly.
+What would change on each outcome? Link existing work and identify the
+missing comparison. See docs/systematic-corpus-loop.md#joint-tests. -->
 
 ## Acceptance evidence
 

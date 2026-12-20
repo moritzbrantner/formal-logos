@@ -1,0 +1,35 @@
+{
+  "id": "cea49ebd-3baa-4c15-98d0-5abc7162cad7",
+  "label": "CORRECTION_3 by a producer with and without UNDERSTANDING_1 at the source",
+  "paraphrase": "The procedure is reduced. In every case the source causes the esse and skill of the producer, who has UNDERSTANDING_1 of the support for dividing the episodes. Understanding implies intellect and satisfies `CausalPowersFixUnderstanding`. Given a verdict of one episode with an earlier reading hidden at the selected slot, the producer endorsing the procedure answers makes a correction exactly for an earlier reading of no pain and a break somewhere in the interval. A static source without understanding fits `ProgramFixesUnderstanding`. When the source too runs the procedure the accepted sequences match. Then `ProgramFixesUnderstanding` holds exactly on the affirmative account and `biological` exactly on the negative one.",
+  "lean_declaration": "TruthCore.Logic.CorrectionSubject.Checks",
+  "definition_ids": [
+    "996a16e5-253c-4953-aa7b-0561fd71b707",
+    "782834c1-4ddf-4fec-bef2-9380af4c914f",
+    "2d12e637-4a2b-44a9-8178-52272554eaf4",
+    "60cf069c-9263-431d-a343-f299b4146499",
+    "73eb4475-e00d-41bb-80d6-6656823d5b16",
+    "ec66dff1-81d6-4fbd-beaa-de1845a871ec",
+    "19deb631-a8e0-48e1-ac5e-c755c94762b7",
+    "9938f07f-b490-43de-9b75-e45bc9d147d4",
+    "407fa557-69d8-4b03-a677-3a03f51ae0d2",
+    "890e241e-09a2-4d12-bd1d-eeb8f19dfa37",
+    "88bc0655-9dd0-5879-ba1b-3fca9f86c1f4",
+    "dace8e73-8b5b-5378-8e62-17d534413168",
+    "98ac7aa1-54cb-553c-826b-2a69257f6cbe",
+    "0b5f78ee-7f72-4717-ada4-55d9dd87300c",
+    "211a6432-8b8f-53ed-85e3-75173bb15b24",
+    "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",
+    "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1"
+  ],
+  "disambiguation_ids": [
+    "bc22fb73-65d6-4489-a6f5-ff2c8042a7a0",
+    "0dfbd449-6bba-4263-b6d4-3fd5891562a5",
+    "ba252369-e99e-5c09-b776-5cbc5dd33147"
+  ],
+  "connection_plan": {
+    "target_statement_id": "1ec205ed-b2a6-5384-bb5f-2565a9d325bf",
+    "missing_bridge": "A premise that selects one of the two criteria for the source: `ProgramFixesUnderstanding` or the rule that equal causal powers fix understanding. With it, UNDERSTANDING_1 in the producer of the correction would or would not carry over to the source that causes the producer. A further step from UNDERSTANDING_1 in the source to the intellectual capacity that the name requires is also needed.",
+    "blocker": "Both criteria fit the same pair. A static source without understanding satisfies the program criterion, and the criteria separate only once the procedure is attributed to the source as well. No independent support for either criterion or for that attribution is recorded."
+  }
+}

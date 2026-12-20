@@ -1,0 +1,19 @@
+{
+  "id": "f2fa6cf9-200e-4f70-aae6-ba8e2e05eb15",
+  "label": "Coarse and refined tests of a single capacity with the same cause of esse",
+  "paraphrase": "On every grades frame if an effect is higher than its cause in esse, the condition that each strict comparison requires a difference in act conflicts with preexistence. In the model, testing just esse and a unit threshold allows preexistence but loses the higher grade of the recipient as a difference in act. Testing every threshold recovers the difference. Preexistence holds when the source has the higher local degree and fails when the recipient does. The assignment of grades of esse and the choice of acts are illustrative.",
+  "lean_declaration": "TruthCore.Causality.CapacityGrades.Control.Checks",
+  "definition_ids": [
+    "211a6432-8b8f-53ed-85e3-75173bb15b24",
+    "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
+    "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",
+    "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1",
+    "8323604a-2e7a-554c-9b32-d82e5201271d",
+    "5766de66-8a37-5b04-aa65-9eec53319f50"
+  ],
+  "disambiguation_ids": [
+    "dba7b1de-f3a0-57af-9af9-b2a4da3136fa",
+    "00e0d443-eb39-56a3-9179-9c8852ca4a2b",
+    "cdb0de59-5015-4fa6-986c-4cd1527dd2b3"
+  ]
+}

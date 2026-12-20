@@ -1,0 +1,10 @@
+{
+  "id": "8050d8ec-2b79-46c3-8667-33ac83feea96",
+  "label": "Test what finite evidence can support the proposed criterion at the source",
+  "subject_kind": "argument",
+  "subject_id": "35ab59a6-f3a0-4bc2-9444-79908d8f4e5c",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "f70d202f-d440-4ac0-ad83-4fe475c419c0",
+  "note": "A claim about the full program could count toward intellect under the rule examined in d1aba851."
+}

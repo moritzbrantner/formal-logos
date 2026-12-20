@@ -1,0 +1,23 @@
+{
+  "id": "03f13922-1dcb-4a58-a48a-3b1f7cd09ac3",
+  "label": "Capacity for each individual object is exercised",
+  "paraphrase": "Analyst formulation. At each root here and in the accessible worlds, capacity for a pair consisting of the same object twice implies some operation concerning it there.",
+  "lean_declaration": "TruthCore.Causality.StableExercise.SinglesActive",
+  "definition_ids": [
+    "c57e2682-08e6-527e-950f-0fa0a7ff11ef",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "a1b2e330-388f-4120-bc5c-969642317792",
+    "52352824-6be9-53c6-83d4-82fed9a08cbb",
+    "9f2678f7-6b80-40b5-b4b3-3d808ee90852",
+    "31afdf5a-39c5-4345-9830-acd3e38dc7fe",
+    "8ce4f4d6-a221-5db8-aef5-2f0babdfb416"
+  ],
+  "disambiguation_ids": [
+    "623ddbf6-9683-5361-bae4-e348a00ec680",
+    "6e92c6e3-edf0-5d7e-b2b3-788b24b8b768",
+    "c529e8d3-43e3-53a8-a82f-3955e9815265",
+    "6f1d1395-7c1d-5bd5-a45d-03380857aed6",
+    "1da63c28-4572-5787-82a0-51425c0f4b6a"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "eb8dccb2-53a9-4396-bf14-6a82f8bc7138",
+  "label": "Compare powers for the detector and for the first world",
+  "argument_id": "9b5f7909-7d35-40a8-b0ec-6b38db377dba",
+  "challenge_module": "TruthCore.Results.Logic.DetectorReturn.Challenge",
+  "solution_module": "TruthCore.Results.Logic.DetectorReturn.Solution",
+  "theorem": "TruthCore.Results.Logic.DetectorReturn.tests",
+  "comparator_config": "results/eb8dccb2-53a9-4396-bf14-6a82f8bc7138/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst diagnostic. Attribution deferred. See docs/notes/detector-return.md."
+}

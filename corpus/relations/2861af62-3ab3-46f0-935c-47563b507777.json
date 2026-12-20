@@ -1,0 +1,10 @@
+{
+  "id": "2861af62-3ab3-46f0-935c-47563b507777",
+  "label": "Floor: nothing changes logically equivalent to older no candidate changes",
+  "subject_kind": "statement",
+  "subject_id": "934e0fdc-35ef-4c42-81eb-f97092faf36c",
+  "predicate": "logically_equivalent_to",
+  "object_kind": "statement",
+  "object_id": "cc003313-0847-5a43-85d1-e025f909f48f",
+  "note": "With the older statement's free predicate filled by V.changes, the older statement is this one: `TruthCore.Floor.Adapters.nothingChanges_iff`, by unfolding. The record of the new sense states its meaning to be that of the older one, so these are two presentations of one statement, not independent evidence. Registered: result 3365119e checks `TruthCore.Results.Floor.VocabularyChecks.adapter_nothingChanges_iff`, each a restatement proved by the theorem named here."
+}

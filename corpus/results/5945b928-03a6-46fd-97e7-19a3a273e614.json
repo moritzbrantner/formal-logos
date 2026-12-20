@@ -1,0 +1,11 @@
+{
+  "id": "5945b928-03a6-46fd-97e7-19a3a273e614",
+  "label": "Locate the failure of priority on the same belief and warrant data",
+  "argument_id": "8c150708-fd64-4dbe-b774-1dff0facf7a8",
+  "challenge_module": "TruthCore.Results.Logic.CredentialPriority.Challenge",
+  "solution_module": "TruthCore.Results.Logic.CredentialPriority.Solution",
+  "theorem": "TruthCore.Results.Logic.CredentialPriority.located",
+  "comparator_config": "results/5945b928-03a6-46fd-97e7-19a3a273e614/comparator.json",
+  "status": "solution-present",
+  "description": "The subject, content, belief and warrant data are shared. Denying the witness excludes every active instance by induction. At each step the certifying content has an attributed consideration by the two support conditions and presentation. Every earlier active instance is already excluded. Warranted acceptance supplies an active instance by b3ddb7c4 and presentation, giving a contradiction. The final passage to a witness uses e2d8d9a4 with excluded middle."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "cc4fc7f8-6d1f-479c-b62e-51247f5f600b",
+  "label": "Test local descent against two regresses and a false earlier fact",
+  "argument_id": "22816e09-3344-41fc-9385-5ab527cf01da",
+  "challenge_module": "TruthCore.Results.Explanation.LocalDescent.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.LocalDescent.Solution",
+  "theorem": "TruthCore.Results.Explanation.LocalDescent.checks",
+  "comparator_config": "results/cc4fc7f8-6d1f-479c-b62e-51247f5f600b/comparator.json",
+  "status": "solution-present",
+  "description": "In the first profile bound descent among existence facts at 2 while tracing an endless chain of other reasons for the same fact and a separate regress of existence facts from 3. Compare a regress without a necessary concrete individual and a well-founded profile where the earlier existence fact is false. See docs/notes/local-descent.md."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "92412215-98c9-4143-9015-285fb7bc597e",
+  "label": "A reason for belief that GOD_4 exists under a joint error bound",
+  "argument_id": "12a71da8-3481-4421-83cb-7b0349576028",
+  "challenge_module": "TruthCore.Results.Logic.InvestigatorAssent.Challenge",
+  "solution_module": "TruthCore.Results.Logic.InvestigatorAssent.Solution",
+  "theorem": "TruthCore.Results.Logic.InvestigatorAssent.assent",
+  "comparator_config": "results/92412215-98c9-4143-9015-285fb7bc597e/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation. Attribution deferred. See docs/notes/investigator-assent.md."
+}

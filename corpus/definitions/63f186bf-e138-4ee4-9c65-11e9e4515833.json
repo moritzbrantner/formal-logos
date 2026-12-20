@@ -1,0 +1,16 @@
+{
+  "id": "63f186bf-e138-4ee4-9c65-11e9e4515833",
+  "label": "NON_NECESSITATED_STOP_2, anchored: a being's existence is among the reasons of the stop",
+  "term": "primitive exercise stop (PrimitiveExerciseStop)",
+  "basis": "stipulative",
+  "definition": "`PrimitiveExerciseStop A w s`: s is a NON_NECESSITATED_STOP_1 at w and the existence fact of some individual is a reason for s at w (`BearerAnchored`). The act in row 9 satisfies this condition. The act in row 12 fails this test because its sole reason is distinct from every existence fact.",
+  "note": "Stipulative analyst notion (#2145, rival X1), attribution deferred. See docs/notes/abstract-value-foundation.md. The second clause asks only that the existence fact of some individual be among the reasons. It says nothing further about that individual, and it does not say that the truth is something the individual does (formal gap).",
+  "lean_declaration": "TruthCore.Explanation.AbstractValueFoundation.PrimitiveExerciseStop",
+  "definition_ids": [
+    "179d4557-bda1-59c4-938a-b91e9974a27f",
+    "070437c5-bd65-46e9-958a-c6a2be5c0a0d",
+    "0671e02a-85d8-4a82-b733-898e4addd3c7",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1"
+  ]
+}

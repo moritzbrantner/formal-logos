@@ -1,0 +1,10 @@
+{
+  "id": "19f774a1-7b72-4b3c-a6d3-636de9734c99",
+  "label": "Test ancestry by varying whether the search reaches the candidate exception",
+  "subject_kind": "argument",
+  "subject_id": "d469a602-c0e7-478a-923f-e0eba6f7f7c5",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "a96fb7a4-e612-4e87-9df9-aee60b13bb3d",
+  "note": "The profiles differ on ancestry while satisfying the other premises of the well-founded route to a necessary actual root."
+}

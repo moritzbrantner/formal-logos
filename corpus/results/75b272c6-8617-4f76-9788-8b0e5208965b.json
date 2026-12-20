@@ -1,0 +1,11 @@
+{
+  "id": "75b272c6-8617-4f76-9788-8b0e5208965b",
+  "label": "Test finite sequences against bounds on the states of the whole program",
+  "argument_id": "35ab59a6-f3a0-4bc2-9444-79908d8f4e5c",
+  "challenge_module": "TruthCore.Results.Logic.CorrectionSubject.Evidence.Challenge",
+  "solution_module": "TruthCore.Results.Logic.CorrectionSubject.Evidence.Solution",
+  "theorem": "TruthCore.Results.Logic.CorrectionSubject.Evidence.boundary",
+  "comparator_config": "results/75b272c6-8617-4f76-9788-8b0e5208965b/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst diagnostic. Attribution deferred. See docs/notes/correction-subject.md."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "c3c4b45b-8367-4ab9-8f9f-9cb80d059b3c",
+  "label": "Apply the licensed comparison to the original three options",
+  "argument_id": "a9da6312-19cf-49e2-b59f-900918336b7a",
+  "challenge_module": "TruthCore.Results.Logic.FoundationPreference.Challenge",
+  "solution_module": "TruthCore.Results.Logic.FoundationPreference.Solution",
+  "theorem": "TruthCore.Results.Logic.FoundationPreference.original",
+  "comparator_config": "results/c3c4b45b-8367-4ab9-8f9f-9cb80d059b3c/comparator.json",
+  "status": "solution-present",
+  "description": "The two labels have equal profiles under the contingent-only rule. Judged by their own criteria `np` and the contingent proposal have equal profiles. Each comparison assumes its own survey and supplies no agency inference."
+}

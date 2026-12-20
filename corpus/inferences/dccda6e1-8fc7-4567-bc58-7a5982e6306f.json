@@ -1,0 +1,14 @@
+{
+  "id": "dccda6e1-8fc7-4567-bc58-7a5982e6306f",
+  "label": "Trace the first productive inputs under excluded middle (inference)",
+  "input_statement_ids": [
+    "ee4ab504-c8fe-59bc-bc96-7cbeefed6410",
+    "4ed2c117-2fd5-4b62-be5b-8a4a3b06ff0e",
+    "f936bf83-64ba-4bb1-874d-881bfcc7a32a"
+  ],
+  "output_statement_id": "6e766710-8994-410f-abac-4a387903128b",
+  "rule": "Apply descent to the actual productive history",
+  "meaning": "In the absence of a nonempty path from the source take a minimal event in the history. No initial event can belong to the source since the last event has a distinct bearer. Each initial bearer has esse so the source causes its esse.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

@@ -1,0 +1,10 @@
+{
+  "id": "021008d6-092f-4bf9-8d60-e0f59dbafac3",
+  "label": "Test access to a ground for belief in the comparison",
+  "subject_kind": "argument",
+  "subject_id": "4107fac9-7cd7-4f28-b7af-3f1048e967ba",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "f56b2ee7-c69e-5e3b-85b0-e671d907ba58",
+  "note": "The sample rule is a test of the application. Its failure in one sample leaves other ways of supporting belief open."
+}

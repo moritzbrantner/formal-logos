@@ -1,0 +1,23 @@
+{
+  "id": "47d7af60-a323-4639-a385-6f3bad2f2dbf",
+  "label": "Test denial and permission under the two aims",
+  "premise_statement_ids": [
+    "a78d12ca-b0d6-4cea-809e-7aaa748c6559"
+  ],
+  "conclusion_statement_id": "e9ab6862-b8db-4ca8-a3f1-73d9646f05a4",
+  "inference_ids": [
+    "a30a4364-0ac0-49c0-b16e-7c3ced8948cd"
+  ],
+  "meaning": "A denial leads to contradiction. Passing the test by withholding would rule out every witness, giving that same denial. Assent passes because a witness rules out any strictly better answer.",
+  "definition_ids": [
+    "39641055-a39d-43d5-b7c3-0ea8ee6da489",
+    "3fb54561-9ed3-4b67-ade8-eedd644f25f5",
+    "8f677b55-ed28-46e6-9bdf-b0f356639a0f",
+    "88f9f6e8-997b-5f7d-afa1-c501954c3807",
+    "c5a0af88-1c8f-4c65-9777-6740a1541e53",
+    "e9e8ab9c-1f48-4845-a271-c7ddc528d9e9"
+  ],
+  "disambiguation_ids": [
+    "205a39c3-915d-5fe4-8076-a9ff91329e08"
+  ]
+}

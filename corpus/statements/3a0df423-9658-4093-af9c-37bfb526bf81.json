@@ -1,0 +1,27 @@
+{
+  "id": "3a0df423-9658-4093-af9c-37bfb526bf81",
+  "label": "Direct grounds correspond to exercised contributions to existence",
+  "paraphrase": "Analyst premise. For every necessary actual concrete individual and each actual concrete candidate, the candidate is an actual concrete ground of that individual if and only if it bears a contributor event in one exercised record whose effect is an event marked as the existence of that individual. Both events occur and the record is admitted.",
+  "lean_declaration": "TruthCore.Causality.SupplierRecords.Matches",
+  "definition_ids": [
+    "46f32278-ea4f-4c2b-b9b9-deaf599b7031",
+    "2ab8af42-2413-4806-b949-e9717a8ba303",
+    "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8",
+    "f8948e28-b13a-5244-95f1-41a05cd4fff2",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "1b8baf77-84fa-5513-a138-7fa14840dd87",
+    "ba85645e-b933-5a7f-a648-b527dea115fa",
+    "a1b2e330-388f-4120-bc5c-969642317792",
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1"
+  ],
+  "disambiguation_ids": [
+    "623ddbf6-9683-5361-bae4-e348a00ec680",
+    "6e92c6e3-edf0-5d7e-b2b3-788b24b8b768",
+    "c529e8d3-43e3-53a8-a82f-3955e9815265",
+    "6f1d1395-7c1d-5bd5-a45d-03380857aed6",
+    "dba7b1de-f3a0-57af-9af9-b2a4da3136fa",
+    "a375e21b-420a-5ee5-9e64-c816eacd74d4",
+    "6bfbf069-4e30-59c5-a265-fa87d4463b33"
+  ]
+}

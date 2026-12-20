@@ -1,0 +1,11 @@
+{
+  "id": "8bb2e3f6-5f99-4ff4-bb5e-ac1a782e45a3",
+  "label": "A necessary actual root from finite coverage and joint absence",
+  "argument_id": "f1003882-d161-4af7-8269-75e3203ebfec",
+  "challenge_module": "TruthCore.Results.Causality.RootPanel.Challenge",
+  "solution_module": "TruthCore.Results.Causality.RootPanel.Solution",
+  "theorem": "TruthCore.Results.Causality.RootPanel.necessary",
+  "comparator_config": "results/8bb2e3f6-5f99-4ff4-bb5e-ac1a782e45a3/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation. See docs/notes/root-panel.md."
+}

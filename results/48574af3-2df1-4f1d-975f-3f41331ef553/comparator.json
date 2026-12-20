@@ -1,0 +1,9 @@
+{
+  "challenge_module": "TruthCore.Results.Causality.PerfectionReturn.Challenge",
+  "solution_module": "TruthCore.Results.Causality.PerfectionReturn.Solution",
+  "theorem_names": [
+    "TruthCore.Results.Causality.PerfectionReturn.fromEfficiency"
+  ],
+  "permitted_axioms": [],
+  "enable_nanoda": true
+}

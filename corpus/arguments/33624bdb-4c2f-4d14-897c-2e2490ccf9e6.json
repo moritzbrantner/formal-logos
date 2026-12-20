@@ -1,0 +1,58 @@
+{
+  "id": "33624bdb-4c2f-4d14-897c-2e2490ccf9e6",
+  "label": "The actual root supplies a SIMPLE_4 candidate remote from composition",
+  "premise_statement_ids": [
+    "dc397705-d727-419e-92f9-65d44e1ff15d",
+    "0436de86-6579-53f2-9ff5-2111ba44ebae",
+    "cb1cdea9-eb6c-578c-8008-84e0d4107fd3",
+    "ca07cae9-6102-564e-a7fd-efb013744b3d",
+    "cb140912-a6dc-4e7a-a21c-be1d5a6e5804"
+  ],
+  "conclusion_statement_id": "1f0be6be-200b-58a0-a26e-cd5078bffcf3",
+  "inference_ids": [
+    "d94f5dc0-929d-44f8-ad0f-bae0524aa5e3"
+  ],
+  "meaning": "The same existing root could neither be composite nor a component. Either would give it a distinct CAUSE_2 in being, hence a ground under cb1cdea9.",
+  "definition_ids": [
+    "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
+    "c57e2682-08e6-527e-950f-0fa0a7ff11ef",
+    "211a6432-8b8f-53ed-85e3-75173bb15b24",
+    "98ac7aa1-54cb-553c-826b-2a69257f6cbe",
+    "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",
+    "9969dfc2-1f2e-50be-b5e6-1f9cd402c7a6",
+    "fc6f0e12-470f-5717-8c5b-ece7a450fe59",
+    "bd53bfc6-708a-50ce-9307-1d6662f4ce2f",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "14596727-f94a-5087-8c66-058abe03cdd6",
+    "53b02c11-a28b-57c2-8d2e-7e013893db7e",
+    "85f7f569-ab4d-514b-aa2c-cf75171ad105",
+    "a1b2e330-388f-4120-bc5c-969642317792",
+    "d634b5ce-4e32-4e9e-8add-464fd0d07fea",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d"
+  ],
+  "disambiguation_ids": [
+    "6e92c6e3-edf0-5d7e-b2b3-788b24b8b768",
+    "d16b94fa-886f-54f3-85a3-7fc0c43d2b58",
+    "4b02d34a-9226-5009-9ac2-3b52f4222b21",
+    "00e0d443-eb39-56a3-9179-9c8852ca4a2b",
+    "6f1d1395-7c1d-5bd5-a45d-03380857aed6",
+    "9403807f-f7d4-5ce8-a8ba-ca53ed932959",
+    "42948082-5c8f-5dfb-b762-5feb8e6a6fb4",
+    "dba7b1de-f3a0-57af-9af9-b2a4da3136fa",
+    "79644a0a-db5b-5497-bb47-9f96d14cdae7",
+    "83264cf5-01fe-52fc-9a00-eeb024f6496e",
+    "7507d645-874d-5434-add8-2f49c2801d36",
+    "b9adce48-6b86-5f58-b2ea-b25f51c70cbd",
+    "1795a62e-f78b-5f5b-94e7-9e7490824811",
+    "002f42cb-3015-5644-80b3-d408538394e6",
+    "be54be36-3ce8-53f9-8168-50d1114e6c76",
+    "34ddfede-ff4d-59ad-9882-4bcb490df9bb",
+    "a536a633-ff4c-5497-bea4-6954ddd58808",
+    "1ea8b036-7a66-540a-be38-301a8db9077c",
+    "92df85d7-aae7-57ac-b84e-3780ade842f1",
+    "c529e8d3-43e3-53a8-a82f-3955e9815265"
+  ],
+  "strong_version_needed": {
+    "cb1cdea9-eb6c-578c-8008-84e0d4107fd3": "The causes supplied by composition and component dependence have no prior actuality premise. The weaker rule needs that input."
+  }
+}

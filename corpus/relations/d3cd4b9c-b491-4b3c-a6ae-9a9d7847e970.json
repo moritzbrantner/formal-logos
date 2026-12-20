@@ -1,0 +1,10 @@
+{
+  "id": "d3cd4b9c-b491-4b3c-a6ae-9a9d7847e970",
+  "label": "Compare the verdict for a necessary actual root with its counterpart for an actual root",
+  "subject_kind": "argument",
+  "subject_id": "8548214e-8df7-4292-925e-f37a366a98ff",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "2b155dfb-03f1-4617-a722-6594cd1498dd",
+  "note": "Keep the same ten inputs after the first."
+}

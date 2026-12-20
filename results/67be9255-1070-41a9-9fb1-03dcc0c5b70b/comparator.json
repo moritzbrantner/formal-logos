@@ -1,0 +1,10 @@
+{
+  "challenge_module": "TruthCore.Results.Causality.ResponseVariation.Challenge",
+  "solution_module": "TruthCore.Results.Causality.ResponseVariation.Solution",
+  "theorem_names": [
+    "TruthCore.Results.Causality.ResponseVariation.credit",
+    "TruthCore.Results.Causality.ResponseVariation.causeOrBackground"
+  ],
+  "permitted_axioms": [],
+  "enable_nanoda": true
+}

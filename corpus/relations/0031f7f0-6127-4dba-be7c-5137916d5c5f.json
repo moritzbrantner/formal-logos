@@ -1,0 +1,10 @@
+{
+  "id": "0031f7f0-6127-4dba-be7c-5137916d5c5f",
+  "label": "Test finite root access alongside an infinite chain",
+  "subject_kind": "argument",
+  "subject_id": "4c65b009-ba4f-4d5e-8034-1640367bf638",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "a9a13d38-2b4e-4a0b-9549-875e5af10e20",
+  "note": "A path to a root can coexist with a path that never reaches it."
+}

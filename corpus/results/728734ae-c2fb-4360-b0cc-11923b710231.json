@@ -1,0 +1,11 @@
+{
+  "id": "728734ae-c2fb-4360-b0cc-11923b710231",
+  "label": "Compare assent with suspension when the existence claim holds",
+  "argument_id": "6c2df823-be2b-405a-af76-1476eb09a44e",
+  "challenge_module": "TruthCore.Results.Causality.RootAccuracy.Challenge",
+  "solution_module": "TruthCore.Results.Causality.RootAccuracy.Solution",
+  "theorem": "TruthCore.Results.Causality.RootAccuracy.affirmative",
+  "comparator_config": "results/728734ae-c2fb-4360-b0cc-11923b710231/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation for #143. Attribution deferred. See docs/notes/root-judgment.md."
+}

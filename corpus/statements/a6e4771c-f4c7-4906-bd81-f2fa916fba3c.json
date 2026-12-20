@@ -1,0 +1,11 @@
+{
+  "id": "a6e4771c-f4c7-4906-bd81-f2fa916fba3c",
+  "label": "Directed menus for unconditional requirements and their further demands",
+  "paraphrase": "Analyst formulation. There is a family of sets including every unconditional menu. Each menu in the family is directed under chains of singleton requirements, and each menu triggered by any of its members also belongs to the family.",
+  "lean_declaration": "TruthCore.Modal.PopulationRequirements.DirectedRequirements",
+  "definition_ids": [
+    "01edb61f-9ce7-4fef-80da-b533090ea737",
+    "f8ca1285-2747-42b6-82c8-a8d9f6d29ab6",
+    "e1ff44df-ed97-5990-8424-1abd720f23ea"
+  ]
+}

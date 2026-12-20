@@ -1,0 +1,14 @@
+{
+  "id": "befae801-0edf-485a-9f7d-1612630a2026",
+  "label": "A difference in act from the scale of realized levels (inference)",
+  "input_statement_ids": [
+    "c11369aa-7c3d-5dea-8421-535d5b4b3104",
+    "98755509-18d3-5282-bd66-47202d916266",
+    "6ab848a8-9dc0-4b5e-a8f2-82dce793fd1a"
+  ],
+  "output_statement_id": "8d73ef90-8260-4c45-b2ed-577630c760a7",
+  "rule": "Compare least upper bounds under inclusion of realized levels",
+  "meaning": "The higher bearer has esse. If the other lacks esse it already differs. Otherwise sharing every actuality of the higher bearer would put its realized levels inside the other's. Their least upper bounds would then contradict the strict degree comparison. In the calibration the selected real determinations are respects and possession is the same act relation used for the difference in act.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

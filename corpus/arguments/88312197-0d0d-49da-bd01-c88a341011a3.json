@@ -1,0 +1,25 @@
+{
+  "id": "88312197-0d0d-49da-bd01-c88a341011a3",
+  "label": "Selection under a symmetry of the ranking with a further input",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "3db8c255-66b5-4f09-8f36-bcbe0673a81f",
+  "inference_ids": [
+    "6216d987-6410-4a0e-a75b-caab4e653c95"
+  ],
+  "meaning": "Sum over the inputs for each output. A one-to-one map onto the inputs preserving their mass preserves the sum at the corresponding output under the condition `Equivariant`. With equal lower sets a fixed maximal candidate would be the only maximal candidate. By existence through realization every individual present at the selected world would then exist everywhere, contrary to the bare value foundation. Test a single input with one highest candidate, then two inputs with two tied candidates.",
+  "definition_ids": [
+    "0a465487-4d9a-4b41-80d7-687e71ff9b31",
+    "20cb08ea-64f1-4536-b8d4-6df9fb131052",
+    "2dc3724c-be79-4811-bd7a-3dd559ea4d44",
+    "49d330b6-ffef-4e18-b170-3eb1cb0a0191",
+    "5a818c39-1ba6-4cce-adf6-246d1d49fd1e",
+    "92659621-336e-4c5a-86f7-e79198a2dd06",
+    "9e9af2c4-5938-4204-859b-fcf78d485e20",
+    "97f37f5c-7f82-5077-9bb9-6cfc8673631d",
+    "af3c27e5-bc8d-4451-91ea-f38d3d55959b",
+    "af6cdca4-77a2-4e26-bc43-d6a47b12fc3a",
+    "ceda2436-55df-4e00-9cd2-2f1b19188c80",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "fb2e89e1-96de-45f2-8e7b-0c5341f13e8c"
+  ]
+}

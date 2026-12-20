@@ -1,0 +1,1069 @@
+{
+  "edition": {
+    "number": 1,
+    "date": "2026-12-14",
+    "bar": 1,
+    "note": "It is set low so that work can start. A verdict on a target question is provisional until level 2."
+  },
+  "targets": [
+    "Does every contingent fact have an explanation, or are there brute facts?",
+    "Is the foundation necessary or contingent?",
+    "Does the foundation have intellect and will?",
+    "Is the foundation, so described, God?"
+  ],
+  "queue": [
+    {
+      "id": "brute-foundation-undermines-itself",
+      "question": "Does the brute-foundation answer undermine itself?",
+      "why": "Check 3 is untested on this answer, and both the first and the second target are blocked on it. The named tests are now Lean theorems. They do not decide the question; they name the premises it turns on. An independent reading of the theorems against the tests corrected the wording of four of them. The verdicts for each premise are not yet recorded.",
+      "unblocks": [
+        "explanation-or-brute",
+        "necessary-or-contingent"
+      ],
+      "source": "docs/notes/pilot-crux-1.md",
+      "tests": [
+        {
+          "name": "Posterior bound",
+          "claim": "For a prior δ of \"unexplained\" and a likelihood ε of the evidence under \"explained\", the posterior of \"unexplained\" is at most δ/(δ+(1−δ)ε) whatever its own likelihood is. So a low prior does bound the posterior, unless the evidence is also improbable under \"explained\": for every δ there is an ε that puts the posterior above any target below 1. If the evidence is no more likely under \"unexplained\" than under \"explained\", the posterior does not exceed the prior.",
+          "theorem": "TruthCore.Explanation.BruteFoundationTests.low_prior_gives_no_bound"
+        },
+        {
+          "name": "Parity",
+          "claim": "The formula is symmetric: the same holds for \"explained\" with the two hypotheses exchanged. That the asymmetry is the one premise that the explainer fixes a likelihood is a reading of this, not a Lean statement.",
+          "theorem": "TruthCore.Explanation.BruteFoundationTests.explained_unspecified_no_bound"
+        },
+        {
+          "name": "Clause consistency",
+          "claim": "\"The foundation is underived\", \"whatever begins depends on something\" and \"a first state begins\" contradict a temporally first foundation.",
+          "theorem": "TruthCore.Explanation.BruteFoundationTests.clauses_exclude_first_foundation"
+        },
+        {
+          "name": "Safety",
+          "claim": "That a divergent world is possible does not decide whether a belief about the future is safe; whether that world is near is a separate premise. The two kinds of foundation are not encoded: that each of them grants the divergent world is prose.",
+          "theorem": "TruthCore.Explanation.BruteFoundationTests.possible_divergence_does_not_decide_safety"
+        },
+        {
+          "name": "Defeat from symmetry",
+          "claim": "Under the norm that a demand for reasons is applied uniformly, an exemption extends to any fact that agrees with the exempt one on the selecting feature. So a demand for the evidence needs the premise that the evidence differs on that feature, and that premise alone does not yield the demand.",
+          "theorem": "TruthCore.Explanation.BruteFoundationTests.exemption_extends"
+        }
+      ]
+    },
+    {
+      "id": "concrete-and-moved",
+      "question": "Does something concrete exist, and is something moved?",
+      "why": "Both are marked as floor in older records and have not been through checks 2 and 3. The cosmological arguments start from them.",
+      "unblocks": [],
+      "source": "docs/notes/edition-1-floor.md"
+    },
+    {
+      "id": "intellect-and-will",
+      "question": "Does the foundation have intellect and will?",
+      "why": "The third target has had no pass under the method. A first pass from the existing evidence shows where it depends on the first two.",
+      "unblocks": [],
+      "source": "docs/roadmap.md"
+    },
+    {
+      "id": "foundation-is-god",
+      "question": "Is the foundation, so described, God?",
+      "why": "First pass on the fourth target.",
+      "unblocks": [],
+      "source": "docs/roadmap.md"
+    },
+    {
+      "id": "what-knowing-requires",
+      "question": "What does knowing require?",
+      "why": "Upstream of check 3 on the brute foundation: the argument against it uses a norm of knowledge.",
+      "unblocks": [
+        "explanation-or-brute"
+      ],
+      "source": "docs/notes/crux-2-first-pass.md"
+    },
+    {
+      "id": "what-makes-possible",
+      "question": "What makes something possible?",
+      "why": "Upstream of the comparison between a necessary and a contingent foundation.",
+      "unblocks": [
+        "necessary-or-contingent"
+      ],
+      "source": "docs/notes/crux-2-first-pass.md"
+    },
+    {
+      "id": "irreducibly-normative-reasons",
+      "question": "Is some epistemic reason irreducibly normative?",
+      "why": "The accepted verdict on epistemic reasons reaches the thin reading only: some thing has what ordinary talk calls a reason. Whether anything counts in favour of a belief, and whether such favouring reduces to descriptive facts, has not been compared. The error theory denies the first. The part of its denial that the vocabulary states, that nothing called a reason favours, is weaker than the thin denial already rejected; the thin denial does not entail that nothing favours at all.",
+      "unblocks": [],
+      "source": "docs/reviews/pr-2465.md"
+    },
+    {
+      "id": "non-contradiction",
+      "question": "Can a contradiction be true?",
+      "why": "The dialetheist's negation has to be represented before the answers can be compared: a negation under which a contradiction can hold without everything following.",
+      "unblocks": [],
+      "source": "docs/notes/edition-1-floor.md"
+    },
+    {
+      "id": "truth-property",
+      "question": "Does any truth-bearer have the property of being true?",
+      "why": "Parked: blocked at checks 5 and 6 on the paradoxes.",
+      "unblocks": [],
+      "source": "docs/notes/edition-1-floor.md"
+    },
+    {
+      "id": "change",
+      "question": "Does anything change in the sense an argument from motion needs?",
+      "why": "McTaggart's theses deny change in the same general sense, and the corpus records him escaping the one argument tried against him. The comparison on the checks has not been run, and the bridge from change to motion is an open premise.",
+      "unblocks": [],
+      "source": "docs/notes/edition-1-floor.md"
+    }
+  ],
+  "questions": [
+    {
+      "id": "something-is-the-case",
+      "group": "floor",
+      "question": "Is anything the case?",
+      "status": "accepted",
+      "answers": [
+        {
+          "text": "Something is the case.",
+          "records": [
+            "15c9ec9b",
+            "7bcb4ebe"
+          ],
+          "verdict": "accepted",
+          "decided": "check 1, by failure",
+          "level": 2,
+          "price": "none",
+          "conditions": [],
+          "note": "Proved in Lean."
+        },
+        {
+          "text": "Nothing is the case.",
+          "records": [],
+          "verdict": "rejected",
+          "decided": "check 1",
+          "level": 2,
+          "note": "\"For every p, not p\" contradicts itself in one step. Gamester's truth nihilist accepts that something is the case."
+        }
+      ]
+    },
+    {
+      "id": "something-occurs",
+      "group": "floor",
+      "question": "Does anything occur?",
+      "status": "accepted",
+      "answers": [
+        {
+          "text": "Something occurs.",
+          "records": [],
+          "verdict": "accepted",
+          "decided": "check 2, by failure",
+          "level": 2,
+          "price": "none",
+          "conditions": []
+        },
+        {
+          "text": "Blank void: nothing occurs at all.",
+          "records": [],
+          "verdict": "rejected",
+          "decided": "check 2",
+          "level": 2,
+          "note": "If it were so, no holding or stating of it would occur. Turner's nihilist rejects the blank void too."
+        }
+      ]
+    },
+    {
+      "id": "evidential-support",
+      "group": "floor",
+      "question": "Does any belief have evidential support?",
+      "status": "accepted",
+      "answers": [
+        {
+          "text": "Some belief has evidential support.",
+          "records": [],
+          "verdict": "accepted",
+          "decided": "check 3, by failure",
+          "level": 2,
+          "price": "none",
+          "conditions": []
+        },
+        {
+          "text": "No belief has any evidential support.",
+          "records": [],
+          "verdict": "rejected",
+          "decided": "check 3",
+          "level": 2,
+          "note": "The answer leaves nothing in support of itself. No named defender holds it."
+        }
+      ]
+    },
+    {
+      "id": "variation",
+      "group": "working assumption",
+      "question": "Does anything vary across times?",
+      "status": "assumed",
+      "answers": [
+        {
+          "text": "Something varies across times.",
+          "records": [],
+          "verdict": "assumed",
+          "level": 0
+        },
+        {
+          "text": "There is no variation of any kind.",
+          "records": [],
+          "verdict": "not yet compared",
+          "level": 0,
+          "note": "No statement in the corpus states this thin denial. The general denial of change is under the question about change."
+        }
+      ],
+      "parked": "Reopened on 2026-12-14 by an independent review. The rejected answer had been recorded with a statement that McTaggart's two theses entail, so \"it has no defender\" was wrong for that record, and the corpus records McTaggart escaping the argument used against it. A thinner statement of variation, one that a theorist who denies the reality of time still grants, does not exist yet."
+    },
+    {
+      "id": "normative-reasons",
+      "group": "floor",
+      "question": "Does any thing have an epistemic reason, in the thin sense?",
+      "status": "accepted",
+      "answers": [
+        {
+          "text": "Some thing has an epistemic reason in the thin sense: it has evidence, an indication or an argument, which ordinary talk calls having a reason to believe.",
+          "records": [
+            "fb8104e1"
+          ],
+          "older": [
+            "f56b2ee7"
+          ],
+          "checks": [
+            {
+              "check": 1,
+              "result": "pass",
+              "account": "It does not contradict itself: it holds in one model together with the other first answers of the vocabulary, so the vocabulary's laws do not refute it. Read for this: the recorded assessment of the older statement f56b2ee7, attempt 7a269548 (eight global epistemic challenges against it) and the labels of the other attempts that name these statements. None argues that it contradicts an accepted proposition.",
+              "records": [
+                "3365119e"
+              ]
+            },
+            {
+              "check": 2,
+              "result": "pass",
+              "account": "Read as for check 1. No recorded argument says that it cannot be coherently asserted or believed."
+            },
+            {
+              "check": 3,
+              "result": "pass",
+              "account": "Read as for check 1. No recorded argument says that it removes the reasons for holding it or the reliability of what produced it. It says that some thing has a reason."
+            },
+            {
+              "check": 4,
+              "result": "pass",
+              "account": "It states no general principle from which a case is exempted."
+            },
+            {
+              "check": 5,
+              "result": "pass",
+              "account": "Read as for check 1. No recorded argument says that it leaves unexplained something the rival explains."
+            },
+            {
+              "check": 6,
+              "result": "pass",
+              "account": "The one recorded result of cost is the price of the edition-1 row \"Some epistemic reason is irreducibly normative\" against the error theory; no argument is recorded with it. Read as charging the commitment to irreducibly normative reasons, it does not reach the thin answer: the thin sense does not assume that what is called a reason favours belief or that favouring is irreducible. The thin answer's own commitment is that some thing has evidence, an indication or an argument. No recorded argument says that this lacks independent support."
+            }
+          ],
+          "verdict": "accepted",
+          "decided": "check 1, by failure; check 3 without bridges",
+          "level": 1,
+          "price": "none",
+          "conditions": [
+            "In check 3 a reason for an answer is what the floor vocabulary calls a reason: evidence, an indication or an argument. What favours a belief where nothing is called a reason, as with a reliable faculty and no evidence the subject can point to, is not counted; the floor vocabulary names this as a loss of its translation of 'reason'. Not accepted, and no question on the board."
+          ],
+          "note": "Moved to the floor vocabulary on 2026-12-15: both answers are statements of the vocabulary, and the term is its primitive for the thin sense. The checks were run again for this wording. The rival fails three checks, each on its own terms. At check 1 it contradicts the accepted answer \"Some belief has evidential support\", given one bridge; for a reader who grants that bridge the verdict is decided there. At check 2 it fails for full belief and sincere assertion, given four bridges; for whoever does not grant the bridge of check 1, the first difference is there. At check 3 it fails with no bridge on the reading stated there. The failures at checks 2 and 3 use nothing accepted beforehand, and they are what places the question on the floor. By the method's rule (Verdict; owner decision, 2026-12-16) the verdict therefore holds for a reader who grants none of the bridges of checks 1 and 2: the rival fails check 3 with no bridge, and this answer passes checks 1 to 3. So the bridges of checks 1 and 2 are no conditions of the verdict. One condition stays: check 3 fails with no bridge only if a reason is taken in a sense of the floor vocabulary, and the vocabulary names what that leaves out as a loss of its translation, which the method lists as a condition of every verdict that uses it. For a reader who counts as a reason whatever favours a belief, check 3 needs a bridge as well: that whatever favours a belief is evidence, an indication or an argument. The verdict is then decided at check 1 for whoever grants that a belief with evidential support is held by a thing that has evidence for its content; at check 2, for full belief and sincere assertion, for whoever grants only the four bridges recorded there; or at check 3 for whoever grants only its bridge. The price is none for every reader, because this answer passes all six checks. The earlier row was decided at check 2 on one condition, Streumer's premise about reasons that favour, recorded for the wording \"some agent has some reason\". The bridges of check 2 here are stated anew for the thin sense; the third is the analyst's and not Streumer's premise. The price is none: no check after the first favours the rival, and the price of the earlier row was recorded for the wording about irreducibly normative reasons (see check 6). The bridge of check 1 is no question on the board, and neither is the condition. The comparison of the two recorded answers does not use coverage, so excluded middle is not a condition of it; that the two answers exhaust the question does need excluded middle for the first, a working assumption. The comparison in this wording is at level 1. Its challenge and a re-check are committed. The second reviewer read Streumer (2013) and Möller and Lillehammer (2015) in full and tried to break the verdict; the outcome stood and the row was corrected from Streumer's text. The corrections made after that re-check have not been checked again, so the level stays at 1. The change of 2026-12-16 to where the verdict is decided and to its condition was challenged and re-checked on its own; the last corrections of that change are not checked again either. The arguments on the root path still use the older statement with relations of their own; none is stated with the vocabulary's."
+        },
+        {
+          "text": "No thing has an epistemic reason in the thin sense: no thing has evidence, an indication or an argument for any content. A bare denial, recorded so that the answers cover the question; no defender is recorded.",
+          "records": [
+            "84a42b9e"
+          ],
+          "checks": [
+            {
+              "check": 1,
+              "result": "fail",
+              "account": "It does not contradict itself or the vocabulary's laws: it has a model. Given the bridge it contradicts the accepted answer \"Some belief has evidential support\" (level 2): a thing that has evidence for a content has a reason in the thin sense. That accepted answer has no statement record and no linked sense, so the bridge also fixes what evidential support means there. The corpus has a named premise from evidence to a thin reason (TruthCore.Logic.JustificationLogic.EvidenceReasonBridge), stated for a logic of justification and not for beliefs with support. This failure uses an accepted answer. The failures at checks 2 and 3 use none.",
+              "theorems": [
+                "TruthCore.Floor.Models.noReasons_has_model"
+              ],
+              "bridges": [
+                "A belief that has evidential support is held by a thing that has evidence for its content."
+              ]
+            },
+            {
+              "check": 2,
+              "result": "fail",
+              "account": "Whoever fully believed it would, by the first two bridges, fully believe that he has no evidence, indication or argument for it. By the third he could not coherently do both, and by the fourth he could not sincerely assert it. The failure is shown for full belief and for sincere assertion; insincere assertion stays possible. Check 2 is read here as failing an answer that nobody can coherently hold with full confidence or sincerely assert. On a reading that counts weak partial belief as holding, the failure is not shown, and the rival passes this check on what is recorded. The argument follows Streumer's for the error theory, moved to the thin sense. He states his premises for full belief and holds them false of partial belief (2013, sections I and V); the third bridge is not his premise, which he distinguishes from a claim about evidence (section I). Möller and Lillehammer dispute his premise about belief as such and propose one about rational belief, which they call most plausible where evidence counts as a reason (2015, sections 2 and 3). That does not show the answer false. The steps are not in Lean, because the vocabulary has no term for belief or assertion.",
+              "bridges": [
+                "Whoever understands the thin denial well enough to believe it believes that it entails that he has no evidence, indication or argument for that belief.",
+                "Nobody can fail to believe what he fully believes to be entailed by his own full beliefs.",
+                "Nobody can coherently be wholly confident of a content while wholly confident that he has no evidence, indication or argument for it.",
+                "Nobody can sincerely assert a content that he cannot believe."
+              ]
+            },
+            {
+              "check": 3,
+              "result": "fail",
+              "account": "If it is so, then no thing has a reason to believe any content in any of the three senses of the floor vocabulary, each of which includes being called a reason: none in the thin sense, none that favours and none that is irreducibly normative. The first is what the answer says; the other two follow by verified results. That covers any content that states the answer. An older result says the same step for a free relation, and a relation on it calls the step an objection that does not count against truth; here it counts as a failure of check 3, which is about what can be supported and claims nothing about falsity. The reading: check 3 fails an answer that removes every reason for it, whatever other support remains, and a reason is taken in a sense of the floor vocabulary. On that reading the failure needs no bridge. For whoever counts as a reason whatever favours a belief, it needs the bridge that whatever favours a belief is evidence, an indication or an argument: one model has no reason in the thin sense and something that favours a belief.",
+              "records": [
+                "1b716555",
+                "63f18d72",
+                "ec80b13d"
+              ],
+              "theorems": [
+                "TruthCore.Floor.Models.noReasons_with_favouring_has_model"
+              ]
+            },
+            {
+              "check": 4,
+              "result": "pass",
+              "account": "It denies a reason to every thing alike and exempts no case. No defender is recorded whose practice could show an exemption."
+            },
+            {
+              "check": 5,
+              "result": "pass",
+              "account": "Read for this: the recorded assessment of the older statement f56b2ee7, attempt 7a269548 and the labels of the other attempts that name these statements, with a search of them for arguments of explanation and of cost. No recorded argument says that the denial leaves unexplained something the first answer explains."
+            },
+            {
+              "check": 6,
+              "result": "pass",
+              "account": "Read as for check 5. No recorded argument says that the denial needs a commitment without independent support that the first answer does not need. Whether it needs fewer unsupported commitments than the first answer is not evaluated in any record; on the results here the price of the verdict does not depend on it."
+            }
+          ],
+          "verdict": "rejected",
+          "decided": "check 1; check 3 without bridges",
+          "level": 1,
+          "note": "The rejection does not show the answer false. It says more than the error theory about reasons, which denies that anything counts in favour of a belief and does not deny that people are in the situations in which ordinary talk says they have a reason. Attribution to Streumer is not pinned: no passage record exists for his paper. The older record 38f44eff names him and links the thin sense; it is owed a correction, and no equivalence between it and this statement is recorded, so it is not listed here. This question and the question whether any belief has evidential support are near neighbours. They differ in what is said to have something: there a belief has support, here a thing has evidence, an indication or an argument; the bridge of check 1 is one half of what relates them. That row is decided at check 3 with no condition and carries no check results. The argument of check 2 here applies to its rival on equal terms. If its rival also fails check 3 with no bridge, that row would name check 2 and check 3 as this one names check 1 and check 3, and it rests on the same reading of check 3. Running it again is later work."
+        }
+      ]
+    },
+    {
+      "id": "some-thing-exists",
+      "group": "floor, stronger form",
+      "question": "Does some thing exist?",
+      "status": "accepted",
+      "answers": [
+        {
+          "text": "Some thing exists.",
+          "records": [
+            "43253cd8"
+          ],
+          "verdict": "accepted",
+          "decided": "checks 5 and 6, by comparison",
+          "level": 2,
+          "price": "none recorded",
+          "conditions": [
+            "A bridge from \"a thought occurs\" to \"something exists\"."
+          ]
+        },
+        {
+          "text": "Turner: there is structure without things.",
+          "records": [
+            "82441670"
+          ],
+          "verdict": "rejected",
+          "decided": "checks 5 and 6",
+          "level": 2
+        }
+      ]
+    },
+    {
+      "id": "truth-property",
+      "group": "floor, stronger form",
+      "question": "Does any truth-bearer have the property of being true?",
+      "status": "blocked",
+      "parked": "The argument against the rival uses the rule from p to \"p is true\", which the rival denies because of the Liar. On the paradoxes check 5 favours the rival. A comparison of both answers on the paradoxes would unblock it.",
+      "answers": [
+        {
+          "text": "Some truth-bearer is true.",
+          "records": [
+            "f625ad83"
+          ],
+          "verdict": "blocked",
+          "decided": "checks 5 and 6",
+          "level": 1
+        },
+        {
+          "text": "Gamester, Liggins: nothing is true.",
+          "records": [
+            "bff72296"
+          ],
+          "verdict": "blocked",
+          "decided": "checks 5 and 6",
+          "level": 1
+        }
+      ]
+    },
+    {
+      "id": "change",
+      "group": "working assumption",
+      "question": "Does anything change in the sense an argument from motion needs?",
+      "status": "assumed",
+      "parked": "\"Seeming to change is a change in what seems\" is invalid: one unchanging state can represent change. The bridge from change to motion is an open premise.",
+      "answers": [
+        {
+          "text": "Something changes.",
+          "records": [
+            "bef22027"
+          ],
+          "verdict": "assumed",
+          "level": 0
+        },
+        {
+          "text": "McTaggart: no event changes its place in the series of past, present and future, and all change is of that kind. So nothing changes.",
+          "records": [
+            "d908f7a8"
+          ],
+          "verdict": "not yet compared",
+          "level": 0,
+          "note": "His two theses together deny change in the same general sense; Lean proves the step."
+        }
+      ]
+    },
+    {
+      "id": "non-contradiction",
+      "group": "working assumption",
+      "question": "Can a contradiction be true?",
+      "status": "assumed",
+      "parked": "The rival is recorded with Lean's own negation, which excludes by its type. A second record (01608830) states it with an involutive expressed negation in classical Lean. Neither is the dialetheist's negation: a logic in which a contradiction can hold without everything following is not represented.",
+      "answers": [
+        {
+          "text": "No predicate both holds and fails of the same thing in the same respect.",
+          "records": [
+            "c425f0c5"
+          ],
+          "verdict": "assumed",
+          "level": 0,
+          "note": "A condition on every verdict decided at check 1."
+        },
+        {
+          "text": "Dialetheism: some contradiction is true.",
+          "records": [
+            "e5097538"
+          ],
+          "verdict": "not yet compared",
+          "level": 0,
+          "note": "Recorded with the negation the dialetheist rejects."
+        }
+      ]
+    },
+    {
+      "id": "contingency",
+      "group": "working assumption",
+      "question": "Is any existence fact contingent?",
+      "status": "assumed",
+      "answers": [
+        {
+          "text": "The existence fact of some individual is a contingent truth.",
+          "records": [
+            "ef6ba28b"
+          ],
+          "verdict": "assumed",
+          "level": 0
+        }
+      ]
+    },
+    {
+      "id": "excluded-middle",
+      "group": "working assumption",
+      "question": "Does every proposition either hold or not hold?",
+      "status": "assumed",
+      "answers": [
+        {
+          "text": "Excluded middle, listed as a premise where it is used.",
+          "records": [
+            "ee4ab504"
+          ],
+          "verdict": "assumed",
+          "level": 0
+        },
+        {
+          "text": "Intuitionism: it may be asserted only where a proof is at hand.",
+          "records": [
+            "dd9921a6"
+          ],
+          "verdict": "not yet compared",
+          "level": 0,
+          "note": "An assertion policy, which is a different sense from the logical principle."
+        }
+      ]
+    },
+    {
+      "id": "concrete-and-moved",
+      "group": "floor, not yet evaluated",
+      "question": "Does something concrete exist, and is something moved?",
+      "status": "queued",
+      "answers": [
+        {
+          "text": "Something concrete exists.",
+          "records": [
+            "56f68b40"
+          ],
+          "verdict": "not yet compared",
+          "level": 0
+        },
+        {
+          "text": "Something is being moved.",
+          "records": [
+            "fbc516c1"
+          ],
+          "verdict": "not yet compared",
+          "level": 0
+        }
+      ]
+    },
+    {
+      "id": "explanation-or-brute",
+      "group": "target 1",
+      "question": "Does every contingent existence fact have an explanation, or are some brute?",
+      "status": "blocked",
+      "parked": "Check 3 is untested on the brute-foundation answer. An independent reviewer withdrew the first evaluation because it answered a weaker argument than Koons and Pruss give. The tests that would settle it are listed with the first question in the queue.",
+      "answers": [
+        {
+          "text": "Every contingent truth has an explanation that necessitates it.",
+          "records": [
+            "0f3d25c7"
+          ],
+          "verdict": "rejected",
+          "decided": "check 1, by failure",
+          "level": 1,
+          "price": "none recorded",
+          "conditions": [
+            "Some truth is contingent (a working assumption)."
+          ],
+          "note": "The collapse is proved in Lean."
+        },
+        {
+          "text": "Every contingent existence fact has an explanation; explanations need not necessitate.",
+          "records": [
+            "a96fb7a4"
+          ],
+          "verdict": "blocked",
+          "decided": "check 3",
+          "level": 1
+        },
+        {
+          "text": "Some contingent existence fact has no explanation, under a stated rule for which facts are exempt.",
+          "records": [],
+          "verdict": "blocked",
+          "decided": "check 3",
+          "level": 1
+        },
+        {
+          "text": "Explanations are demanded in ordinary cases and one case is exempted with no rule.",
+          "records": [
+            "6e7f5afd"
+          ],
+          "verdict": "rejected",
+          "decided": "check 4, by failure",
+          "level": 1,
+          "price": "Check 6 favours it over universal explanation.",
+          "note": "The parity result is proved in Lean."
+        },
+        {
+          "text": "No explanation is ever demanded; explanations are accepted where found.",
+          "records": [],
+          "verdict": "blocked",
+          "decided": "check 3",
+          "level": 1
+        }
+      ]
+    },
+    {
+      "id": "underived-existent",
+      "group": "target 2",
+      "question": "Is there an underived existent?",
+      "status": "tied",
+      "parked": "Each recorded argument for a foundation needs a premise that the repository's own notes assess as unsupported. A new argument, or independent support for one of those premises, would reopen it.",
+      "answers": [
+        {
+          "text": "There is an underived existent.",
+          "records": [],
+          "verdict": "tied",
+          "decided": "all six checks",
+          "level": 1
+        },
+        {
+          "text": "Every existent derives from another, without end.",
+          "records": [],
+          "verdict": "tied",
+          "decided": "all six checks",
+          "level": 1
+        },
+        {
+          "text": "Derivation runs in a circle.",
+          "records": [],
+          "verdict": "tied",
+          "decided": "all six checks",
+          "level": 1
+        }
+      ]
+    },
+    {
+      "id": "necessary-or-contingent",
+      "group": "target 2",
+      "question": "If there is an underived existent, does it exist necessarily?",
+      "status": "blocked",
+      "parked": "Blocked at check 3 for the same reason as target 1, and tied on checks 4 to 6. Targets 1 and 2 are one disagreement.",
+      "answers": [
+        {
+          "text": "It exists necessarily.",
+          "records": [],
+          "verdict": "blocked",
+          "decided": "check 3",
+          "level": 1
+        },
+        {
+          "text": "It exists contingently, and its existence has no explanation.",
+          "records": [],
+          "verdict": "blocked",
+          "decided": "check 3",
+          "level": 1
+        }
+      ]
+    },
+    {
+      "id": "intellect-and-will",
+      "group": "target 3",
+      "question": "Does the foundation have intellect and will?",
+      "status": "queued",
+      "answers": []
+    },
+    {
+      "id": "foundation-is-god",
+      "group": "target 4",
+      "question": "Is the foundation, so described, God?",
+      "status": "queued",
+      "answers": []
+    }
+  ],
+  "meaning": [
+    {
+      "term": "is the case",
+      "uses": [
+        {
+          "sense": "295c5c65",
+          "statements": [
+            "15c9ec9b"
+          ]
+        }
+      ],
+      "challenged": true,
+      "note": "One sense. Its Lean declaration is the formula that some proposition holds, not a definition of holding."
+    },
+    {
+      "term": "contingent",
+      "uses": [
+        {
+          "sense": "0671e02a",
+          "statements": [
+            "ef6ba28b"
+          ]
+        }
+      ],
+      "vocabulary": [
+        "TruthCore.Floor.Contingent",
+        "TruthCore.Floor.Vocabulary.access"
+      ],
+      "challenged": true,
+      "note": "Defined in Lean: true here and false at some accessible world. One sibling record still carries three labels."
+    },
+    {
+      "term": "excluded middle",
+      "uses": [
+        {
+          "sense": "d8e2ed12",
+          "statements": [
+            "ee4ab504"
+          ]
+        }
+      ],
+      "challenged": true,
+      "note": "The intuitionist rival links its own sense, an assertion policy, so the two are not yet answers to one question."
+    },
+    {
+      "term": "true",
+      "uses": [
+        {
+          "sense": "cbb0ffe9",
+          "statements": [
+            "f625ad83",
+            "bff72296"
+          ]
+        }
+      ],
+      "vocabulary": [
+        "TruthCore.Floor.Vocabulary.trueAt",
+        "TruthCore.Floor.IsTrue"
+      ],
+      "challenged": true,
+      "note": "The unindexed truth predicate, a declared primitive with no rule from a content to its truth built in. Two further senses, truth as a substantive property and minimal truth, have no Lean declaration, and the question whether anything has the property of being true may need the first."
+    },
+    {
+      "term": "exists",
+      "uses": [
+        {
+          "sense": "f3777d41",
+          "statements": [
+            "43253cd8",
+            "82441670"
+          ]
+        }
+      ],
+      "vocabulary": [
+        "TruthCore.Floor.Vocabulary.existsAt",
+        "TruthCore.Floor.ExistsActually"
+      ],
+      "caveats": [
+        "The declaration says that the supplied existence predicate has a member. The predicate itself is left open in Lean, so only the record says what existing means here."
+      ],
+      "challenged": true,
+      "note": "The third sense of the term."
+    },
+    {
+      "term": "existence fact",
+      "uses": [
+        {
+          "sense": "c83201a5",
+          "statements": [
+            "ef6ba28b",
+            "a96fb7a4"
+          ]
+        }
+      ],
+      "vocabulary": [
+        "TruthCore.Floor.Vocabulary.existence"
+      ],
+      "challenged": true,
+      "note": "A declared primitive: the designated fact that an individual exists."
+    },
+    {
+      "term": "explains",
+      "uses": [
+        {
+          "sense": "f37cc983",
+          "statements": [
+            "a96fb7a4"
+          ]
+        }
+      ],
+      "vocabulary": [
+        "TruthCore.Floor.Vocabulary.explains"
+      ],
+      "challenged": true,
+      "note": "A declared primitive: admission as a reason."
+    },
+    {
+      "term": "changes",
+      "uses": [
+        {
+          "sense": "9bd881c9",
+          "statements": [
+            "bef22027",
+            "cc003313",
+            "d908f7a8"
+          ]
+        }
+      ],
+      "vocabulary": [
+        "TruthCore.Floor.Vocabulary.changes"
+      ],
+      "challenged": true,
+      "note": "The general sense. The statements take the predicate as an open parameter, which is tagged with this sense. McTaggart's two theses together deny it in this same sense; Lean proves that step."
+    },
+    {
+      "term": "meaningful",
+      "uses": [
+        {
+          "sense": "d3d9f3a5",
+          "statements": [
+            "3f979107",
+            "afa7a288"
+          ]
+        }
+      ],
+      "vocabulary": [
+        "TruthCore.Floor.Vocabulary.meaningful"
+      ],
+      "caveats": [
+        "The definition's Lean declaration is the verification principle, a thesis about the term and not the term.",
+        "Both statements also link a second sense of the term, having truth conditions."
+      ],
+      "challenged": true,
+      "note": "The sense a criterion of meaning is offered as an account of. The statements' open parameter is tagged with it."
+    },
+    {
+      "term": "epistemic reason",
+      "uses": [
+        {
+          "sense": "2cbd4deb",
+          "statements": [
+            "fb8104e1",
+            "84a42b9e"
+          ]
+        }
+      ],
+      "vocabulary": [
+        "TruthCore.Floor.Vocabulary.reason",
+        "TruthCore.Floor.FavouringReason",
+        "TruthCore.Floor.NormativeReason"
+      ],
+      "challenged": true,
+      "note": "The thin sense, a primitive of the floor vocabulary: having evidence, an indication or an argument, which ordinary talk calls having a reason to believe. Whether that counts in favour of believing is not said. The favouring sense and the irreducibly normative sense are definitions from it and belong to the queued question, where the error theory is to be stated; the vocabulary has the part of it about what is called a reason and no statement that nothing favours at all. Two caveats of the earlier row were removed. One said that the linked sense was thin and Streumer's position not stated in his own sense: this question no longer puts his position forward as an answer. The other said that the Lean declaration of the definition was a thesis about the term: the sense now linked names the primitive itself. The older statements f56b2ee7 and 38f44eff take an unconstrained relation; a recorded equivalence ties the first to the vocabulary's statement at this filling."
+    },
+    {
+      "term": "negation",
+      "uses": [
+        {
+          "sense": "13580a14",
+          "statements": [
+            "c425f0c5",
+            "e5097538"
+          ]
+        }
+      ],
+      "vocabulary": [
+        "TruthCore.Floor.Vocabulary.neg",
+        "TruthCore.Floor.FalseAt"
+      ],
+      "caveats": [
+        "The dialetheist's negation is not represented. The corpus has Lean's own negation, which excludes by its type, and an expressed negation that is a bare map in classical Lean. A negation under which a contradiction can hold without everything following is missing."
+      ],
+      "challenged": true,
+      "note": "Lean's own negation."
+    },
+    {
+      "term": "concrete",
+      "uses": [
+        {
+          "sense": "008cb21a",
+          "statements": [
+            "56f68b40",
+            "041d5260"
+          ]
+        }
+      ],
+      "vocabulary": [
+        "TruthCore.Floor.Vocabulary.concrete"
+      ],
+      "caveats": [
+        "Two earlier reviews (issues 1524 and 2418) rejected tagging the open predicate with this sense, because whether the predicate has this reading is itself an open question.",
+        "Read in this sense, the recorded rival says that nothing existing has an act of existence, which no abstract-only ontologist holds."
+      ],
+      "challenged": true,
+      "note": "The adopted sense is having its own act of existence. Statement labels write it as CONCRETE_6."
+    },
+    {
+      "term": "moved",
+      "uses": [
+        {
+          "sense": "a7904c82",
+          "statements": [
+            "fbc516c1"
+          ]
+        }
+      ],
+      "vocabulary": [
+        "TruthCore.Floor.Vocabulary.movedIn"
+      ],
+      "caveats": [
+        "The statement holds on the broad and on the physical reading of motion; Lean does not fix which is meant."
+      ],
+      "challenged": true,
+      "note": "Being brought from potency to act, a declared primitive. The records give four Lean names for this one definition."
+    }
+  ],
+  "proved": [
+    {
+      "text": "Something is the case.",
+      "records": [
+        "7bcb4ebe"
+      ],
+      "used_by": "something-is-the-case"
+    },
+    {
+      "text": "If every contingent truth has an explanation that necessitates it, no truth is contingent.",
+      "records": [
+        "0f3d25c7"
+      ],
+      "used_by": "explanation-or-brute"
+    },
+    {
+      "text": "If a stance requires a reason for some fact and applies its demand uniformly, it requires one for a brute contingent truth that shares the selecting feature with that fact.",
+      "records": [
+        "6e7f5afd",
+        "8fba6dd2"
+      ],
+      "used_by": "explanation-or-brute"
+    },
+    {
+      "text": "Stopping at the first difference never yields a cycle of verdicts, and some answer is always left that no other is preferred to.",
+      "records": [],
+      "used_by": "the method",
+      "theorems": [
+        "TruthCore.Logic.MethodCoherence.prefers_irrefl",
+        "TruthCore.Logic.MethodCoherence.prefers_trans",
+        "TruthCore.Logic.MethodCoherence.exists_unrejected",
+        "TruthCore.Logic.MethodCoherence.exists_top"
+      ]
+    },
+    {
+      "text": "Under the earlier rule, with nothing on the floor and every rule needing at least one premise, nothing could be established.",
+      "records": [],
+      "used_by": "the method",
+      "theorems": [
+        "TruthCore.Logic.MethodCoherence.Old.nothing_established"
+      ]
+    },
+    {
+      "text": "The five tests of whether a brute foundation undermines itself, as derivations. They name the premises the question turns on and do not decide it.",
+      "records": [],
+      "theorems": [
+        "TruthCore.Explanation.BruteFoundationTests.low_prior_gives_no_bound",
+        "TruthCore.Explanation.BruteFoundationTests.posterior_le_top",
+        "TruthCore.Explanation.BruteFoundationTests.posterior_le_prior_of_likelihood_le",
+        "TruthCore.Explanation.BruteFoundationTests.explained_unspecified_no_bound",
+        "TruthCore.Explanation.BruteFoundationTests.clauses_exclude_first_foundation",
+        "TruthCore.Explanation.BruteFoundationTests.safe_iff_no_near_divergence",
+        "TruthCore.Explanation.BruteFoundationTests.possible_divergence_does_not_decide_safety",
+        "TruthCore.Explanation.BruteFoundationTests.exemption_extends",
+        "TruthCore.Explanation.BruteFoundationTests.demand_needs_applicability",
+        "TruthCore.Explanation.BruteFoundationTests.applicability_does_not_yield_demand"
+      ],
+      "used_by": "explanation-or-brute"
+    },
+    {
+      "text": "The floor vocabulary's statements can hold together, and each rival stated in it has a model. So the vocabulary's two laws decide against no rival; what decides must be a premise. A model shows consistency in one formal interpretation and is no evidence for or against a statement.",
+      "records": [],
+      "theorems": [
+        "TruthCore.Floor.Models.paired_statements_jointly_satisfiable",
+        "TruthCore.Floor.Models.nothingIsTrue_has_model",
+        "TruthCore.Floor.Models.dialetheism_has_nontrivial_model",
+        "TruthCore.Floor.Models.gap_has_model",
+        "TruthCore.Floor.Models.nothingExists_has_model",
+        "TruthCore.Floor.Models.noContingentExistence_has_model",
+        "TruthCore.Floor.Models.nothingChanges_has_model",
+        "TruthCore.Floor.Models.nothingIsMoved_has_model",
+        "TruthCore.Floor.Models.onlyNonConcreteExist_has_model",
+        "TruthCore.Floor.Models.noReasons_has_model",
+        "TruthCore.Floor.Models.noFavouringReasons_has_model",
+        "TruthCore.Floor.Models.reducibleFavouring_has_model",
+        "TruthCore.Floor.Models.meaning_not_closed_has_model",
+        "TruthCore.Floor.Models.bruteContingentExistence_has_model",
+        "TruthCore.Floor.Models.bivalence_with_meaningless_content",
+        "TruthCore.Floor.Models.contingent_fact_without_contingent_thing"
+      ],
+      "used_by": "the floor of meaning"
+    },
+    {
+      "text": "\"No reason is irreducibly normative\" covers exactly two positions: nothing called a reason favours belief, or favouring reduces.",
+      "records": [],
+      "theorems": [
+        "TruthCore.Floor.noNormativeReasons_iff"
+      ],
+      "used_by": "normative-reasons"
+    },
+    {
+      "text": "The two answers about reasons in the thin sense are each other's denial: no thing has such a reason exactly when it is not the case that some thing has one. No axiom is used. That the two exhaust the question needs excluded middle for the first answer, which is a working assumption.",
+      "records": [],
+      "theorems": [
+        "TruthCore.Floor.noReasons_iff"
+      ],
+      "used_by": "normative-reasons"
+    },
+    {
+      "text": "If no thing has a reason in the thin sense, none has a reason that favours; and if none has a reason that favours, none has an irreducibly normative one.",
+      "records": [
+        "1b716555",
+        "63f18d72"
+      ],
+      "used_by": "normative-reasons"
+    },
+    {
+      "text": "The thin denial of reasons does not entail that nothing favours a belief: one model has no reason in the thin sense and something that favours. A model shows consistency in one formal interpretation and is no evidence for or against a statement.",
+      "records": [],
+      "theorems": [
+        "TruthCore.Floor.Models.noReasons_with_favouring_has_model"
+      ],
+      "used_by": "normative-reasons"
+    }
+  ],
+  "landscape": [
+    {
+      "date": "2026-12-11 to 13",
+      "title": "Three days without a verdict",
+      "change": "An investigation of God's existence produced many conditional theorems and no accepted premise. The cause was the rule for establishing a premise: it required an argument from established premises, so nothing could be the first.",
+      "source": "docs/decisions/2026-12-14-01-method-of-investigation-binding.md"
+    },
+    {
+      "date": "2026-12-13",
+      "title": "First pass on explanation and brute facts",
+      "change": "Two of five answers were rejected: explanation that necessitates (it removes contingency) and an exemption with no rule (it is arbitrary). The contest narrowed to universal explanation against a brute foundation with a stated rule.",
+      "source": "docs/notes/pilot-crux-1.md"
+    },
+    {
+      "date": "2026-12-13",
+      "title": "An independent challenge withdrew a result",
+      "change": "The result that the brute foundation does not undermine itself had answered a weaker argument than its defenders give. It became \"untested\", and the method gained the rule that a check is tested only against the strongest recorded argument.",
+      "source": "docs/notes/pilot-crux-1.md"
+    },
+    {
+      "date": "2026-12-13",
+      "title": "The floor turned out thinner than claimed",
+      "change": "All four first floor verdicts were narrowed. Each had used a premise it did not list, and the recorded rivals were weaker than the defended ones. Four thin propositions remain accepted with no price and no conditions.",
+      "source": "docs/notes/edition-1-floor.md"
+    },
+    {
+      "date": "2026-12-13",
+      "title": "Meaning inventory",
+      "change": "Of thirteen load-bearing terms, three had a fixed meaning. Three rivals denied a different sense from the proposition they opposed, so they were not yet rivals of it.",
+      "source": "docs/notes/edition-1-floor.md"
+    },
+    {
+      "date": "2026-12-13",
+      "title": "Targets 1 and 2 are one disagreement",
+      "change": "The first pass on the second target showed that it is blocked on the same check as the first, and that two upstream questions carry both: what knowing requires and what makes something possible.",
+      "source": "docs/notes/crux-2-first-pass.md"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "The method was checked in Lean and made binding",
+      "change": "Lean found two defects in the draft (a cycle of preferences, and a missing proviso on untested checks). Both were repaired. A blocked question is now parked with a verdict for each possible result, and work proceeds on other questions.",
+      "source": "TruthCore/Logic/MethodCoherence.lean"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "First meaning repairs",
+      "change": "Three terms gained definitions and two more were partly repaired. Five remain open.",
+      "source": "docs/notes/edition-1-floor.md"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "An independent review cut the count of fixed terms",
+      "change": "Seven terms were repaired and reported as fixed. The review showed that the check behind that report only tested whether records link each other. Two repairs were withdrawn, one accepted verdict was reopened, and the state of each term is now computed from what the Lean statements use. A hand-written note can lower a state and never raise it.",
+      "source": "docs/investigation.json"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "A floor vocabulary in Lean",
+      "change": "Each basic term is now a primitive of one Lean structure or a definition from its primitives, and the floor's statements and their rivals are written with them. Rivals are translated into this vocabulary; a translation is admitted when a model shows that it does not refute the rival and when what it loses is named. The recorded statements are unchanged, so the states of the terms above are unchanged; records for the vocabulary's senses are the next step.",
+      "source": "TruthCore/Floor/Vocabulary.lean"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "The first question stated in the floor vocabulary",
+      "change": "The question about epistemic reasons in the thin sense now has both answers as statements of the floor vocabulary, and the board computes that. Each answer carries the results of the six checks with the bridges each failure needs. The thin denial fails check 1 given one bridge, check 2 for full belief given four, and check 3 with no bridge on one stated reading of that check; the verdict is decided at check 1 on its bridge. The comparison in this wording is at level 1: the corrections that followed its re-check have not been checked again. The arguments on the root path still use the older statement.",
+      "source": "docs/reviews/pr-2470.md"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "What a failure is worth to a reader who rejects its bridges",
+      "change": "By an owner decision the method now says that, at checks 1 to 4, a failure that needs bridges separates the answers only for a reader who grants them, and that the verdict holds without those bridges where the rejected answer also fails a later one of these checks with no bridge and the preferred answer passes every check up to it. One row changed: the verdict on epistemic reasons in the thin sense no longer lists the bridge of check 1 as a condition and names both checks, check 1 and check 3. It lists one condition instead, the loss of the vocabulary's translation of a reason, on which the failure at check 3 rests. Outcome and level are unchanged.",
+      "source": "docs/reviews/pr-2473.md"
+    }
+  ]
+}

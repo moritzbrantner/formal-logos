@@ -6,7 +6,10 @@
   "sense_definition_ids": [
     "58ca78b4-33a8-5c4f-a3ee-e206d193f52a",
     "603ba4fa-53ac-5de1-b0de-393209fa8faf",
-    "dcbd9590-2c87-5550-a69c-b4af6e272fa4"
+    "dcbd9590-2c87-5550-a69c-b4af6e272fa4",
+    "2cbd4deb-1c38-49db-8031-b07c33b4962a",
+    "115ca31b-be99-4fd3-a948-fdd89a2a6cdf",
+    "f2282d15-a171-41f1-91f3-5977567528e2"
   ],
   "resolution": "STMT-THERE-ARE-EPISTEMIC-REASONS keeps its existing meaning, declaration and owner approval; its formal existential does not encode the additional role conditions. STMT-THERE-ARE-ORDINARY-ROLE-EPISTEMIC-REASONS asserts actual instantiation of the ordinary-role sense and STMT-THERE-ARE-PREFERENCE-INDEPENDENT-EPISTEMIC-REASONS asserts actual instantiation of the stronger authority sense. These are distinct sibling analyst readings, not attributed claims or alternative IDs for F6. Their definitions specify what each would assert; neither new existential is marked established. The note argues for ordinary favorable bearing and separately considers the authority bridge. No argument transfers thin F6 approval to either reading, nor transfers an ordinary truth-directed role to preference-independent force by definition. Goal-relative instrumentalism remains compatible with the ordinary role; evidence-sensitive naturalistic constitution is not excluded by either definition. Objective in the last sense does not mean overriding, agent-neutral or irreducible. The ordinary and independent existentials now have conditional typed encodings. ConsiderationPresentation is needed to transport the thin content relation into a consideration-based account; each definition calibration is a separate open proposition. The four named meaning proposals are not assumed exhaustive: STMT-EPISTEMIC-REASON-DEFINITION-CANDIDATES-COVER and STMT-EPISTEMIC-REASON-ADDITIONAL-DEFINITION-REMAINS state that burden explicitly. The strong existential entails the ordinary one, but their definition-calibration propositions need not be equivalent. The active senses are _2 (ordinary role, EpistemicRole), _3 (preference independence, IndependentInstance) and _4 (thin F6, ThereAreEpistemicReasons). Sense _1 named the shared comparison Frame, which is vocabulary common to all three rather than a meaning; it is retired with its identity reserved (#1376), so linking the profile definition no longer counts as a use of the term. A passage from the ordinary to the preference-independent sense needs a premise that relates them, such as the answerability transfer or the goal-relative independence criterion, never the target existential itself.",
   "term_label": "EXISTENCE_OF_EPISTEMIC_REASONS_THIN_ENCODING",
@@ -39,6 +42,25 @@
       "label": "EXISTENCE_OF_EPISTEMIC_REASONS_THIN_ENCODING_4",
       "definition_id": "dcbd9590-2c87-5550-a69c-b4af6e272fa4",
       "lean_declaration": "TruthCore.Logic.EpistemicReasons.ThereAreEpistemicReasons"
+    },
+    {
+      "id": "a555fbb4-da5f-4e5e-a159-db1f45771a87",
+      "label": "EXISTENCE_OF_EPISTEMIC_REASONS_THIN_ENCODING_5",
+      "definition_id": "2cbd4deb-1c38-49db-8031-b07c33b4962a",
+      "lean_declaration": "TruthCore.Floor.Vocabulary.reason"
+    },
+    {
+      "id": "dec49ebd-07c5-4e73-8528-7d753222c6ec",
+      "label": "EXISTENCE_OF_EPISTEMIC_REASONS_THIN_ENCODING_6",
+      "definition_id": "115ca31b-be99-4fd3-a948-fdd89a2a6cdf",
+      "lean_declaration": "TruthCore.Floor.FavouringReason"
+    },
+    {
+      "id": "7586aa46-d1b0-4663-853d-adc4f2dd5daa",
+      "label": "EXISTENCE_OF_EPISTEMIC_REASONS_THIN_ENCODING_7",
+      "definition_id": "f2282d15-a171-41f1-91f3-5977567528e2",
+      "lean_declaration": "TruthCore.Floor.NormativeReason"
     }
-  ]
+  ],
+  "note": "Senses added with the floor vocabulary (2026-12-14). The resolution text predates them and does not mention them. EXISTENCE_OF_EPISTEMIC_REASONS_THIN_ENCODING_5, EXISTENCE_OF_EPISTEMIC_REASONS_THIN_ENCODING_6 and EXISTENCE_OF_EPISTEMIC_REASONS_THIN_ENCODING_7 are the three layers of an epistemic reason in the floor vocabulary (REASON_4, REASON_5 and REASON_6): being said to have a reason, such a reason that counts in favour of belief, and such a reason whose counting in favour is not reducible to descriptive facts. EXISTENCE_OF_EPISTEMIC_REASONS_THIN_ENCODING_5 is one relation that can fill the open relation of EXISTENCE_OF_EPISTEMIC_REASONS_THIN_ENCODING_4, and `TruthCore.Floor.Adapters.thereAreReasons_iff` is that passage. EXISTENCE_OF_EPISTEMIC_REASONS_THIN_ENCODING_6 is not EXISTENCE_OF_EPISTEMIC_REASONS_THIN_ENCODING_2, which adds a bearing on answering correctly, and EXISTENCE_OF_EPISTEMIC_REASONS_THIN_ENCODING_7 is not EXISTENCE_OF_EPISTEMIC_REASONS_THIN_ENCODING_3, which is independence of preferences and says nothing of reduction. No Lean relation between the older three and these is stated beyond that filling."
 }

@@ -1,0 +1,10 @@
+{
+  "id": "f869cb7d-fa5c-42a4-94b6-8f2ddb6db0c3",
+  "label": "Test what grounds can settle an episode distinction used in favouring",
+  "subject_kind": "argument",
+  "subject_id": "70e6745f-17e1-421f-a9f5-8534605bd8b6",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "3b40009e-1c56-4cce-86ba-1980fd2cb9a7",
+  "note": "For the recipient comparison, agreement on the episode distinction can follow from partial reports alone under a continuity rule. This tests the inference from handling those distinctions to apprehending a candidate."
+}

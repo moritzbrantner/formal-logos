@@ -1,0 +1,13 @@
+{
+  "id": "7b0ab675-5f53-4865-93fc-3ba1de98490d",
+  "label": "Derive the comparative bridge for belief from ordinary attribution and presentation (inference)",
+  "input_statement_ids": [
+    "eaee221f-3b1c-57c6-8817-789c12e71867",
+    "1b74e22c-3e2e-5328-b587-6dc2517f5e3f"
+  ],
+  "output_statement_id": "2c95ab60-8603-4fdf-81a9-618decb036bc",
+  "rule": "Extend each elementary increase to strict monotonicity and test maximality within the pair.",
+  "meaning": "A gain leaves the rival below the winner under every ranking, while the winner stays maximal. Ordinary attribution gives the consideration. Presentation at the same belief supplies the thin `Frame.Reason`. A tie leaves both maximal. The normative force of this calibration is an open application question.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

@@ -1,0 +1,10 @@
+{
+  "id": "e412747b-8a91-4f35-94b0-67ca91dc0ad6",
+  "label": "Test when equal content requires the same range of acts (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "ee70d22f-2bdc-4e89-b508-011a92cec4d7",
+  "rule": "Compare the acts of matching PERFECT_2 roots",
+  "meaning": "Take a perfect root here and a matching root there. Each has all the acts of its own world. Agreement of content gives agreement of the respects in which someone is in act.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

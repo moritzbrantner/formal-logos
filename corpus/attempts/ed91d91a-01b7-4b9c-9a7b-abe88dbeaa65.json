@@ -1,0 +1,65 @@
+{
+  "id": "ed91d91a-01b7-4b9c-9a7b-abe88dbeaa65",
+  "label": "Can the thought itself be in the population of the full description argument?",
+  "date": "2026-12-12",
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "statement_ids": [
+    "56f68b40-9737-59a0-8cac-5610980a1547",
+    "b26c10a0-983d-5a88-aa03-cc601bc1ddc6",
+    "ae24fe9a-123e-4b5c-8ae2-09b520a928e1",
+    "879803d9-3f9b-4c14-a76c-2c3c82823a52",
+    "0436de86-6579-53f2-9ff5-2111ba44ebae",
+    "8626f8a5-9531-5da7-9ebd-f901e74b1129",
+    "b2083b5e-1ae3-4d81-9e5d-762c9fd51d89"
+  ],
+  "summary": "EpisodeGround.original in TruthCore/Results/Causality/EpisodeGround/Applications.lean applies 7dbb9a2b to a joint instance including a represented episode. With the exercise assigned to the secondary cause alone, transfer can fail even with token coverage. When only the universal source causes the exercise, transfer can hold while 879803d9 fails. The restricted rule under coverage, actuality at being and excluded middle would merely restate transfer. Attribution deferred.",
+  "blocker": "Index equality does not settle responsibility for a bearer in a respect. A distinction between sustaining an episode and determining the response is relevant on a reading that asks what determines it. The model fixes no correct interpretation or privileged case set.",
+  "evidence": [
+    "7dbb9a2b-8df0-405d-8203-666bde89962b",
+    "1a018c5c-52e9-426a-9ad4-427809740caf",
+    "3e67ec08-085f-4467-b36e-d99df41e28f1",
+    "c62ad3cd-4b23-4e2f-8a03-3b9ee2f66f6b",
+    "f962ea85-a8a8-4e91-b36e-9a80164c7712"
+  ],
+  "workers": [
+    {
+      "role": "author",
+      "provider": "claude",
+      "model": "claude-opus-5-5",
+      "effort": "high",
+      "date": "2026-12-12"
+    },
+    {
+      "role": "author",
+      "provider": "codex",
+      "model": "gpt-6",
+      "date": "2026-12-12"
+    },
+    {
+      "role": "review",
+      "provider": "claude",
+      "model": "claude-opus-5-5",
+      "effort": "high",
+      "date": "2026-12-12"
+    }
+  ],
+  "current_assessment": {
+    "date": "2026-12-12",
+    "statement_ids": [
+      "56f68b40-9737-59a0-8cac-5610980a1547",
+      "b26c10a0-983d-5a88-aa03-cc601bc1ddc6",
+      "ae24fe9a-123e-4b5c-8ae2-09b520a928e1",
+      "879803d9-3f9b-4c14-a76c-2c3c82823a52"
+    ],
+    "scope": "An existing episode in the population and as a target of causal credit",
+    "assessment": "The thirteen inputs of fc46b7f9 can hold together with a represented episode when supply counts as grounding. Under local bearing, 66697f2b replaces direct correspondence. I grant credit across descriptions of one effect on a reading of production independent of description. This grant adds no independent support. I withhold the extension to all respects. Requiring source credit selects exactly the transfer cases in this family. Admitting the stimulus alone alongside source credit removes the requirement to assent to transfer and to sufficiency of the naming rule under the two accuracy aims.",
+    "next_test": "The response test is complete in 1b4c3612 and cf43e197. The variable input must be accounted for, while enabling remains possible. Reopen for independent evidence of productive contribution. Revisit population only on a challenge to occurrence or classification or an independent exclusion of the witnesses.",
+    "note": "docs/notes/direct-root-supply.md#grounding-an-episode-and-causing-its-exercise",
+    "reviewed_revision": "8a968ba00154e48212327018024728eb66e0963c",
+    "review": "accepted_qualified",
+    "publication": "unpublished",
+    "evidence": "See docs/notes/foundation-comparison-review.md#episode-grounding-and-credit for the local challenge. Lean checked original and localBearing. Registered results passed Comparator and NanoDa. Model assignments are stipulated. The assessment at c1b52dabe is unchanged. See the response variation review at 8a968ba00 for the updated next test.",
+    "supersedes": "Answers the proposed joint compatibility test in f035ec0e. Its assessment of performed doubt remains in force."
+  }
+}

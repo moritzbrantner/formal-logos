@@ -1,0 +1,10 @@
+{
+  "id": "6262dcc2-6a3f-420e-9c80-4d5d055b7609",
+  "label": "Test coverage within the possible exceptions",
+  "subject_kind": "argument",
+  "subject_id": "b87a1eba-450c-41a9-8fa4-762352755581",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "a96fb7a4-e612-4e87-9df9-aee60b13bb3d",
+  "note": "Isolate the additional coverage at the same profile and designated facts."
+}

@@ -1,0 +1,25 @@
+{
+  "id": "e9897534-45b8-4f7d-a14f-ff918e66f040",
+  "label": "Selection under a symmetry of the ranking with a further input",
+  "argument_id": "88312197-0d0d-49da-bd01-c88a341011a3",
+  "challenge_module": "TruthCore.Results.Explanation.ValueSelection.Inputs.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.ValueSelection.Inputs.Solution",
+  "theorem": "TruthCore.Results.Explanation.ValueSelection.Inputs.inputCertificate",
+  "comparator_config": "results/e9897534-45b8-4f7d-a14f-ff918e66f040/comparator.json",
+  "status": "solution-present",
+  "description": "The distribution of selected candidates can respect every symmetry and give mass greater than zero to exactly the maximal candidates while exclusive realization fails invariance. In the model with the bare value foundation the same ranking applies to both profiles. Neither input alone selects a population under DETERMINATION_2. Both together select it. No invariant level fixes the pair.",
+  "research_comparisons": [
+    {
+      "target_statement_id": "b19ffd92-01bd-5c0b-9643-e7407137ea5e",
+      "rival_statement_id": "8828e960-a161-497d-b5ae-3e6d8608687e",
+      "sense_definition_id": "2dc3724c-be79-4811-bd7a-3dd559ea4d44",
+      "outcome": "model-witnessed",
+      "conditions": "Equal lower sets, exclusive realization, realization by an equivariant selector and a uniform distribution on the input pairs. The distribution of realized candidates respects the ranking symmetries.",
+      "scope": "Four worlds with universal access. The two individuals count as concrete by stipulation. The two maximal candidates have disjoint populations.",
+      "coverage": "The complete input table of the finite model. No claim about every value account.",
+      "exclusivity": "The two populations are alternative outcomes in this model.",
+      "witness": "Pair.table satisfies BareValueFoundationAt at (false, false). The individual present there is absent at (false, true) because the realized candidate changes from c to d. Each candidate has the same members at every world.",
+      "next_step": "Find a reason to admit or reject the supplied inputs for both interpretations of the selection."
+    }
+  ]
+}

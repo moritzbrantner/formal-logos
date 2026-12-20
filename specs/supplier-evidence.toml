@@ -1,0 +1,98 @@
+[batch]
+vocab = "TruthCore.Causality.SupplierEvidence"
+results = "TruthCore.Results.Causality.SupplierEvidence"
+
+[[statement]]
+id = "Outputs of suppliers at esse depend only on inputs within their ancestry"
+lean = "LocalOutputs"
+definitions = ["6067f961-a2ad-4918-8ffa-feaddb829447", "211a6432-8b8f-53ed-85e3-75173bb15b24", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72", "8163859b-95b3-4dd2-8a69-541bd332f32f", "f64856c0-6d2c-5c5d-97ef-9895039d8c27", "1dff2d68-1348-5e7e-8ee7-248af63c8c53", "822c9912-2313-584b-b2b7-77031da20107", "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168"]
+disambiguations = ["1aef8986-ed29-564f-9803-d812d2ff63e1", "54f33165-05df-5205-807a-04154b5fd6ad", "34ddfede-ff4d-59ad-9882-4bcb490df9bb", "4b02d34a-9226-5009-9ac2-3b52f4222b21", "a375e21b-420a-5ee5-9e64-c816eacd74d4"]
+paraphrase = "For each edge y to x at esse, assignments agreeing on y and all its ancestors give y the same output for x."
+
+[[statement]]
+id = "The filtered range of supplier outputs at esse agrees with the report"
+lean = "Coverage"
+definitions = ["bf049b7c-fbc6-402a-9c97-26020282dea1", "211a6432-8b8f-53ed-85e3-75173bb15b24", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72", "8163859b-95b3-4dd2-8a69-541bd332f32f", "f64856c0-6d2c-5c5d-97ef-9895039d8c27", "1dff2d68-1348-5e7e-8ee7-248af63c8c53", "822c9912-2313-584b-b2b7-77031da20107", "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168"]
+disambiguations = ["1aef8986-ed29-564f-9803-d812d2ff63e1", "54f33165-05df-5205-807a-04154b5fd6ad", "34ddfede-ff4d-59ad-9882-4bcb490df9bb", "4b02d34a-9226-5009-9ac2-3b52f4222b21", "a375e21b-420a-5ee5-9e64-c816eacd74d4"]
+paraphrase = "For each ordered pair of distinct suppliers of the same bearer at esse, the report equals the paired range over all input assignments restricted to the specified filter. The filter and report can vary by recipient and pair."
+
+[[statement]]
+id = "Every distinct pair of suppliers of one esse has a missing combination"
+lean = "MissingPairs"
+definitions = ["4758a11d-2daf-446e-89d5-cf2053928cbb", "211a6432-8b8f-53ed-85e3-75173bb15b24", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72", "8163859b-95b3-4dd2-8a69-541bd332f32f", "f64856c0-6d2c-5c5d-97ef-9895039d8c27", "1dff2d68-1348-5e7e-8ee7-248af63c8c53", "822c9912-2313-584b-b2b7-77031da20107", "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168"]
+disambiguations = ["1aef8986-ed29-564f-9803-d812d2ff63e1", "54f33165-05df-5205-807a-04154b5fd6ad", "34ddfede-ff4d-59ad-9882-4bcb490df9bb", "4b02d34a-9226-5009-9ac2-3b52f4222b21", "a375e21b-420a-5ee5-9e64-c816eacd74d4"]
+paraphrase = "For each ordered pair of distinct suppliers of the same bearer at esse, the first output of one reported pair and the second output of another give a pair that the filter would retain but the report lacks."
+
+[[statement]]
+id = "Which supplier tables at esse fit a given report"
+lean = "Control.Comparison"
+definitions = ["6067f961-a2ad-4918-8ffa-feaddb829447", "bf049b7c-fbc6-402a-9c97-26020282dea1", "4758a11d-2daf-446e-89d5-cf2053928cbb", "c90b1f43-e561-4ee7-9ae6-392bde9a162f", "a2a8de58-42e0-5481-b7fb-848ae8602036", "ad844320-77ce-5786-96d7-4b02f874269d", "211a6432-8b8f-53ed-85e3-75173bb15b24", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72", "8163859b-95b3-4dd2-8a69-541bd332f32f", "a0a9e610-979f-476d-834e-7616343d4863", "f64856c0-6d2c-5c5d-97ef-9895039d8c27", "1dff2d68-1348-5e7e-8ee7-248af63c8c53", "822c9912-2313-584b-b2b7-77031da20107", "6a2a5507-835e-455e-a239-bdc97de69f96", "5766de66-8a37-5b04-aa65-9eec53319f50", "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168"]
+disambiguations = ["00e0d443-eb39-56a3-9179-9c8852ca4a2b", "1aef8986-ed29-564f-9803-d812d2ff63e1", "54f33165-05df-5205-807a-04154b5fd6ad", "34ddfede-ff4d-59ad-9882-4bcb490df9bb", "4b02d34a-9226-5009-9ac2-3b52f4222b21", "a375e21b-420a-5ee5-9e64-c816eacd74d4"]
+paraphrase = "The same two roles supply the recipient in the standing and plural tables at esse. Joining holds in the standing table. It fails in the plural table where a maximum leaves a bearer to another supplier and the rule that every maximum causes the esse of every other bearer fails. For any filter and nonempty report within it, the standing table can fit the report. The plural table can fit it exactly when there is no gap, in particular whenever either reported output has at most one value."
+
+[[statement]]
+id = "The same matches leave both tables or just the standing table according to the filter"
+lean = "Control.Shift"
+definitions = ["6067f961-a2ad-4918-8ffa-feaddb829447", "bf049b7c-fbc6-402a-9c97-26020282dea1", "c90b1f43-e561-4ee7-9ae6-392bde9a162f", "211a6432-8b8f-53ed-85e3-75173bb15b24", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72", "8163859b-95b3-4dd2-8a69-541bd332f32f", "f64856c0-6d2c-5c5d-97ef-9895039d8c27", "1dff2d68-1348-5e7e-8ee7-248af63c8c53", "822c9912-2313-584b-b2b7-77031da20107", "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168"]
+disambiguations = ["1aef8986-ed29-564f-9803-d812d2ff63e1", "54f33165-05df-5205-807a-04154b5fd6ad", "34ddfede-ff4d-59ad-9882-4bcb490df9bb", "4b02d34a-9226-5009-9ac2-3b52f4222b21", "a375e21b-420a-5ee5-9e64-c816eacd74d4"]
+paraphrase = "For the report consisting of the two equal Boolean pairs, both tables can fit if the filter keeps only equal pairs. Only the standing table can fit if the filter keeps every pair."
+
+[[argument]]
+id = "Joining of suppliers at esse from missing combinations"
+theorem = "joining"
+premises = ["Outputs of suppliers at esse depend only on inputs within their ancestry", "The filtered range of supplier outputs at esse agrees with the report", "Every distinct pair of suppliers of one esse has a missing combination"]
+conclusion = "9cd1588d-4416-439e-ac0c-190d46e6b753"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Combine inputs on disjoint sets of ancestors"
+meaning = "For a distinct pair supplying the same bearer, disjoint ancestry permits retaining the inputs of the first supplier and its ancestors from one assignment and the rest from another. Local outputs then realize the missing pair. The filter would retain it, contrary to the exact report. Equal suppliers already join."
+description = "For a distinct pair supplying the same bearer, disjoint ancestry permits retaining the inputs of the first supplier and its ancestors from one assignment and the rest from another. Local outputs then realize the missing pair. The filter would retain it, contrary to the exact report. Equal suppliers already join. See docs/notes/supplier-evidence.md."
+
+[[argument]]
+id = "Compare common ancestry and plural supply at esse by reported outputs"
+theorem = "comparison"
+premises = []
+conclusion = "Which supplier tables at esse fit a given report"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Test recombination in the identified set"
+meaning = "The standing and plural tables differ on joining. For any nonempty report within the filter, one shared input can give every reported pair in the standing table. Separate inputs in the plural table give a fit exactly when all pairs of reported outputs retained by the filter are present. A fixed value on either side suffices for a plural fit."
+description = "The standing and plural tables differ on joining. For any nonempty report within the filter, one shared input can give every reported pair in the standing table. Separate inputs in the plural table give a fit exactly when all pairs of reported outputs retained by the filter are present. A fixed value on either side suffices for a plural fit. See docs/notes/supplier-evidence.md."
+
+[[argument.research_comparisons]]
+target_statement_id = "9cd1588d-4416-439e-ac0c-190d46e6b753"
+rival_statement_id = "30f355a4-f4c4-4972-a788-022278442d13"
+sense_definition_id = "8163859b-95b3-4dd2-8a69-541bd332f32f"
+outcome = "model-witnessed"
+conditions = "Local outputs with all assignments of inputs and a specified filter. The report is nonempty and within the filter."
+scope = "The two named suppliers of the same recipient at esse in the standing and plural profiles."
+coverage = "All such reports on those two profiles only."
+exclusivity = "The graphs disagree on joining. A report can fit both."
+witness = "Control.Comparison with the standing and plural profiles and input values drawn from the reported pairs."
+next_step = "Justify locality at esse and coverage of the full range after selection."
+
+[[relation]]
+id = "Test joining by Compare common ancestry and plural supply at esse by reported outputs"
+subject_kind = "argument"
+subject_id = "Compare common ancestry and plural supply at esse by reported outputs"
+predicate = "tests"
+object_kind = "statement"
+object_id = "9cd1588d-4416-439e-ac0c-190d46e6b753"
+note = "The report can distinguish joining from the plural rival on these tables."
+
+[[argument]]
+id = "Compare reporting all pairs with reporting matches alone"
+theorem = "shift"
+premises = []
+conclusion = "The same matches leave both tables or just the standing table according to the filter"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Change the filter for the same two matches"
+meaning = "Both tables fit the two equal Boolean pairs under selection for equality. The standing table alone fits the same report when every pair would be retained."
+description = "Both tables fit the two equal Boolean pairs under selection for equality. The standing table alone fits the same report when every pair would be retained. See docs/notes/supplier-evidence.md."
+
+[[relation]]
+id = "Test joining by Compare reporting all pairs with reporting matches alone"
+subject_kind = "argument"
+subject_id = "Compare reporting all pairs with reporting matches alone"
+predicate = "tests"
+object_kind = "statement"
+object_id = "9cd1588d-4416-439e-ac0c-190d46e6b753"
+note = "A filter keeping only matches removes the distinction between the tables on this report."

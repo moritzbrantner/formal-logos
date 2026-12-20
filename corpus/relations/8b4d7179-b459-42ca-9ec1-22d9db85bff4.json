@@ -1,0 +1,10 @@
+{
+  "id": "8b4d7179-b459-42ca-9ec1-22d9db85bff4",
+  "label": "Test the converse given stability and uniqueness",
+  "subject_kind": "argument",
+  "subject_id": "aa65fa74-f3f2-4035-8af3-26e1de499be4",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "d516423a-662c-4d37-b3b6-92d4635b787c",
+  "note": "Compare the conditions for the actual root to exist at every accessible world."
+}

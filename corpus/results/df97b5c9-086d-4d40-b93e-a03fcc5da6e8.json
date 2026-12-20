@@ -1,0 +1,11 @@
+{
+  "id": "df97b5c9-086d-4d40-b93e-a03fcc5da6e8",
+  "label": "Test a first component with priority of all proper parts in the fusion model",
+  "argument_id": "d5e3d3f9-c352-48ef-9c72-df3cea4bed75",
+  "challenge_module": "TruthCore.Results.Causality.ComponentDependence.Challenge",
+  "solution_module": "TruthCore.Results.Causality.ComponentDependence.Solution",
+  "theorem": "TruthCore.Results.Causality.ComponentDependence.repair",
+  "comparator_config": "results/df97b5c9-086d-4d40-b93e-a03fcc5da6e8/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation. Attribution deferred. See docs/notes/component-dependence.md."
+}

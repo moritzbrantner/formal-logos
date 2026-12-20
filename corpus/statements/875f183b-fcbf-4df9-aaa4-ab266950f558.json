@@ -1,0 +1,29 @@
+{
+  "id": "875f183b-fcbf-4df9-aaa4-ab266950f558",
+  "label": "An accessible world with only finitely many of the actual roots present",
+  "paraphrase": "Analyst formulation. At some accessible world only finitely many individuals that are concrete roots here exist there. Other concrete individuals can exist there and the set of actual roots there may be empty.",
+  "lean_declaration": "TruthCore.Causality.RootPanel.Sparse",
+  "definition_ids": [
+    "84199f30-f2b2-4129-8dfb-4396989c4e83",
+    "5722df5d-e9f6-439b-b89b-c0561a1d01c1",
+    "cdbbae1a-5cce-4367-b6b4-d135135a2ecd",
+    "f8948e28-b13a-5244-95f1-41a05cd4fff2",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "1b8baf77-84fa-5513-a138-7fa14840dd87",
+    "ba85645e-b933-5a7f-a648-b527dea115fa",
+    "a1b2e330-388f-4120-bc5c-969642317792",
+    "52352824-6be9-53c6-83d4-82fed9a08cbb",
+    "6f1b9a55-01d5-5894-95fc-f067077e2bda",
+    "e1ff44df-ed97-5990-8424-1abd720f23ea"
+  ],
+  "disambiguation_ids": [
+    "623ddbf6-9683-5361-bae4-e348a00ec680",
+    "6e92c6e3-edf0-5d7e-b2b3-788b24b8b768",
+    "c529e8d3-43e3-53a8-a82f-3955e9815265",
+    "6f1d1395-7c1d-5bd5-a45d-03380857aed6",
+    "83264cf5-01fe-52fc-9a00-eeb024f6496e",
+    "e0c88ff5-5878-5ab9-ac83-bb9314ed6dc0",
+    "7507d645-874d-5434-add8-2f49c2801d36"
+  ]
+}

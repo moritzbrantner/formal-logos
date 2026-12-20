@@ -1,0 +1,35 @@
+{
+  "id": "beafac77-b39a-4f0c-8b5d-47ec1191a8d6",
+  "label": "Some REASON_4, from some REASON_5 (floor vocabulary)",
+  "premise_statement_ids": [
+    "74648dc0-95bc-4bcb-97a7-76ba2c6afcee"
+  ],
+  "conclusion_statement_id": "fb8104e1-cd52-4b3c-a474-00c8c19d5b06",
+  "inference_ids": [
+    "22a5a949-e819-4668-a6fe-ebba29538bd7"
+  ],
+  "meaning": "REASON_5 is defined as REASON_4 together with FAVOURS_1, so a witness of the premise is a witness of the conclusion. A projection from the stronger statement to the weaker; it supports neither. Where a sense bridge is listed on this argument, it records this projection and nothing more: the projection holds by the definition and is no further relation between the senses.",
+  "definition_ids": [
+    "115ca31b-be99-4fd3-a948-fdd89a2a6cdf",
+    "2cbd4deb-1c38-49db-8031-b07c33b4962a",
+    "8b6fd474-5a88-43bc-b9cd-3adc19dbe65f"
+  ],
+  "disambiguation_ids": [
+    "339c6bf8-37f1-5d5e-9f26-3258957443cc",
+    "a61d3807-50e9-595e-9011-9123fd606a4b"
+  ],
+  "sense_bridges": [
+    {
+      "term": "REASON",
+      "from": "90a6e0a9-6ee8-4bf8-82b4-1610868b1ead",
+      "to": "7b0d5ea5-bfae-4bce-b78c-12a1fef60113",
+      "statement_id": "74648dc0-95bc-4bcb-97a7-76ba2c6afcee"
+    },
+    {
+      "term": "EXISTENCE_OF_EPISTEMIC_REASONS_THIN_ENCODING",
+      "from": "dec49ebd-07c5-4e73-8528-7d753222c6ec",
+      "to": "a555fbb4-da5f-4e5e-a159-db1f45771a87",
+      "statement_id": "74648dc0-95bc-4bcb-97a7-76ba2c6afcee"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "a0a4c837-de09-4001-86ea-362c12eab70c",
+  "label": "Exact identity condition for a uniform description inference from an actual root in Lean (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "aba24471-3218-4f49-8f61-80d733083412",
+  "rule": "Check the uniform implication or its test family",
+  "meaning": "On each fixed domain the description inference for all one world and one respect interpretations with the seven other premises holds exactly when identity is stable. Test with actuality defined by double negation of equality.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

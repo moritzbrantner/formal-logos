@@ -1,0 +1,10 @@
+{
+  "id": "60bc85d6-0fdb-4324-b0f8-b597be854a4b",
+  "label": "Test assent to causation by every maximum at esse",
+  "subject_kind": "argument",
+  "subject_id": "61bd681f-c0b6-4225-939f-832ad1687e02",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "da09703b-0b1e-5dca-9dd7-6c0c8d1610d7",
+  "note": "An immediate source need not cause the recipient in the assigned grades."
+}

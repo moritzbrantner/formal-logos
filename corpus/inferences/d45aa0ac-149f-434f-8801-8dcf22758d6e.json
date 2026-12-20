@@ -1,0 +1,10 @@
+{
+  "id": "d45aa0ac-149f-434f-8801-8dcf22758d6e",
+  "label": "Test changes in the acts of disjoint roots (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "8251a437-0c0b-4750-ae35-875402d40f34",
+  "rule": "Keep the populations disjoint and vary one act",
+  "meaning": "Both roots have esse. Compare the case where both have a further act with the case where only the first has it.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

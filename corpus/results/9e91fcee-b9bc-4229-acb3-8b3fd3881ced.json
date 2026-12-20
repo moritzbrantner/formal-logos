@@ -1,0 +1,11 @@
+{
+  "id": "9e91fcee-b9bc-4229-acb3-8b3fd3881ced",
+  "label": "Test both conditions on the topology with the same located regress",
+  "argument_id": "008e433e-208a-4760-b0b7-e3b2887fd009",
+  "challenge_module": "TruthCore.Results.Causality.CompactAncestry.Challenge",
+  "solution_module": "TruthCore.Results.Causality.CompactAncestry.Solution",
+  "theorem": "TruthCore.Results.Causality.CompactAncestry.successorTest",
+  "comparator_config": "results/9e91fcee-b9bc-4229-acb3-8b3fd3881ced/comparator.json",
+  "status": "solution-present",
+  "description": "This tests the two omissions against a rival that retains coverage. See docs/notes/compact-ancestry.md."
+}

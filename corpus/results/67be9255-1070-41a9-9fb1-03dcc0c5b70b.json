@@ -1,0 +1,11 @@
+{
+  "id": "67be9255-1070-41a9-9fb1-03dcc0c5b70b",
+  "label": "Attribution to the CAUSE_2 of a token through loss of the response",
+  "argument_id": "8a638867-191f-4833-9075-677fa9c577cd",
+  "challenge_module": "TruthCore.Results.Causality.ResponseVariation.Challenge",
+  "solution_module": "TruthCore.Results.Causality.ResponseVariation.Solution",
+  "theorem": "TruthCore.Results.Causality.ResponseVariation.credit",
+  "comparator_config": "results/67be9255-1070-41a9-9fb1-03dcc0c5b70b/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation. Attribution deferred. See docs/notes/response-variation.md."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "58242285-add2-448f-af0f-7a2ad2928b30",
+  "label": "A grounding path at esse supplies a ground of the effect",
+  "argument_id": "8fc3fd68-0fed-4699-8901-3c2586040587",
+  "challenge_module": "TruthCore.Results.Causality.EpisodeGround.Challenge",
+  "solution_module": "TruthCore.Results.Causality.EpisodeGround.Solution",
+  "theorem": "TruthCore.Results.Causality.EpisodeGround.grounded",
+  "comparator_config": "results/58242285-add2-448f-af0f-7a2ad2928b30/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation. Attribution deferred. See docs/notes/direct-root-supply.md."
+}

@@ -1,0 +1,27 @@
+{
+  "id": "8978549c-8a8b-4ca5-821a-a16a71ece10f",
+  "label": "A contingent ground of a necessary concretum with and without a necessary actual root",
+  "paraphrase": "Analyst controls. Both profiles satisfy the six premises of the producer argument at world false, including existence coherence and factivity throughout. Actual concrete grounding at false is well-founded. Support for necessary concreta is actually covered, yet a contingent concretum supports a necessary one. In the first profile the path premise and the necessary actual root conclusion hold. In the second one extra ground defeats both. Only the formal interpretations are tested.",
+  "lean_declaration": "TruthCore.Explanation.ProducerRoot.PathControls",
+  "definition_ids": [
+    "a1b2e330-388f-4120-bc5c-969642317792",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
+    "52352824-6be9-53c6-83d4-82fed9a08cbb",
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "179d4557-bda1-59c4-938a-b91e9974a27f",
+    "070437c5-bd65-46e9-958a-c6a2be5c0a0d",
+    "0671e02a-85d8-4a82-b733-898e4addd3c7",
+    "5cf6b4b5-5189-4ff2-9fcb-57d7a0414323",
+    "211a6432-8b8f-53ed-85e3-75173bb15b24",
+    "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",
+    "7266f604-f0bc-4aac-89b9-0f4cc7be5f33",
+    "58fee8ed-9b44-5399-95c8-5d239bea898d",
+    "47033c70-0aca-565d-9473-8399577fea54",
+    "9146789d-5b36-572f-baa1-7eef28967793"
+  ],
+  "disambiguation_ids": [
+    "623ddbf6-9683-5361-bae4-e348a00ec680"
+  ]
+}

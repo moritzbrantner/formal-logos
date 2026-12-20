@@ -1,0 +1,11 @@
+{
+  "id": "8fca5db0-1a48-432b-9762-2a60022c5c0f",
+  "label": "Test the comparative norm with two admissible priorities",
+  "argument_id": "c13ced6f-4102-4e55-870e-fbee9d279ccf",
+  "challenge_module": "TruthCore.Results.Logic.FoundationPreference.Challenge",
+  "solution_module": "TruthCore.Results.Logic.FoundationPreference.Solution",
+  "theorem": "TruthCore.Results.Logic.FoundationPreference.sensitivity",
+  "comparator_config": "results/8fca5db0-1a48-432b-9762-2a60022c5c0f/comparator.json",
+  "status": "solution-present",
+  "description": "The two orders give opposite answers to a gain in settled questions with a loss of support. Both retain the entire profile for ties. The second application varies the support input, admitted orders and attribution table together. The representations demonstrate consistency and sensitivity, with no endorsement of either order."
+}

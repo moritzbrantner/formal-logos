@@ -1,0 +1,13 @@
+{
+  "id": "01edb61f-9ce7-4fef-80da-b533090ea737",
+  "label": "Chains of singleton requirements",
+  "term": "Chains of singleton requirements",
+  "definition": "A step from x to y means x triggers a menu containing y alone. A chain of zero or more such steps relates its endpoints by `Forces`. Directedness of a menu means that for any two members there is a member reachable from both by such finite chains.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Modal.PopulationRequirements.Forces",
+  "definition_ids": [
+    "f8ca1285-2747-42b6-82c8-a8d9f6d29ab6",
+    "e1ff44df-ed97-5990-8424-1abd720f23ea"
+  ],
+  "note": "Analyst formulation. See docs/notes/population-requirements.md."
+}

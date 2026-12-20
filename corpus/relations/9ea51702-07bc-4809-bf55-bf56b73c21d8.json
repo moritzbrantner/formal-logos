@@ -1,0 +1,10 @@
+{
+  "id": "9ea51702-07bc-4809-bf55-bf56b73c21d8",
+  "label": "Test whether excluding another channel entails a LIMITING_PRINCIPLE_2",
+  "subject_kind": "argument",
+  "subject_id": "43b075ca-1619-4947-8256-03f2719f1f97",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "4ff76ab8-bd4e-4a22-9cff-5f2d854697d6",
+  "note": "Exclusive outputs block adding a channel while the bearer has no represented limiting principle."
+}

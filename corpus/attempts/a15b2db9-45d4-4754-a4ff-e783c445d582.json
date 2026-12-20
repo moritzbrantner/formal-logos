@@ -1,0 +1,27 @@
+{
+  "id": "a15b2db9-45d4-4754-a4ff-e783c445d582",
+  "label": "Reasons for existence and the scope of the cause of esse on the same four roles",
+  "date": "2026-12-11",
+  "statement_ids": [
+    "440220ff-7945-4fcc-9efc-077412b1128e",
+    "da3facd6-008e-5e76-92fa-677350c2dfdb",
+    "8626f8a5-9531-5da7-9ebd-f901e74b1129",
+    "e0aeab20-95e9-546b-83a1-a947e8fda342",
+    "9fbbce8d-452b-4321-851c-166f1d21dceb"
+  ],
+  "kind": "countermodel",
+  "outcome": "succeeded",
+  "summary": "The earlier model with all individuals necessary cannot supply a contingent recipient. Keep the two causal tables and compare them on a new profile in which the recipient is absent at one accessible world. The inputs of the producer argument and actual coverage hold with either table. The concurrent table admits the full classical attributes at one necessary actual root in the assigned signature. In the other table a distinct producer causes skill in the other individuals and no individual causes every perfection of the others. See docs/notes/producer-transfer.md.",
+  "evidence": [
+    "b6870c22-a5a4-4332-9984-af11e3210db7"
+  ],
+  "blocker": "The test leaves the interpretation of the supplied reasons open. To distinguish the accounts, show whether giving esse to a producer makes the source a cause of the particular skill of the recipient. The name and attribute fields of the signature are assignments.",
+  "workers": [
+    {
+      "role": "author",
+      "provider": "codex",
+      "model": "gpt-6",
+      "date": "2026-12-11"
+    }
+  ]
+}

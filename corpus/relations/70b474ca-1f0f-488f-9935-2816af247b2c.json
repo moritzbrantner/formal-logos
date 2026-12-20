@@ -1,0 +1,10 @@
+{
+  "id": "70b474ca-1f0f-488f-9935-2816af247b2c",
+  "label": "Check access to the whole program comparison through finite responses",
+  "subject_kind": "argument",
+  "subject_id": "35ab59a6-f3a0-4bc2-9444-79908d8f4e5c",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "d1aba851-6b4c-4ed7-8c9e-130abdfc3c09",
+  "note": "Test the scope of the match needed to transfer a content under the computational criterion."
+}

@@ -1,0 +1,14 @@
+{
+  "id": "b1d43ba2-1cb5-42f3-bd9a-8bbabb2301ed",
+  "label": "Compactness of the actual concrete population",
+  "term": "compact actual concrete population",
+  "definition": "Every cover of the set of actual concrete individuals at the selected world by members of the supplied family T of open sets contains a finite cover of the same population. This is the Mathlib predicate IsCompact.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.CompactAncestry.CompactPopulation",
+  "definition_ids": [
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "ba85645e-b933-5a7f-a648-b527dea115fa"
+  ],
+  "note": "Analyst formulation. The family of open sets is a parameter. Its application and the condition at the selected world remain open. See docs/notes/compact-ancestry.md. The criterion is the supplied classifier of the profile at all worlds."
+}

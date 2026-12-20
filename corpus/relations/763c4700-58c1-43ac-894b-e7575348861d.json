@@ -1,0 +1,10 @@
+{
+  "id": "763c4700-58c1-43ac-894b-e7575348861d",
+  "label": "Test the requirement of a shared ancestor for two suppliers at esse",
+  "subject_kind": "argument",
+  "subject_id": "ee9e6a62-7c21-491e-804f-1db6a567b6a0",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "da09703b-0b1e-5dca-9dd7-6c0c8d1610d7",
+  "note": "The rival requires independent supply of one effect under the remaining conditions."
+}

@@ -1,0 +1,28 @@
+{
+  "id": "58837fbd-36a2-40b1-b538-16fa8e3a2c34",
+  "label": "Restriction to esse leaves no further independent input to reach",
+  "premise_statement_ids": [
+    "eeee8e40-1cd6-4ac9-ba39-e6164215a78d"
+  ],
+  "conclusion_statement_id": "66233964-3bab-4b1d-92fc-eb8b98bdc92c",
+  "inference_ids": [
+    "0bd553dc-dcf1-4d1d-9389-8ad3ea3eeb97"
+  ],
+  "meaning": "The entry would have to be at esse and outside esse. The demand on the giver therefore holds with no such inputs.",
+  "definition_ids": [
+    "7b20df90-a3d9-41c7-be8b-1d2beb5b995a",
+    "8163859b-95b3-4dd2-8a69-541bd332f32f",
+    "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
+    "211a6432-8b8f-53ed-85e3-75173bb15b24",
+    "c9d479bb-308a-5a2b-9755-ddc0170d4e35",
+    "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",
+    "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8",
+    "d9aa3415-506e-40ef-bb8b-5e6d1c6ad892"
+  ],
+  "disambiguation_ids": [
+    "00e0d443-eb39-56a3-9179-9c8852ca4a2b"
+  ],
+  "strong_version_needed": {
+    "eeee8e40-1cd6-4ac9-ba39-e6164215a78d": "This direction registers the strength comparison."
+  }
+}

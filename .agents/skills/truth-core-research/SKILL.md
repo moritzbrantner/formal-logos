@@ -9,6 +9,11 @@ Use the [systematic corpus loop](../../../docs/systematic-corpus-loop.md) as the
 
 Follow [Research continuation and stopping](../../../AGENTS.md#research-continuation-and-stopping). A bounded assignment fixes question and ownership, not a token, time or depth budget. Continue relevant research across PR checkpoints. A surviving rival prompts investigation of its further commitments and subarguments. Report resolved or stalled branches with persisted evidence and precise obstacles; the master owns reassessment and allocation. Do not invent a result to avoid an honest dead-end report. Broader scope changes belong to the coordinator.
 
+Start with the [assignment check](../../../docs/systematic-corpus-loop.md#check-the-assignment-before-starting).
+Check the proposed change against the closest existing proof and the
+strongest surviving rival before building. Use the [return to the parent](../../../docs/systematic-corpus-loop.md#when-the-parent-question-has-been-answered)
+in your handoff, including a mistaken or already answered assignment.
+
 Apply **logic first, attribution when selected** as the standing default
 ([AGENTS.md](../../../AGENTS.md#logic-first-attribution-when-selected), which governs). The canonical loop
 selects between logic, interpretation and warrant questions. Work from available

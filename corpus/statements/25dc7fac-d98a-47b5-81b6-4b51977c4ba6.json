@@ -1,0 +1,23 @@
+{
+  "id": "25dc7fac-d98a-47b5-81b6-4b51977c4ba6",
+  "label": "A shared individual admitting descent at each accessible world",
+  "paraphrase": "Analyst premise. For each accessible world v some actual concrete individual exists at v and satisfies Acc for the relation of actual concrete grounds at w. The individual may vary with v.",
+  "lean_declaration": "TruthCore.Causality.RetainedGround.SharedStart",
+  "definition_ids": [
+    "29b4b04f-8051-42b2-b663-c07eb5cbba45",
+    "97307656-2977-42e1-9a41-d00307753c0d",
+    "1620ba7e-edb9-56c4-bd02-3ece55903b1c",
+    "c57e2682-08e6-527e-950f-0fa0a7ff11ef",
+    "a1b2e330-388f-4120-bc5c-969642317792",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "58fee8ed-9b44-5399-95c8-5d239bea898d"
+  ],
+  "disambiguation_ids": [
+    "623ddbf6-9683-5361-bae4-e348a00ec680",
+    "6e92c6e3-edf0-5d7e-b2b3-788b24b8b768",
+    "c529e8d3-43e3-53a8-a82f-3955e9815265",
+    "6f1d1395-7c1d-5bd5-a45d-03380857aed6",
+    "dba7b1de-f3a0-57af-9af9-b2a4da3136fa"
+  ]
+}

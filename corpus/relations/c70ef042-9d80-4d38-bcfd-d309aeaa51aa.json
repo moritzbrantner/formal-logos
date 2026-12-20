@@ -1,0 +1,10 @@
+{
+  "id": "c70ef042-9d80-4d38-bcfd-d309aeaa51aa",
+  "label": "Determine when evidence for ancestry carries to the existence question",
+  "subject_kind": "argument",
+  "subject_id": "4598c959-e1b3-46bb-85db-431b9a29b598",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "a96fb7a4-e612-4e87-9df9-aee60b13bb3d",
+  "note": "Take the prior and posterior of the same ancestry event on both sides of the comparison."
+}

@@ -1,0 +1,75 @@
+# Analyst formulations for #143. Attribution deferred.
+[batch]
+vocab = "TruthCore.Explanation.ContributionDescent"
+results = "TruthCore.Results.Explanation.ContributionDescent"
+
+[[statement]]
+id = "e3912d37-19c6-435e-a352-c7c638da4168"
+label = "If any existence fact is contingent, one has true earlier facts and inclusion in every solution"
+lean = "DeterminationAt"
+definitions = ["fe4b7da0-cbd6-5d1f-b589-953f9def12b7", "179d4557-bda1-59c4-938a-b91e9974a27f", "070437c5-bd65-46e9-958a-c6a2be5c0a0d", "0671e02a-85d8-4a82-b733-898e4addd3c7", "f1457903-8e70-48ec-8263-c5d36a0e740d", "1dff2d68-1348-5e7e-8ee7-248af63c8c53", "beb654a7-e204-5f4c-a7b4-45e886ba7109"]
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680"]
+paraphrase = "OPEN analyst premise. There is an arrow from y to x exactly when a nonempty path of reasons at w goes from the existence fact of y to that of x and either y is concrete or the existence fact of y is contingent. A source has no incoming arrow. A set of individuals is a solution if and only if it contains exactly the sources and those individuals with an incoming arrow from a member of the set. If any existence fact is contingent at w, then for some such fact every earlier existence fact is true at w and the individual belongs to every solution. Earlier means linked by a nonempty path of reasons to that fact, without the restriction on arrows."
+
+[[statement]]
+id = "Transmission from sources on two infinite chains of reasons for existence"
+lean = "ContributionControls"
+definitions = ["fe4b7da0-cbd6-5d1f-b589-953f9def12b7", "179d4557-bda1-59c4-938a-b91e9974a27f", "070437c5-bd65-46e9-958a-c6a2be5c0a0d", "0671e02a-85d8-4a82-b733-898e4addd3c7", "f1457903-8e70-48ec-8263-c5d36a0e740d", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "38b92bb6-33ae-5817-85c6-b5a1afa63bd1", "e8523a80-d3e5-4c00-a168-63ad37471b27", "a1b2e330-388f-4120-bc5c-969642317792", "52352824-6be9-53c6-83d4-82fed9a08cbb", "1b8baf77-84fa-5513-a138-7fa14840dd87", "e1ff44df-ed97-5990-8424-1abd720f23ea", "baddf770-36bf-542f-bb3c-2297342d5452", "1dff2d68-1348-5e7e-8ee7-248af63c8c53", "ea2b66f0-516d-53f5-99fa-098ee4a7138a"]
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680", "7507d645-874d-5434-add8-2f49c2801d36"]
+paraphrase = "Analyst tests. For any graph, inclusion in every solution of the transmission equation with inputs at the sources is equivalent to a finite path from a source, allowing length zero. In both profiles at world false, reasons are factive, existence facts agree with existence everywhere, a contingent existence fact holds and both ancestry and the support path premise hold. In the first profile 0 grounds 1. The contingent existence fact of 2 has a regress through the existence facts of successive individuals. The requirement on solutions and earlier truths holds, local descent fails and there is a necessary actual root. In the second profile each contingent existence fact has a reason whose truth guarantees its truth across accessible worlds. No necessary concrete individual exists. For each k, with input at k alone, n belongs to every solution exactly when n ≤ k. With inputs at the sources both the empty set and the whole set are solutions and the requirement on solutions and earlier truths fails."
+
+[[argument]]
+id = "Local descent gives inclusion in every solution of the transmission rule"
+theorem = "ofLocal"
+premises = ["9429cd6e-f55c-4acf-98a7-b6606d3584cb"]
+conclusion = "e3912d37-19c6-435e-a352-c7c638da4168"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Restrict paths among existence facts to eligible predecessors."
+meaning = "At the contingent starting fact of local descent, if any, the restricted order admits a path from a source. The transmission equation puts this source and each successive individual on the path into every solution. Keep the same truth requirement for all earlier existence facts."
+
+[[argument]]
+id = "Necessary concrete existence by transmission from sources"
+theorem = "necessaryConcrete"
+premises = ["dfee0762-9fc0-401b-bdec-11e74a3763d6", "e3912d37-19c6-435e-a352-c7c638da4168", "a96fb7a4-e612-4e87-9df9-aee60b13bb3d", "ef6ba28b-9f42-4798-b939-69429cb34216"]
+conclusion = "b19ffd92-01bd-5c0b-9643-e7407137ea5e"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Extract a path from a source using the least fixed point."
+meaning = "At a contingent starting fact the least solution gives a source. By ancestry a source cannot have a contingent existence fact. Thus the path has at least one step and the source is concrete. Its existence fact is true here and fails at no accessible world, so coherence gives the same individual at all these worlds."
+
+[[argument]]
+id = "A necessary actual root by transmission from sources"
+theorem = "actualRoot"
+premises = ["dfee0762-9fc0-401b-bdec-11e74a3763d6", "e3912d37-19c6-435e-a352-c7c638da4168", "a96fb7a4-e612-4e87-9df9-aee60b13bb3d", "ef6ba28b-9f42-4798-b939-69429cb34216", "2aa97789-8e53-4662-9e37-3690fbfe19db"]
+conclusion = "d516423a-662c-4d37-b3b6-92d4635b787c"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Test the source of the path for actual concrete grounds."
+meaning = "Ancestry excludes a contingent existence fact at the source found through the least solution. Its path to the selected contingent existence fact gives concreteness and truth here. Coherence gives existence here and throughout the accessible worlds. By the support path premise an actual concrete ground would give an incoming arrow at the source."
+
+[[argument]]
+id = "Compare contributions from individual stages with transmission from sources"
+theorem = "checks"
+premises = []
+conclusion = "Transmission from sources on two infinite chains of reasons for existence"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Check paths and compare solutions on the same graph with different inputs."
+meaning = "Use the least fixed point and induction on paths for the equivalence. Give one profile where local descent fails despite a path from a source. In the other, vary the inputs on the same graph and test the solutions at each individual. See docs/notes/contribution-descent.md."
+
+[[relation]]
+id = "Local descent strengthens the requirement on solutions and earlier truths"
+subject_kind = "statement"
+subject_id = "9429cd6e-f55c-4acf-98a7-b6606d3584cb"
+predicate = "strengthens"
+object_kind = "statement"
+object_id = "e3912d37-19c6-435e-a352-c7c638da4168"
+verification_result_id = "Local descent gives inclusion in every solution of the transmission rule"
+strictness_result_id = "Compare contributions from individual stages with transmission from sources"
+note = "For any concrete predicate, keeping the same reasons and existence facts. The first profile separates the converse."
+
+[[relation]]
+id = "Test transmission on the same chain with different inputs"
+subject_kind = "argument"
+subject_id = "Compare contributions from individual stages with transmission from sources"
+predicate = "tests"
+object_kind = "statement"
+object_id = "e3912d37-19c6-435e-a352-c7c638da4168"
+note = "An input at each k for a different contribution can coexist with failure of the condition on existence facts."

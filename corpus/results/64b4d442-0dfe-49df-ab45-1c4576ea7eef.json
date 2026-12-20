@@ -1,0 +1,11 @@
+{
+  "id": "64b4d442-0dfe-49df-ab45-1c4576ea7eef",
+  "label": "Produce a path of reasons to each contingent existence fact",
+  "argument_id": "9583c98a-0d08-4650-97f0-8028b4005d83",
+  "challenge_module": "TruthCore.Results.Explanation.ExistenceAncestry.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.ExistenceAncestry.Solution",
+  "theorem": "TruthCore.Results.Explanation.ExistenceAncestry.ofProducers",
+  "comparator_config": "results/64b4d442-0dfe-49df-ab45-1c4576ea7eef/comparator.json",
+  "status": "solution-present",
+  "description": "This implication uses the factivity clause of the shared background. Well-foundedness is needed in the subsequent descent. The implication concerns the joint premises."
+}

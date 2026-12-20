@@ -1,0 +1,11 @@
+{
+  "id": "0eda081e-3e3c-4780-b26d-366b6a5e4668",
+  "label": "Compare grades of local intensity with the same cause of esse",
+  "argument_id": "9bab8116-e439-4311-8d4d-95348480c619",
+  "challenge_module": "TruthCore.Results.Causality.CapacityGrades.Challenge",
+  "solution_module": "TruthCore.Results.Causality.CapacityGrades.Solution",
+  "theorem": "TruthCore.Results.Causality.CapacityGrades.checks",
+  "comparator_config": "results/0eda081e-3e3c-4780-b26d-366b6a5e4668/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst control with attribution deferred. See docs/notes/capacity-grades.md."
+}

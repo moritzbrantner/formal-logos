@@ -1,0 +1,26 @@
+{
+  "id": "b4ebffdb-677c-4567-82b7-f76f62b73eec",
+  "label": "A path to this existence fact by tested losses requires a contingent starting fact",
+  "paraphrase": "Suppose the existence facts of y and x are distinct and the actual reason relation fits the loss records. Start with the existence fact of y. Include a lost output when every candidate lost with it in some admitted record is included. If this inductive rule gives the existence fact of x, a nonempty path of actual reasons leads to it from the existence fact of y. This starting fact is contingent. The singleton panel of x therefore has coverage regardless of which individuals are concrete. Given agreement with existence everywhere, y does not exist throughout the accessible worlds.",
+  "lean_declaration": "TruthCore.Explanation.EndpointLoss.LocalTest",
+  "definition_ids": [
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "179d4557-bda1-59c4-938a-b91e9974a27f",
+    "070437c5-bd65-46e9-958a-c6a2be5c0a0d",
+    "0671e02a-85d8-4a82-b733-898e4addd3c7",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8",
+    "c9d479bb-308a-5a2b-9755-ddc0170d4e35",
+    "e97e0325-d2be-457a-b502-7361c0aa390e",
+    "8601e320-77e3-4768-8e2b-c5a07133e285",
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
+    "e8523a80-d3e5-4c00-a168-63ad37471b27",
+    "1dff2d68-1348-5e7e-8ee7-248af63c8c53",
+    "151b2faf-3d2e-4127-a88b-d199756bfdb6"
+  ],
+  "disambiguation_ids": [
+    "623ddbf6-9683-5361-bae4-e348a00ec680",
+    "79644a0a-db5b-5497-bb47-9f96d14cdae7"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "1500b939-272a-4c1b-9a6c-8ced4a1bc925",
+  "label": "Fit of an intellectual exercise to a proposed standard and other reasons",
+  "term": "fit of an exercise to a standard",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.SustainedAttention.Fits",
+  "definition_ids": [
+    "c5a0af88-1c8f-4c65-9777-6740a1541e53",
+    "99f1191f-fd40-4db2-98a5-b8b976dd2015"
+  ],
+  "definition": "The operation performed is available. Under some admitted assessment, no available operation with the same outcome improves on it in the strict sense of `StrictlyDominates` for the pair of the other criteria and the proposed standard. Compare both parts together by the product order. The other criteria take natural numbers compared separately for each criterion.",
+  "note": "Analyst test at one selected object of understanding. The operation, availability, attitude expressed, outcome, other criteria and admitted assessments are primitive. Application requires the same understanding, possession and effects for equal outcomes and a faithful account of other criteria. The standard may be the preference for the attitude or the respects judged to be met. See docs/notes/sustained-attention.md."
+}

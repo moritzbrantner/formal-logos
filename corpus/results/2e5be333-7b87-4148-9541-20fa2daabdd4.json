@@ -1,0 +1,11 @@
+{
+  "id": "2e5be333-7b87-4148-9541-20fa2daabdd4",
+  "label": "Compare separate and joint grasp of restrictions on the giver",
+  "argument_id": "e4756cd5-2add-468c-9ebb-4db422a564f7",
+  "challenge_module": "TruthCore.Results.Causality.GiverAccess.Challenge",
+  "solution_module": "TruthCore.Results.Causality.GiverAccess.Solution",
+  "theorem": "TruthCore.Results.Causality.GiverAccess.tests",
+  "comparator_config": "results/2e5be333-7b87-4148-9541-20fa2daabdd4/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation. See docs/notes/giver-access.md."
+}

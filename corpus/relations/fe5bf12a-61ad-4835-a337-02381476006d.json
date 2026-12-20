@@ -1,0 +1,10 @@
+{
+  "id": "fe5bf12a-61ad-4835-a337-02381476006d",
+  "label": "Test assent to GOD_4 existence when only the last input varies",
+  "subject_kind": "argument",
+  "subject_id": "fc6604a7-603d-4028-96df-8cceb56a3f72",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "8626f8a5-9531-5da7-9ebd-f901e74b1129",
+  "note": "Compare denial and suspension on the same pair of accounts."
+}

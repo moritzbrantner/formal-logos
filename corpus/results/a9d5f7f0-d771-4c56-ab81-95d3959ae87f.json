@@ -1,0 +1,12 @@
+{
+  "id": "a9d5f7f0-d771-4c56-ab81-95d3959ae87f",
+  "label": "Remove the name and the attribute field from the classical root conclusion",
+  "argument_id": "74c10133-2062-4925-8da3-45e2845ebbd1",
+  "challenge_module": "TruthCore.Results.Causality.RootDescription.Challenge",
+  "solution_module": "TruthCore.Results.Causality.RootDescription.Solution",
+  "theorem": "TruthCore.Results.Causality.RootDescription.forgetName",
+  "comparator_config": "results/a9d5f7f0-d771-4c56-ab81-95d3959ae87f/comparator.json",
+  "status": "solution-present",
+  "description": "This direction records strength only. It adds no independent support. See docs/notes/root-description.md.",
+  "transcription": "assembly"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "b216b16f-86d9-438e-b993-359c35fb3648",
+  "label": "The value order alone and a common concrete member of the fixed maximal candidates",
+  "date": "2026-12-11",
+  "statement_ids": [
+    "2bdbb30e-1661-49e8-867d-99e2b97e6f3f",
+    "3853f342-d041-4c38-8870-3db3077b1ba4",
+    "72b709be-c320-4a86-8279-78b4b2235890",
+    "8828e960-a161-497d-b5ae-3e6d8608687e",
+    "ac744eb8-e561-4443-87aa-43435558a7af",
+    "b19ffd92-01bd-5c0b-9643-e7407137ea5e",
+    "b29544e1-1e73-4830-990c-ff9c0b2a9145",
+    "ee77f0af-4426-4018-af11-3e3b1fca0901"
+  ],
+  "kind": "countermodel",
+  "outcome": "succeeded",
+  "summary": "Analyst test of the bare value foundation. Under REALIZATION_LAW_2 with exclusivity and invariance, the realized candidate is fixed by every symmetry of value. Given existence through realization, a common concrete member of the fixed maximal candidates yields a necessary concretum. Invariance alone does not settle this question. Two fixed maximal candidates can have no member in common. Keeping their ranking, membership, frame and selection at the chosen world fixed, the same candidate can be realized at both worlds or a different candidate at each. Only the first assignment has a necessary concretum. On a nonempty world domain, a symmetry that exchanges the only two maximal candidates rules out REALIZATION_LAW_2 together with exclusivity and invariance. Without the law, realizing nothing satisfies both exclusivity and invariance. The same test applies to accounts with and without choice. See docs/notes/value-selection.md.",
+  "evidence": [
+    "7fd2415a-965c-44dd-9091-b23cd2b57df1",
+    "bc9351ac-4b93-4ddc-8b0b-a3595ebab3ae"
+  ],
+  "blocker": "The permissive law need only settle which alternatives are allowed. A reason to require invariance of the realized outcome and a reason for common membership of the fixed maximal candidates remain open. The comparison does not imply that any individual chooses.",
+  "workers": [
+    {
+      "role": "author",
+      "provider": "codex",
+      "model": "gpt-6",
+      "date": "2026-12-11"
+    },
+    {
+      "role": "repair",
+      "provider": "codex",
+      "model": "gpt-6",
+      "date": "2026-12-11"
+    }
+  ]
+}

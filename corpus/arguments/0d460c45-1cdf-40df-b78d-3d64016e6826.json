@@ -1,0 +1,16 @@
+{
+  "id": "0d460c45-1cdf-40df-b78d-3d64016e6826",
+  "label": "Compare a withdrawal with actual endorsement and the facts of the interval",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "d61a2a20-a8c0-4f8c-a868-8cc37e421ad1",
+  "inference_ids": [
+    "25893787-6bb7-476c-a639-8410b78e610e"
+  ],
+  "meaning": "Every other slot already reports pain. Check the three cases at this slot and apply the endorsement, withdrawal and correctness conditions of CORRECTION_3 to the same subject and question. See docs/notes/episode-correction.md.",
+  "definition_ids": [
+    "0b5f78ee-7f72-4717-ada4-55d9dd87300c"
+  ],
+  "disambiguation_ids": [
+    "ba252369-e99e-5c09-b776-5cbc5dd33147"
+  ]
+}

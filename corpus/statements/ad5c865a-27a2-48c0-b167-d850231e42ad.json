@@ -1,0 +1,22 @@
+{
+  "id": "ad5c865a-27a2-48c0-b167-d850231e42ad",
+  "label": "No thing has a REASON_6 to believe any content (floor vocabulary)",
+  "paraphrase": "No thing has a REASON_6 to believe any content: no reason counts in favour of belief (FAVOURS_1) in a way that is not reducible to descriptive facts. Two different positions say this: that nothing called a reason counts in favour of belief, and that what so counts reduces to descriptive facts. Stated in the floor vocabulary. Analyst formulation, not attributed.",
+  "lean_declaration": "TruthCore.Floor.NoNormativeReasons",
+  "definition_ids": [
+    "f2282d15-a171-41f1-91f3-5977567528e2",
+    "115ca31b-be99-4fd3-a948-fdd89a2a6cdf",
+    "2cbd4deb-1c38-49db-8031-b07c33b4962a",
+    "8b6fd474-5a88-43bc-b9cd-3adc19dbe65f",
+    "570e376c-2d32-4c4c-ac87-e240c25357c3"
+  ],
+  "disambiguation_ids": [
+    "a61d3807-50e9-595e-9011-9123fd606a4b",
+    "339c6bf8-37f1-5d5e-9f26-3258957443cc"
+  ],
+  "connection_plan": {
+    "target_statement_id": "f56b2ee7-c69e-5e3b-85b0-e671d907ba58",
+    "missing_bridge": "A record that f56b2ee7, as the root path uses it, needs a reason in the sense of REASON_6. With that reading this statement would be its denial: `TruthCore.Results.Floor.VocabularyChecks.noNormativeReasons_iff_not` (result 3365119e) shows that it is the denial of the floor's statement that some thing has a REASON_6, and no adapter yet relates that statement to f56b2ee7 with such a filling. Results 1b716555 and 63f18d72 show that it follows from the denial in the sense of REASON_5 and from the thin denial. With the adapter and the record it can be recorded as an alternative to f56b2ee7. Without that reading it is no rival of f56b2ee7: `TruthCore.Results.Floor.VocabularyChecks.reducibleFavouring_has_model` has a REASON_5 and no REASON_6.",
+    "blocker": "Whether the case needs REASON_6, REASON_5 or only REASON_4 is the queued question irreducibly-normative-reasons on the board; nothing is recorded on it yet."
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "id": "188e1fb8-5888-40d6-8a03-0ff7ca18e07e",
+  "label": "From stable power and withdrawal to a cause of the holder's esse",
+  "argument_id": "bf70b942-ac14-4838-a1b4-07ab508af43c",
+  "challenge_module": "TruthCore.Results.Causality.GivenPower.Challenge",
+  "solution_module": "TruthCore.Results.Causality.GivenPower.Solution",
+  "theorem": "TruthCore.Results.Causality.GivenPower.cause",
+  "comparator_config": "results/188e1fb8-5888-40d6-8a03-0ff7ca18e07e/comparator.json",
+  "status": "solution-present",
+  "description": "If none of the contributors to this lender record causes the holder's esse, some allowed row has no lender for the exercise. Stable power in this row contradicts the requirement of a lender whenever the power is available. See docs/notes/given-power.md."
+}

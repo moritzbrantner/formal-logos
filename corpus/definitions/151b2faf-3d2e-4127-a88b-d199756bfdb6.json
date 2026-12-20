@@ -1,0 +1,21 @@
+{
+  "id": "151b2faf-3d2e-4127-a88b-d199756bfdb6",
+  "label": "Likelihood that a search reports an earlier existence fact for every target",
+  "term": "likelihood of reported success in tracing existence",
+  "definition": "A panel is a set of selected individuals. It is covered when for each member there is a path of one or more reasons to its existence fact from the existence fact of a concrete individual or from a contingent existence fact. For a finite random choice of panel, sum the probability of each selection times the conditional probability of a report of success on the whole panel. Use the first supplied value for a covered panel and the second otherwise. The selected panel itself is hidden. The same probabilities apply in both accounts. Searches within a panel need not be independent.",
+  "basis": "stipulative",
+  "note": "Analyst formulation for a test of ancestry in docs/notes/ancestry-evidence.md. The probability interpretation requires the bounds and normalization in the test. Actual sampling and calibration remain open. Attribution deferred.",
+  "lean_declaration": "TruthCore.Explanation.AncestryEvidence.likelihood",
+  "definition_ids": [
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "179d4557-bda1-59c4-938a-b91e9974a27f",
+    "070437c5-bd65-46e9-958a-c6a2be5c0a0d",
+    "0671e02a-85d8-4a82-b733-898e4addd3c7",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "1dff2d68-1348-5e7e-8ee7-248af63c8c53"
+  ],
+  "disambiguation_ids": [
+    "623ddbf6-9683-5361-bae4-e348a00ec680"
+  ]
+}

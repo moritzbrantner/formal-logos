@@ -1,0 +1,12 @@
+{
+  "id": "27c91ccd-ada8-4c42-b5be-66425aabe8ac",
+  "label": "Positive individual contributions added over the population",
+  "term": "Positive individual contributions added over the population (total)",
+  "basis": "stipulative",
+  "definition": "For each member add one to its natural number rank and sum the results. The empty population has value zero. Each contribution is the same in every population that includes its bearer.",
+  "note": "Analyst test for #2145 X1, attribution deferred. Its application to whole populations remains open. See docs/notes/value-capacity.md.",
+  "lean_declaration": "TruthCore.Explanation.ValueCapacity.total",
+  "definition_ids": [
+    "f465dde2-6b6b-4cdd-bd2a-b664c321bbc4"
+  ]
+}

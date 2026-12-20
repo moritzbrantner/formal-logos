@@ -1,0 +1,19 @@
+{
+  "id": "28f0b356-0cb4-447d-93ee-78a0f982b3f0",
+  "label": "PERFECT_2 roots here and at each accessible world",
+  "term": "PERFECT_2 roots here and at each accessible world",
+  "definition": "Each root here has every actuality that any individual has here. At each accessible world some root has every actuality that any individual has at that world.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.RootRange.Coverage",
+  "definition_ids": [
+    "c57e2682-08e6-527e-950f-0fa0a7ff11ef",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "a1b2e330-388f-4120-bc5c-969642317792",
+    "52352824-6be9-53c6-83d4-82fed9a08cbb",
+    "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
+    "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1",
+    "5f851204-5991-5e16-87f1-e8b3ed729708"
+  ],
+  "note": "Analyst formulation. See docs/notes/root-range.md."
+}

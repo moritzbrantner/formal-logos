@@ -1,0 +1,29 @@
+{
+  "id": "c8435a76-668b-4ea5-ada5-fd5ab8b32be9",
+  "label": "Keep only the contributors in a derivation for existence",
+  "premise_statement_ids": [
+    "6a7cefe9-70b9-4022-b278-42da15ff82b0"
+  ],
+  "conclusion_statement_id": "4723f093-12a1-4df6-86da-592ab61644fa",
+  "inference_ids": [
+    "b161ce36-c70f-4e23-be2a-5799c15eb723"
+  ],
+  "meaning": "Apply full_supply to the derivation that includes enablers. Keep the truth of earlier existence facts.",
+  "definition_ids": [
+    "0671e02a-85d8-4a82-b733-898e4addd3c7",
+    "070437c5-bd65-46e9-958a-c6a2be5c0a0d",
+    "c9d479bb-308a-5a2b-9755-ddc0170d4e35",
+    "aa8a8cd7-3ad0-5ddc-b8ff-6433bfcaa9c6",
+    "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "179d4557-bda1-59c4-938a-b91e9974a27f",
+    "1dff2d68-1348-5e7e-8ee7-248af63c8c53",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d"
+  ],
+  "disambiguation_ids": [
+    "623ddbf6-9683-5361-bae4-e348a00ec680",
+    "a51b25cd-9e92-5531-a7bc-94c6d5e4f6b9",
+    "79644a0a-db5b-5497-bb47-9f96d14cdae7"
+  ]
+}

@@ -376,7 +376,17 @@ fn compare_a_selected_argument_without_bootstrapping_its_conclusion() {
     f.argument("unfounded", &["X"], "T", false);
     f.argument("proposed", &["Q"], "T", false);
     f.write("results",json!({"id":"result-proposed","argument_id":"proposed","challenge_module":"Challenge","solution_module":"Solution","theorem":"proposed","comparator_config":"test","status":"proposed"}));
-    let output = f.run(&["chosen", "--compare-premises", "--json"]);
+    f.assessment(
+        "broad",
+        &["P", "K"],
+        &["P", "Q", "K"],
+        "Joint scope",
+        "accepted",
+    );
+    f.assessment("focused", &["P"], &["P"], "Another scope", "unreviewed");
+    f.assessment("parent", &["T"], &["T"], "Conclusion", "accepted");
+    f.assessment("other", &["Z"], &["Z", "Q"], "Elsewhere", "accepted");
+    let output = f.run(&["chosen", "--compare-premises", "--limit", "1", "--json"]);
     assert!(
         output.status.success(),
         "{}",
@@ -392,6 +402,25 @@ fn compare_a_selected_argument_without_bootstrapping_its_conclusion() {
     assert_eq!(report["inputs"][2]["role"], "commitment");
     let cases = report["comparisons"].as_array().unwrap();
     let case = |id: &str| cases.iter().find(|c| c["withheld"] == json!([id])).unwrap();
+    // Omitting Q has prior work but neither assessment of that work is about Q.
+    assert_eq!(case("Q")["assessment_ids"], json!([]));
+    assert_eq!(case("P")["assessment_ids"], json!(["broad", "focused"]));
+    assert_eq!(case("K")["assessment_ids"], json!(["broad"]));
+    assert_eq!(report["conclusion_assessment_ids"], json!(["parent"]));
+    let scopes = report["comparison_assessments"].as_array().unwrap();
+    assert_eq!(scopes.len(), 3);
+    assert_eq!(scopes[1]["next_test"], "Run the discriminator.");
+    assert_eq!(report["withheld_assessments"], json!([]));
+    let text = String::from_utf8(
+        f.run(&["chosen", "--compare-premises", "--limit", "1"])
+            .stdout,
+    )
+    .unwrap();
+    assert!(text.contains("Conclusion T — [3]"));
+    assert!(text.contains("  [1] [2]"));
+    assert!(text.contains("no assessment indexed here"));
+    assert_eq!(text.matches("corpus/attempts/broad.json").count(), 1);
+    assert!(!text.contains("other.json"));
     assert_eq!(case("P")["reachable"], false);
     assert_eq!(case("K")["reachable"], false);
     assert_eq!(case("Q")["recovered_inputs"], json!(["Q"]));

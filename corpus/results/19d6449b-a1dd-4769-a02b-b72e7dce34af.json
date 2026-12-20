@@ -1,0 +1,11 @@
+{
+  "id": "19d6449b-a1dd-4769-a02b-b72e7dce34af",
+  "label": "Determine the cost of preexistence for threshold acts",
+  "argument_id": "9ef2d877-d020-4c2c-80ab-8de27c170991",
+  "challenge_module": "TruthCore.Results.Causality.CapacityGrades.Challenge",
+  "solution_module": "TruthCore.Results.Causality.CapacityGrades.Solution",
+  "theorem": "TruthCore.Results.Causality.CapacityGrades.transfer",
+  "comparator_config": "results/19d6449b-a1dd-4769-a02b-b72e7dce34af/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst test with attribution deferred. See docs/notes/capacity-grades.md."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "5959f51e-e401-4a04-b7b1-f018f170c7b8",
+  "label": "Match roots by the maximal sets of determinations they have",
+  "argument_id": "e4bfe5b9-6d30-4760-8cd2-459c2b7e30be",
+  "challenge_module": "TruthCore.Results.Causality.PowerIndividuation.Challenge",
+  "solution_module": "TruthCore.Results.Causality.PowerIndividuation.Solution",
+  "theorem": "TruthCore.Results.Causality.PowerIndividuation.matching",
+  "comparator_config": "results/5959f51e-e401-4a04-b7b1-f018f170c7b8/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation. See docs/notes/power-individuation.md."
+}

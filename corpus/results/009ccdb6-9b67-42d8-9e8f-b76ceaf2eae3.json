@@ -1,0 +1,11 @@
+{
+  "id": "009ccdb6-9b67-42d8-9e8f-b76ceaf2eae3",
+  "label": "Composition from the consequence of a missing cause and the supply of other entries",
+  "argument_id": "57e7a90d-a554-4db7-b5a8-97b61ccaba5f",
+  "challenge_module": "TruthCore.Results.Causality.ExerciseComposition.Challenge",
+  "solution_module": "TruthCore.Results.Causality.ExerciseComposition.Solution",
+  "theorem": "TruthCore.Results.Causality.ExerciseComposition.fromOtherEntries",
+  "comparator_config": "results/009ccdb6-9b67-42d8-9e8f-b76ceaf2eae3/comparator.json",
+  "status": "solution-present",
+  "description": "The premise about the cost of a missing link has a separate derivation from supplied exercises, uniform receipt and the export of `Credit`. See docs/notes/exercise-composition.md."
+}

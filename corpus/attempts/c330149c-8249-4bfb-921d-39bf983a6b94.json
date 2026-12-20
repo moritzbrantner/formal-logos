@@ -1,0 +1,42 @@
+{
+  "id": "c330149c-8249-4bfb-921d-39bf983a6b94",
+  "label": "Does a shared exercise recover agreement on object pairs?",
+  "date": "2026-12-12",
+  "statement_ids": [
+    "dc397705-d727-419e-92f9-65d44e1ff15d",
+    "2344542e-8036-5cbe-9dfc-af5e7907cde5",
+    "48d5af1b-7c48-4b7c-89b0-5c5bca0f26ba",
+    "c85f8d26-2eeb-4333-acc3-c119f2084e8b",
+    "f7ba225e-3f5c-47df-ab15-63daaf16438e",
+    "2eee0ea0-9ca9-4d1e-b968-8944ac519ed8",
+    "487cca9b-700e-4f00-8cd0-e8964f6540a3",
+    "4c69080f-3f3d-4bac-8285-9c19bc85dec6",
+    "9e93f3be-e5f1-4821-b0a6-60d8a78019e1",
+    "256dda95-1ef7-4f86-9156-38c4898a3c78",
+    "d516423a-662c-4d37-b3b6-92d4635b787c",
+    "29074f44-aade-4835-8676-4decc7b713e7",
+    "fb3315ca-9f34-528f-87f4-e591d8cdb28f",
+    "ebef6801-177f-4e8c-a322-ad42b8b05e9c",
+    "c78c77da-91b0-5928-bd5f-ba670a6f3660"
+  ],
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "summary": "At roots with at most one real constituent, IntrinsicAtRoots and OperationProfileComplete turn SharedExercise into a single operation concerning both objects. Under the recording premise the full profile can then be recovered from single objects and powers to produce effects. Apply identification on the full profile. Alternating roots satisfy the other premises without common exercise. Changing exercise indices alone cannot repair the failure. See docs/notes/inner-individuation.md.",
+  "blocker": "The first profile admits a joint operation in addition to the separate ones. The second omits it despite this compatibility. A difference of exercise can leave capacity unchanged. Test whether varying the objects of an operation at a fixed complete actuality needs an internal difference in its bearer.",
+  "evidence": [
+    "1ef1cd13-8fd5-4f6e-8287-6b72017e335b",
+    "28ca9a01-5461-455a-bcc7-49ab961dfdf5",
+    "b1da92ca-e297-434d-a9cf-8312e23e4420",
+    "7e5407b7-6280-49b9-b367-a2f88e6e9ec2",
+    "5959f51e-e401-4a04-b7b1-f018f170c7b8",
+    "d846d2a4-9ac6-42d9-9afb-1336adab0f14"
+  ],
+  "workers": [
+    {
+      "role": "author",
+      "provider": "codex",
+      "model": "gpt-6",
+      "date": "2026-12-12"
+    }
+  ]
+}

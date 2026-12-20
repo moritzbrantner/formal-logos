@@ -139,6 +139,25 @@ jobs:
           if git rev-parse --verify HEAD^1 >/dev/null 2>&1; then
             python3 scripts/label_cleanup.py check --base HEAD^1
           fi
+      # Freeze of the floor vocabulary (docs/corpus-model.md): what the base declares
+      # under TruthCore/Floor, and what its records say of it, changes only with a
+      # new entry in corpus/floor-amendments.json that names the committed review.
+      - name: Check that the floor vocabulary is unchanged or amended
+        if: github.event_name == 'pull_request'
+        run: |
+          if git rev-parse --verify HEAD^1 >/dev/null 2>&1; then
+            python3 scripts/floor_freeze.py check --base HEAD^1
+          fi
+      # Which review a pull request needs (AGENTS.md, Formalization, verification and
+      # review gates): one that changes meaning or judgment fails without its committed
+      # independent challenge, docs/reviews/pr-<N>.md. One that only adds results over
+      # existing statements needs none.
+      - name: Require the committed review for a change of meaning or judgment
+        if: github.event_name == 'pull_request'
+        run: |
+          if git rev-parse --verify HEAD^1 >/dev/null 2>&1; then
+            python3 scripts/pr_class.py --base HEAD^1 --pr "${{ github.event.pull_request.number }}"
+          fi
       # Sense-index legacy allowlists may only shrink (#1233): a PR that adds an
       # entry fails; entries that no longer fail are listed for removal. A sense
       # retired since the base must cite an issue or decision entry (#1376); a
@@ -519,7 +538,7 @@ jobs:
         if: steps.verifier.outputs.cache-hit != 'true'
         with:
           go-version: stable
-      - uses: dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca # stable
+      - uses: dtolnay/rust-toolchain@e3de266d830a87de7ef0d2a8fd0427848d6e58f1 # stable
         if: steps.verifier.outputs.cache-hit != 'true' || needs.comparator-plan.outputs.library_changed == 'true'
       - name: Build Comparator toolchain
         if: steps.verifier.outputs.cache-hit != 'true'
@@ -654,7 +673,7 @@ jobs:
         if: steps.verifier.outputs.cache-hit != 'true'
         with:
           go-version: stable
-      - uses: dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca # stable
+      - uses: dtolnay/rust-toolchain@e3de266d830a87de7ef0d2a8fd0427848d6e58f1 # stable
         if: steps.verifier.outputs.cache-hit != 'true'
       - name: Build Comparator toolchain
         if: steps.verifier.outputs.cache-hit != 'true'

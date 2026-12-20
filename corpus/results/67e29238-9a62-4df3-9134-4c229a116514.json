@@ -1,0 +1,11 @@
+{
+  "id": "67e29238-9a62-4df3-9134-4c229a116514",
+  "label": "NECESSARY_2 CONCRETE_6 existence from presence, ancestry and determination",
+  "argument_id": "81b5ab18-841a-4f85-857e-29e6892f1e17",
+  "challenge_module": "TruthCore.Results.Explanation.InquiryPresence.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.InquiryPresence.Solution",
+  "theorem": "TruthCore.Results.Explanation.InquiryPresence.fromPresence",
+  "comparator_config": "results/67e29238-9a62-4df3-9134-4c229a116514/comparator.json",
+  "status": "solution-present",
+  "description": "Take an actual concrete individual. If it exists throughout the accessible worlds it already suffices. Otherwise agreement transfers the accessible failure to its existence fact. Apply the result from ancestry and inclusion in every solution, which can select a different individual."
+}

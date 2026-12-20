@@ -1,0 +1,15 @@
+{
+  "id": "59848670-844f-45fe-8851-4c96e74c83a1",
+  "label": "Two comparisons of each subject’s instructions",
+  "term": "Two comparisons of each subject’s instructions",
+  "definition": "For each actual recipient with ESSE_BY_PARTICIPATION_1 and each subject, both comparisons pair admitted assignments. The subject switches to the first end in each comparison.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.SelfLocation.Protocol",
+  "definition_ids": [
+    "61425443-99f7-4ded-8d42-01797e50231a",
+    "fa0a9d82-1237-4a98-9247-76d2242ee4f1",
+    "14d30c53-51c2-502d-b009-247dac0421e0",
+    "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168"
+  ],
+  "note": "Analyst formulation. See docs/notes/self-location.md."
+}

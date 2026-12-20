@@ -1,0 +1,38 @@
+{
+  "id": "80352d04-c04d-4330-8bc4-2d56ce544b79",
+  "label": "Compare correct and incorrect reports of an end or a reason at every individual",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "9b431b4e-08ed-414e-b527-004ff06f2c1f",
+  "inference_ids": [
+    "85fac924-c1db-4534-82e8-1763959ccdf0"
+  ],
+  "meaning": "The conditions in `item` concern the existence of a reason or the absence of all reasons at the end. The correct and incorrect parts of the report give the exact comparison of losses. For each individual the part with a failed test in the intersection of reports has probability zero. The same holds for their countable union. Apply the limit of the probabilities of these reports and the rule for assent. See docs/notes/ancestry-search.md.",
+  "definition_ids": [
+    "0223a25a-e2b4-4c4e-82da-50463d0c6570",
+    "0671e02a-85d8-4a82-b733-898e4addd3c7",
+    "070437c5-bd65-46e9-958a-c6a2be5c0a0d",
+    "52352824-6be9-53c6-83d4-82fed9a08cbb",
+    "c89d6b19-0d84-5124-8289-99f130113c74",
+    "d13c0241-320a-5d56-8927-341e46063e05",
+    "58ca78b4-33a8-5c4f-a3ee-e206d193f52a",
+    "1b8baf77-84fa-5513-a138-7fa14840dd87",
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "e1ff44df-ed97-5990-8424-1abd720f23ea",
+    "baddf770-36bf-542f-bb3c-2297342d5452",
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "179d4557-bda1-59c4-938a-b91e9974a27f",
+    "1dff2d68-1348-5e7e-8ee7-248af63c8c53",
+    "a1b2e330-388f-4120-bc5c-969642317792",
+    "a949c202-f7ab-42b9-8dd8-31eddf4cea10",
+    "d7b307ff-4935-44b8-b70c-fda8a1eba458",
+    "e59028cf-6265-4a13-805f-ff49683ff319",
+    "e85e9d25-0d45-4a95-a580-d3c2f7ad1f88",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d"
+  ],
+  "disambiguation_ids": [
+    "623ddbf6-9683-5361-bae4-e348a00ec680",
+    "7507d645-874d-5434-add8-2f49c2801d36",
+    "a6f612f9-4953-5637-9597-315c19cbb07c"
+  ]
+}

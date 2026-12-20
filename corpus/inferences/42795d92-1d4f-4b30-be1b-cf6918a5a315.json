@@ -1,0 +1,16 @@
+{
+  "id": "42795d92-1d4f-4b30-be1b-cf6918a5a315",
+  "label": "GOD_4 HAS_WILL_1 from preference at one selected form (inference)",
+  "input_statement_ids": [
+    "29818edd-9f5a-5414-baa2-9a7d0c8abf18",
+    "63d70dc0-bf7b-41ad-9ac6-ed058616060d",
+    "67be00b6-7015-416f-9eda-8789e224037f",
+    "b4351980-4d62-4fdb-bbc0-3f22a65049c2",
+    "6f3f1c14-9d10-4bfa-bdc0-6dfae1d0554a"
+  ],
+  "output_statement_id": "66aecdd7-ea4e-55c6-9377-10db08893854",
+  "rule": "Apply the comparison at the selected form and recognize the resulting preference",
+  "meaning": "For each GOD_4 the intellect and appraisal premises supply the match at `primary g`. The inclusion and preference premises give `Rest` there. The recognition premise uses this preference for `InclinedTo` and gives HAS_WILL_1.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

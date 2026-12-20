@@ -1,0 +1,10 @@
+{
+  "id": "14c5001b-9f95-4b3a-b320-2692e09d8926",
+  "label": "Test reasons for assent against immediate causation and suspension (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "99fbfff3-a498-4866-bfed-231ee262dfc1",
+  "rule": "Evaluate the same standard on the two interpretations and on a lottery",
+  "meaning": "Use the fork with simple priority limited to immediate steps. Keep the probability measure fixed and swap which point has causes through intermediaries and a named individual. Vary the cost of giving no answer. Test whether the best answers to individual questions also give the best answer for their conjunction.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

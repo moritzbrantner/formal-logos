@@ -1,0 +1,11 @@
+{
+  "id": "89d07e6a-cb7d-4fd2-a8d3-ff7b1dc7b260",
+  "label": "Determine when grades can respect both differences in act and causal exclusion",
+  "argument_id": "3afbe28b-0017-43a3-8b9b-664a4fb22e12",
+  "challenge_module": "TruthCore.Results.Causality.SourceGrades.Challenge",
+  "solution_module": "TruthCore.Results.Causality.SourceGrades.Solution",
+  "theorem": "TruthCore.Results.Causality.SourceGrades.criterion",
+  "comparator_config": "results/89d07e6a-cb7d-4fd2-a8d3-ff7b1dc7b260/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation. See docs/notes/source-grades.md."
+}

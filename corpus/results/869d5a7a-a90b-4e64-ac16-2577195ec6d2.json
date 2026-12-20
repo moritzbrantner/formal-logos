@@ -1,0 +1,11 @@
+{
+  "id": "869d5a7a-a90b-4e64-ac16-2577195ec6d2",
+  "label": "A necessary actual root from reasons for existence and the path premise",
+  "argument_id": "11ee2bdc-b8a0-4b4e-a2b5-693b333ef28b",
+  "challenge_module": "TruthCore.Results.Explanation.ProducerRoot.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.ProducerRoot.Solution",
+  "theorem": "TruthCore.Results.Explanation.ProducerRoot.actualRoot",
+  "comparator_config": "results/869d5a7a-a90b-4e64-ac16-2577195ec6d2/comparator.json",
+  "status": "solution-present",
+  "description": "Conditional support at w. This uses all six premises of the producer argument and the open path premise. Well-foundedness concerns reasons at w. No ban on contingent supporters is used."
+}

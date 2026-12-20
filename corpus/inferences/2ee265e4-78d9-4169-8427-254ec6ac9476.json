@@ -1,0 +1,10 @@
+{
+  "id": "2ee265e4-78d9-4169-8427-254ec6ac9476",
+  "label": "Separate paths through shared suppliers from overlap at one recipient (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "0fef09d9-4a10-46e3-905b-ff4763b4f3f5",
+  "rule": "Check three grounding assignments",
+  "meaning": "Vary two suppliers separately, vary which of two present suppliers grounds the recipient, then replace the supplier of a fixed intermediary.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

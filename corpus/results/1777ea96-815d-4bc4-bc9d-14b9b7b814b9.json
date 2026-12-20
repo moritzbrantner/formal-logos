@@ -1,0 +1,11 @@
+{
+  "id": "1777ea96-815d-4bc4-bc9d-14b9b7b814b9",
+  "label": "A necessary concrete individual from transmission allowing omissions",
+  "argument_id": "ac9ebb9b-683a-4c9f-97a8-9a7680d74c4d",
+  "challenge_module": "TruthCore.Results.Explanation.ExistenceDesignation.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.ExistenceDesignation.Solution",
+  "theorem": "TruthCore.Results.Explanation.ExistenceDesignation.necessaryConcrete",
+  "comparator_config": "results/1777ea96-815d-4bc4-bc9d-14b9b7b814b9/comparator.json",
+  "status": "solution-present",
+  "description": "Use the source path theorem with the existence field set to the truth of the designated facts. The graph and reason premises are unchanged. The source is concrete. Its existence fact holds here and at every accessible world. The one direction of agreement gives the same individual at these worlds."
+}

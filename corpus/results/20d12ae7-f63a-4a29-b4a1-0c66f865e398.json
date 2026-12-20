@@ -1,0 +1,11 @@
+{
+  "id": "20d12ae7-f63a-4a29-b4a1-0c66f865e398",
+  "label": "Trace the same individual through the losses and test the modal limit",
+  "argument_id": "301c65e5-bac8-415d-b69c-2b04dc3eba1f",
+  "challenge_module": "TruthCore.Results.Explanation.EndpointLoss.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.EndpointLoss.Solution",
+  "theorem": "TruthCore.Results.Explanation.EndpointLoss.endpoint",
+  "comparator_config": "results/20d12ae7-f63a-4a29-b4a1-0c66f865e398/comparator.json",
+  "status": "solution-present",
+  "description": "This restriction still fits the loss records. The path test therefore gives a first step from a contingent fact. The unrestricted path and this contingency give the required coverage. See docs/notes/endpoint-loss.md."
+}

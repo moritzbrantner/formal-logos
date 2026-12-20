@@ -1,0 +1,14 @@
+{
+  "id": "548241ee-5bd0-4913-aaf0-12b5a0644897",
+  "label": "The recommendation can depend on which reading a withdrawn report had displaced",
+  "paraphrase": "Analyst test with one fixed unit of weight for inclusion, one pleasure and two descriptions of suffering. The recommendation is omission for distinct episodes, inclusion for one episode and neither for no verdict. For any selected slot between endpoints, full accurate readings give the correct decision. No predicate on the readings visible when a report of pain takes precedence there can determine for every trace whether the episodes are distinct. With each pleasure description numbered separately and descriptions of suffering either all identified or all distinguished, two instances of the rule have SAME_FORMAL_STRUCTURE_2 exactly when the two choices of numbering for suffering agree.",
+  "lean_declaration": "TruthCore.Explanation.EpisodeCorrection.DecisionTest",
+  "definition_ids": [
+    "a6e1ef95-8138-5cfc-8fe2-1202ba3b9a5c",
+    "ec66dff1-81d6-4fbd-beaa-de1845a871ec",
+    "19deb631-a8e0-48e1-ac5e-c755c94762b7"
+  ],
+  "disambiguation_ids": [
+    "0dfbd449-6bba-4263-b6d4-3fd5891562a5"
+  ]
+}

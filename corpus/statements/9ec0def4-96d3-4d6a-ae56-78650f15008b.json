@@ -1,0 +1,19 @@
+{
+  "id": "9ec0def4-96d3-4d6a-ae56-78650f15008b",
+  "label": "Each admitted record for existence has an earlier eligible existence fact as a contributor",
+  "paraphrase": "OPEN analyst premise. Whenever an admitted record has as effect the designated existence fact of x, some contributor is the existence fact of y with a nonempty path of reasons at w to the existence fact of x. Either y is concrete or the existence fact of y is contingent at w. Membership as an enabler alone does not count.",
+  "lean_declaration": "TruthCore.Explanation.JointExistence.EligibleContributor",
+  "definition_ids": [
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "179d4557-bda1-59c4-938a-b91e9974a27f",
+    "070437c5-bd65-46e9-958a-c6a2be5c0a0d",
+    "0671e02a-85d8-4a82-b733-898e4addd3c7",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "1dff2d68-1348-5e7e-8ee7-248af63c8c53",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8"
+  ],
+  "disambiguation_ids": [
+    "623ddbf6-9683-5361-bae4-e348a00ec680"
+  ]
+}

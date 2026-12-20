@@ -1,0 +1,21 @@
+{
+  "id": "32036f8e-e674-4a96-b432-0beb4a9da92a",
+  "label": "Each accessible world has a root without a LIMITING_PRINCIPLE_2",
+  "term": "Each accessible world has a root without a LIMITING_PRINCIPLE_2",
+  "definition": "Each accessible world contains a root that is not composite, has no distinct individual prior to it and has no difference between its represented esse and essence. The assignments are fixed across worlds. The witness may vary.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.RootIndividuation.ThereUnlimited",
+  "definition_ids": [
+    "c57e2682-08e6-527e-950f-0fa0a7ff11ef",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "a1b2e330-388f-4120-bc5c-969642317792",
+    "52352824-6be9-53c6-83d4-82fed9a08cbb",
+    "a919ce52-6c8b-5e0f-9aaa-5b570bded78b",
+    "85f7f569-ab4d-514b-aa2c-cf75171ad105",
+    "1d9aa4d9-18cc-5930-95fb-5af65e32c0f8",
+    "25e19d5a-5cdf-5916-a888-f6a0ce970f11",
+    "183b48d2-1753-583d-aef9-4199cff86231"
+  ],
+  "note": "Analyst formulation. See docs/notes/root-individuation.md."
+}

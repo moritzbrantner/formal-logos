@@ -1,0 +1,21 @@
+{
+  "id": "642587c8-3b55-48ad-9b9a-918fc89238f5",
+  "label": "When equal lower sets exclude variation in existence",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "c38e3d06-20f8-4441-a158-863648358e71",
+  "inference_ids": [
+    "e1a964af-7302-45b1-b437-aba5009ba741"
+  ],
+  "meaning": "Maximal candidates agree about all lower candidates when value is given by a single scale with a linear order. Given this agreement and exclusive invariant realization under REALIZATION_LAW_2, the candidate realized at one world must be identical to any candidate realized at another. Given existence through realization, each individual that exists at any world exists at every world.",
+  "definition_ids": [
+    "20cb08ea-64f1-4536-b8d4-6df9fb131052",
+    "2dc3724c-be79-4811-bd7a-3dd559ea4d44",
+    "49d330b6-ffef-4e18-b170-3eb1cb0a0191",
+    "578df098-de9e-4e44-86f9-0299825fa7c6",
+    "97f37f5c-7f82-5077-9bb9-6cfc8673631d",
+    "af6cdca4-77a2-4e26-bc43-d6a47b12fc3a",
+    "ceda2436-55df-4e00-9cd2-2f1b19188c80",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "fb2e89e1-96de-45f2-8e7b-0c5341f13e8c"
+  ]
+}

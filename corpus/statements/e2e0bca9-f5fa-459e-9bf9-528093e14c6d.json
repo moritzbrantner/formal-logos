@@ -1,0 +1,11 @@
+{
+  "id": "e2e0bca9-f5fa-459e-9bf9-528093e14c6d",
+  "label": "An admissible restriction contains an accessible population",
+  "paraphrase": "Analyst formulation. For every accessible world and every admissible subset of its population, some accessible world has its population contained in that subset. Accessibility is from the same base world throughout.",
+  "lean_declaration": "TruthCore.Modal.PopulationRequirements.Thinning",
+  "definition_ids": [
+    "f8ca1285-2747-42b6-82c8-a8d9f6d29ab6",
+    "e1ff44df-ed97-5990-8424-1abd720f23ea",
+    "f8948e28-b13a-5244-95f1-41a05cd4fff2"
+  ]
+}

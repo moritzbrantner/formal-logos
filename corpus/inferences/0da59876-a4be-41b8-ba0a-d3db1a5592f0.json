@@ -1,0 +1,15 @@
+{
+  "id": "0da59876-a4be-41b8-ba0a-d3db1a5592f0",
+  "label": "Necessary concrete existence by transmission from sources (inference)",
+  "input_statement_ids": [
+    "dfee0762-9fc0-401b-bdec-11e74a3763d6",
+    "e3912d37-19c6-435e-a352-c7c638da4168",
+    "a96fb7a4-e612-4e87-9df9-aee60b13bb3d",
+    "ef6ba28b-9f42-4798-b939-69429cb34216"
+  ],
+  "output_statement_id": "b19ffd92-01bd-5c0b-9643-e7407137ea5e",
+  "rule": "Extract a path from a source using the least fixed point.",
+  "meaning": "At a contingent starting fact the least solution gives a source. By ancestry a source cannot have a contingent existence fact. Thus the path has at least one step and the source is concrete. Its existence fact is true here and fails at no accessible world, so coherence gives the same individual at all these worlds.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

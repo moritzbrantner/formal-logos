@@ -1,0 +1,53 @@
+{
+  "id": "5ec96db0-0bf3-4128-8150-5fb989a9f148",
+  "label": "Does the nominal description allow a necessary composite whole?",
+  "date": "2026-12-12",
+  "statement_ids": [
+    "d516423a-662c-4d37-b3b6-92d4635b787c",
+    "ee4ab504-c8fe-59bc-bc96-7cbeefed6410",
+    "86efed1a-f353-5b5d-9431-df7fc643ace1",
+    "da09703b-0b1e-5dca-9dd7-6c0c8d1610d7",
+    "0436de86-6579-53f2-9ff5-2111ba44ebae",
+    "ba3f021c-9089-4d2c-8d90-841fdf60b4d5",
+    "e4e6b0cd-f61a-5605-a302-573c67cf063a",
+    "7067553d-cad9-5d79-b6b2-912e35051530",
+    "b26c10a0-983d-5a88-aa03-cc601bc1ddc6",
+    "09c6d5f0-d412-5038-85f9-75fffb935727",
+    "1ec205ed-b2a6-5384-bb5f-2565a9d325bf",
+    "8626f8a5-9531-5da7-9ebd-f901e74b1129",
+    "9939c857-1e7a-43bc-934d-434ad582d5ca",
+    "fdc6236c-74f1-407f-953c-98556b6fcae9",
+    "ca07cae9-6102-564e-a7fd-efb013744b3d",
+    "f70d202f-d440-4ac0-ad83-4fe475c419c0",
+    "9ba56a92-ada2-4a4e-bbf7-bc90793cf852",
+    "363a528c-a22c-5a46-b1ef-64e39f8dba45",
+    "58445bd6-264b-53cf-8951-d052022f8e47",
+    "fbee7f15-f54b-5a67-9773-3c09ca7015f4",
+    "6ff7aeda-82ad-4f80-958a-9f4400463f92",
+    "33b18ae7-4578-54bc-a2b5-edce99b21fc2",
+    "9f4e5f17-e808-5c58-9eac-faacbb5c3a56"
+  ],
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "summary": "Before naming, the path argument yields a necessary actual root meeting GOD_1. The distinct cause rule for composites then amounts to excluding composition at that root and retaining the rule for composites lacking esse in act. In the mixed profile the whole has two proper parts at each world, meets GOD_1 and cannot meet the longer description if these parts count as components making it composite. In the general argument, adding the naming rule gives a concrete GOD_4 here and at every accessible world. The companion theorem adds the distinct cause rule and uniqueness of GOD_4 to give SIMPLE_4 for every bearer. See docs/notes/whole-description.md.",
+  "evidence": [
+    "8852e70b-6796-4999-a0dd-1541f7220c26",
+    "b137d243-46c7-48f5-9730-ee301a378bc2",
+    "e947aeb2-bce3-42d7-9e39-49e6d2c73503"
+  ],
+  "blocker": "The model assigns priority and causal scope. Whether a whole with derivative parts needs a distinct cause of its esse remains open, as does the identification with GOD_4.",
+  "workers": [
+    {
+      "role": "author",
+      "provider": "codex",
+      "model": "gpt-6",
+      "date": "2026-12-12"
+    },
+    {
+      "role": "repair",
+      "provider": "codex",
+      "model": "gpt-6",
+      "date": "2026-12-12"
+    }
+  ]
+}

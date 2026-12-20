@@ -1,0 +1,14 @@
+{
+  "id": "39a625e4-7838-485f-880d-1d7b4e93443f",
+  "label": "A comparative reason to believe in a necessary foundation",
+  "paraphrase": "For this investigator the comparison against the unexplained contingent account counts for believing the account with persistence throughout. The investigator has a thin `Frame.Reason` to believe the content of the account with persistence throughout. Comparison against it does not count for believing the contingent account. Other grounds and assent remain open.",
+  "lean_declaration": "TruthCore.Logic.FoundationPreference.Existence.Verdict",
+  "definition_ids": [
+    "6f51a154-a15e-44a1-88aa-ea19890fe219",
+    "191a97d5-7d18-4a8c-b624-6cd386d3ecf9",
+    "d13c0241-320a-5d56-8927-341e46063e05",
+    "0c3c8234-269b-55f6-8c96-34522dda62bf",
+    "fad6a806-713b-5318-8309-488af704d614",
+    "0671e02a-85d8-4a82-b733-898e4addd3c7"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "a4226356-69df-4461-9a99-605ca8c5c5ba",
+  "label": "Test what the menus of actual grounds demand of roots",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "d404e9c3-6bc2-4c46-82ef-e846bc03f836",
+  "inference_ids": [
+    "c2271b1a-9d85-44d2-b349-2d18c9e39542"
+  ],
+  "meaning": "A root triggers nothing. A chain from it must stop there. A singleton containing it is admissible and, under reflexivity and thinning, contains an accessible population. Apply overlap and amalgamation to this restriction.",
+  "definition_ids": [
+    "01edb61f-9ce7-4fef-80da-b533090ea737",
+    "0b56cc42-4029-4a20-9305-a7478f095c27",
+    "97307656-2977-42e1-9a41-d00307753c0d",
+    "735d59a6-61de-5e43-bcf6-4ff64bceb90d",
+    "52352824-6be9-53c6-83d4-82fed9a08cbb",
+    "c57e2682-08e6-527e-950f-0fa0a7ff11ef",
+    "1b8baf77-84fa-5513-a138-7fa14840dd87",
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "f8948e28-b13a-5244-95f1-41a05cd4fff2",
+    "ba85645e-b933-5a7f-a648-b527dea115fa",
+    "e1ff44df-ed97-5990-8424-1abd720f23ea",
+    "baddf770-36bf-542f-bb3c-2297342d5452",
+    "96b756de-1ba1-594b-ba05-ac63da55f63f",
+    "9aa95dab-4e15-56e4-b9cf-8ad8aef87540",
+    "a1b2e330-388f-4120-bc5c-969642317792",
+    "ab37eef3-2d52-4be1-b0dc-aa3540563903",
+    "cdbbae1a-5cce-4367-b6b4-d135135a2ecd",
+    "d4647944-8735-4bd7-bb7e-aa72ad018f25",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "f8ca1285-2747-42b6-82c8-a8d9f6d29ab6"
+  ],
+  "disambiguation_ids": [
+    "6e92c6e3-edf0-5d7e-b2b3-788b24b8b768",
+    "623ddbf6-9683-5361-bae4-e348a00ec680",
+    "6f1d1395-7c1d-5bd5-a45d-03380857aed6",
+    "dba7b1de-f3a0-57af-9af9-b2a4da3136fa",
+    "83264cf5-01fe-52fc-9a00-eeb024f6496e",
+    "7507d645-874d-5434-add8-2f49c2801d36",
+    "c529e8d3-43e3-53a8-a82f-3955e9815265"
+  ],
+  "sense_mixing_control": true
+}

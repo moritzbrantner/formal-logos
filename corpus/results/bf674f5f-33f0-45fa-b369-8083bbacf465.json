@@ -1,0 +1,11 @@
+{
+  "id": "bf674f5f-33f0-45fa-b369-8083bbacf465",
+  "label": "GOD_4 exists from a necessary actual root and the full description at esse",
+  "argument_id": "123c8c5d-85e3-44b0-a1be-f4e0dddf3dea",
+  "challenge_module": "TruthCore.Results.Explanation.ProducerRoot.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.ProducerRoot.Solution",
+  "theorem": "TruthCore.Results.Explanation.ProducerRoot.godExists",
+  "comparator_config": "results/bf674f5f-33f0-45fa-b369-8083bbacf465/comparator.json",
+  "status": "solution-present",
+  "description": "Conditional support for GOD_4. The proof applies the naming premise to the same root. The conclusion asserts only existence. The full naming premise and the metaphysical bridges remain explicit."
+}

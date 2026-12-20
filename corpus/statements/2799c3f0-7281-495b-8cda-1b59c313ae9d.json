@@ -1,0 +1,16 @@
+{
+  "id": "2799c3f0-7281-495b-8cda-1b59c313ae9d",
+  "label": "An exercise loses supply when records using its bearer's existence as contributor are removed",
+  "paraphrase": "Open analyst premise. For each token e satisfying `Occurs e` with bearer a at its assigned world v satisfying `m.ontic.ExistsAt v a`, its fact label has inductive contributor supply there. With the stops fixed it loses that supply upon deletion of all records using the fact label `positive a` as a contributor. A record using that fact only as enabler remains.",
+  "lean_declaration": "TruthCore.Causality.ExerciseContributionGround.ExerciseContributorLoss",
+  "definition_ids": [
+    "c9d479bb-308a-5a2b-9755-ddc0170d4e35",
+    "e21a82a2-5129-554c-947e-597f22a567ab",
+    "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d"
+  ],
+  "disambiguation_ids": [
+    "79644a0a-db5b-5497-bb47-9f96d14cdae7",
+    "6f1d1395-7c1d-5bd5-a45d-03380857aed6"
+  ]
+}

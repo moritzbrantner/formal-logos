@@ -1,0 +1,11 @@
+{
+  "id": "16bf8be6-43f2-472e-8ecf-c16944937877",
+  "label": "Hold population and recipient fixed while varying exercise and direct grounds",
+  "argument_id": "22666d30-6e08-4a16-919f-f1719a36f513",
+  "challenge_module": "TruthCore.Results.Causality.SupplierRecords.Challenge",
+  "solution_module": "TruthCore.Results.Causality.SupplierRecords.Solution",
+  "theorem": "TruthCore.Results.Causality.SupplierRecords.comparison",
+  "comparator_config": "results/16bf8be6-43f2-472e-8ecf-c16944937877/comparator.json",
+  "status": "solution-present",
+  "description": "A comparison on one stipulated space of candidates with the same admitted records. See docs/notes/supplier-records.md."
+}

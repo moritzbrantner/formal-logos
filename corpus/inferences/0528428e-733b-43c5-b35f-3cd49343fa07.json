@@ -1,0 +1,14 @@
+{
+  "id": "0528428e-733b-43c5-b35f-3cd49343fa07",
+  "label": "Derive the comparative belief reason for the initial bearer (inference)",
+  "input_statement_ids": [
+    "2c95ab60-8603-4fdf-81a9-618decb036bc",
+    "2710ab4c-43a4-42f9-899a-70c58ab06932",
+    "73d186cb-cd35-429b-bef0-d837fbd96fa3"
+  ],
+  "output_statement_id": "39a625e4-7838-485f-880d-1d7b4e93443f",
+  "rule": "Specialize the licensed bridge and extract the thin reason and absence of a reverse consideration.",
+  "meaning": "The gain and the open application of Survey together yield a comparative consideration under the licensed bridge. The conclusion leaves accuracy, action, full belief and independent grounds for the rival open.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

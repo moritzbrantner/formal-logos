@@ -1,0 +1,11 @@
+{
+  "id": "0fa66168-be12-46b9-b518-26e0d3e3af2f",
+  "label": "Check two search designs on profiles with the same downstream reasons",
+  "argument_id": "d469a602-c0e7-478a-923f-e0eba6f7f7c5",
+  "challenge_module": "TruthCore.Results.Explanation.AncestryEvidence.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.AncestryEvidence.Solution",
+  "theorem": "TruthCore.Results.Explanation.AncestryEvidence.controls",
+  "comparator_config": "results/0fa66168-be12-46b9-b518-26e0d3e3af2f/comparator.json",
+  "status": "solution-present",
+  "description": "Apply the ancestry argument to the first profile. In the second no individual exists at the other accessible world. Compute the two likelihoods and compare the accuracy of the answers in each design. See docs/notes/ancestry-evidence.md."
+}

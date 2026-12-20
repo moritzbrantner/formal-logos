@@ -1,0 +1,9 @@
+{
+  "id": "3e7aa438-d334-4234-81f5-84a379d5d93b",
+  "label": "Exists simply, in the floor vocabulary: ExistsActually V x, x EXISTS_4 at the actual world",
+  "term": "exists simply (floor vocabulary)",
+  "definition": "`ExistsActually V x`: x EXISTS_4 at the actual world (ACTUAL_WORLD_1). Defined in Lean as `V.existsAt V.actual x`.",
+  "basis": "stipulative",
+  "note": "Stipulated for the floor vocabulary (owner direction, 2026-12-14). Defined in Lean from the primitives of TruthCore/Floor/Vocabulary.lean.",
+  "lean_declaration": "TruthCore.Floor.ExistsActually"
+}

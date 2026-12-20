@@ -1,0 +1,12 @@
+{
+  "id": "b9f5b28a-ce04-4ceb-9f9a-76f0a3406b33",
+  "label": "Project the appraisal from the selected form",
+  "argument_id": "33b42791-5e47-4ff1-92f5-bfc13430072f",
+  "challenge_module": "TruthCore.Results.Causality.AppraisalInclination.Challenge",
+  "solution_module": "TruthCore.Results.Causality.AppraisalInclination.Solution",
+  "theorem": "TruthCore.Results.Causality.AppraisalInclination.appraisal",
+  "comparator_config": "results/b9f5b28a-ce04-4ceb-9f9a-76f0a3406b33/comparator.json",
+  "status": "solution-present",
+  "description": "Keep the appraisal and drop the conditions on responses.",
+  "transcription": "single_application"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "6379eac7-b6c8-4989-9013-e8ddd64e8929",
+  "label": "Concrete support excluded at every world by actual coverage and a necessary actual root (inference)",
+  "input_statement_ids": [
+    "d516423a-662c-4d37-b3b6-92d4635b787c",
+    "df42581f-5fff-4b5f-8b40-6e16d2b890f2"
+  ],
+  "output_statement_id": "0bdcf366-29c7-5d45-b603-5c929dcad976",
+  "rule": "Apply coverage to the necessary actual root.",
+  "meaning": "If an existing concretum supports the necessary actual root at any world, coverage supplies an actual concrete ground at w. This contradicts the root condition at w.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

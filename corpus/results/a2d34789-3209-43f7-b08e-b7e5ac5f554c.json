@@ -1,0 +1,11 @@
+{
+  "id": "a2d34789-3209-43f7-b08e-b7e5ac5f554c",
+  "label": "Test joint absence and local supply",
+  "argument_id": "7cb42280-184e-4ed8-91ca-54a21cc73f30",
+  "challenge_module": "TruthCore.Results.Causality.RootReplacement.Challenge",
+  "solution_module": "TruthCore.Results.Causality.RootReplacement.Solution",
+  "theorem": "TruthCore.Results.Causality.RootReplacement.tests",
+  "comparator_config": "results/a2d34789-3209-43f7-b08e-b7e5ac5f554c/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation. See docs/notes/root-replacement.md."
+}

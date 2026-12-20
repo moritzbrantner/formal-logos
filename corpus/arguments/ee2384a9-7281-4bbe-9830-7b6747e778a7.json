@@ -1,0 +1,45 @@
+{
+  "id": "ee2384a9-7281-4bbe-9830-7b6747e778a7",
+  "label": "Vary the reasons and the location of items at the same necessary concrete root",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "a89e177a-569f-4356-b5b2-9893279f4d59",
+  "inference_ids": [
+    "d1ace087-87a9-465d-8004-627b5bfd8abd"
+  ],
+  "meaning": "The maximal populations share a member. Apply valueNecessitated and check actual grounding. Use the inner and realm rows of axiarchicControls with the same favouring. Rank the reason relation and inspect the reasons for the common member and for its favouring for every setting of the two switches.",
+  "definition_ids": [
+    "0671e02a-85d8-4a82-b733-898e4addd3c7",
+    "070437c5-bd65-46e9-958a-c6a2be5c0a0d",
+    "071b24f0-ef72-4012-8c7d-ab3be3335961",
+    "20cb08ea-64f1-4536-b8d4-6df9fb131052",
+    "2c8a55b9-ba28-4c9b-9941-a2c26e9e91a3",
+    "2dc3724c-be79-4811-bd7a-3dd559ea4d44",
+    "3f8a0007-dc0a-4d9f-af1b-1fd9d1d7a17a",
+    "5cf6b4b5-5189-4ff2-9fcb-57d7a0414323",
+    "52352824-6be9-53c6-83d4-82fed9a08cbb",
+    "211a6432-8b8f-53ed-85e3-75173bb15b24",
+    "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "179d4557-bda1-59c4-938a-b91e9974a27f",
+    "3aba5f19-f48d-50db-bc57-93ba2e99f845",
+    "abd8cfa4-1887-47d5-86cc-e0f6092e4ded",
+    "af6cdca4-77a2-4e26-bc43-d6a47b12fc3a",
+    "b28d7e04-694b-442b-a42b-65f39190956f",
+    "b71adcba-9430-4c3b-a87e-60471247d2dd",
+    "c917dda9-f382-48fa-8cc1-a0b9e609c164",
+    "da7e9520-18d1-4514-8490-186e7b29a56d",
+    "e8523a80-d3e5-4c00-a168-63ad37471b27",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "fae7bbb8-931c-4a95-9f44-1d59921d1c83",
+    "fb2e89e1-96de-45f2-8e7b-0c5341f13e8c",
+    "fcfb7a8b-1373-4437-89c3-b7893d850031"
+  ],
+  "disambiguation_ids": [
+    "4c3751a6-6b32-47f2-89c4-d094dabe5613",
+    "8430c7dc-2972-4f47-87a9-ce4676533cdf",
+    "623ddbf6-9683-5361-bae4-e348a00ec680",
+    "1da63c28-4572-5787-82a0-51425c0f4b6a",
+    "b6a61884-3383-40e7-8d54-7dfabd680e2f"
+  ]
+}

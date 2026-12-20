@@ -1,0 +1,13 @@
+{
+  "challenge_module": "TruthCore.Results.Causality.PopulationPaths.Challenge",
+  "solution_module": "TruthCore.Results.Causality.PopulationPaths.Solution",
+  "theorem_names": [
+    "TruthCore.Results.Causality.PopulationPaths.tests"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}

@@ -1,0 +1,238 @@
+# Analyst comparisons for #143. Attribution deferred.
+[batch]
+vocab = "TruthCore.Explanation.AncestrySearch"
+results = "TruthCore.Results.Explanation.AncestrySearch"
+
+[[statement]]
+id = "What any finite list of successive explanations leaves undecided"
+lean = "FiniteTest"
+definitions = ["f7d841cf-9014-4651-803a-86144669a33c", "5b19527d-9418-441e-820c-3c659ba7cb12", "7aefc429-5425-44d6-8757-ec8bf55f17fb", "179d4557-bda1-59c4-938a-b91e9974a27f", "070437c5-bd65-46e9-958a-c6a2be5c0a0d", "0671e02a-85d8-4a82-b733-898e4addd3c7", "fe4b7da0-cbd6-5d1f-b589-953f9def12b7", "f1457903-8e70-48ec-8263-c5d36a0e740d", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "1dff2d68-1348-5e7e-8ee7-248af63c8c53", "38b92bb6-33ae-5817-85c6-b5a1afa63bd1", "a1b2e330-388f-4120-bc5c-969642317792", "52352824-6be9-53c6-83d4-82fed9a08cbb", "1b8baf77-84fa-5513-a138-7fa14840dd87", "baddf770-36bf-542f-bb3c-2297342d5452", "e1ff44df-ed97-5990-8424-1abd720f23ea", "ec032589-8b71-4e5d-93b9-19812dc8579d", "4585408e-9bf5-4452-969d-ee9028ca9f90", "c5a0af88-1c8f-4c65-9777-6740a1541e53", "4660e1f3-9ae8-4c25-8fa9-fd4624c2bb6f", "425ae4bc-d5f0-4ebc-99b7-2645c947f497", "fad6a806-713b-5318-8309-488af704d614", "e8523a80-d3e5-4c00-a168-63ad37471b27", "8b7a7509-586a-4106-8d74-d01d3ba1519f", "bf7eddca-8291-4744-8470-379babcd7781", "6f51a154-a15e-44a1-88aa-ea19890fe219", "191a97d5-7d18-4a8c-b624-6cd386d3ecf9", "d13c0241-320a-5d56-8927-341e46063e05"]
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680", "7507d645-874d-5434-add8-2f49c2801d36"]
+paraphrase = "In every reading the existence facts agree with the bearers, reasons are factive and a common assignment of `PowerFor` works for all conditions on populations preserved by additions. At b the existence of 1 explains that of 0 with no reason for the existence of 1. Any finite set of checks with just the next individual giving a reason at each step, with or without the further reports of contingency, admits an endless chain and two accounts ending at the same x beyond every check with x at least 2. In the endless chain ancestry holds but `DeterminationAt`, necessary concrete existence and a necessary actual root all fail. Both accounts ending at x give `DeterminationAt`. In one x persists and the other three claims hold. In the other x is the single brute exception to ancestry and all three fail. In both accounts ending at x the earlier investigator has a comparative reason for persistence with its content true exactly when a necessary actual root is present. For each of these four claims and persistence of x, giving no answer has lower maximum loss than either answer. The two aims of accuracy permit all three."
+
+[[argument]]
+id = "Test three accounts on the same finite search for earlier existence facts"
+theorem = "finiteEvidence"
+premises = []
+conclusion = "What any finite list of successive explanations leaves undecided"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Choose an ending above every checked index."
+meaning = "The two accounts ending at x agree on every reported link with the endless account. In both, a source reaches individual 0. Only one ending keeps that source throughout. Apply the two aims of accuracy and compare losses on the same readings. See docs/notes/ancestry-search.md."
+
+[[relation]]
+id = "Finite checks and the case for ancestry"
+subject_kind = "argument"
+subject_id = "Test three accounts on the same finite search for earlier existence facts"
+predicate = "tests"
+object_kind = "statement"
+object_id = "a96fb7a4-e612-4e87-9df9-aee60b13bb3d"
+note = "The two accounts ending at x agree on every reported link with the endless account. In both, a source reaches individual 0. Only one ending keeps that source throughout. Apply the two aims of accuracy and compare losses on the same readings."
+
+[[relation]]
+id = "Finite checks and the case for determination"
+subject_kind = "argument"
+subject_id = "Test three accounts on the same finite search for earlier existence facts"
+predicate = "tests"
+object_kind = "statement"
+object_id = "e3912d37-19c6-435e-a352-c7c638da4168"
+note = "The two accounts ending at x agree on every reported link with the endless account. In both, a source reaches individual 0. Only one ending keeps that source throughout. Apply the two aims of accuracy and compare losses on the same readings."
+
+[[relation]]
+id = "Finite checks and the case for necessary concrete existence"
+subject_kind = "argument"
+subject_id = "Test three accounts on the same finite search for earlier existence facts"
+predicate = "tests"
+object_kind = "statement"
+object_id = "b19ffd92-01bd-5c0b-9643-e7407137ea5e"
+note = "The two accounts ending at x agree on every reported link with the endless account. In both, a source reaches individual 0. Only one ending keeps that source throughout. Apply the two aims of accuracy and compare losses on the same readings."
+
+[[relation]]
+id = "Finite checks and the case for a necessary actual root"
+subject_kind = "argument"
+subject_id = "Test three accounts on the same finite search for earlier existence facts"
+predicate = "tests"
+object_kind = "statement"
+object_id = "d516423a-662c-4d37-b3b6-92d4635b787c"
+note = "The two accounts ending at x agree on every reported link with the endless account. In both, a source reaches individual 0. Only one ending keeps that source throughout. Apply the two aims of accuracy and compare losses on the same readings."
+
+[[relation]]
+id = "Finite checks and the case for the comparative reason for persistence"
+subject_kind = "argument"
+subject_id = "Test three accounts on the same finite search for earlier existence facts"
+predicate = "tests"
+object_kind = "statement"
+object_id = "39a625e4-7838-485f-880d-1d7b4e93443f"
+note = "The two accounts ending at x agree on every reported link with the endless account. In both, a source reaches individual 0. Only one ending keeps that source throughout. Apply the two aims of accuracy and compare losses on the same readings."
+
+[[statement]]
+id = "When a complete empty list of reasons warrants assent or denial"
+lean = "TerminalTest"
+definitions = ["f7d841cf-9014-4651-803a-86144669a33c", "5b19527d-9418-441e-820c-3c659ba7cb12", "7aefc429-5425-44d6-8757-ec8bf55f17fb", "179d4557-bda1-59c4-938a-b91e9974a27f", "070437c5-bd65-46e9-958a-c6a2be5c0a0d", "0671e02a-85d8-4a82-b733-898e4addd3c7", "fe4b7da0-cbd6-5d1f-b589-953f9def12b7", "f1457903-8e70-48ec-8263-c5d36a0e740d", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "1dff2d68-1348-5e7e-8ee7-248af63c8c53", "38b92bb6-33ae-5817-85c6-b5a1afa63bd1", "a1b2e330-388f-4120-bc5c-969642317792", "52352824-6be9-53c6-83d4-82fed9a08cbb", "1b8baf77-84fa-5513-a138-7fa14840dd87", "baddf770-36bf-542f-bb3c-2297342d5452", "e1ff44df-ed97-5990-8424-1abd720f23ea", "ec032589-8b71-4e5d-93b9-19812dc8579d", "4585408e-9bf5-4452-969d-ee9028ca9f90", "c5a0af88-1c8f-4c65-9777-6740a1541e53", "4660e1f3-9ae8-4c25-8fa9-fd4624c2bb6f", "425ae4bc-d5f0-4ebc-99b7-2645c947f497"]
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680", "7507d645-874d-5434-add8-2f49c2801d36"]
+paraphrase = "For each x at least 2, check the successive reasons below x and the absence of all reasons at x. The two aims require assent to `DeterminationAt`. If x is absent at b, require denial of ancestry. If x is present at b, require assent to necessary concrete existence. If it is also without an actual ground, require assent to a necessary actual root. Giving no answer has lower maximum loss than either answer and the two aims permit all three for the following questions. Does x persist, before checking b? Is there a necessary actual root, after either answer about b alone? Does ancestry hold, after finding x at b alone?"
+
+[[argument]]
+id = "Test the evidence at the end of one chain against all compatible readings"
+theorem = "terminal"
+premises = []
+conclusion = "When a complete empty list of reasons warrants assent or denial"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Use the final source and the path back to 0."
+meaning = "In this family a terminal existence fact is contingent if its individual is missing at b. Otherwise that individual persists. Vary other sources and the actual grounds to test which answers still differ. See docs/notes/ancestry-search.md."
+
+[[relation]]
+id = "The final empty list and the case for ancestry"
+subject_kind = "argument"
+subject_id = "Test the evidence at the end of one chain against all compatible readings"
+predicate = "tests"
+object_kind = "statement"
+object_id = "a96fb7a4-e612-4e87-9df9-aee60b13bb3d"
+note = "In this family a terminal existence fact is contingent if its individual is missing at b. Otherwise that individual persists. Vary other sources and the actual grounds to test which answers still differ."
+
+[[relation]]
+id = "The final empty list and the case for determination"
+subject_kind = "argument"
+subject_id = "Test the evidence at the end of one chain against all compatible readings"
+predicate = "tests"
+object_kind = "statement"
+object_id = "e3912d37-19c6-435e-a352-c7c638da4168"
+note = "In this family a terminal existence fact is contingent if its individual is missing at b. Otherwise that individual persists. Vary other sources and the actual grounds to test which answers still differ."
+
+[[relation]]
+id = "The final empty list and the case for a necessary actual root"
+subject_kind = "argument"
+subject_id = "Test the evidence at the end of one chain against all compatible readings"
+predicate = "tests"
+object_kind = "statement"
+object_id = "d516423a-662c-4d37-b3b6-92d4635b787c"
+note = "In this family a terminal existence fact is contingent if its individual is missing at b. Otherwise that individual persists. Vary other sources and the actual grounds to test which answers still differ."
+
+[[relation]]
+id = "The final empty list and the case for necessary concrete existence"
+subject_kind = "argument"
+subject_id = "Test the evidence at the end of one chain against all compatible readings"
+predicate = "tests"
+object_kind = "statement"
+object_id = "b19ffd92-01bd-5c0b-9643-e7407137ea5e"
+note = "In this family a terminal existence fact is contingent if its individual is missing at b. Otherwise that individual persists. Vary other sources and the actual grounds to test which answers still differ."
+
+[[statement]]
+id = "When longer searches favor ancestry and denial of determination"
+lean = "LearningTest"
+definitions = ["f7d841cf-9014-4651-803a-86144669a33c", "5b19527d-9418-441e-820c-3c659ba7cb12", "7aefc429-5425-44d6-8757-ec8bf55f17fb", "179d4557-bda1-59c4-938a-b91e9974a27f", "070437c5-bd65-46e9-958a-c6a2be5c0a0d", "0671e02a-85d8-4a82-b733-898e4addd3c7", "fe4b7da0-cbd6-5d1f-b589-953f9def12b7", "f1457903-8e70-48ec-8263-c5d36a0e740d", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "1dff2d68-1348-5e7e-8ee7-248af63c8c53", "38b92bb6-33ae-5817-85c6-b5a1afa63bd1", "a1b2e330-388f-4120-bc5c-969642317792", "52352824-6be9-53c6-83d4-82fed9a08cbb", "1b8baf77-84fa-5513-a138-7fa14840dd87", "baddf770-36bf-542f-bb3c-2297342d5452", "e1ff44df-ed97-5990-8424-1abd720f23ea", "ec032589-8b71-4e5d-93b9-19812dc8579d", "4585408e-9bf5-4452-969d-ee9028ca9f90", "c5a0af88-1c8f-4c65-9777-6740a1541e53", "4660e1f3-9ae8-4c25-8fa9-fd4624c2bb6f", "d7b307ff-4935-44b8-b70c-fda8a1eba458", "a949c202-f7ab-42b9-8dd8-31eddf4cea10", "0223a25a-e2b4-4c4e-82da-50463d0c6570", "c89d6b19-0d84-5124-8289-99f130113c74", "d13c0241-320a-5d56-8927-341e46063e05", "58ca78b4-33a8-5c4f-a3ee-e206d193f52a", "e85e9d25-0d45-4a95-a580-d3c2f7ad1f88"]
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680", "7507d645-874d-5434-add8-2f49c2801d36", "a6f612f9-4953-5637-9597-315c19cbb07c"]
+paraphrase = "Even after all successive lists of reasons together, for necessary concrete existence and for a necessary actual root the two aims permit all three answers and giving no answer has least maximum loss. Fix any probability on interpretations mapped to readings with measurable reports on each initial segment and probability above zero of agreement at all lengths together. Include the optional contingency reports throughout or omit them throughout. For each cost of giving no answer above zero and at most half an error, beyond some length the report at every greater length has probability above zero. Conditional on it, assent has lower expected loss than denial and giving no answer for every measurable consequence of the joint answer. This includes the joint answer itself if measurable. The joint answer affirms ancestry and denies `DeterminationAt`. With contingency reports it also denies necessary concrete existence and a necessary actual root. On a finite space of answers representing such a consequence with that conditional probability, the accuracy standard, ordinary role and goal relative force give a reason for believing it with no reverse force from that consideration. Its content holds exactly when the selected interpretation belongs to the event."
+
+[[argument]]
+id = "Compare the conditional accuracy of answers as one chain keeps extending"
+theorem = "learning"
+premises = []
+conclusion = "When longer searches favor ancestry and denial of determination"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Use continuity of probability for decreasing events."
+meaning = "Every reading matching at all lengths supplies an earlier fact at each individual. No source remains for `DeterminationAt`. The additional reports exclude each possible witness to necessity. The conditional share matching at all lengths approaches one. It gives a lower bound for each measurable consequence of the joint answer and for the joint answer itself if measurable. See docs/notes/ancestry-search.md."
+
+[[relation]]
+id = "Continuing matches and the case for ancestry"
+subject_kind = "argument"
+subject_id = "Compare the conditional accuracy of answers as one chain keeps extending"
+predicate = "tests"
+object_kind = "statement"
+object_id = "a96fb7a4-e612-4e87-9df9-aee60b13bb3d"
+note = "Every reading matching at all lengths supplies an earlier fact at each individual. No source remains for `DeterminationAt`. The additional reports exclude each possible witness to necessity. The conditional share matching at all lengths approaches one. It gives a lower bound for each measurable consequence of the joint answer and for the joint answer itself if measurable."
+
+[[relation]]
+id = "Continuing matches and the case for determination"
+subject_kind = "argument"
+subject_id = "Compare the conditional accuracy of answers as one chain keeps extending"
+predicate = "tests"
+object_kind = "statement"
+object_id = "e3912d37-19c6-435e-a352-c7c638da4168"
+note = "Every reading matching at all lengths supplies an earlier fact at each individual. No source remains for `DeterminationAt`. The additional reports exclude each possible witness to necessity. The conditional share matching at all lengths approaches one. It gives a lower bound for each measurable consequence of the joint answer and for the joint answer itself if measurable."
+
+[[relation]]
+id = "Continuing matches and the case for necessary concrete existence"
+subject_kind = "argument"
+subject_id = "Compare the conditional accuracy of answers as one chain keeps extending"
+predicate = "tests"
+object_kind = "statement"
+object_id = "b19ffd92-01bd-5c0b-9643-e7407137ea5e"
+note = "Every reading matching at all lengths supplies an earlier fact at each individual. No source remains for `DeterminationAt`. The additional reports exclude each possible witness to necessity. The conditional share matching at all lengths approaches one. It gives a lower bound for each measurable consequence of the joint answer and for the joint answer itself if measurable."
+
+[[relation]]
+id = "Continuing matches and the case for a necessary actual root"
+subject_kind = "argument"
+subject_id = "Compare the conditional accuracy of answers as one chain keeps extending"
+predicate = "tests"
+object_kind = "statement"
+object_id = "d516423a-662c-4d37-b3b6-92d4635b787c"
+note = "Every reading matching at all lengths supplies an earlier fact at each individual. No source remains for `DeterminationAt`. The additional reports exclude each possible witness to necessity. The conditional share matching at all lengths approaches one. It gives a lower bound for each measurable consequence of the joint answer and for the joint answer itself if measurable."
+
+[[statement]]
+id = "How support for a finite ending changes the verdict on determination"
+lean = "WeightTest"
+definitions = ["f7d841cf-9014-4651-803a-86144669a33c", "5b19527d-9418-441e-820c-3c659ba7cb12", "7aefc429-5425-44d6-8757-ec8bf55f17fb", "179d4557-bda1-59c4-938a-b91e9974a27f", "070437c5-bd65-46e9-958a-c6a2be5c0a0d", "0671e02a-85d8-4a82-b733-898e4addd3c7", "fe4b7da0-cbd6-5d1f-b589-953f9def12b7", "f1457903-8e70-48ec-8263-c5d36a0e740d", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "1dff2d68-1348-5e7e-8ee7-248af63c8c53", "38b92bb6-33ae-5817-85c6-b5a1afa63bd1", "a1b2e330-388f-4120-bc5c-969642317792", "52352824-6be9-53c6-83d4-82fed9a08cbb", "1b8baf77-84fa-5513-a138-7fa14840dd87", "baddf770-36bf-542f-bb3c-2297342d5452", "e1ff44df-ed97-5990-8424-1abd720f23ea", "d7b307ff-4935-44b8-b70c-fda8a1eba458", "a949c202-f7ab-42b9-8dd8-31eddf4cea10", "0223a25a-e2b4-4c4e-82da-50463d0c6570", "c89d6b19-0d84-5124-8289-99f130113c74", "d13c0241-320a-5d56-8927-341e46063e05", "58ca78b4-33a8-5c4f-a3ee-e206d193f52a", "e85e9d25-0d45-4a95-a580-d3c2f7ad1f88", "50615194-355b-576c-897b-5e30289d0e2f"]
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680", "7507d645-874d-5434-add8-2f49c2801d36", "a6f612f9-4953-5637-9597-315c19cbb07c"]
+paraphrase = "For any length n the checks through the first n recipients with contingency reports fit both the endless chain and an ending at n + 2 with a necessary actual root. On the specified pair the probability of agreement at all lengths is 1/20. `DeterminationAt` and a necessary actual root hold exactly in the second reading, with probability 19/20. The example investigator has a reason for believing in that root. Beyond some length, for all matching reports, each of the two denials has lower expected loss than assent or giving no answer at cost 1/10. In contrast let d have the distribution `geometricMeasure` with parameter strictly between zero and one and take only accounts ending at d + 2 with persistence. All give `DeterminationAt` and a necessary actual root. Each finite report has probability above zero, no reading matches at all lengths and the joint answer in `answers true` has conditional probability zero after each report."
+
+[[argument]]
+id = "Test the choice of initial probabilities on the same sequence of checks"
+theorem = "weights"
+sense_mixing_control = true
+premises = []
+conclusion = "How support for a finite ending changes the verdict on determination"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Vary support for matching at every length."
+meaning = "Apply the conditional comparison to the two readings, with the distribution `skew`. Under `geometricMeasure` each finite report still includes a point of probability above zero. The condition `DeterminationAt` at every point rules out the joint answer. See docs/notes/ancestry-search.md."
+
+[[relation]]
+id = "The choice of probabilities and the case for determination"
+subject_kind = "argument"
+subject_id = "Test the choice of initial probabilities on the same sequence of checks"
+predicate = "tests"
+object_kind = "statement"
+object_id = "e3912d37-19c6-435e-a352-c7c638da4168"
+note = "Apply the conditional comparison to the two readings, with the distribution `skew`. Under `geometricMeasure` each finite report still includes a point of probability above zero. The condition `DeterminationAt` at every point rules out the joint answer."
+
+[[relation]]
+id = "The choice of probabilities and the case for a necessary actual root"
+subject_kind = "argument"
+subject_id = "Test the choice of initial probabilities on the same sequence of checks"
+predicate = "tests"
+object_kind = "statement"
+object_id = "d516423a-662c-4d37-b3b6-92d4635b787c"
+note = "Apply the conditional comparison to the two readings, with the distribution `skew`. Under `geometricMeasure` each finite report still includes a point of probability above zero. The condition `DeterminationAt` at every point rules out the joint answer."
+
+[[statement]]
+id = "Evidence for a reason at every individual or an end at x under reporting errors"
+lean = "ReportTest"
+definitions = ["e59028cf-6265-4a13-805f-ff49683ff319", "179d4557-bda1-59c4-938a-b91e9974a27f", "070437c5-bd65-46e9-958a-c6a2be5c0a0d", "0671e02a-85d8-4a82-b733-898e4addd3c7", "fe4b7da0-cbd6-5d1f-b589-953f9def12b7", "f1457903-8e70-48ec-8263-c5d36a0e740d", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "1dff2d68-1348-5e7e-8ee7-248af63c8c53", "38b92bb6-33ae-5817-85c6-b5a1afa63bd1", "a1b2e330-388f-4120-bc5c-969642317792", "52352824-6be9-53c6-83d4-82fed9a08cbb", "1b8baf77-84fa-5513-a138-7fa14840dd87", "baddf770-36bf-542f-bb3c-2297342d5452", "e1ff44df-ed97-5990-8424-1abd720f23ea", "d7b307ff-4935-44b8-b70c-fda8a1eba458", "a949c202-f7ab-42b9-8dd8-31eddf4cea10", "0223a25a-e2b4-4c4e-82da-50463d0c6570", "c89d6b19-0d84-5124-8289-99f130113c74", "d13c0241-320a-5d56-8927-341e46063e05", "58ca78b4-33a8-5c4f-a3ee-e206d193f52a", "e85e9d25-0d45-4a95-a580-d3c2f7ad1f88"]
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680", "7507d645-874d-5434-add8-2f49c2801d36", "a6f612f9-4953-5637-9597-315c19cbb07c"]
+paraphrase = "Consider two claims C about a reading. In the first each existence fact has some immediate reason. This gives ancestry and excludes `DeterminationAt`. In the second the existence of each i below x has that of i + 1 as a reason and x has none. Where either test requires a reason it allows further reasons. For x at least 2 this gives `DeterminationAt` and absence of x at b would exclude ancestry. In a probability space with measurable reports and measurable individual tests, let k be the cost of giving no answer, above zero and at most half an error. For any report of probability above zero, assent to C has lower expected loss than denial and giving no answer exactly when (1-k) times the probability of reporting without C is less than k times the probability of reporting with C. Suppose each report implies the previous one and their intersection has probability above zero. For each individual suppose the probability of reporting when its test fails can be made arbitrarily small along this sequence. Beyond some stage every report has probability above zero, and conditional on that report assent has lower expected loss for C and each measurable consequence. On a finite space representing such a consequence with that conditional probability the accuracy standard, ordinary role and goal relative force give a reason for believing it with no reverse force from that consideration. Its content holds exactly when the selected interpretation belongs to the event."
+
+[[argument]]
+id = "Compare correct and incorrect reports of an end or a reason at every individual"
+theorem = "reports"
+premises = []
+conclusion = "Evidence for a reason at every individual or an end at x under reporting errors"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Split the report by the claim being tested."
+meaning = "The conditions in `item` concern the existence of a reason or the absence of all reasons at the end. The correct and incorrect parts of the report give the exact comparison of losses. For each individual the part with a failed test in the intersection of reports has probability zero. The same holds for their countable union. Apply the limit of the probabilities of these reports and the rule for assent. See docs/notes/ancestry-search.md."
+
+[[relation]]
+id = "Check ancestry with errors in the reported reasons"
+subject_kind = "argument"
+subject_id = "Compare correct and incorrect reports of an end or a reason at every individual"
+predicate = "tests"
+object_kind = "statement"
+object_id = "a96fb7a4-e612-4e87-9df9-aee60b13bb3d"
+note = "Each immediate reason suffices here because the facts in this reading all concern individuals in the selected population."
+
+[[relation]]
+id = "Test the evidence for inclusion in every solution from a report of an empty list"
+subject_kind = "argument"
+subject_id = "Compare correct and incorrect reports of an end or a reason at every individual"
+predicate = "tests"
+object_kind = "statement"
+object_id = "e3912d37-19c6-435e-a352-c7c638da4168"
+note = "An earlier source reaches the first individual when the report of an end is correct and x is at least 2."

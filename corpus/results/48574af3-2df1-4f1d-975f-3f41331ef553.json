@@ -1,0 +1,11 @@
+{
+  "id": "48574af3-2df1-4f1d-975f-3f41331ef553",
+  "label": "No return from the bridge to efficient causes and a ban on mutual causation",
+  "argument_id": "b5231256-78ef-48cf-9a2c-cc3d5872e8f7",
+  "challenge_module": "TruthCore.Results.Causality.PerfectionReturn.Challenge",
+  "solution_module": "TruthCore.Results.Causality.PerfectionReturn.Solution",
+  "theorem": "TruthCore.Results.Causality.PerfectionReturn.fromEfficiency",
+  "comparator_config": "results/48574af3-2df1-4f1d-975f-3f41331ef553/comparator.json",
+  "status": "solution-present",
+  "description": "Conditional entry to no return without transfer. The two premises also concern other causes and remain open."
+}

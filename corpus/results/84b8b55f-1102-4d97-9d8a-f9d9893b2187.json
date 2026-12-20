@@ -1,0 +1,11 @@
+{
+  "id": "84b8b55f-1102-4d97-9d8a-f9d9893b2187",
+  "label": "Compare an exercised contributor with the same record in reserve",
+  "argument_id": "f1a5eac7-5a9a-4cd1-8111-26caeabbd022",
+  "challenge_module": "TruthCore.Results.Causality.ExerciseAlternatives.Challenge",
+  "solution_module": "TruthCore.Results.Causality.ExerciseAlternatives.Solution",
+  "theorem": "TruthCore.Results.Causality.ExerciseAlternatives.comparison",
+  "comparator_config": "results/84b8b55f-1102-4d97-9d8a-f9d9893b2187/comparator.json",
+  "status": "solution-present",
+  "description": "The record with existence as enabler remains exercised in both rows and supplies the exercise after the cut. In one row only, the second record for that exercise uses existence as contributor and is exercised as well. The comparison uses distinct PLG presentations and leaves the interpretation of the records open."
+}

@@ -1,0 +1,12 @@
+{
+  "id": "c016dddd-9574-4957-9308-4522a27b46b1",
+  "label": "Locate a correction by the producer and test two criteria at the source (inference)",
+  "input_statement_ids": [
+    "d1aba851-6b4c-4ed7-8c9e-130abdfc3c09"
+  ],
+  "output_statement_id": "cea49ebd-3baa-4c15-98d0-5abc7162cad7",
+  "rule": "Compare withdrawal with the earlier reading and apply the transfer test",
+  "meaning": "Test the producer against the restored evidence and the interval itself. When the source has the same reduced procedure, transfer under `ProgramFixesUnderstanding` conflicts with denying UNDERSTANDING_1 in the source. Only the producer has the selected profile in `CausalPowerExclusion`.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

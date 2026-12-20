@@ -1,0 +1,13 @@
+{
+  "id": "8f0dc309-b480-4dc1-aa9e-a2c2d43d981f",
+  "label": "From stable power and withdrawal to a cause of the holder's esse (inference)",
+  "input_statement_ids": [
+    "8ff01f13-8a74-4057-ab3f-eb8a8d54f2e8",
+    "13fca7cd-7251-4657-ad4b-71ddfea23722"
+  ],
+  "output_statement_id": "aa2b0cd6-5ad5-4eb4-8a0e-072b812346b4",
+  "rule": "Exclude withdrawal for a power requiring a lender",
+  "meaning": "If none of the contributors to this lender record causes the holder's esse, some allowed row has no lender for the exercise. Stable power in this row contradicts the requirement of a lender whenever the power is available.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

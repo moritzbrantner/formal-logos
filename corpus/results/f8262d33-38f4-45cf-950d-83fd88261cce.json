@@ -1,0 +1,11 @@
+{
+  "id": "f8262d33-38f4-45cf-950d-83fd88261cce",
+  "label": "A matching assessment gives a witness to an epistemic reason for belief",
+  "argument_id": "61e27b56-1d35-4b13-914c-6dc44bd98ac7",
+  "challenge_module": "TruthCore.Results.Causality.RootAccess.Challenge",
+  "solution_module": "TruthCore.Results.Causality.RootAccess.Solution",
+  "theorem": "TruthCore.Results.Causality.RootAccess.witness",
+  "comparator_config": "results/f8262d33-38f4-45cf-950d-83fd88261cce/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation for #143. Attribution deferred. See docs/notes/root-judgment.md."
+}

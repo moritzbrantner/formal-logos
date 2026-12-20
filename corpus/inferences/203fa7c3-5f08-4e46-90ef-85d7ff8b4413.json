@@ -1,0 +1,16 @@
+{
+  "id": "203fa7c3-5f08-4e46-90ef-85d7ff8b4413",
+  "label": "A reason for belief that GOD_4 exists under a joint error bound (inference)",
+  "input_statement_ids": [
+    "96b7a0aa-2fe2-445f-932f-f46ab922da3e",
+    "f48fe996-10ac-4559-bed0-378346134a87",
+    "f756d4b6-802a-476a-8999-6c75103be561",
+    "eaee221f-3b1c-57c6-8817-789c12e71867",
+    "0c1a5185-eb02-4905-be59-2bb4d8f95ff7"
+  ],
+  "output_statement_id": "2b155dfb-03f1-4617-a722-6594cd1498dd",
+  "rule": "Apply the finite bound to the premises of the mediated argument",
+  "meaning": "In each interpretation where all inputs hold, apply 3072e9df with its naming bridge. Bound failure by the probability outside the shared condition and the sum of the remaining errors. The same loss comparison gives pro tanto force for each input, the conjunction and the conclusion under the stated epistemic rules.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

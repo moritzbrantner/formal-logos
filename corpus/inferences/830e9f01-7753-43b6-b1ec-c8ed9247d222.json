@@ -1,0 +1,15 @@
+{
+  "id": "830e9f01-7753-43b6-b1ec-c8ed9247d222",
+  "label": "Composition from the origin of inputs to a supplied exercise (inference)",
+  "input_statement_ids": [
+    "923d881e-a85c-4f50-a2ce-ffdbcee5933a",
+    "c1040ea9-2aed-4113-aea0-0d7d39d39749",
+    "eeee8e40-1cd6-4ac9-ba39-e6164215a78d",
+    "4c32ba60-2d18-4b12-83d9-1e04a0b344c4"
+  ],
+  "output_statement_id": "b4987085-f7b0-4031-a795-364873d3c216",
+  "rule": "Trace the exercise to an input supplied without contributors of the intermediary",
+  "meaning": "If the first cause is the intermediary itself the second link suffices. Otherwise trace the supplied exercise to an entry with a productive path to the same result. The entry is at esse. Uniform receipt gives a path from the giver to that input. Extending it to the result gives `Credit`, which licenses the causal link.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

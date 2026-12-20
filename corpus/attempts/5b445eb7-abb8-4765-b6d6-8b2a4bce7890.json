@@ -1,0 +1,31 @@
+{
+  "id": "5b445eb7-abb8-4765-b6d6-8b2a4bce7890",
+  "label": "Trace the productive input to the exercise of an intermediary",
+  "date": "2026-12-12",
+  "statement_ids": [
+    "b4987085-f7b0-4031-a795-364873d3c216",
+    "da09703b-0b1e-5dca-9dd7-6c0c8d1610d7",
+    "923d881e-a85c-4f50-a2ce-ffdbcee5933a",
+    "c1040ea9-2aed-4113-aea0-0d7d39d39749",
+    "eeee8e40-1cd6-4ac9-ba39-e6164215a78d",
+    "4c32ba60-2d18-4b12-83d9-1e04a0b344c4",
+    "ea97ee75-4506-41ff-87f3-862c31a77c44",
+    "a0d65f72-2ce2-45dc-94a0-944230d2f665",
+    "66233964-3bab-4b1d-92fc-eb8b98bdc92c",
+    "347c9db5-280a-417c-8bfa-8b829caf7209",
+    "ee4ab504-c8fe-59bc-bc96-7cbeefed6410"
+  ],
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "summary": "Trace a supplied exercise to an input supplied without contributors of the intermediary. If each such input with a productive path to the result is at esse and each giver reaches every actual event of the recipient at esse, composition follows under the bridge from `Credit`. With excluded middle it also suffices for each giver to reach every such input outside esse. A separate gift meets that weaker condition. In the joint row the condition fails even with composition. See docs/notes/exercise-composition.md.",
+  "evidence": [
+    "e8e45f52-4411-48d8-a0f1-7a344ea19654",
+    "dc389548-0b30-4490-815d-33b01aa83bec",
+    "efbcd241-e2a7-4073-81cb-67a68e024dea",
+    "009ccdb6-9b67-42d8-9e8f-b76ceaf2eae3",
+    "53cfa3ea-fcdf-47a5-906f-c3d3200a12cb",
+    "b5933d24-dd31-4e84-b590-b5ffbf703a44"
+  ],
+  "blocker": "The power used in that exercise can itself be a local input. Test its productive origin while retaining the exercise. Production of a quality in an existing subject does not establish a contribution at esse.",
+  "workers": [{"role": "author", "provider": "codex", "model": "gpt-6", "date": "2026-12-12"}]
+}

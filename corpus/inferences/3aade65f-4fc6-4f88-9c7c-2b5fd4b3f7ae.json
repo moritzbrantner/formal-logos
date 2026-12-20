@@ -1,0 +1,10 @@
+{
+  "id": "3aade65f-4fc6-4f88-9c7c-2b5fd4b3f7ae",
+  "label": "Check the ranking consequences in the original arena (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "e49a4be5-f037-4346-88fa-c7bfcc09c877",
+  "rule": "Apply the ranking theorem to the existing comparison and transport equalities.",
+  "meaning": "Direct corollary of the original comparisons. This checks the ranking alone and adds no independent support for the criterion.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

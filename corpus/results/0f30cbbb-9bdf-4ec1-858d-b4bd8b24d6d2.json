@@ -1,0 +1,11 @@
+{
+  "id": "0f30cbbb-9bdf-4ec1-858d-b4bd8b24d6d2",
+  "label": "Trace each selected event to the source by the independence of initial bearers",
+  "argument_id": "faa419ca-d6b4-4cf1-8f47-dfd6f1654aa2",
+  "challenge_module": "TruthCore.Results.Causality.LearningOrigin.Challenge",
+  "solution_module": "TruthCore.Results.Causality.LearningOrigin.Solution",
+  "theorem": "TruthCore.Results.Causality.LearningOrigin.ancestry",
+  "comparator_config": "results/0f30cbbb-9bdf-4ec1-858d-b4bd8b24d6d2/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation for #143. Attribution deferred. See docs/notes/learning-origin.md."
+}

@@ -1,0 +1,12 @@
+{
+  "id": "f22592fb-c801-433f-8eb6-93b482de2b68",
+  "label": "Joint absence gives paths of comparable populations",
+  "subject_kind": "statement",
+  "subject_id": "09e9333a-d596-5ee1-99ce-80f1bad4a0ba",
+  "predicate": "strengthens",
+  "object_kind": "statement",
+  "object_id": "10e44618-b49c-4bcc-8f25-fa82d207eb88",
+  "verification_result_id": "3e2fd212-c482-4324-99bc-e51449f6ea46",
+  "strictness_result_id": "7b076d9f-7e09-4e39-b59f-1fde1f0cb033",
+  "note": "In the growth model the two smaller populations have a common extension and no accessible common subpopulation."
+}

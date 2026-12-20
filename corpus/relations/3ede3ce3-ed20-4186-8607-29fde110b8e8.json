@@ -1,0 +1,10 @@
+{
+  "id": "3ede3ce3-ed20-4186-8607-29fde110b8e8",
+  "label": "Test for an actual root when the existence facts are all noncontingent",
+  "subject_kind": "argument",
+  "subject_id": "87980325-6a88-4918-b7f6-dd9e41982706",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "d516423a-662c-4d37-b3b6-92d4635b787c",
+  "note": "Test for an actual root when the existence facts are all noncontingent."
+}

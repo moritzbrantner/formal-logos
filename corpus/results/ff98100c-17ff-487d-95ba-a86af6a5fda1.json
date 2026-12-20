@@ -1,0 +1,11 @@
+{
+  "id": "ff98100c-17ff-487d-95ba-a86af6a5fda1",
+  "label": "Subtraction here gives finite avoidance",
+  "argument_id": "05d9df21-9e55-4639-baf1-94d039ad7504",
+  "challenge_module": "TruthCore.Results.Causality.RootReplacement.Challenge",
+  "solution_module": "TruthCore.Results.Causality.RootReplacement.Solution",
+  "theorem": "TruthCore.Results.Causality.RootReplacement.finite",
+  "comparator_config": "results/ff98100c-17ff-487d-95ba-a86af6a5fda1/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation. See docs/notes/root-replacement.md."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "34aa9b9f-7ab7-4934-9fe5-a174e3ff8c82",
+  "label": "Access to who gives esse by comparing changes of instruction (inference)",
+  "input_statement_ids": [
+    "298dc2a1-2b8f-4ca0-a24e-10911dd6ccd0",
+    "253d59dc-1f4c-4c18-a245-994068671355",
+    "27459598-75a4-48ae-87ce-a45d74812c83",
+    "9687af07-f101-46ab-97e1-9d57710e0dd1"
+  ],
+  "output_statement_id": "721c403d-0f4a-46c1-83da-6ce4c402127d",
+  "rule": "Restrict the bearers to those switching in each comparison",
+  "meaning": "The governing end switches in each comparison of a bearer of the role of efficient total giving of esse. Every bearer switches with it. The two sets of those who switch have at most one candidate in common. Descriptive apprehension supplies both restrictions.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

@@ -1,0 +1,38 @@
+{
+  "id": "fc95a1f2-d908-4131-b704-a39df1098a93",
+  "label": "Does omitting necessity of the root improve the case for belief that GOD_4 exists?",
+  "date": "2026-12-12",
+  "statement_ids": [
+    "8626f8a5-9531-5da7-9ebd-f901e74b1129",
+    "dc397705-d727-419e-92f9-65d44e1ff15d",
+    "d516423a-662c-4d37-b3b6-92d4635b787c",
+    "33b18ae7-4578-54bc-a2b5-edce99b21fc2",
+    "1ec205ed-b2a6-5384-bb5f-2565a9d325bf",
+    "0f003ce7-070a-49e7-81c3-de4d5ae2e6fb",
+    "2b155dfb-03f1-4617-a722-6594cd1498dd",
+    "f756d4b6-802a-476a-8999-6c75103be561",
+    "eaee221f-3b1c-57c6-8817-789c12e71867",
+    "0c1a5185-eb02-4905-be59-2bb4d8f95ff7",
+    "49358b95-edf9-4616-b890-d96cdd0edf45"
+  ],
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "summary": "On fixed interpretations the loss for accepting the stronger conjunction adds exactly the probability of satisfying the actual root argument without a necessary actual root. The conclusion has the same loss either way. If each GOD_4 bearer must exist throughout the accessible worlds, the conjunctions agree under that condition. Restricting the name to such bearers in the producer example makes the naming rule fail in the return case. See docs/notes/actual-assent.md.",
+  "evidence": [
+    "62db2853-5d02-435f-86fc-b324c012a397",
+    "9f41becb-6b2d-4918-9ac4-6a391791ad53",
+    "3072e9df-6872-4cd0-ab4e-55f8f03043a0",
+    "198fa23d-0bda-4324-ad78-49c52f1d7fd5",
+    "92412215-98c9-4143-9015-285fb7bc597e",
+    "7479bde1-ad94-4fb0-9768-bbe9bc52f1fa"
+  ],
+  "blocker": "The evidence gives no weights or price for withholding. The argument still needs warrant for identifying the source. Test whether giving a recipient its existence through intermediaries entails that the existence of the source explains that of the recipient, which would conflict with the return given exclusion of cycles.",
+  "workers": [
+    {
+      "role": "author",
+      "provider": "codex",
+      "model": "gpt-6",
+      "date": "2026-12-12"
+    }
+  ]
+}

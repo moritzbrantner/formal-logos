@@ -1,0 +1,10 @@
+{
+  "id": "bf8ee57e-b4a0-4ddc-9e9e-079d96983d35",
+  "label": "Test the two requirements at a productive source",
+  "subject_kind": "argument",
+  "subject_id": "34ed574a-054e-4142-8b7f-30fbd96dccff",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "cd05525e-4e26-48c9-a36b-1d3a61d3e54f",
+  "note": "Test the proposed restriction on admissible gains at the selected root."
+}

@@ -1,0 +1,13 @@
+{
+  "challenge_module": "TruthCore.Results.Causality.RootAccess.Challenge",
+  "solution_module": "TruthCore.Results.Causality.RootAccess.Solution",
+  "theorem_names": [
+    "TruthCore.Results.Causality.RootAccess.witness"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}

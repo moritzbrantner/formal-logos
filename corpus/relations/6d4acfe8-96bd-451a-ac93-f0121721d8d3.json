@@ -1,0 +1,10 @@
+{
+  "id": "6d4acfe8-96bd-451a-ac93-f0121721d8d3",
+  "label": "Where the denial of every REASON_5 stands among denials (38f44eff)",
+  "subject_kind": "argument",
+  "subject_id": "c90c353e-c2e1-4c66-bf61-12e8df6bb511",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "38f44eff-5a6b-5e0d-a332-353af432ba1a",
+  "note": "With this statement's relation filled by the vocabulary's REASON_5 (`TruthCore.Results.Floor.VocabularyChecks.adapter_noFavouringReasons_iff`, checked in the controls result), it is one of exactly two positions that deny every REASON_6; the other grants some REASON_5 and holds that each is reducible. By classical logic in one direction. It locates the position and supports neither."
+}

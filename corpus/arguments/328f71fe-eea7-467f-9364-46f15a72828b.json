@@ -1,0 +1,24 @@
+{
+  "id": "328f71fe-eea7-467f-9364-46f15a72828b",
+  "label": "The test with no marks withheld gives ordinary determination",
+  "premise_statement_ids": [
+    "38751201-1736-4861-9820-98fd937cd67f"
+  ],
+  "conclusion_statement_id": "e3912d37-19c6-435e-a352-c7c638da4168",
+  "inference_ids": [
+    "2c173e5c-7118-431d-8d5e-7946bff3728e"
+  ],
+  "meaning": "Keep the same target and include every source as an input.",
+  "definition_ids": [
+    "0671e02a-85d8-4a82-b733-898e4addd3c7",
+    "070437c5-bd65-46e9-958a-c6a2be5c0a0d",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "179d4557-bda1-59c4-938a-b91e9974a27f",
+    "1dff2d68-1348-5e7e-8ee7-248af63c8c53",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d"
+  ],
+  "disambiguation_ids": [
+    "623ddbf6-9683-5361-bae4-e348a00ec680"
+  ]
+}

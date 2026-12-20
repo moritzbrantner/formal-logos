@@ -1,0 +1,35 @@
+{
+  "id": "eefe557c-9e00-4fac-ad39-1f5f5a2b8d5e",
+  "label": "The selected source borrows via a contribution surviving alternatives",
+  "premise_statement_ids": [
+    "0f2d357f-efd7-47f1-965d-89ab3654a72b",
+    "40a50663-b63b-4315-b282-c03d8168e874",
+    "644408d9-1f74-44f1-bdd4-9f30d4b1e797"
+  ],
+  "conclusion_statement_id": "e25ee66e-7fe1-4b83-9add-8a2c7f8efe3e",
+  "inference_ids": [
+    "6044811b-bf0d-4ffa-b790-535c7312d7df"
+  ],
+  "meaning": "For each matched occurring exercise of a, a supplied contributor path leads from `positive a` to the exercise label at its assigned world. Export each step to PLG there. The conclusion requires neither loss under deletion nor consistency. Consistency and strict contribution remain premises for applying 88cd2e74.",
+  "term_senses": {
+    "NECESSARY": "7af298fb-a2c4-4239-919b-7685f2e1f67a",
+    "PRODUCTIVE_CONTRIBUTION_VERSUS_ENABLING_OCCURRENCE_EXISTENTIAL": "fa2bb415-f5c5-4643-b81d-56d72e133b97"
+  },
+  "definition_ids": [
+    "053c614b-0faf-4be6-92a6-cf86d888fed9",
+    "9146789d-5b36-572f-baa1-7eef28967793",
+    "c9d479bb-308a-5a2b-9755-ddc0170d4e35",
+    "e21a82a2-5129-554c-947e-597f22a567ab",
+    "df5284cb-8f1f-5b61-9b1c-ee4c1544b469",
+    "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8",
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
+    "1dff2d68-1348-5e7e-8ee7-248af63c8c53",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d"
+  ],
+  "disambiguation_ids": [
+    "23dd6f32-b456-4963-adb3-7befbf0dc4fb",
+    "6f1d1395-7c1d-5bd5-a45d-03380857aed6",
+    "79644a0a-db5b-5497-bb47-9f96d14cdae7",
+    "5d15d8f2-1080-53c9-886f-cee2a4ff23a9"
+  ]
+}

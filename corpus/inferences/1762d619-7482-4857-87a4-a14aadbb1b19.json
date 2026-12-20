@@ -1,0 +1,10 @@
+{
+  "id": "1762d619-7482-4857-87a4-a14aadbb1b19",
+  "label": "Assess individual and general assent from evidence of participation (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "866fb2b8-5936-4890-bff2-a2e9eb4a564d",
+  "rule": "Bound errors by the probability outside the interpretations with the evidence",
+  "meaning": "Apply the test on each interpretation in S. The argument for actuality implying being removes any remaining error for this input within S. Apply the original joint bound and the same rule for force. The conditional includes the step from GOD_1 to GOD_4 as input 10 to the bound.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

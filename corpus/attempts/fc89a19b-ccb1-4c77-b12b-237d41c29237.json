@@ -1,0 +1,36 @@
+{
+  "id": "fc89a19b-ccb1-4c77-b12b-237d41c29237",
+  "label": "How do disjoint failures of causal reach and naming affect assent?",
+  "date": "2026-12-12",
+  "statement_ids": [
+    "8626f8a5-9531-5da7-9ebd-f901e74b1129",
+    "da09703b-0b1e-5dca-9dd7-6c0c8d1610d7",
+    "1ec205ed-b2a6-5384-bb5f-2565a9d325bf",
+    "f756d4b6-802a-476a-8999-6c75103be561",
+    "2b155dfb-03f1-4617-a722-6594cd1498dd",
+    "eaee221f-3b1c-57c6-8817-789c12e71867",
+    "0c1a5185-eb02-4905-be59-2bb4d8f95ff7",
+    "0f003ce7-070a-49e7-81c3-de4d5ae2e6fb",
+    "dbafc298-4da7-48db-aa3b-ad82a1f4daff"
+  ],
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "summary": "On the inputs of 3072e9df, the causal rule and the naming rule cannot both fail. Their probabilities of error add exactly. Include failures of other inputs where both hold to test the full verdict, and allow the conclusion outside the conjunction when testing it alone. At cost 3/40 the three assignments on the fork give a reason for each input while withholding has lower expected loss than either answer for both the conjunction and the conclusion. Varying the name where the causal rule fails can reverse the verdict on the conclusion alone. Increasing support for input 3 with the relative weights of cases satisfying it fixed can lower support for input 10. See docs/notes/joint-assent.md.",
+  "evidence": [
+    "198fa23d-0bda-4324-ad78-49c52f1d7fd5",
+    "738792eb-d3b7-4232-8bc9-2ab663e1c712",
+    "3072e9df-6872-4cd0-ab4e-55f8f03043a0",
+    "7479bde1-ad94-4fb0-9768-bbe9bc52f1fa",
+    "92412215-98c9-4143-9015-285fb7bc597e",
+    "d0fc0d2b-6ee8-429e-bd85-e829a0dd1534"
+  ],
+  "blocker": "The weights and cost of giving no answer lack calibration. The immediate case makes naming vacuous. The empty name in a case with causes through intermediaries tests the failure of naming without modeling cognition. Test for evidence for the contribution of the source through intermediaries and for its own understanding given identical performance by the recipient. The conclusion can also hold on other routes.",
+  "workers": [
+    {
+      "role": "author",
+      "provider": "codex",
+      "model": "gpt-6",
+      "date": "2026-12-12"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "4c65b009-ba4f-4d5e-8034-1640367bf638",
+  "label": "Test compactness and closed ancestry alongside an infinite regress",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "94797e40-627d-49ee-a9a0-1619bcd3f1fa",
+  "inference_ids": [
+    "0833c80a-f370-4158-a9c2-32b2c25deeff"
+  ],
+  "meaning": "The extra point directly grounds every ordinary member. All sets of ancestors contain the extra point, hence are closed. Strict increase upstream excludes cycles. Apply the access theorem and the existing control.",
+  "definition_ids": [
+    "38b9012a-472b-4544-a271-16d22b25c9ac",
+    "65650aa3-608f-423f-a7ec-97958f557cd8",
+    "ba85645e-b933-5a7f-a648-b527dea115fa",
+    "1dff2d68-1348-5e7e-8ee7-248af63c8c53",
+    "a1b2e330-388f-4120-bc5c-969642317792",
+    "b1d43ba2-1cb5-42f3-bd9a-8bbabb2301ed",
+    "ea94e8dd-6f08-4099-9032-d302dd799a4e",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d"
+  ]
+}

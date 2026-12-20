@@ -1,0 +1,35 @@
+{
+  "id": "9fad1ded-a4f4-4a14-9f77-6d7abcfd1d29",
+  "label": "Descent among the actual individuals retained in each accessible world",
+  "date": "2026-12-12",
+  "statement_ids": [
+    "d516423a-662c-4d37-b3b6-92d4635b787c",
+    "0c641ea9-1513-49d3-92fa-d5a6ef198a35",
+    "25dc7fac-d98a-47b5-81b6-4b51977c4ba6",
+    "2c8359f1-85c0-42ab-8685-747bab24f0f0",
+    "844b8d0b-2a9b-4d2c-9959-2c6b0b91410c",
+    "3ea59d70-2232-4314-9329-9e05cb42180c",
+    "c8359f92-e407-4db2-9325-2d126d51578f",
+    "7e3d43f3-b99d-4a89-b51d-f8077004d824"
+  ],
+  "kind": "countermodel",
+  "outcome": "succeeded",
+  "summary": "A unique actual root persists given a retained start for descent at each accessible world and survival of some actual ground whenever a dependent survives. Checked changing intermediaries and failures by replacement, plurality, loss of a ground and infinite descent. Deriving overlap from a single assignment of act excludes any new concrete individual. See docs/notes/retained-ground.md.",
+  "evidence": [
+    "13e6ce94-6750-49e0-84c7-d38ec9306f01",
+    "2ce46b30-60fa-49b3-b8eb-08faea91ba79",
+    "4174d592-ba5f-424e-8ee6-433d077f4b97",
+    "a5b6f609-7dff-4430-a20a-a73108a7cf8d",
+    "c464fee9-cd1a-4570-996f-443d2ae9e3ec",
+    "f7951d0f-59fa-40d0-ac0c-01102f3bc75b"
+  ],
+  "blocker": "Extending overlap to every metaphysical possibility and tying identity to some actual concrete existential ground remain open. Direct common coverage makes the pair of modal premises equivalent to the conclusion.",
+  "workers": [
+    {
+      "role": "author",
+      "provider": "codex",
+      "model": "gpt-6",
+      "date": "2026-12-12"
+    }
+  ]
+}

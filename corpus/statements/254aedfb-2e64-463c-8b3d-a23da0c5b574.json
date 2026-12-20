@@ -1,0 +1,25 @@
+{
+  "id": "254aedfb-2e64-463c-8b3d-a23da0c5b574",
+  "label": "Some MEANINGFUL_4 content is neither TRUE_8 nor false (floor vocabulary)",
+  "paraphrase": "Some MEANINGFUL_4 content is neither TRUE_8 nor false at the actual world, where a content is false when its NEGATION_3 is TRUE_8. The rival of the statement that every MEANINGFUL_4 content is TRUE_8 or false. A 'not true' apart from 'false', which some who hold this position use, is not represented. Stated in the floor vocabulary. Analyst formulation, not attributed.",
+  "lean_declaration": "TruthCore.Floor.SomeGap",
+  "definition_ids": [
+    "75eb609f-7f4a-4d1d-aeef-269667b69187",
+    "14151ca5-e5aa-496a-8dba-e80035549b80",
+    "a89e8369-53bb-4bf2-b7f2-00c55e5ba232",
+    "4fcde320-7d7d-4cc7-bd58-03795b5e6bfc",
+    "33ac209a-4c9a-41a8-b7fd-a5783c007f83",
+    "2f754bd5-4f83-4933-92c0-e94419d9caea",
+    "b0899a74-8995-4714-82f8-ba87e2cb4157"
+  ],
+  "disambiguation_ids": [
+    "21cdb9e0-d4f0-5a57-8277-3345ec8c0fde",
+    "d62cd674-9ae4-564a-8016-13d11ba0c407",
+    "f71f07d2-95ba-4228-847b-ae0997e1c4bb"
+  ],
+  "connection_plan": {
+    "target_statement_id": "ee4ab504-c8fe-59bc-bc96-7cbeefed6410",
+    "missing_bridge": "A map from each content concerned to the Lean proposition it expresses, with the rule between that proposition and 'the content is TRUE_8' and with NEGATION_3 read as NEGATION_1 under the map. With these, a content that is neither TRUE_8 nor false expresses a proposition that neither holds nor fails, which excluded middle rules out; so the bridge decides against this statement, and whoever holds it rejects the bridge for the contents concerned.",
+    "blocker": "The vocabulary has no term for what a content says, so the rule cannot be stated in it; the map would be a further primitive or premise. The rival of the floor's statement that every MEANINGFUL_4 content is TRUE_8 or false; it has no use on a root route apart from that."
+  }
+}

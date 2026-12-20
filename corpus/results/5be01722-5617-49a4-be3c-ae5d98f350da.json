@@ -1,0 +1,11 @@
+{
+  "id": "5be01722-5617-49a4-be3c-ae5d98f350da",
+  "label": "Exclude the three represented limitations of a necessary actual root",
+  "argument_id": "b87817dd-34df-47c6-bdd3-d6087c7c405a",
+  "challenge_module": "TruthCore.Results.Explanation.ProducerCapacities.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.ProducerCapacities.Solution",
+  "theorem": "TruthCore.Results.Explanation.ProducerCapacities.structural",
+  "comparator_config": "results/5be01722-5617-49a4-be3c-ae5d98f350da/comparator.json",
+  "status": "solution-present",
+  "description": "Integration for the producer argument. This inference requires neither grades nor the causal transfer premise. Its conclusion excludes the three specified limitations. See docs/notes/producer-transfer.md."
+}

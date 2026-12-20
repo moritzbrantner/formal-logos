@@ -1,0 +1,12 @@
+{
+  "id": "24cf1080-7643-457f-93ae-b863bbc6bd1c",
+  "label": "Extract a thin belief witness from the verdict on the initial bearer (inference)",
+  "input_statement_ids": [
+    "39a625e4-7838-485f-880d-1d7b4e93443f"
+  ],
+  "output_statement_id": "f56b2ee7-c69e-5e3b-85b0-e671d907ba58",
+  "rule": "Exhibit the same investigator and the content of the persistence account.",
+  "meaning": "Transcription. The verdict includes a thin attribution to this subject. Its existential consequence adds no independent support and keeps the supplied interpretation.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

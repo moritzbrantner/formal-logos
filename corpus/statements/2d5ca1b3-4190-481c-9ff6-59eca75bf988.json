@@ -1,0 +1,19 @@
+{
+  "id": "2d5ca1b3-4190-481c-9ff6-59eca75bf988",
+  "label": "Total output exceeds the bound on other receipts and stock at contingent targets",
+  "paraphrase": "OPEN analyst premise. The sum of the lower bounds on separate output exceeds the sum of the upper bounds on other receipts and stock in the finite panel. At each account with a lower bound above zero on output, the existence fact of its bearer is contingent at w and every existence fact earlier than it along a nonempty path of reasons is true there.",
+  "lean_declaration": "TruthCore.Explanation.BoundaryEvidence.ExcessAt",
+  "definition_ids": [
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "179d4557-bda1-59c4-938a-b91e9974a27f",
+    "070437c5-bd65-46e9-958a-c6a2be5c0a0d",
+    "0671e02a-85d8-4a82-b733-898e4addd3c7",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "1dff2d68-1348-5e7e-8ee7-248af63c8c53",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "9fa5bdc9-ca1b-4b4d-b5a6-96ad6df62802"
+  ],
+  "disambiguation_ids": [
+    "623ddbf6-9683-5361-bae4-e348a00ec680"
+  ]
+}

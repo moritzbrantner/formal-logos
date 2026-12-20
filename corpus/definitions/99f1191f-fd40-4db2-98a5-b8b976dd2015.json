@@ -1,0 +1,10 @@
+{
+  "id": "99f1191f-fd40-4db2-98a5-b8b976dd2015",
+  "label": "Matching an appraisal to attitudes toward a possessed good",
+  "term": "comparison of attitudes toward a possessed good",
+  "definition": "For one bearer and one intelligible aspect, the profile represents a good the bearer holds and admits the response `retain`. The bearer judges which respects each attitude meets. The set for the neutral attitude is included in every such set and the set for the full response includes every such set. The natural numbers `pull` express how much the bearer prefers each attitude. At the two ends these numbers agree with the profile for `ignore` and `retain` respectively.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.AppraisalInclination.Matched",
+  "definition_ids": ["13f88c69-3e85-507f-9e0d-b1f6ca32baed", "fb2759f7-aecb-4921-9f82-61de72a45245"],
+  "note": "Analyst formulation. Judgment and preference are primitive here. A bearer can judge a response better without any preference. Their interpretation and the availability of the response remain open. See docs/notes/appraisal-inclination.md."
+}

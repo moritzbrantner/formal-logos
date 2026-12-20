@@ -1,0 +1,10 @@
+{
+  "id": "6a2a868d-61e4-4603-be29-1de6264633ad",
+  "label": "Test replacement and changes of root in the same vocabulary",
+  "subject_kind": "argument",
+  "subject_id": "5e12138a-1429-44db-9595-d5405256af6c",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "d516423a-662c-4d37-b3b6-92d4635b787c",
+  "note": "Test a condition for necessary existence of an actual concrete root."
+}

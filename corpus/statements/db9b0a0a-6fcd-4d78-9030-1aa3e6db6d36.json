@@ -1,0 +1,14 @@
+{
+  "id": "db9b0a0a-6fcd-4d78-9030-1aa3e6db6d36",
+  "label": "Realization reports depend only on inputs from individuals present at the selected world",
+  "paraphrase": "For every candidate, assignments that agree on all individuals existing at this world give the same answer to the report about that candidate. An existing individual can carry a representation of an absent one.",
+  "lean_declaration": "TruthCore.Logic.BearerEvidence.Local",
+  "definition_ids": [
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "485e0f57-b72e-489b-8131-48a7b167630d"
+  ],
+  "disambiguation_ids": [
+    "6f1d1395-7c1d-5bd5-a45d-03380857aed6"
+  ]
+}

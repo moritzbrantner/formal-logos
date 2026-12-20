@@ -1,0 +1,11 @@
+{
+  "id": "7d5f0ad2-c31f-414b-9454-ae699eb62232",
+  "label": "The full description has a witness so the GOD_4 naming premise has a bearer",
+  "argument_id": "e7583adf-3e87-4cb6-accd-0c2629a58a7e",
+  "challenge_module": "TruthCore.Results.Causality.RootJudgment.Challenge",
+  "solution_module": "TruthCore.Results.Causality.RootJudgment.Solution",
+  "theorem": "TruthCore.Results.Causality.RootJudgment.named",
+  "comparator_config": "results/7d5f0ad2-c31f-414b-9454-ae699eb62232/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation for #143. Attribution deferred. See docs/notes/root-judgment.md."
+}

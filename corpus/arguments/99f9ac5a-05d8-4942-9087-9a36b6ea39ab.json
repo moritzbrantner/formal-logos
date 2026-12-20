@@ -1,0 +1,36 @@
+{
+  "id": "99f9ac5a-05d8-4942-9087-9a36b6ea39ab",
+  "label": "Access to who gives esse by testing which instruction sets the end",
+  "premise_statement_ids": [
+    "298dc2a1-2b8f-4ca0-a24e-10911dd6ccd0",
+    "90e29bce-e5b6-4f98-9b98-e2befe7f8d43",
+    "c2019cb2-540d-4053-9efb-e6ed840ca41a"
+  ],
+  "conclusion_statement_id": "721c403d-0f4a-46c1-83da-6ce4c402127d",
+  "inference_ids": [
+    "09a42242-0a7f-430c-801a-89827debf6da"
+  ],
+  "meaning": "Each bearer of the role matches the governing end in both tests. Any candidate matching in both therefore agrees with this bearer in both and is that bearer. The subject has grounded apprehension of each restriction.",
+  "definition_ids": [
+    "04d7652c-25df-46b0-8bef-2b619664855b",
+    "07f3fb85-6036-4e42-8eb8-a18db846719f",
+    "33ebf451-eb02-48f5-b420-24a34da9b865",
+    "6bd37cb6-37d6-4288-9a03-569a350f2214",
+    "8934912c-7997-4af7-9520-ec94ff221043",
+    "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
+    "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",
+    "3ea2762f-1a85-5059-b4e7-d29f192b16b6",
+    "14d30c53-51c2-502d-b009-247dac0421e0",
+    "a49e4cf1-ca4f-5519-9724-892af257cedb",
+    "3aba5f19-f48d-50db-bc57-93ba2e99f845",
+    "a2c88ad4-fb87-484b-97c7-b7e9ae635953",
+    "b9a7a730-c0fc-42bc-afdb-cf9d640af222",
+    "c427bc51-44f6-4034-8ddc-05536a358f56",
+    "c751f318-12df-4590-8aca-d5080b3e4cfc",
+    "e1c85e81-7fb9-41c3-83c9-970ce40fa2d5",
+    "fa0a9d82-1237-4a98-9247-76d2242ee4f1"
+  ],
+  "disambiguation_ids": [
+    "e3357539-06c0-4b22-a646-f9452848b6a9"
+  ]
+}

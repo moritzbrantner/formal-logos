@@ -1,0 +1,10 @@
+{
+  "id": "3eb9b762-de41-4d81-9ce8-0a7f658a81ae",
+  "label": "Test separate descent and the two restrictions between roots (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "08658caa-95e0-436a-babb-7cd118885edb",
+  "rule": "Compare a cycle with two assignments of grounds to the same facts and reasons.",
+  "meaning": "Check a cycle at the sole root in the earlier example. Test a regress of distinct roots under separate descent of grounds and reasons. In the second assignment the grounds alone differ. A single necessary root reaches every actual concretum despite a regress of grounds.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

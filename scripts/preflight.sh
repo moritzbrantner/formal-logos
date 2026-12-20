@@ -90,6 +90,8 @@ step "committed review files (docs/reviews front matter)" target/release/truth r
 step "research proofs stay in compiled Lean modules" target/release/truth index formalization check
 step "no repeated research note sections" target/release/truth index duplicates notes check
 step "label clean-up list only shrinks" python3 scripts/label_cleanup.py check --base "$base"
+step "floor vocabulary is frozen" python3 scripts/floor_freeze.py check --base "$base"
+step "which review this change needs (printed; CI requires the committed review)" python3 scripts/pr_class.py --base "$base"
 step "sense-index allowlists only shrink" target/release/truth senses ratchet --base "$base"
 step "lexicon allowlist only shrinks" target/release/truth lexicon ratchet --base "$base"
 step "definition prose allowlist only shrinks" target/release/truth definitions ratchet --base "$base"

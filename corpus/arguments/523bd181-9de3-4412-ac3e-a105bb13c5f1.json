@@ -1,0 +1,32 @@
+{
+  "id": "523bd181-9de3-4412-ac3e-a105bb13c5f1",
+  "label": "Transfer excludes a return under strict causal ascent and asymmetry",
+  "premise_statement_ids": [
+    "b26c10a0-983d-5a88-aa03-cc601bc1ddc6",
+    "d5a94eb1-72d2-53e0-9a52-9787b5b61a8d",
+    "a4814f25-84b0-560e-870a-eb3a23a6a35b"
+  ],
+  "conclusion_statement_id": "8aa21d70-1e89-445e-b8c5-7ed093f7adf9",
+  "inference_ids": [
+    "a78a5b21-05ae-4698-ad99-77a42adea59c"
+  ],
+  "meaning": "Suppose an effect gives the cause of its esse and of all others in esse a perfection the effect has. Transfer gives causation back in that same respect. Strict causal ascent in each direction contradicts asymmetry.",
+  "definition_ids": [
+    "5cbd5a0a-9055-4b69-af39-bd0bff1279fd",
+    "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
+    "211a6432-8b8f-53ed-85e3-75173bb15b24",
+    "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",
+    "5766de66-8a37-5b04-aa65-9eec53319f50",
+    "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1",
+    "c19faf56-0908-5e6e-8c39-ccba40dce5d1"
+  ],
+  "disambiguation_ids": [
+    "d16b94fa-886f-54f3-85a3-7fc0c43d2b58",
+    "00e0d443-eb39-56a3-9179-9c8852ca4a2b",
+    "dba7b1de-f3a0-57af-9af9-b2a4da3136fa",
+    "1795a62e-f78b-5f5b-94e7-9e7490824811"
+  ],
+  "strong_version_needed": {
+    "d5a94eb1-72d2-53e0-9a52-9787b5b61a8d": "The two opposing causes concern the same arbitrary perfection. The weaker rule cffad050 gives a comparison only at esse."
+  }
+}

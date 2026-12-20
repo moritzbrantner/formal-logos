@@ -1,0 +1,13 @@
+{
+  "id": "64ebcd48-37a5-4da2-bf8b-1dd1c933f3c8",
+  "label": "Carry the comparison against denial into a reason for belief (inference)",
+  "input_statement_ids": [
+    "e9ab6862-b8db-4ca8-a3f1-73d9646f05a4",
+    "2c95ab60-8603-4fdf-81a9-618decb036bc"
+  ],
+  "output_statement_id": "6e678f60-fffc-4e2b-b15a-6c5a3e45512d",
+  "rule": "Apply the license for profiles to the two definite answers",
+  "meaning": "Use the strict gain to obtain the comparative consideration and support for belief in the thin sense. The two conditions on what holds connect the contents to the impossibility of denial. The result requires a matching survey for its application.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

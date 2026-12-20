@@ -1,0 +1,10 @@
+{
+  "id": "ed25e83f-aa60-44ca-9ae5-2bac853dc304",
+  "label": "The value foundation profile tests the premise that causes of esse are concrete",
+  "subject_kind": "argument",
+  "subject_id": "2fca7f7c-2b25-4ea1-bf1b-e01f43016aed",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "82eeeb3c-b96d-5483-b1ac-f6059ff02211",
+  "note": "Law 6 shows that an abstract esse source contradicts the premise, and row 10 gives a formal interpretation in which the premise alone fails among the premises of the producer derivation while its conclusion fails. This shows that the premise is needed there, not that it is false; the rival's justification for an abstract cause is recorded on statement ceeaa4a7-6974-4f80-b922-139c66a442b3."
+}

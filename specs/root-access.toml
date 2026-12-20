@@ -1,0 +1,62 @@
+# Analyst formulations for #143. Attribution deferred.
+[batch]
+vocab = "TruthCore.Causality.RootAccess"
+results = "TruthCore.Results.Causality.RootAccess"
+
+[[statement]]
+id = "f3bcec37-4bb3-4cc6-8d87-1b64b4b841f0"
+label = "An investigator actually makes the comparison of the two answers to the question about GOD_4"
+lean = "Application"
+definitions = ["ef42e8f7-f4ac-47bc-8903-80e9fe0ea928", "191a97d5-7d18-4a8c-b624-6cd386d3ecf9", "3fb54561-9ed3-4b67-ade8-eedd644f25f5", "4ec6dd89-d6a0-4464-876f-2c659ab2860f", "6f51a154-a15e-44a1-88aa-ea19890fe219", "88f9f6e8-997b-5f7d-afa1-c501954c3807", "c5a0af88-1c8f-4c65-9777-6740a1541e53", "d13c0241-320a-5d56-8927-341e46063e05"]
+disambiguations = ["205a39c3-915d-5fe4-8076-a9ff91329e08"]
+paraphrase = "Open analyst premise. The affirmative content holds exactly when some individual satisfies the GOD_4 predicate and the other content exactly in case of denial. The two definite answers are available and their assessment satisfies the survey standard."
+
+[[argument]]
+id = "61e27b56-1d35-4b13-914c-6dc44bd98ac7"
+label = "A matching assessment gives a witness to an epistemic reason for belief"
+theorem = "witness"
+premises = ["6e678f60-fffc-4e2b-b15a-6c5a3e45512d", "f3bcec37-4bb3-4cc6-8d87-1b64b4b841f0"]
+conclusion = "f56b2ee7-c69e-5e3b-85b0-e671d907ba58"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Apply the comparative result to the specified contents and investigator"
+meaning = "The matching assessment gives support for belief in the affirmative content. That investigator and content supply the two witnesses of F6. This gives no new support for an input obtained from F6."
+description = "Analyst formulation for #143. Attribution deferred. See docs/notes/root-judgment.md."
+
+[[statement]]
+id = "84323098-2591-4e86-9655-f2585a7c04c9"
+label = "Two nonempty samples differ in support for belief about the same GOD_4 claim"
+lean = "TestAccess.Control"
+definitions = ["1307aa6b-0c00-4921-87a1-11eba7572ca6", "191a97d5-7d18-4a8c-b624-6cd386d3ecf9", "3fb54561-9ed3-4b67-ade8-eedd644f25f5", "4ec6dd89-d6a0-4464-876f-2c659ab2860f", "6f51a154-a15e-44a1-88aa-ea19890fe219", "88f9f6e8-997b-5f7d-afa1-c501954c3807", "c5a0af88-1c8f-4c65-9777-6740a1541e53", "d13c0241-320a-5d56-8927-341e46063e05"]
+disambiguations = ["205a39c3-915d-5fe4-8076-a9ff91329e08"]
+paraphrase = "Given that denial leads to contradiction, the sample meets the survey standard exactly when it contains a witness. In one two candidate case the same affirmative content holds for both samples. One investigator finds a witness and the other does not. Only the first has support for belief under this rule."
+
+[[argument]]
+id = "4107fac9-7cd7-4f28-b7af-3f1048e967ba"
+label = "Test the belief comparison with and without access to the bearer"
+theorem = "control"
+premises = []
+conclusion = "84323098-2591-4e86-9655-f2585a7c04c9"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Change only which candidate is examined"
+meaning = "Given that denial leads to contradiction, the sample meets the survey standard exactly when it contains a witness. In one two candidate case the same affirmative content holds for both samples. One investigator finds a witness and the other does not. Only the first has support for belief under this rule."
+description = "Analyst formulation for #143. Attribution deferred. See docs/notes/root-judgment.md."
+
+[[relation]]
+id = "021008d6-092f-4bf9-8d60-e0f59dbafac3"
+label = "Test access to a ground for belief in the comparison"
+subject_kind = "argument"
+subject_id = "4107fac9-7cd7-4f28-b7af-3f1048e967ba"
+predicate = "tests"
+object_kind = "statement"
+object_id = "f56b2ee7-c69e-5e3b-85b0-e671d907ba58"
+note = "The sample rule is a test of the application. Its failure in one sample leaves other ways of supporting belief open."
+
+[[relation]]
+id = "45540244-8c83-4326-95ea-cd43be22af69"
+label = "Test access to the witness under the same GOD_4 interpretation"
+subject_kind = "argument"
+subject_id = "4107fac9-7cd7-4f28-b7af-3f1048e967ba"
+predicate = "tests"
+object_kind = "statement"
+object_id = "8626f8a5-9531-5da7-9ebd-f901e74b1129"
+note = "The sample rule is a test of the application. Its failure in one sample leaves other ways of supporting belief open."
