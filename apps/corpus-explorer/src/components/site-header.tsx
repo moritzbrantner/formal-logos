@@ -32,6 +32,7 @@ export function SiteHeader() {
             <Link href={`/statements/${DEFAULT_ROOT_STATEMENT_ID}`}>Root proposition</Link>
             <Link href="/case/god-exists">God’s existence: current case</Link>
             <Link href="/results">Results</Link>
+            <Link href="/territory">Territory</Link>
             <Link href="/claims">Source readings</Link>
             <Link href="/sources">Sources</Link>
             <Link href="/definitions">Definitions</Link>
