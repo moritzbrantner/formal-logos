@@ -24,7 +24,9 @@ given being or comes to be *out of* `m`, a subject presupposed to it (bronze for
 a statue, wood for a fire). Explicitly identified PRIMITIVE (Encode first); no
 axiom constrains it. It is not grounding, not causation, not temporal
 precedence and not parthood: nothing says that `m` exists, is present, causes
-anything, or is a part of `x`.
+anything, or is a part of `x`. "Presupposed" is not typed: `OutOf` carries no
+temporal order, so it means at most a priority by nature; `ProducesOutOfSubject`
+adds presence of the subject at an earlier moment explicitly.
 
 **The four profiles** (none is defined through `Ontic.Causes`):
 
@@ -34,7 +36,8 @@ anything, or is a part of `x`.
   which `x` is present, and `x` is out of no presupposed subject in `v`. The
   part of creation ex nihilo that the corpus notes as not encoded in
   `IsCreatorOfAll` (definition 92c03350: "production from no presupposed
-  subject"). It does not encode freedom, a beginning, a whole order of
+  subject"), stated over `GivesAt`, not over `CausesIn`: `IsCreatorOfAll` still
+  does not encode it, and no lemma links the two. It does not encode freedom, a beginning, a whole order of
   creatures, or that the giver is God. It does not require a first moment of
   `x`, an empty moment, or anything earlier than `x`.
 * `ProducesOutOfSubject h G S v c x`: `c` gives `x` being at a first moment of
@@ -47,16 +50,31 @@ anything, or is a part of `x`.
 * `SustainsBeing h G v c x` (existing, CAUSE_OF_BEING_2): conservation, typed as
   giving being at every moment of `x`'s presence.
 
+**One reading per model.** In any one model `G` is one relation, so the
+profiles are compared under one reading of `GivesAt`. On the strict reading,
+`ProducesOutOfSubject` is esse-giving at a first moment out of an earlier
+subject, not a builder's production; on the inclusive reading,
+`GivesBeingFromNoSubject` also counts causing coming to be from no subject. The
+profiles are not exhaustive: an effect out of a subject present only together
+with it, or an everlasting effect out of an everlasting subject, falls under
+neither `GivesBeingFromNoSubject` nor `ProducesOutOfSubject`.
+
 **What the controls show.** Ex nihilo giving and production out of a subject
 exclude each other for one effect in one history; under the contact principle
 each giving profile yields co-presence, and co-presence yields none of them.
 Conservation of an effect that is out of no subject is ex nihilo giving.
-Giving from no subject neither entails conservation (`createdOnce`) nor is
-entailed by it (`conservedOutOfSubject`), and it needs no first moment
-(`conservedEverlasting`). Every control shares one world-level ontology,
-`ontic`, with a necessary source, a contingent effect and a sound causal edge,
-so the #462 world-level facts are the same across all five; the time-indexed
-profile is extra information they do not settle.
+Giving from no subject neither entails conservation nor is entailed by it (the
+latter direction needs a nonempty `OutOf`), and it needs no first moment. Every
+control shares one world-level ontology, `ontic`, with a necessary source, a
+contingent effect and a sound causal edge. Over it the three giving profiles
+vary, so the world-level facts do not settle them. Co-presence does not vary:
+in a history coherent at its present moment (`CoherentAtNow`, as both control
+histories are) a sound `Causes` edge already yields it, so mere co-occurrence
+is the floor the world-level facts give. The candidate bridge
+`NoSubjectGivingPersists` makes the subject relation do work: with it, a cause
+of another's being that originates it out of no subject sustains it, which
+yields the weak sustaining reading ce55210c; without it, or for an effect out
+of a subject, that reading can fail.
 
 Applicability of every definition to reality remains OPEN.
 -/
@@ -96,6 +114,15 @@ def ProducesOutOfSubject {W B T : Type} [Preorder T] (h : History W B T)
     (G : BeingGiving W B T) (S : PresupposedSubject W B) (v : W) (c x : B) : Prop :=
   ∃ m b, S.OutOf v x m ∧ BeginsAt h v x b ∧ G.GivesAt v c x b ∧
     ∃ s, s < b ∧ h.IsAt v m s
+
+/-- Giving persists for what is out of no subject: in every history, whatever
+gives a thing that is out of no presupposed subject being at a first moment of
+its presence (CAUSE_OF_BEING_1) gives it being at every moment of its presence
+(CAUSE_OF_BEING_2). A candidate bridge from "out of no subject" to conservation,
+used here only in the controls; nothing asserts it. -/
+def NoSubjectGivingPersists {W B T : Type} [Preorder T] (h : History W B T)
+    (G : BeingGiving W B T) (S : PresupposedSubject W B) : Prop :=
+  ∀ v c x, OriginatesBeing h G v c x → (∀ m, ¬ S.OutOf v x m) → SustainsBeing h G v c x
 
 namespace Control
 
@@ -160,15 +187,22 @@ def sourceCausesEffect : Item → Item → Unit → Prop :=
 /-- Relations among the four profiles and finite controls.
 
 (1) For all types, histories, givings, subject relations, worlds and
-individuals: ex nihilo giving to `x` excludes production of `x` out of a
-subject by any `c'`; production out of a subject is CAUSE_OF_BEING_1
-origination; conservation of an `x` out of no subject is ex nihilo giving; and
-under the contact principle (`GiverPresentWhenGiving`) each of ex nihilo
-giving, production out of a subject and conservation yields co-presence.
+individuals: (a) ex nihilo giving to `x` excludes production of `x` out of a
+subject by any `c'`; (b) production out of a subject is CAUSE_OF_BEING_1
+origination; (c) conservation of an `x` out of no subject is ex nihilo
+giving; (d) under the contact principle (`GiverPresentWhenGiving`) each of ex
+nihilo giving, production out of a subject and conservation yields
+co-presence; (e) in a history coherent at its present moment (`CoherentAtNow`)
+with sound distinct causal relata, the two relata of any `Causes` edge are
+co-present; (f) if giving persists for what is out of no subject
+(`NoSubjectGivingPersists`) and every cause of another's being that is present
+at some moment originates it and it is out of no subject, the weak sustaining
+reading (`CausingAnothersBeingIsSustaining`, statement ce55210c) holds.
 
 (2) The shared ontology `ontic` (used by `begun` and `everlasting`): sound
 distinct causal relata, the source necessary at `true`, the effect contingent at
-`true`, and the source causes the effect at `true`.
+`true`, the source causes the effect at `true`; both histories are coherent at
+their present moment.
 
 (3) `begun` with no giving and no subject: source and effect are co-present at
 `true`, the contact principle holds, and the source neither gives the effect
@@ -177,24 +211,28 @@ conserves it.
 
 (4) `begun` with giving at onset only and the effect out of the subject: the
 source produces the effect out of the subject; it does not give it being from no
-subject and does not conserve it.
+subject and does not conserve it; `NoSubjectGivingPersists` holds (vacuously for
+this effect) and the weak sustaining reading fails for `sourceCausesEffect`.
 
-(5) `begun` with giving at onset only and no subject (`createdOnce`): the
-source gives the effect being from no subject and originates it, the contact
-principle holds, and the source neither conserves the effect nor produces it out
-of a subject; the weak sustaining reading of the tenseless cause of being
-(`CausingAnothersBeingIsSustaining`, statement ce55210c) fails for the cause
+(5) `begun` with giving at onset only and no subject: the source gives the
+effect being from no subject and originates it, the contact principle holds, and
+the source neither conserves the effect nor produces it out of a subject;
+`NoSubjectGivingPersists` fails, and the weak sustaining reading fails for
 `sourceCausesEffect`.
 
 (6) `begun` with giving at every moment from onset and the effect out of the
-subject (`conservedOutOfSubject`): the source conserves the effect and produces
-it out of the subject, and does not give it being from no subject.
+subject: the source conserves the effect and produces it out of the subject, and
+does not give it being from no subject.
 
-(7) `everlasting` with giving at every moment and no subject
-(`conservedEverlasting`): the source conserves the effect and gives it being
-from no subject, the effect has no first moment at `true` (so the source does
-not originate it), the contact principle holds, and the weak sustaining reading
-holds for `sourceCausesEffect`. -/
+(7) `everlasting` with giving at every moment and no subject: the source
+conserves the effect and gives it being from no subject, the effect has no first
+moment at `true` (so the source does not originate it), the contact principle
+holds, and the weak sustaining reading holds for `sourceCausesEffect`.
+
+(8) `begun` with giving at every moment from onset and no subject:
+`NoSubjectGivingPersists` holds, the source gives the effect being from no
+subject, originates and conserves it, and the weak sustaining reading holds for
+`sourceCausesEffect`. -/
 def Certificate : Prop :=
   (∀ (W B T : Type) [Preorder T] (h : History W B T) (G : BeingGiving W B T)
       (S : PresupposedSubject W B) (v : W) (c c' x : B),
@@ -212,8 +250,18 @@ def Certificate : Prop :=
         (GivesBeingFromNoSubject h G S v c x → CoPresent h v c x) ∧
         (ProducesOutOfSubject h G S v c x → CoPresent h v c x) ∧
         (SustainsBeing h G v c x → CoPresent h v c x)) ∧
+  (∀ (W B T : Type) (h : History W B T) (w : W) (c x : B),
+      SoundDistinctCauses h.ontic → CoherentAtNow h → h.ontic.Causes w c x →
+        CoPresent h w c x) ∧
+  (∀ (W B T Respect : Type) [Preorder T] (h : History W B T) (G : BeingGiving W B T)
+      (S : PresupposedSubject W B) (CausesIn : B → B → Respect → Prop) (esse : Respect),
+      NoSubjectGivingPersists h G S →
+      (∀ v c x, c ≠ x → CausesIn c x esse → (∃ t, h.IsAt v x t) →
+        OriginatesBeing h G v c x ∧ ∀ m, ¬ S.OutOf v x m) →
+      CausingAnothersBeingIsSustaining h G CausesIn esse) ∧
   (SoundDistinctCauses ontic ∧ NecessaryAt ontic true .source ∧
-    ContingentAt ontic true .effect ∧ ontic.Causes true .source .effect) ∧
+    ContingentAt ontic true .effect ∧ ontic.Causes true .source .effect ∧
+    CoherentAtNow begun ∧ CoherentAtNow everlasting) ∧
   (CoPresent begun true .source .effect ∧ GiverPresentWhenGiving begun noGiving ∧
     ¬ GivesBeingFromNoSubject begun noGiving noSubject true .source .effect ∧
     ¬ ProducesOutOfSubject begun noGiving noSubject true .source .effect ∧
@@ -221,12 +269,15 @@ def Certificate : Prop :=
     ¬ SustainsBeing begun noGiving true .source .effect) ∧
   (ProducesOutOfSubject begun onsetGiving outOfSubject true .source .effect ∧
     ¬ GivesBeingFromNoSubject begun onsetGiving outOfSubject true .source .effect ∧
-    ¬ SustainsBeing begun onsetGiving true .source .effect) ∧
+    ¬ SustainsBeing begun onsetGiving true .source .effect ∧
+    NoSubjectGivingPersists begun onsetGiving outOfSubject ∧
+    ¬ CausingAnothersBeingIsSustaining begun onsetGiving sourceCausesEffect ()) ∧
   (GivesBeingFromNoSubject begun onsetGiving noSubject true .source .effect ∧
     OriginatesBeing begun onsetGiving true .source .effect ∧
     GiverPresentWhenGiving begun onsetGiving ∧
     ¬ SustainsBeing begun onsetGiving true .source .effect ∧
     ¬ ProducesOutOfSubject begun onsetGiving noSubject true .source .effect ∧
+    ¬ NoSubjectGivingPersists begun onsetGiving noSubject ∧
     ¬ CausingAnothersBeingIsSustaining begun onsetGiving sourceCausesEffect ()) ∧
   (SustainsBeing begun fromOnsetGiving true .source .effect ∧
     ProducesOutOfSubject begun fromOnsetGiving outOfSubject true .source .effect ∧
@@ -236,7 +287,12 @@ def Certificate : Prop :=
     (¬ ∃ b, BeginsAt everlasting true .effect b) ∧
     ¬ OriginatesBeing everlasting alwaysGiving true .source .effect ∧
     GiverPresentWhenGiving everlasting alwaysGiving ∧
-    CausingAnothersBeingIsSustaining everlasting alwaysGiving sourceCausesEffect ())
+    CausingAnothersBeingIsSustaining everlasting alwaysGiving sourceCausesEffect ()) ∧
+  (NoSubjectGivingPersists begun fromOnsetGiving noSubject ∧
+    GivesBeingFromNoSubject begun fromOnsetGiving noSubject true .source .effect ∧
+    OriginatesBeing begun fromOnsetGiving true .source .effect ∧
+    SustainsBeing begun fromOnsetGiving true .source .effect ∧
+    CausingAnothersBeingIsSustaining begun fromOnsetGiving sourceCausesEffect ())
 
 end Control
 

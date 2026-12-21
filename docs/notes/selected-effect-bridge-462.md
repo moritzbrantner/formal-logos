@@ -299,8 +299,8 @@ formal consequence or premise closure.
 
 The "Philosophical scope" paragraph above says the tenseless `Ontic.Causes`
 cannot tell ex nihilo production, conservation, event production and mere
-co-occurrence apart. `TruthCore.Causality.ProductionModes` makes this a checked
-fact and relates the four profiles (result `a4a1fc26`, analyst formulation,
+co-occurrence apart. `TruthCore.Causality.ProductionModes` checks how far that
+holds and relates the four profiles (result `a4a1fc26`, analyst formulation,
 attribution deferred). It reuses the temporal `History`, the primitive
 `BeingGiving.GivesAt` (definition 158301bc) and `SustainsBeing` /
 `OriginatesBeing` (CAUSE_OF_BEING, disambiguation 88a8fba7), and adds one
@@ -314,27 +314,52 @@ presupposed subject m.
 | Event production | `ProducesOutOfSubject`: giving at a first moment, out of a subject present earlier | dc007d9a |
 | Conservation | `SustainsBeing` (CAUSE_OF_BEING_2): giving at every moment of presence | ed47a5a7 |
 
+In any one model `GivesAt` is one relation, so the rows are compared under one
+reading. On the strict (esse-giving) reading, `ProducesOutOfSubject` is giving
+esse at a first moment out of an earlier subject, not a builder's production.
+On the inclusive reading, `GivesBeingFromNoSubject` also counts causing a thing
+to come to be from no subject. The rows are not exhaustive: an effect out of a
+subject present only together with it, or an everlasting effect out of an
+everlasting subject, falls under neither of the middle two.
+
 Checked (`ProductionModes.Control.Certificate`):
 
 - In general: ex nihilo giving and production out of a subject exclude each
   other for one effect in one history; production out of a subject is
   origination; conservation of an effect out of no subject is ex nihilo giving;
-  under the contact principle every giving profile yields co-presence.
-- Five finite controls share one `Ontic` with a necessary source, a contingent
-  effect and one sound `Causes` edge, the #462 world-level pattern. Over it they
-  realize co-presence with no giving, production out of a subject, ex nihilo
-  giving at the first moment only, conservation of an effect out of a subject,
-  and conservation of an everlasting effect out of no subject. So none of the
-  #462 world-level results (`NecessaryVariableEffects`, `SelectedEffectBridge`,
-  `SimplicityCollapse`) presupposes one profile.
-- Ex nihilo giving and conservation are independent in both directions, and ex
-  nihilo giving needs no first moment and no earlier empty moment: "from no
-  subject" is not "after an empty time" (compare #1496).
-- Placement: the ex-nihilo-once control fails the weak sustaining reading
-  ce55210c while its source causes the effect's esse and is present when it
-  gives. Removing the presupposed subject (the builder's bronze, q.104 a.1 co.)
-  does not by itself supply the sustaining reading; the root route still needs
-  40a97664 or another bridge.
+  under the contact principle every giving profile yields co-presence; and in a
+  history coherent at its present moment (`CoherentAtNow`) a sound `Causes`
+  edge yields co-presence.
+- The controls share one `Ontic` with a necessary source, a contingent effect
+  and one sound `Causes` edge, the #462 world-level pattern, and both control
+  histories are coherent. Over it they realize no giving, production out of a
+  subject, ex nihilo giving at the first moment only, conservation of an
+  effect out of a subject, conservation of an everlasting effect out of no
+  subject, and conservation of an effect out of no subject from its first
+  moment. So the world-level facts settle none of the three giving profiles.
+  They do settle co-presence wherever the history is coherent: mere
+  co-occurrence is the floor they give, and the "cannot tell apart" claim
+  holds for the giving profiles, and for giving versus mere co-occurrence.
+- The #462 world-level results (`NecessaryVariableEffects`,
+  `SelectedEffectBridge`, `SimplicityCollapse`) are stated over `Ontic` and
+  `OutputProfile`, which carry no time index, so they are neutral about the
+  profiles by their types. The controls add only that one `Ontic` with these
+  facts is compatible with each giving profile; they do not instantiate those
+  results' hypotheses.
+- Ex nihilo giving and conservation are independent in both directions (the
+  direction conservation without ex nihilo giving needs a nonempty `OutOf`),
+  and ex nihilo giving needs no first moment and no earlier empty moment:
+  "from no subject" is not "after an empty time" (compare #1496).
+- Placement, a test of the weak sustaining reading ce55210c. The control with
+  ex nihilo giving at the first moment only has the shape of the existing
+  `inertia` control with `OutOf` empty, and fails ce55210c. The candidate
+  bridge `NoSubjectGivingPersists` (definition 3231cfb9; nothing asserts it)
+  makes the subject relation do work: with it, a cause of another's esse that
+  originates it out of no subject sustains it, which yields ce55210c (checked in
+  general and in a control); for an effect out of a subject the bridge holds
+  and gives nothing. So it is that bridge, not the mere absence of the
+  builder's materials (q.104 a.1 co.), that would carry the sustaining reading
+  here. The control is no evidence against such a bridge.
 
 Not encoded: freedom, the creation of a whole order, a beginning of the world,
 or identification of any profile with the divine act. No premise is discharged.
@@ -342,19 +367,27 @@ or identification of any profile with the divine act. No premise is discharged.
 ### Reconciliation of the 2026-11-03 remaining list
 
 - **Model 3, third stage (necessitating full sufficient explanation):** already
-  delivered by #555, `SimplicityCollapse` (results `SIMPLICITY-COLLAPSE-CORE`,
-  `SIMPLICITY-BRANCH-COSTS`): strict efficacy of a rigid act performed at every
-  accessible world excludes a contingent effect, and in the #755 arena no fact
-  true at every accessible world strictly suffices for a contingent fact, with a
-  deletion model per member. The 2026-11-03 list missed it.
+  delivered by #555, `SimplicityCollapse`, merged 2026-10-31. `Core`
+  (`SIMPLICITY-COLLAPSE-CORE`) is stated on the #462 `OutputProfile`: #462's
+  cross-world stability, causal realization, sound relata and an actual output
+  give strict efficacy, and strict efficacy of a rigid act performed at every
+  accessible world excludes a contingent effect, with a deletion model per
+  member. `BranchCosts` (`SIMPLICITY-BRANCH-COSTS`) is over the #755 arena, not
+  the `SelectedEffectBridge` model: there no fact true at every accessible
+  world strictly suffices for a contingent fact. The 2026-11-03 list missed it.
 - **Model 4:** this section.
 - **#312/#319 connection and the free-creation residual premise:** the
   "Reused evidence" section above and the #1730 complete-order boundary record
   the #312/#319 link. Free creation stays OPEN. In the terms of
-  `SimplicityCollapse.branchCosts` (this note's reading, not a new result) it
-  sits in the `relocated` branch: a contingent act suffices for the contingent
-  effect, and its reason, the necessary source, does not suffice for the act.
-  What makes that branch adequate is the open question of #750.
+  `SimplicityCollapse.branchCosts` (this note's reading, not a new result) its
+  place depends on the account. On a contingent-free-act account (Gale–Pruss,
+  as recorded on #462) it sits in the `relocated` branch: a contingent act
+  suffices for the contingent effect, and the necessary source, its reason,
+  does not suffice for the act. On the extrinsic-willing accounts recorded on
+  #462 (O'Connor 1999, Huneeus 2024), the intrinsic act is necessary and the
+  effect contingent, which is the `ground` branch: a necessary source admitted
+  for a contingent target without sufficing. Which branch's cost is adequate is
+  the open question of #750.
 
 ## Research attempts citing this note
 
