@@ -21,7 +21,8 @@ The one-way comparison needs only one direction of each comparative clause. This
 module names those two directions as their own premises:
 
 * `MoreInBeingIsMoreIntelligibleReading`: whatever is more a being than another is
-  more intelligible than it (being is a monotone ground of intelligibility);
+  more intelligible than it (the comparative that a monotone grounding of
+  intelligibility by being would give; no grounding relation is formalized);
 * `MoreIntelligibleIsMoreTrueReading`: whatever is more intelligible than another
   is more true than it.
 
@@ -121,7 +122,7 @@ def ptMoreIn (r : Trio) (x y : Trio) : Prop :=
 /-- The controls, one conjunct per numbered item. `C` abbreviates the conclusion
 `MoreInBeingIsMoreTrueReading` (more a being, therefore more true).
 
-1. Strictness of the being-to-intelligibility half, with nonvacuity: both halves
+1. Strictness of the being-to-intelligibility half: both halves
    and `C` hold, the intelligibility-to-truth biconditional of `1568610e` holds,
    the proportion of intelligibility to being (`2a0e7f12`) fails, and so does the
    full truth/being agreement (`5a948c37`); every comparative is irreflexive and
