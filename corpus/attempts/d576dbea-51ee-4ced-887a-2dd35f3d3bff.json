@@ -1,0 +1,31 @@
+{
+  "id": "d576dbea-51ee-4ced-887a-2dd35f3d3bff",
+  "label": "Third Way route to the root: from the NECESSARY_PER_SE_2 being to MAXIME_ENS_1 existence",
+  "statement_ids": [
+    "fad8af3e-3e4e-582a-a592-0164bdd62527",
+    "60c2be13-8123-5683-ab39-b8b1421e695f",
+    "a76215f2-d0f9-5c9d-b271-e691f9ecf5b1",
+    "f29a6b53-475f-5a28-9224-8ca5d7484366",
+    "79281639-e09b-569c-a2b3-bb32fdc3b951",
+    "3c468121-b8fe-5342-a1ab-d35009e5fdd4",
+    "55a94a55-234d-50e1-8fda-1429ed5d2d3d"
+  ],
+  "date": "2026-12-21",
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "summary": "Issue #372, analyst composition with attribution deferred; no source reading. The issue's reconciliation named composing 60c2be13 with a76215f2 and bridging to 55a94a55. That composition does not reach either target: a76215f2 identifies every NECESSARY_PER_SE_2 being with every MAXIME_ENS_1 being, so with 60c2be13 it gives only that any MAXIME_ENS_1 being is the NECESSARY_PER_SE_2 one, not that there is one. The companion countermodel convergenceWithoutExceededCausedNoMaximal checks this: two beings, each NECESSARY_PER_SE_2 and each more a being than the other, satisfy 60c2be13, a76215f2, 79281639 and 3c468121 while no being is maximal in being. The step that supplies existence is the existing statement f29a6b53 (whatever has a perfection and is exceeded in it has it from a distinct cause), read at esse. Certified: 60c2be13, f29a6b53, 79281639 and 3c468121 give fad8af3e (some being is MAXIME_ENS_1, maximal in being), with no excluded middle and only the first conjunct of 60c2be13. fad8af3e is a premise of the existing arguments 8c0cce46, 14cbab05 and e7278952, so the Third Way now reaches the root through them; frontier-diff moves fad8af3e from bare to closed on open premises, a relabeling, not a discharge. 55a94a55 (the route's reading of the existence use) is not targeted: the MAXIME_ENS_1 statement is what those arguments consume, and passing to the route's reading needs the selection premises of 312639cc. The NECESSARY_4 to NECESSARY_3 passage is the definition of NECESSARY_PER_SE_2; its sense_bridges entry records that projection and adds no premise.",
+  "evidence": [
+    "d836eb81-3934-4ea6-9b44-9747a31ca09b",
+    "bf7c011f-ee7c-5416-9bcb-73e4b490ca9e"
+  ],
+  "blocker": "f29a6b53, 79281639 and 3c468121 stay open; f29a6b53 is stated by SCG II.15 n.3 and has no defense on this route. That the NECESSARY_PER_SE_2 being is the only one, and that it is GOD_4, is left to the existing consumers of fad8af3e.",
+  "workers": [
+    {
+      "role": "author",
+      "provider": "anthropic",
+      "model": "claude-opus-5-5",
+      "effort": "high",
+      "date": "2026-12-21"
+    }
+  ]
+}

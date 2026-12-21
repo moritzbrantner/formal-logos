@@ -1,0 +1,10 @@
+{
+  "challenge_module": "TruthCore.Results.Aquinas.SummaTheologiae.TertiaViaNecessaryPerSeIsMaximal.Challenge",
+  "solution_module": "TruthCore.Results.Aquinas.SummaTheologiae.TertiaViaNecessaryPerSeIsMaximal.Solution",
+  "theorem_names": [
+    "TruthCore.Results.Aquinas.SummaTheologiae.TertiaViaNecessaryPerSeIsMaximal.tertiaViaSomeBeingMaximalInBeing",
+    "TruthCore.Results.Aquinas.SummaTheologiae.TertiaViaNecessaryPerSeIsMaximal.convergenceWithoutExceededCausedNoMaximal"
+  ],
+  "permitted_axioms": [],
+  "enable_nanoda": true
+}

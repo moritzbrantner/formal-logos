@@ -1,0 +1,15 @@
+{
+  "id": "0cff3cf3-1215-463e-9404-ee8270b7e6f4",
+  "label": "Some being is MAXIME_1 in being, from the tertia via's NECESSARY_PER_SE_2 being (inference)",
+  "input_statement_ids": [
+    "60c2be13-8123-5683-ab39-b8b1421e695f",
+    "f29a6b53-475f-5a28-9224-8ca5d7484366",
+    "79281639-e09b-569c-a2b3-bb32fdc3b951",
+    "3c468121-b8fe-5342-a1ab-d35009e5fdd4"
+  ],
+  "output_statement_id": "fad8af3e-3e4e-582a-a592-0164bdd62527",
+  "rule": "Exclude anything more a being than the NECESSARY_PER_SE_2 being: its being would then be caused by another, and so its necessity",
+  "meaning": "Third Way route to the root (#372), analyst composition with attribution deferred. Let n be NECESSARY_PER_SE_2, given by the tertia via's conclusion 60c2be13; only its first conjunct (something is NECESSARY_PER_SE_2) is used, not the clause that every NECESSARY_3 being has its necessity from a NECESSARY_PER_SE_2 one. By 79281639, n, being NECESSARY_3, has being (InAct n esse). If something were more a being than n (MoreIn esse y n), then by f29a6b53, read at the respect esse, n would have its being from some cause c other than n; by 3c468121, c would cause the necessity of n, so n would have a cause of its necessity from elsewhere, against its being NECESSARY_PER_SE_2. So nothing is more a being than n, and n is MAXIME_ENS_1, maximal in being (fad8af3e): it has being and nothing exceeds it in being. Not that n exceeds every other being, nor that it is the only NECESSARY_PER_SE_2 being; uniqueness and identification are left to the arguments that already take fad8af3e as a premise. No excluded middle is used. This differs from the convergence result 1b9cd51e (a76215f2), which identifies every NECESSARY_PER_SE_2 being with every MAXIME_ENS_1 being but does not give that there is one: in the companion countermodel convergenceWithoutExceededCausedNoMaximal (two beings, each NECESSARY_PER_SE_2 and each more a being than the other) the tertia via's conclusion, a76215f2 and both bridges 79281639 and 3c468121 hold while no being is maximal in being; there f29a6b53 fails. Senses of NECESSARY: the argument passes from NECESSARY_4 (NECESSARY_PER_SE_2, 60c2be13) to NECESSARY_3 (79281639, 3c468121) only through the definition itself: IsNecessaryPerSe is IsNecessary together with having no cause of its necessity from elsewhere, and the proof takes that first conjunct. The sense_bridges entry on 60c2be13 records that projection and adds no premise; it is no further relation between the senses (the case docs/corpus-model.md leaves open, as in docs/reviews/pr-2468.md B-2). The tertia via's own premises about the past (d256e6d2, b9baf50d) stay explicit premises of the argument 9806d3ca for 60c2be13. Conditional consequence only; no premise is established.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}
