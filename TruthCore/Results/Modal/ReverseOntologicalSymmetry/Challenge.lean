@@ -14,9 +14,10 @@ theorem reverseExcludesDependence : ReverseExcludesDependence := by
 
 /-- Forward: possible existence and the boxed conditional give necessity at the
 accessible G-world, and Euclidean access at `w` carries it to every world
-accessible from `w`, so `P → G` holds there trivially. Reverse: reflexivity and
-`P` at `w` turn strict requirement into G at `w`, and the actual conditional
-spreads G to the world possible absence supplies. -/
+accessible from `w`, so `P → G` holds there trivially (the transport step of
+`ModalOntologicalCase.necessaryConcreteOfModal`). Reverse: Collin's step
+`reverseExcludesDependence` with strict requirement itself as the dependence
+reading; reflexivity supplies the bridge. -/
 theorem strictRequirementMirror : StrictRequirementMirror := by
   sorry
 

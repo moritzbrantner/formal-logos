@@ -1,0 +1,25 @@
+{
+  "id": "fbc72cd9-5964-4c86-a799-984a66509ec4",
+  "label": "Collin's essential dependence: modal strict requirement versus primitive relation",
+  "term": "essentially dependent on a perfect Being (Collin's NED)",
+  "term_label": "COLLIN_ESSENTIAL_DEPENDENCE",
+  "sense_definition_ids": [
+    "31329b55-6c53-4a74-984c-1456b5a62cf7",
+    "25aa07cb-bf7c-4ec9-a79a-28008092da58"
+  ],
+  "resolution": "Collin's `NED` (2022, pp.413–415) can be read two ways. On the modal reading COLLIN_ESSENTIAL_DEPENDENCE_1, the things of our empirical description stand in the relation to the GOD_4 when every accessible world where they are there has the GOD_4: STRICT_GOD_REQUIREMENT_1, the reading his analogy with Kripke's examples of origin uses. On the primitive reading COLLIN_ESSENTIAL_DEPENDENCE_2, the relation is ESSENTIAL_DEPENDENCE_ON_GOD_1, constrained only by a local bridge to `GodConcreteExists` at the standpoint. The corpus formalizes `NED` as the failure of COLLIN_ESSENTIAL_DEPENDENCE_2, because Collin's sentence on pp.414–415 (`the existence of a perfect Being would not require the dependence of physical things on that Being in worlds where those physical things exist`) separates the relation from `GodConcreteExists` merely holding at the same worlds. On COLLIN_ESSENTIAL_DEPENDENCE_1, the forward half of `StrictRequirementMirror` shows that OA1 with Euclidean access and the boxed conditional settles the question, so Collin's claim that OA1 leaves `NED` open fails on that reading and OA1 meets his test directly. On COLLIN_ESSENTIAL_DEPENDENCE_2, his claim holds in the encoding by construction (a free primitive) and the parity reply 0701bfcf has to go through STRICT_GOD_REQUIREMENT_1. No argument passes between the two senses: Collin's step (ec33b74e) uses only COLLIN_ESSENTIAL_DEPENDENCE_2, `StrictRequirementMirror` (cb36d71c) only COLLIN_ESSENTIAL_DEPENDENCE_1, and the controls (d17fb8a4) state both as a marked sense-mixing control.",
+  "senses": [
+    {
+      "id": "5d0cbc94-b8c9-46cb-a227-502586afad43",
+      "label": "COLLIN_ESSENTIAL_DEPENDENCE_1",
+      "definition_id": "31329b55-6c53-4a74-984c-1456b5a62cf7",
+      "lean_declaration": "TruthCore.Modal.ReverseOntologicalSymmetry.PopulationRequiresGodAt"
+    },
+    {
+      "id": "5ff2a5cb-2de0-4aee-86cf-7283082ddad8",
+      "label": "COLLIN_ESSENTIAL_DEPENDENCE_2",
+      "definition_id": "25aa07cb-bf7c-4ec9-a79a-28008092da58",
+      "lean_declaration": "TruthCore.Modal.ReverseOntologicalSymmetry.DependenceReading.dependsOnGodAt"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "id": "d17fb8a4-6d95-4484-83af-87c3c267edaf",
   "label": "Reverse ontological symmetry omission and agnosticism controls",
-  "paraphrase": "In two-world models over the case signature at standpoint false: each premise of Collin's step (the standpoint conditional, the bridge, P holding at w) and each premise of both halves of the STRICT_GOD_REQUIREMENT_1 schema can fail while the others hold and the conclusion fails; every premise and both conclusions hold together in one model; and in one model OA1, the boxed conditional, Euclidean access and reflexivity hold while ESSENTIAL_DEPENDENCE_ON_GOD_1 holds under one primitive reading and fails under another, the bridge holding under both. Formal models only.",
+  "paraphrase": "In two-world models over the case signature at standpoint false: each premise of Collin's step (the standpoint conditional, the bridge, P holding at w, ROA1) and each premise of both halves of the STRICT_GOD_REQUIREMENT_1 schema can fail while the others hold and the conclusion fails; every premise and both conclusions of Collin's step and the reverse half hold together in one model; and in one profile under two primitive readings OA1, the boxed conditional, Euclidean access and reflexivity hold while ESSENTIAL_DEPENDENCE_ON_GOD_1 holds under one reading and fails under the other, the bridge holding under both because `GodConcreteExists` holds at the standpoint. Formal models only.",
   "lean_declaration": "TruthCore.Modal.ReverseOntologicalSymmetry.Controls",
   "definition_ids": [
     "81cc6cbc-f470-4977-8762-a10874d0489a",
@@ -10,7 +10,6 @@
     "25aa07cb-bf7c-4ec9-a79a-28008092da58",
     "3becbd9d-c231-4883-a91a-a2b819a5848c",
     "337b660c-ffd3-4316-af08-424ca641d6c9",
-    "a09a6897-aec8-45f2-8cfe-5ae7bab3b8d4",
-    "57a59849-0854-494d-b3ef-34942dd11812"
+    "a09a6897-aec8-45f2-8cfe-5ae7bab3b8d4"
   ]
 }

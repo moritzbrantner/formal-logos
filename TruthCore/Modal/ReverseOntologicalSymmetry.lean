@@ -23,13 +23,24 @@ module encodes only the modal skeleton that this asymmetry claim uses:
   by the two possibility premises: possible existence (with Euclidean access and
   the boxed conditional) gives it for every population `P`, and possible
   absence (with the actual conditional, reflexivity and `P` holding at `w`)
-  gives its negation.
-* `Controls`: omission models, and two models in which the possibility bundle
-  holds while essential dependence holds in one and fails in the other.
+  gives its negation. The forward half is the Euclidean transport step of
+  `ModalOntologicalCase.necessaryConcreteOfModal` (local `EuclideanAt`); the
+  reverse half is the instance of `ReverseExcludesDependence` whose dependence
+  reading is strict requirement itself, with the bridge supplied by reflexivity.
+* `Controls`: an omission model for each premise of both schemas, and one
+  profile under two dependence readings in which the possibility bundle holds
+  while essential dependence holds under one reading and fails under the other.
+  That pair is agnostic by construction: possible existence with reflexivity puts
+  `G` at `w`, so the bridge holds vacuously and the primitive is unconstrained.
+  It shows that the encoding leaves the primitive open under that bundle, not
+  that Collin's relation is open.
 
 Essential dependence is a declared primitive (`DependenceReading`); no
 grounding, causal or hyperintensional analysis is given, and the only constraint
-on it is the explicit bridge `DependenceGivesActualGodAt`. The epistemic part
+on it is the explicit bridge `DependenceGivesActualGodAt`. Read as modal
+existential dependence instead, its negation would be the negation of
+`PopulationRequiresGodAt`, which the forward half settles; the disambiguation
+record of Collin's `NED` keeps the two readings apart. The epistemic part
 of Collin's argument (coherence, a posteriori warrant, undercutting defeat) is
 not encoded here; it stays in the claim and statement records with this
 module's theorems as its formal evidence. Neither possibility premise is
@@ -173,7 +184,12 @@ holds, and strict requirement fails.
 (10) `fixedOne`: possible existence, the boxed conditional, Euclidean access,
 reflexivity and `P` all hold, with strict requirement, and the dependence bridge
 holds under both readings: dependence holds under `dependsAlways` and fails
-under `dependsNever`. -/
+under `dependsNever`. One profile under two readings; the bridge holds
+vacuously because `G` holds at `w`.
+(11) `nobody`, empty population: every premise of the reverse half but `P`
+holding at `w` holds, and strict requirement holds.
+(12) `fixedOne`: every premise of the reverse half and of Collin's step but
+possible absence holds, and strict requirement and dependence both hold. -/
 def Controls : Prop :=
   (GodActualConditionalAt boolSignature nobody false ∧ ActualReflexive nobody.ontic false ∧
     everywhere false ∧ DependenceGivesActualGodAt dependsNever boolSignature nobody everywhere false ∧
@@ -216,6 +232,14 @@ def Controls : Prop :=
     DependenceGivesActualGodAt dependsAlways boolSignature fixedOne everywhere false ∧
     DependenceGivesActualGodAt dependsNever boolSignature fixedOne everywhere false ∧
     EssentiallyDependsAt dependsAlways everywhere false ∧
-    NotEssentiallyDependentAt dependsNever everywhere false)
+    NotEssentiallyDependentAt dependsNever everywhere false) ∧
+  (GodActualConditionalAt boolSignature nobody false ∧ ActualReflexive nobody.ontic false ∧
+    ¬ (fun _ => False : MProp Bool) false ∧ GodPossiblyAbsentAt boolSignature nobody false ∧
+    PopulationRequiresGodAt boolSignature nobody (fun _ => False) false) ∧
+  (GodActualConditionalAt boolSignature fixedOne false ∧ ActualReflexive fixedOne.ontic false ∧
+    everywhere false ∧ ¬ GodPossiblyAbsentAt boolSignature fixedOne false ∧
+    DependenceGivesActualGodAt dependsAlways boolSignature fixedOne everywhere false ∧
+    PopulationRequiresGodAt boolSignature fixedOne everywhere false ∧
+    EssentiallyDependsAt dependsAlways everywhere false)
 
 end TruthCore.Modal.ReverseOntologicalSymmetry

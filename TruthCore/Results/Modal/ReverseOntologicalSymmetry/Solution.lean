@@ -19,22 +19,25 @@ theorem reverseExcludesDependence : ReverseExcludesDependence := by
 
 /-- Forward: possible existence and the boxed conditional give necessity at the
 accessible G-world, and Euclidean access at `w` carries it to every world
-accessible from `w`, so `P → G` holds there trivially. Reverse: reflexivity and
-`P` at `w` turn strict requirement into G at `w`, and the actual conditional
-spreads G to the world possible absence supplies. -/
+accessible from `w`, so `P → G` holds there trivially (the transport step of
+`ModalOntologicalCase.necessaryConcreteOfModal`). Reverse: Collin's step
+`reverseExcludesDependence` with strict requirement itself as the dependence
+reading; reflexivity supplies the bridge. -/
 theorem strictRequirementMirror : StrictRequirementMirror := by
   intro W σ m P w
   refine ⟨?_, ?_⟩
   · rintro hEuclidean hIf ⟨v, hwv, hGv⟩ u hwu _
     exact hIf v hwv hGv u (hEuclidean v u hwv hwu)
-  · rintro hCond hReflexive hP ⟨v, hv, hAbsent⟩ hRequires
-    exact hAbsent (hCond (hRequires w hReflexive hP) v hv)
+  · intro hCond hReflexive hP hAbsent
+    exact reverseExcludesDependence σ m ⟨PopulationRequiresGodAt σ m⟩ P w hCond hP
+      (fun hRequires hPw => hRequires w hReflexive hPw) hAbsent
 
 /-- The omission, nonvacuity and agnosticism controls. -/
 theorem controls : TruthCore.Modal.ReverseOntologicalSymmetry.Controls := by
   refine ⟨⟨?_, ?_, ?_, ?_, ?_, ?_, ?_⟩, ⟨?_, ?_, ?_, ?_, ?_⟩, ⟨?_, ?_, ?_, ?_, ?_⟩,
     ⟨?_, ?_, ?_, ?_, ?_⟩, ⟨?_, ?_, ?_, ?_, ?_⟩, ⟨?_, ?_, ?_, ?_, ?_⟩, ⟨?_, ?_, ?_, ?_⟩,
-    ⟨?_, ?_, ?_, ?_⟩, ⟨?_, ?_, ?_, ?_⟩, ⟨?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_⟩⟩ <;>
+    ⟨?_, ?_, ?_, ?_⟩, ⟨?_, ?_, ?_, ?_⟩, ⟨?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_⟩,
+    ⟨?_, ?_, ?_, ?_, ?_⟩, ⟨?_, ?_, ?_, ?_, ?_, ?_, ?_⟩⟩ <;>
   simp [EuclideanAt, ActualReflexive, GodPossiblyExistsAt, GodNecessaryIfExistentAt,
     GodPossiblyAbsentAt, GodActualConditionalAt, PopulationRequiresGodAt,
     EssentiallyDependsAt, NotEssentiallyDependentAt, DependenceGivesActualGodAt,

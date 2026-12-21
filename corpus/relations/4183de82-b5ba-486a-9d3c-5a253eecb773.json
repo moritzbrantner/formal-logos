@@ -6,5 +6,5 @@
   "predicate": "tests",
   "object_kind": "statement",
   "object_id": "2f681b7b-e81c-4e5c-8431-74426ac20f7f",
-  "note": "Omission model nobody: Euclidean access and the boxed conditional hold, possible existence fails, and strict requirement fails. Model fixedOne: the possibility premise with its frame premises holds while essential dependence holds under one primitive reading and fails under another."
+  "note": "Omission model nobody: Euclidean access and the boxed conditional hold, possible existence fails, and strict requirement fails. Model fixedOne: the possibility premise with its frame premises holds while essential dependence holds under one primitive reading and fails under another; the bridge holds vacuously there, so this pair shows only that the encoding leaves the primitive open."
 }

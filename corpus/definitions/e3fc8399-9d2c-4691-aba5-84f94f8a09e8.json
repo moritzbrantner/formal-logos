@@ -1,0 +1,8 @@
+{
+  "id": "e3fc8399-9d2c-4691-aba5-84f94f8a09e8",
+  "label": "COLLIN_COHERENCE_TEST_1: Collin's coherence test for entitlement to a modal claim",
+  "term": "Collin's coherence test (2022 §2)",
+  "basis": "stipulative",
+  "definition": "COLLIN_COHERENCE_TEST_1: a claim C gets no coherence-based entitlement when coherent descriptions entail C, coherent descriptions entail the negation of C, and no a posteriori warrant for C is available. A modal claim that entails such a C cannot first get entitlement from coherent descriptions and then pass warrant on to C; warrant passes only from C to the modal claim. When entitlement to a modal claim waits in this way on an entitlement to C that is lacking, the prima facie entitlement coherent descriptions would give the modal claim meets an undercutting defeater.",
+  "note": "Stipulative paraphrase of Collin 2022, pp.412–414 (§2, built on Kripke's examples of origin, and its use in §3), for #437 test 5. Not formalized in Lean: an encoding now would be opaque predicates joined by one inference step. Related corpus vocabulary: the warrant-transmission frame of GlobalThesisBoundaries.ReliabilityFrame and the undercutting basis defeat of DarwinianEpistemicDebunking.BasisDefeat; neither states Collin's test, which turns on coherent descriptions of both a claim and its negation. Which class of entailed claims C the test applies to is the open question between Collin's asymmetry claim 0a322516 and the parity reply 0701bfcf."
+}
