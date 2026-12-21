@@ -8,5 +8,16 @@
   "theorem": "TruthCore.Results.Alternatives.McTaggartUnrealityOfTimeRefuted.unrealityOfTimeFalse",
   "comparator_config": "results/MCTAGGART-UNREALITY-OF-TIME-REFUTED/comparator.json",
   "status": "solution-present",
-  "description": "Derived, not a transcription: no premise has the conclusion as its consequent, and the countermodels needsOpinionIsMotion and needsMotionIsChange in the Comparator config show that each premise is needed. A conditional refutation of McTaggart's bundle on change resting on two open premises; no refutes relation is recorded (#391) and it closes no premise."
+  "description": "Derived, not a transcription: no premise has the conclusion as its consequent, and the countermodels needsOpinionIsMotion and needsMotionIsChange in the Comparator config show that each premise is needed. A conditional refutation of McTaggart's bundle on change resting on two open premises; no refutes relation is recorded (#391) and it closes no premise.",
+  "inconsistent_cores": [
+    {
+      "theorem": "TruthCore.Results.Alternatives.McTaggartUnrealityOfTimeRefuted.unrealityOfTimeFalse",
+      "statement_ids": [
+        "7ee7b61e-bce1-52e4-aea1-b207c1a3289c",
+        "6f514548-195d-588b-b962-8dc99a69d767",
+        "1f0978a8-aecc-5793-b386-caec409bdeee",
+        "26246200-0d03-55c3-9413-fa61087e363e"
+      ]
+    }
+  ]
 }

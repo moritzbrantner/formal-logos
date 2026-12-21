@@ -759,6 +759,81 @@ fn qualified_lean_name(name: &str) -> bool {
             .all(|part| !part.is_empty() && !part.chars().any(char::is_whitespace))
 }
 
+/// The `inconsistent_cores` field (#548): an optional non-empty list of
+/// `{theorem, statement_ids}` objects, each naming a theorem of the result's
+/// Comparator config (so Comparator verifies it) and the statements it shows
+/// jointly inconsistent: at least two distinct known ids. `check` validates
+/// the record shape only; `bind-check` binds the theorem's hypotheses to the
+/// statements (docs/corpus-model.md, "Checked inconsistent cores").
+pub(crate) fn validate_inconsistent_cores(
+    result: &Obj,
+    config: &Obj,
+    statements: &HashSet<&str>,
+) -> Res<()> {
+    let Some(cores) = result.get(crate::bind_check::INCONSISTENT_CORES) else {
+        return Ok(());
+    };
+    let Some(cores) = cores.as_array().filter(|cores| !cores.is_empty()) else {
+        return Err("inconsistent_cores must be a non-empty list".into());
+    };
+    if truthy(result.get("transcription")) {
+        return Err("inconsistent_cores and transcription exclude each other".into());
+    }
+    let listed = strings(config, "theorem_names");
+    let mut theorems = HashSet::new();
+    for core in cores {
+        let Some(core) = core.as_object() else {
+            return Err("inconsistent_cores entries must be objects".into());
+        };
+        if let Some(key) = core
+            .keys()
+            .find(|key| !["theorem", "statement_ids"].contains(&key.as_str()))
+        {
+            return Err(format!(
+                "inconsistent_cores entry has unknown field {key}; allowed: theorem, statement_ids"
+            ));
+        }
+        let theorem = string(core, "theorem").unwrap_or_default();
+        if !listed.contains(&theorem) {
+            return Err(format!(
+                "inconsistent_cores theorem {} is not listed in the Comparator config's theorem_names",
+                py_str(core.get("theorem"))
+            ));
+        }
+        if !theorems.insert(theorem) {
+            return Err(format!("inconsistent_cores repeats theorem {theorem}"));
+        }
+        let ids = core.get("statement_ids").and_then(Value::as_array);
+        let ids: Vec<&str> = ids
+            .into_iter()
+            .flatten()
+            .filter_map(Value::as_str)
+            .collect();
+        if ids.len() < 2
+            || core
+                .get("statement_ids")
+                .and_then(Value::as_array)
+                .map(Vec::len)
+                != Some(ids.len())
+        {
+            return Err(format!(
+                "inconsistent_cores entry for {theorem} needs statement_ids: a list of at least two statement ids"
+            ));
+        }
+        if ids.iter().collect::<HashSet<_>>().len() != ids.len() {
+            return Err(format!(
+                "inconsistent_cores entry for {theorem} repeats a statement id"
+            ));
+        }
+        if let Some(unknown) = ids.iter().find(|id| !statements.contains(**id)) {
+            return Err(format!(
+                "inconsistent_cores entry for {theorem}: unknown statement {unknown}"
+            ));
+        }
+    }
+    Ok(())
+}
+
 /// The `restates_conclusion` marker (#2190): an optional object naming the
 /// verified lemma that shows the result's premise bundle, with its free
 /// parameters existentially closed, restates its conclusion. `check`
@@ -3464,6 +3539,8 @@ fn validate(
             .map(|index| &arguments[*index].fields);
         validate_restates_conclusion(fields, argument)
             .map_err(|error| format!("{path}: {error}"))?;
+        validate_inconsistent_cores(fields, &configs[text(fields, "id")], &statement_ids)
+            .map_err(|error| format!("{path}: {error}"))?;
         if let Some(marker) = get(fields, "restates_conclusion") {
             lean_tail_exists(path, marker.get("lemma"), &lean)?;
             for condition in marker
@@ -4844,6 +4921,71 @@ fn sense_mixing_warnings(root: &Path, loaded: &Loaded) -> Vec<String> {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn inconsistent_cores_are_validated() {
+        let obj = |value: Value| value.as_object().cloned().unwrap();
+        let config = obj(serde_json::json!({"theorem_names": ["Ns.main", "Ns.core"]}));
+        let statements: HashSet<&str> = ["P", "Q", "R"].into();
+        let check = |cores: Value| {
+            validate_inconsistent_cores(
+                &obj(serde_json::json!({"inconsistent_cores": cores})),
+                &config,
+                &statements,
+            )
+        };
+        assert!(validate_inconsistent_cores(&Obj::new(), &config, &statements).is_ok());
+        assert!(
+            check(
+                serde_json::json!([{"theorem": "Ns.core", "statement_ids": ["P", "Q"]},
+                                         {"theorem": "Ns.main", "statement_ids": ["Q", "R"]}])
+            )
+            .is_ok()
+        );
+        for (cores, needle) in [
+            (serde_json::json!([]), "non-empty list"),
+            (serde_json::json!(["Ns.core"]), "must be objects"),
+            (
+                serde_json::json!([{"theorem": "Ns.core", "statement_ids": ["P", "Q"], "note": "x"}]),
+                "unknown field note",
+            ),
+            (
+                serde_json::json!([{"theorem": "Ns.other", "statement_ids": ["P", "Q"]}]),
+                "not listed in the Comparator config",
+            ),
+            (
+                serde_json::json!([{"theorem": "Ns.core", "statement_ids": ["P", "Q"]},
+                                {"theorem": "Ns.core", "statement_ids": ["Q", "R"]}]),
+                "repeats theorem",
+            ),
+            (
+                serde_json::json!([{"theorem": "Ns.core", "statement_ids": ["P"]}]),
+                "at least two",
+            ),
+            (
+                serde_json::json!([{"theorem": "Ns.core", "statement_ids": ["P", 1]}]),
+                "at least two",
+            ),
+            (
+                serde_json::json!([{"theorem": "Ns.core", "statement_ids": ["P", "P"]}]),
+                "repeats a statement",
+            ),
+            (
+                serde_json::json!([{"theorem": "Ns.core", "statement_ids": ["P", "Z"]}]),
+                "unknown statement Z",
+            ),
+        ] {
+            let error = check(cores).unwrap_err();
+            assert!(error.contains(needle), "{error}");
+        }
+        let transcription = obj(serde_json::json!({"transcription": "declared",
+            "inconsistent_cores": [{"theorem": "Ns.core", "statement_ids": ["P", "Q"]}]}));
+        assert!(
+            validate_inconsistent_cores(&transcription, &config, &statements)
+                .unwrap_err()
+                .contains("exclude each other")
+        );
+    }
 
     #[test]
     fn restates_conclusion_marker_is_validated() {

@@ -552,8 +552,9 @@ fn single_application(
             return last
                 .then(|| applied_hypothesis(&substitute(term, &lets), hypotheses, &bound))
                 .flatten();
-        } else if let Some(term) = keyword_rest(step, "apply") {
+        } else {
             // `apply h` then one `exact` per remaining goal: `h` applied to them.
+            let term = keyword_rest(step, "apply")?;
             let mut term = substitute(term, &lets);
             for goal in &steps[index + 1..] {
                 let goal = goal
@@ -563,8 +564,6 @@ fn single_application(
                 term = format!("{term} ({})", substitute(argument, &lets));
             }
             return applied_hypothesis(&term, hypotheses, &bound);
-        } else {
-            return None;
         }
     }
     None

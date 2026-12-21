@@ -354,10 +354,19 @@ pub fn tool_input_with(
         .iter()
         .map(|request| text(field(&request.record, "solution_module")))
         .collect();
-    let theorems: Vec<String> = ordered
+    let mut theorems: Vec<String> = ordered
         .iter()
         .map(|request| text(field(&request.record, "theorem")))
         .collect();
+    // Recorded inconsistent-core theorems (#548) that are not result theorems.
+    for request in &ordered {
+        for core in core_records(&request.record) {
+            let theorem = text(field(core, "theorem"));
+            if !theorems.contains(&theorem) {
+                theorems.push(theorem);
+            }
+        }
+    }
     let sense_constants: BTreeSet<String> = corpus
         .records("disambiguations")
         .into_iter()
@@ -927,6 +936,7 @@ pub fn report(
     };
     add_sense_problems(root, corpus, &statements, &lookup, &mut entries)?;
     add_restating_problems(root, corpus, &statements, described, &mut entries);
+    add_core_problems(corpus, &statements, &lookup, &mut entries);
     let aliases = sense_aliases(root, corpus, described)?;
     let mut report = json!({
         "summary": summary(&entries),
@@ -938,6 +948,185 @@ pub fn report(
         report["scope"] = json!(scope);
     }
     Ok(report)
+}
+
+/// The result field that records checked inconsistent statement sets (#548).
+pub const INCONSISTENT_CORES: &str = "inconsistent_cores";
+
+/// A result record's `inconsistent_cores` entries (`{theorem, statement_ids}`
+/// objects; `truth check` validates their shape).
+pub fn core_records(result: &Obj) -> Vec<&Obj> {
+    result
+        .get(INCONSISTENT_CORES)
+        .and_then(Value::as_array)
+        .into_iter()
+        .flatten()
+        .filter_map(Value::as_object)
+        .collect()
+}
+
+/// The inconsistent-core check (#548) of every result entry.
+///
+/// For each recorded core `{theorem, statement_ids}`, the exporter's
+/// description of `theorem` must have an inconsistency shape (`core`): its
+/// result type is `False` or `¬ X` once project definitions at the head are
+/// unfolded. Its propositional binders and `X`, each theory bundle split into
+/// its conjuncts one step deep (as for premises), must bind by head constant
+/// to the listed statements' `lean_declaration`s, one hypothesis to one
+/// statement, covering the list exactly. No logical-form or pinned binding is
+/// accepted. The theorem is then a proof that the listed statements are
+/// jointly inconsistent, provided each hypothesis applies its declaration to
+/// the theorem's own vocabulary parameters (not checked, below); that is all
+/// `truth territory` reads from the record.
+///
+/// The invariant: a result theorem whose type is the negation of a theory
+/// bundle (a bundle elimination, #497) must record a core for that theorem.
+/// A core proved by another theorem of the config is not required.
+///
+/// Not checked: the hypotheses' arguments (a head binds whatever it is
+/// applied to, as for premises), non-propositional binders such as an
+/// element of `Being`, and whether the set is inclusion-minimal.
+fn add_core_problems(
+    corpus: &Corpus,
+    statements: &HashMap<&str, &Obj>,
+    lookup: &HashMap<&str, &Value>,
+    entries: &mut [Value],
+) {
+    let declaration = |statement_id: &str| -> Option<String> {
+        statements
+            .get(statement_id)
+            .and_then(|record| record.get("lean_declaration"))
+            .and_then(Value::as_str)
+            .map(str::to_owned)
+    };
+    for entry in entries.iter_mut() {
+        if entry["kind"] == "schema-registration" {
+            continue;
+        }
+        let Some(result) = corpus.get("results", &text(&entry["id"])) else {
+            continue;
+        };
+        let cores = core_records(&result.fields);
+        let theorem = text(field(&result.fields, "theorem"));
+        let mut problems: Vec<Value> = lookup
+            .get(theorem.as_str())
+            .and_then(|described| unrecorded_core(&theorem, described, &cores))
+            .into_iter()
+            .collect();
+        let mut summaries = Vec::new();
+        for core in cores {
+            let (found, summary) = bind_core(core, lookup, &declaration);
+            problems.extend(found);
+            summaries.push(summary);
+        }
+        if !summaries.is_empty() {
+            entry[INCONSISTENT_CORES] = json!(summaries);
+        }
+        if !problems.is_empty() {
+            if let Some(list) = entry["problems"].as_array_mut() {
+                list.extend(problems);
+            }
+            entry["status"] = json!("mismatch");
+        }
+    }
+}
+
+/// The invariant's problem, when the result `theorem` (described) concludes
+/// the negation of a theory bundle and `cores` records no core for it.
+fn unrecorded_core(theorem: &str, described: &Value, cores: &[&Obj]) -> Option<Value> {
+    let core = &described["result"]["core"];
+    let negated_bundle = core["shape"] == "negation" && core["negated"]["bundle"].is_array();
+    let recorded = cores
+        .iter()
+        .any(|core| text(field(core, "theorem")) == theorem);
+    (negated_bundle && !recorded).then(|| {
+        json!({"kind": "unrecorded-inconsistent-core", "theorem": theorem,
+               "head": core["negated"]["head"]})
+    })
+}
+
+/// The core hypotheses of a described theorem, `(name, description)`: its
+/// propositional binders and the negated proposition, theory bundles split
+/// into their conjuncts; or the problem that makes it no inconsistency.
+fn core_hypotheses(theorem: &str, described: &Value) -> Result<Vec<(String, Value)>, Value> {
+    if let Some(error) = described.get("error") {
+        return Err(json!({"kind": "core-lean-error", "theorem": theorem, "detail": error}));
+    }
+    let core = &described["result"]["core"];
+    if !core.is_object() {
+        return Err(json!({"kind": "core-not-inconsistent", "theorem": theorem,
+                          "type": described["result"]["type"]}));
+    }
+    let mut items: Vec<(String, &Value)> = described["binders"]
+        .as_array()
+        .into_iter()
+        .flatten()
+        .filter(|binder| pyfmt::truthy(binder.get("prop")))
+        .map(|binder| (text(&binder["name"]), binder))
+        .collect();
+    if core["shape"] == "negation" {
+        items.push(("negated".to_owned(), &core["negated"]));
+    }
+    let mut hypotheses = Vec::new();
+    for (name, item) in items {
+        match item.get("bundle") {
+            None | Some(Value::Null) => hypotheses.push((name, item.clone())),
+            Some(Value::Array(conjuncts)) => {
+                for (number, conjunct) in conjuncts.iter().enumerate() {
+                    hypotheses.push((format!("{name}.{}", number + 1), conjunct.clone()));
+                }
+            }
+            Some(_) => {
+                return Err(json!({"kind": "bundle-unfold-failed", "theorem": theorem,
+                                  "hypothesis": name, "head": item["head"]}));
+            }
+        }
+    }
+    Ok(hypotheses)
+}
+
+/// One recorded core against its theorem's description: the problems and
+/// the summary `{theorem, shape, statements}`.
+fn bind_core(
+    core: &Obj,
+    lookup: &HashMap<&str, &Value>,
+    declaration: &dyn Fn(&str) -> Option<String>,
+) -> (Vec<Value>, Value) {
+    let theorem = text(field(core, "theorem"));
+    let fallback = json!({"error": "core theorem not described by the Lean tool"});
+    let described = lookup.get(theorem.as_str()).copied().unwrap_or(&fallback);
+    let mut summary = json!({"theorem": theorem, "shape": described["result"]["core"]["shape"],
+                             "statements": []});
+    let hypotheses = match core_hypotheses(&theorem, described) {
+        Ok(hypotheses) => hypotheses,
+        Err(problem) => return (vec![problem], summary),
+    };
+    let mut unused: Vec<String> = strings(core.get("statement_ids"));
+    let mut problems = Vec::new();
+    let mut bound = Vec::new();
+    for (name, item) in hypotheses {
+        let head = item["head"].as_str().unwrap_or_default();
+        let found = unused
+            .iter()
+            .position(|sid| declaration(sid).is_some_and(|d| !head.is_empty() && d == head));
+        let Some(found) = found else {
+            problems.push(
+                json!({"kind": "core-unbound-hypothesis", "theorem": theorem,
+                                 "hypothesis": name, "head": item["head"], "type": item["type"]}),
+            );
+            continue;
+        };
+        let statement_id = unused.remove(found);
+        bound.push(json!({"hypothesis": name, "statement_id": statement_id,
+                          "lean_declaration": head}));
+    }
+    for statement_id in unused {
+        problems.push(json!({"kind": "core-missing-statement", "theorem": theorem,
+                             "statement_id": statement_id,
+                             "lean_declaration": declaration(&statement_id)}));
+    }
+    summary["statements"] = json!(bound);
+    (problems, summary)
 }
 
 /// The record field of a result whose premises restate its conclusion (#2190).
@@ -1866,6 +2055,94 @@ mod tests {
 
     fn kinds(problems: &[Value]) -> Vec<&str> {
         problems.iter().filter_map(|p| p["kind"].as_str()).collect()
+    }
+
+    /// The exporter description of `∀ x, (h : Ns.P x) → (b : Ns.B x) → body`
+    /// where `Ns.B` is a theory bundle of `Ns.Q ∧ Ns.R` and `core` is the
+    /// result's inconsistency shape.
+    fn core_theorem(core: Value) -> Value {
+        json!({
+            "theorem": "Ns.core",
+            "binders": [
+                {"name": "x", "prop": false, "head": null},
+                {"name": "h", "prop": true, "head": "Ns.P", "type": "Ns.P x"},
+                {"name": "b", "prop": true, "head": "Comparison.B", "type": "Comparison.B x",
+                 "bundle": [{"head": "Ns.Q", "type": "Ns.Q x"}, {"head": "Ns.R", "type": "Ns.R x"}]},
+            ],
+            "result": {"prop": true, "head": "Ns.F", "type": "Ns.F x", "core": core},
+        })
+    }
+
+    #[test]
+    fn inconsistent_cores_bind_hypotheses_and_negated_bundle_exactly() {
+        let declaration = |id: &str| -> Option<String> {
+            ["P", "Q", "R", "S", "T"]
+                .contains(&id)
+                .then(|| format!("Ns.{id}"))
+        };
+        let falsum = core_theorem(json!({"shape": "false"}));
+        let negation = core_theorem(json!({"shape": "negation", "negated":
+            {"prop": true, "head": "Comparison.N", "type": "Comparison.N x",
+             "bundle": [{"head": "Ns.S", "type": "Ns.S x"}, {"head": "Ns.T", "type": "Ns.T x"}]}}));
+        let plain = core_theorem(Value::Null);
+        let record = |ids: &[&str]| {
+            json!({"theorem": "Ns.core", "statement_ids": ids})
+                .as_object()
+                .unwrap()
+                .clone()
+        };
+        let check = |described: &Value, ids: &[&str]| {
+            let lookup = HashMap::from([("Ns.core", described)]);
+            let (problems, summary) = bind_core(&record(ids), &lookup, &declaration);
+            (
+                kinds(&problems)
+                    .iter()
+                    .map(|k| k.to_string())
+                    .collect::<Vec<_>>(),
+                summary,
+            )
+        };
+
+        // `False`: the hypotheses, the bundle split into its conjuncts.
+        let (problems, summary) = check(&falsum, &["R", "Q", "P"]);
+        assert!(problems.is_empty(), "{problems:?}");
+        assert_eq!(summary["shape"], "false");
+        let bound: Vec<&str> = summary["statements"]
+            .as_array()
+            .unwrap()
+            .iter()
+            .map(|item| item["hypothesis"].as_str().unwrap())
+            .collect();
+        assert_eq!(bound, ["h", "b.1", "b.2"]);
+        // `¬ N`: the negated bundle's conjuncts join the hypotheses.
+        let (problems, _) = check(&negation, &["P", "Q", "R", "S", "T"]);
+        assert!(problems.is_empty(), "{problems:?}");
+        // A hypothesis left out, or a statement the theorem does not use.
+        assert_eq!(
+            check(&negation, &["P", "Q", "R", "S"]).0,
+            ["core-unbound-hypothesis"]
+        );
+        assert_eq!(
+            check(&falsum, &["P", "Q", "R", "S"]).0,
+            ["core-missing-statement"]
+        );
+        // A theorem that concludes neither `False` nor a negation.
+        assert_eq!(check(&plain, &["P", "Q", "R"]).0, ["core-not-inconsistent"]);
+        // A theorem the exporter did not describe.
+        let (problems, _) = bind_core(&record(&["P", "Q"]), &HashMap::new(), &declaration);
+        assert_eq!(kinds(&problems), ["core-lean-error"]);
+
+        // The invariant: a negated theory bundle must record its core; a
+        // `False` conclusion or a negated non-bundle need not.
+        let recorded = record(&["P", "Q", "R", "S", "T"]);
+        let problem = unrecorded_core("Ns.core", &negation, &[]).unwrap();
+        assert_eq!(problem["kind"], "unrecorded-inconsistent-core");
+        assert_eq!(problem["head"], "Comparison.N");
+        assert!(unrecorded_core("Ns.core", &negation, &[&recorded]).is_none());
+        assert!(unrecorded_core("Ns.core", &falsum, &[]).is_none());
+        let bare = core_theorem(json!({"shape": "negation", "negated":
+            {"prop": true, "head": "Ns.S", "type": "Ns.S x"}}));
+        assert!(unrecorded_core("Ns.core", &bare, &[]).is_none());
     }
 
     #[test]

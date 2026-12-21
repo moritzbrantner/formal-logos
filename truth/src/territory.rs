@@ -140,6 +140,25 @@ pub fn certified_cores<'v>(inputs: &Inputs<'v>) -> Vec<Core<'v>> {
             relation_id: Some(str_of(relation, "id")),
         });
     }
+    // Checked inconsistent cores (#548): `bind-check` binds each recorded
+    // theorem's hypotheses to exactly these statements.
+    for (rid, result) in &inputs.results {
+        let argument_id = str_of(result, "argument_id");
+        if inputs.transcription_results.contains(*rid)
+            || !inputs.arguments.contains_key(argument_id)
+        {
+            continue;
+        }
+        for core in crate::bind_check::core_records(result) {
+            cores.push(Core {
+                statement_ids: sorted_set(strs(core, "statement_ids")),
+                kind: "checked_core",
+                result_id: rid,
+                argument_id,
+                relation_id: None,
+            });
+        }
+    }
     cores
 }
 
@@ -1307,6 +1326,34 @@ mod tests {
         assert_eq!(rows["U"]["classification"], "contested_uncertified");
         assert_eq!(report["territories"][0]["statement_id"], "Q");
         assert_eq!(report["territories"][1]["statement_id"], "P");
+    }
+
+    #[test]
+    fn checked_inconsistent_cores_are_conflicts() {
+        let data = data();
+        let mut changed = data["fixture"].clone();
+        // A recorded core of a verified result, and one of a transcription.
+        changed["results"]["QX"]["inconsistent_cores"] =
+            json!([{"theorem": "Fixture.QX.core", "statement_ids": ["U", "T"]}]);
+        changed["results"]["TRANSCRIBED-CORE"]["inconsistent_cores"] =
+            json!([{"theorem": "Fixture.TRANSCRIBED-CORE", "statement_ids": ["P", "U"]}]);
+        let fixture = inputs(&changed);
+        let checked: Vec<(&str, Vec<&str>)> = certified_cores(&fixture)
+            .into_iter()
+            .filter(|core| core.kind == "checked_core")
+            .map(|core| (core.result_id, core.statement_ids))
+            .collect();
+        assert_eq!(checked, [("QX", vec!["T", "U"])]);
+        let report = territory_report(&fixture, &Bounds::default()).report;
+        let found: Vec<&Value> = report["conflicts"]
+            .as_array()
+            .unwrap()
+            .iter()
+            .filter(|conflict| conflict["kind"] == "checked_core")
+            .collect();
+        assert_eq!(found.len(), 1);
+        assert_eq!(found[0]["statement_ids"], json!(["T", "U"]));
+        assert_eq!(found[0]["result_ids"], json!(["QX"]));
     }
 
     #[test]

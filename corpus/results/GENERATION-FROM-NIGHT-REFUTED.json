@@ -8,5 +8,16 @@
   "theorem": "TruthCore.Results.Alternatives.GenerationFromNightRefuted.generationFromNightFalse",
   "comparator_config": "results/GENERATION-FROM-NIGHT-REFUTED/comparator.json",
   "status": "solution-present",
-  "description": "Derived, not a transcription: no premise has the conclusion as its consequent, and the countermodels needsReducedByBeingInAct, needsNoSelfMotion and needsActualMoverPrior in the Comparator config show that each premise is needed. A conditional refutation of the Night cosmogony's bundle resting on three open premises, one of them an unattributed bridge; it leaves the bare rival STMT-POTENCY-PRIOR-TO-ACT standing (rivalSurvivesCore). No refutes relation is recorded (#391) and it closes no premise."
+  "description": "Derived, not a transcription: no premise has the conclusion as its consequent, and the countermodels needsReducedByBeingInAct, needsNoSelfMotion and needsActualMoverPrior in the Comparator config show that each premise is needed. A conditional refutation of the Night cosmogony's bundle resting on three open premises, one of them an unattributed bridge; it leaves the bare rival STMT-POTENCY-PRIOR-TO-ACT standing (rivalSurvivesCore). No refutes relation is recorded (#391) and it closes no premise.",
+  "inconsistent_cores": [
+    {
+      "theorem": "TruthCore.Results.Alternatives.GenerationFromNightRefuted.generationFromNightFalse",
+      "statement_ids": [
+        "6b9fedc2-6fea-530b-bc6d-116a5d307a54",
+        "079b53bf-a222-5dfc-b8df-7419f9e98030",
+        "6ca87431-3383-58f6-9322-a1f0e8f0396b",
+        "d9791d0f-87c3-5ef1-a0a3-5c85a0b43730"
+      ]
+    }
+  ]
 }

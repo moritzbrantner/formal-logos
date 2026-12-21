@@ -8,5 +8,18 @@
   "theorem": "TruthCore.Results.Alternatives.InertialObjectionYieldsRival.inertialObjectionYieldsRival",
   "comparator_config": "results/INERTIAL-OBJECTION-YIELDS-RIVAL/comparator.json",
   "status": "solution-present",
-  "description": "Derived, not a transcription: no premise has the conclusion as its consequent, and the countermodels needsPerseveranceAlone, needsPersevering, needsMoverBridge, needsBecomingReading and needsNoSelfMotion in the Comparator config show that each premise is needed. A conditional derivation of the inertial rival from four open bundle commitments and one open Thomist premise; it closes nothing. The same config certifies that the rival survives the rest of the core (rivalSurvivesCore) and that on the state reading the Newtonian commitments and the mover premise are jointly satisfiable (stateReadingCompatible): a model witness of the encoding, not of physical possibility."
+  "description": "Derived, not a transcription: no premise has the conclusion as its consequent, and the countermodels needsPerseveranceAlone, needsPersevering, needsMoverBridge, needsBecomingReading and needsNoSelfMotion in the Comparator config show that each premise is needed. A conditional derivation of the inertial rival from four open bundle commitments and one open Thomist premise; it closes nothing. The same config certifies that the rival survives the rest of the core (rivalSurvivesCore) and that on the state reading the Newtonian commitments and the mover premise are jointly satisfiable (stateReadingCompatible): a model witness of the encoding, not of physical possibility.",
+  "inconsistent_cores": [
+    {
+      "theorem": "TruthCore.Results.Alternatives.InertialObjectionYieldsRival.objectionWithMoverPremiseInconsistent",
+      "statement_ids": [
+        "a806ec53-602d-5154-a63d-5691113884fe",
+        "6f50f5d0-d004-562c-b182-ccd0547382ad",
+        "7218e9df-a86f-5ee6-98be-af4e9304539d",
+        "58a395a1-94f1-5c38-9c1e-c308c80ad3f7",
+        "079b53bf-a222-5dfc-b8df-7419f9e98030",
+        "4a952b96-be5f-5493-8277-985248151d01"
+      ]
+    }
+  ]
 }
