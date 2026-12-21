@@ -86,13 +86,73 @@ impl Default for Options {
 #[derive(Debug, Clone, Serialize)]
 pub struct Truncation {
     pub statement_id: String,
-    /// `down` or `up`.
+    /// `down`, `up` or `strength`.
     pub side: &'static str,
-    /// `depth` or `budget`.
+    /// `depth` or `budget` (`strength`: always `budget`).
     pub reason: &'static str,
-    /// Arguments (concluding it for `down`, using it for `up`) not shown.
+    /// Arguments (concluding it for `down`, using it for `up`) not shown;
+    /// 0 for `strength`.
     pub omitted_arguments: usize,
+    /// The cursor of the cut: the omitted argument IDs in walk order, or for
+    /// `strength` the `strengthens` relation IDs whose other end was not
+    /// admitted.
+    pub omitted_ids: Vec<String>,
+    /// The explicit command that continues the cut branch: the view
+    /// re-rooted at `statement_id` on this side with the same limits.
+    pub resume: String,
 }
+
+/// Deterministic work counters of one view (#1118). They describe what the
+/// walk did, for spotting repeated or unrelated work; they are not a
+/// complexity guarantee and say nothing about truth or proof.
+#[derive(Debug, Clone, Default, Serialize)]
+pub struct Work {
+    /// Statements whose arguments the support walk enumerated (queue pops).
+    pub down_expansions: usize,
+    /// Statements whose arguments the dependent walk enumerated.
+    pub up_expansions: usize,
+    /// Arguments the walks examined, admitted or cut.
+    pub arguments_examined: usize,
+    /// Statement and argument nodes built (node-cache misses).
+    pub statements_materialized: usize,
+    pub arguments_materialized: usize,
+    /// Requests for a node already in view (node-cache hits).
+    pub statement_cache_hits: usize,
+    pub argument_cache_hits: usize,
+    /// Edges in the view, and requests for a record edge already present.
+    pub edges_emitted: usize,
+    pub edge_repeats: usize,
+    /// `strengthens` relations examined: only those touching a statement in
+    /// view, looked up through the index rather than scanned.
+    pub relations_examined: usize,
+    /// Entries of the frontier report's statement lists read to index them;
+    /// each list is read once per view, not once per node.
+    pub report_entries_indexed: usize,
+}
+
+/// A reference the view could not resolve to a corpus record.
+#[derive(Debug, Clone, Serialize, PartialEq, Eq, PartialOrd, Ord)]
+pub struct Unresolved {
+    /// `statement` or `inference`.
+    pub kind: &'static str,
+    pub id: String,
+}
+
+/// Whether the view shows everything its walk semantics reach (#1118).
+#[derive(Debug, Clone, Serialize)]
+pub struct Completeness {
+    /// `cutoff` when a depth or budget limit cut the walk (see `truncated`),
+    /// else `unresolved` when a reference has no record, else `complete`.
+    pub status: &'static str,
+    /// The number of `truncated` entries.
+    pub cutoffs: usize,
+    pub unresolved: Vec<Unresolved>,
+    /// What `complete` means, and what no status means.
+    pub scope: &'static str,
+}
+
+/// [`Completeness::scope`].
+pub const COMPLETENESS_SCOPE: &str = "complete: every registered record the walk reaches within its semantics is in view. No status is a refutation, a Lean proof, a closure of root premises or evidence that unregistered support is absent; a cutoff only means more records exist past the limit.";
 
 #[derive(Debug, Clone, Serialize)]
 pub struct Edge {
@@ -282,6 +342,8 @@ pub struct Tree {
     pub disambiguations: Vec<Disambiguation>,
     pub truncated: Vec<Truncation>,
     pub node_count: usize,
+    pub completeness: Completeness,
+    pub work: Work,
 }
 
 fn string(record: &Map<String, Value>, field: &str) -> Option<String> {
@@ -344,6 +406,9 @@ pub struct Index<'a> {
     /// Result theorem -> (result id, argument id).
     by_theorem: HashMap<String, (String, String)>,
     senses_of: HashMap<String, Vec<SenseUse>>,
+    /// Statement -> the `strengthens` relations with it as an end, so a view
+    /// looks up its relations instead of scanning every relation.
+    strengthens: HashMap<String, BTreeSet<String>>,
 }
 
 impl<'a> Index<'a> {
@@ -427,6 +492,20 @@ impl<'a> Index<'a> {
                 }
             }
         }
+        let mut strengthens: HashMap<String, BTreeSet<String>> = HashMap::new();
+        for (id, record) in corpus.records_by_id("relations") {
+            let fields = &record.fields;
+            if fields.get("predicate").and_then(Value::as_str) != Some("strengthens") {
+                continue;
+            }
+            if let (Some(strong), Some(weak)) =
+                (string(fields, "subject_id"), string(fields, "object_id"))
+            {
+                for end in [strong, weak] {
+                    strengthens.entry(end).or_default().insert(id.to_owned());
+                }
+            }
+        }
         Self {
             corpus,
             concluding,
@@ -434,6 +513,7 @@ impl<'a> Index<'a> {
             results,
             by_theorem,
             senses_of,
+            strengthens,
         }
     }
 
@@ -499,6 +579,21 @@ struct Builder<'a> {
     /// The support walk's pending statements: (statement, depth, first
     /// argument not yet admitted), kept so the walk can resume.
     down_queue: VecDeque<(String, usize, usize)>,
+    /// The report's `established_statements` and `reaching_root_statements`,
+    /// indexed once per view.
+    established: HashSet<&'a str>,
+    reaching: HashSet<&'a str>,
+    unresolved: BTreeSet<Unresolved>,
+    work: Work,
+}
+
+/// The entries of one report list, and how many were read.
+fn report_set<'a>(report: &'a Value, field: &str) -> (HashSet<&'a str>, usize) {
+    let entries = report[field].as_array().map_or(&[][..], Vec::as_slice);
+    (
+        entries.iter().filter_map(Value::as_str).collect(),
+        entries.len(),
+    )
 }
 
 impl Builder<'_> {
@@ -506,13 +601,34 @@ impl Builder<'_> {
         self.statements.len() + self.arguments.len()
     }
 
+    /// The command continuing a cut on `side` at `statement`.
+    fn resume(&self, statement: &str, side: &str) -> String {
+        let (down, up) = match side {
+            "down" => (self.options.down, 0),
+            "up" => (0, self.options.up),
+            _ => (0, 0),
+        };
+        format!(
+            "truth tree {statement} --down {down} --up {up} --budget {}",
+            self.options.budget
+        )
+    }
+
     fn add_statement(&mut self, id: &str, role: &'static str) {
         if self.statements.contains_key(id) {
+            self.work.statement_cache_hits += 1;
             return;
         }
+        self.work.statements_materialized += 1;
         let index = self.index;
         let report = self.report;
         let record = index.statement(id);
+        if record.is_none() {
+            self.unresolved.insert(Unresolved {
+                kind: "statement",
+                id: id.to_owned(),
+            });
+        }
         let field = |name: &str| record.and_then(|record| string(record, name));
         let list = |name: &str| {
             record
@@ -542,11 +658,8 @@ impl Builder<'_> {
             })
             .cloned()
             .collect();
-        let contains = |field: &str| {
-            report[field]
-                .as_array()
-                .is_some_and(|ids| ids.iter().any(|value| value == id))
-        };
+        let established = self.established.contains(id);
+        let reaching = self.reaching.contains(id);
         self.statements.insert(
             id.to_owned(),
             StatementNode {
@@ -569,8 +682,8 @@ impl Builder<'_> {
                     .get(id)
                     .cloned()
                     .unwrap_or(Value::Null),
-                established: contains("established_statements"),
-                reaches_tree_root: id == self.root || contains("reaching_root_statements"),
+                established,
+                reaches_tree_root: id == self.root || reaching,
                 is_case_root: id == self.case_root,
                 definition_ids,
                 disambiguation_ids,
@@ -585,6 +698,7 @@ impl Builder<'_> {
             .edge_keys
             .insert((kind, from.to_owned(), to.to_owned()))
         {
+            self.work.edge_repeats += 1;
             return;
         }
         self.edges.push(Edge {
@@ -609,14 +723,22 @@ impl Builder<'_> {
     }
 
     fn add_argument(&mut self, id: &str, side: &'static str) {
+        self.work.arguments_materialized += 1;
         let index = self.index;
         let record = index.argument(id).cloned().unwrap_or_default();
         let premises = strings(&record, "premise_statement_ids");
         let conclusion = string(&record, "conclusion_statement_id").unwrap_or_default();
+        let unresolved = &mut self.unresolved;
         let steps = strings(&record, "inference_ids")
             .into_iter()
             .map(|step| {
                 let inference = index.corpus.get("inferences", &step).map(|r| &r.fields);
+                if inference.is_none() {
+                    unresolved.insert(Unresolved {
+                        kind: "inference",
+                        id: step.clone(),
+                    });
+                }
                 let field = |name: &str| inference.and_then(|r| string(r, name));
                 Step {
                     label: field("label"),
@@ -663,12 +785,17 @@ impl Builder<'_> {
         self.argument_order.push(id.to_owned());
     }
 
-    fn truncate(&mut self, id: &str, side: &'static str, reason: &'static str, omitted: usize) {
+    /// Mark a cut at `id`; `omitted` are the arguments (or, for `strength`,
+    /// relations) not shown.
+    fn truncate(&mut self, id: &str, side: &'static str, reason: &'static str, omitted: &[String]) {
+        let resume = self.resume(id, side);
         self.truncated.push(Truncation {
             statement_id: id.to_owned(),
             side,
             reason,
-            omitted_arguments: omitted,
+            omitted_arguments: if side == "strength" { 0 } else { omitted.len() },
+            omitted_ids: omitted.to_vec(),
+            resume,
         });
     }
 
@@ -682,10 +809,14 @@ impl Builder<'_> {
                 continue;
             }
             if depth >= self.options.down {
-                self.truncate(&statement, "down", "depth", arguments.len());
+                self.truncate(&statement, "down", "depth", &arguments);
                 continue;
             }
+            if start == 0 {
+                self.work.down_expansions += 1;
+            }
             for (position, argument) in arguments.iter().enumerate().skip(start) {
+                self.work.arguments_examined += 1;
                 let premises = self
                     .index
                     .argument(argument)
@@ -698,7 +829,7 @@ impl Builder<'_> {
                 let cost = usize::from(!self.arguments.contains_key(argument)) + fresh.len();
                 if self.count() + cost > cap {
                     if last {
-                        self.truncate(&statement, "down", "budget", arguments.len() - position);
+                        self.truncate(&statement, "down", "budget", &arguments[position..]);
                         break;
                     }
                     self.down_queue.push_front((statement, depth, position));
@@ -707,6 +838,7 @@ impl Builder<'_> {
                 // A resumed walk can meet an argument or co-premise the
                 // dependent walk admitted first.
                 if let Some(node) = self.arguments.get_mut(argument) {
+                    self.work.argument_cache_hits += 1;
                     if !node.sides.contains(&"down") {
                         node.sides.insert(0, "down");
                     }
@@ -748,10 +880,12 @@ impl Builder<'_> {
                 continue;
             }
             if depth >= self.options.up {
-                self.truncate(&statement, "up", "depth", arguments.len());
+                self.truncate(&statement, "up", "depth", &arguments);
                 continue;
             }
+            self.work.up_expansions += 1;
             for (position, argument) in arguments.iter().enumerate() {
+                self.work.arguments_examined += 1;
                 let Some(record) = self.index.argument(argument) else {
                     continue;
                 };
@@ -772,10 +906,12 @@ impl Builder<'_> {
                     .is_none_or(|node| node.up_depth.is_none());
                 let cost = usize::from(!self.arguments.contains_key(argument)) + fresh.len();
                 if self.count() + cost > self.options.budget {
-                    self.truncate(&statement, "up", "budget", arguments.len() - position);
+                    self.truncate(&statement, "up", "budget", &arguments[position..]);
                     break;
                 }
-                if !self.arguments.contains_key(argument) {
+                if self.arguments.contains_key(argument) {
+                    self.work.argument_cache_hits += 1;
+                } else {
                     self.add_argument(argument, "up");
                 }
                 if let Some(node) = self.arguments.get_mut(argument) {
@@ -810,24 +946,34 @@ impl Builder<'_> {
         let corpus = self.index.corpus;
         // The statements the walks reached: a neighbor added here does not
         // admit further relations, whatever the relation order.
-        let seeds: HashSet<String> = self.statements.keys().cloned().collect();
-        for (id, record) in corpus.records_by_id("relations") {
-            let fields = &record.fields;
-            if fields.get("predicate").and_then(Value::as_str) != Some("strengthens") {
+        // Relation IDs in ID order, as the corpus lists them.
+        let index = self.index;
+        let candidates: BTreeSet<&str> = self
+            .statements
+            .keys()
+            .filter_map(|id| index.strengthens.get(id))
+            .flatten()
+            .map(String::as_str)
+            .collect();
+        // Relations cut by the budget, by the end in view.
+        let mut cut: BTreeMap<String, Vec<String>> = BTreeMap::new();
+        for id in candidates {
+            self.work.relations_examined += 1;
+            let Some(record) = corpus.get("relations", id) else {
                 continue;
-            }
+            };
+            let fields = &record.fields;
             let (Some(strong), Some(weak)) =
                 (string(fields, "subject_id"), string(fields, "object_id"))
             else {
                 continue;
             };
-            if !seeds.contains(&strong) && !seeds.contains(&weak) {
-                continue;
-            }
             let known = |id: &str| self.statements.contains_key(id);
             let missing = usize::from(!known(&strong)) + usize::from(!known(&weak));
             if missing > 0 {
                 if self.count() + missing > self.options.budget {
+                    let end = if known(&strong) { strong } else { weak };
+                    cut.entry(end).or_default().push(id.to_owned());
                     continue;
                 }
                 self.add_statement(&strong, "strength_neighbor");
@@ -854,6 +1000,9 @@ impl Builder<'_> {
                 inversion: None,
             });
         }
+        for (statement, relations) in cut {
+            self.truncate(&statement, "strength", "budget", &relations);
+        }
     }
 
     /// The derived inversion edges (#1674 phase 2): a `contrapositive` edge
@@ -864,6 +1013,7 @@ impl Builder<'_> {
     fn inversions(&mut self) {
         let index = self.index;
         let report = self.report;
+        let established = std::mem::take(&mut self.established);
         let registered = |role: &'static str, statement: &str, description: String| Requirement {
             role,
             statement_id: Some(statement.to_owned()),
@@ -875,9 +1025,7 @@ impl Builder<'_> {
                 .get(statement)
                 .cloned()
                 .unwrap_or(Value::Null),
-            established: report["established_statements"]
-                .as_array()
-                .is_some_and(|ids| ids.iter().any(|value| value == statement)),
+            established: established.contains(statement),
             description,
         };
         let mut derived = Vec::new();
@@ -1043,6 +1191,7 @@ impl Builder<'_> {
             });
         }
         self.edges.extend(derived);
+        self.established = established;
     }
 
     /// Marks the edges that return to a node on the current path of a
@@ -1123,8 +1272,23 @@ impl Builder<'_> {
         let node_count = self.count();
         let mut statements = self.statements;
         let mut arguments = self.arguments;
+        let mut work = self.work;
+        work.edges_emitted = self.edges.len();
+        let unresolved: Vec<Unresolved> = self.unresolved.into_iter().collect();
+        let completeness = Completeness {
+            status: if !self.truncated.is_empty() {
+                "cutoff"
+            } else if !unresolved.is_empty() {
+                "unresolved"
+            } else {
+                "complete"
+            },
+            cutoffs: self.truncated.len(),
+            unresolved,
+            scope: COMPLETENESS_SCOPE,
+        };
         Tree {
-            schema_version: 2,
+            schema_version: 3,
             options: json!({
                 "down": self.options.down,
                 "up": self.options.up,
@@ -1149,6 +1313,8 @@ impl Builder<'_> {
             node_count,
             root: self.root,
             case_root: self.case_root,
+            completeness,
+            work,
         }
     }
 }
@@ -1310,7 +1476,16 @@ pub fn tree_with(
         truncated: Vec::new(),
         case_root: case_root.to_owned(),
         down_queue: VecDeque::from([(root.to_owned(), 0, 0)]),
+        established: HashSet::new(),
+        reaching: HashSet::new(),
+        unresolved: BTreeSet::new(),
+        work: Work::default(),
     };
+    let (established, established_read) = report_set(report, "established_statements");
+    let (reaching, reaching_read) = report_set(report, "reaching_root_statements");
+    builder.established = established;
+    builder.reaching = reaching;
+    builder.work.report_entries_indexed = established_read + reaching_read;
     builder.add_statement(root, "root");
     if let Some(node) = builder.statements.get_mut(root) {
         node.down_depth = Some(0);
@@ -1681,12 +1856,40 @@ pub fn format_tree(tree: &Tree) -> String {
         line.push_str(&format!("; used by {}", definition.used_by.len()));
         printer.lines.push(line);
     }
+    for cut in tree.truncated.iter().filter(|t| t.side == "strength") {
+        printer.lines.push(format!(
+            "… strength relation(s) at {} not shown (budget): {}",
+            cut.statement_id,
+            cut.omitted_ids.join(", ")
+        ));
+    }
     let shown = printer.tree.node_count;
     printer.lines.push(format!(
-        "{shown} nodes (budget {}); {} truncation marker(s)",
+        "{shown} nodes (budget {}); {} truncation marker(s); {}",
         tree.options["budget"],
-        tree.truncated.len()
+        tree.truncated.len(),
+        tree.completeness.status
     ));
+    let work = &tree.work;
+    printer.lines.push(format!(
+        "work: {} down / {} up expansions, {} arguments examined, {} statements + {} arguments materialized, {} + {} node-cache hits, {} edges ({} repeats), {} strength relations examined, {} report entries indexed",
+        work.down_expansions,
+        work.up_expansions,
+        work.arguments_examined,
+        work.statements_materialized,
+        work.arguments_materialized,
+        work.statement_cache_hits,
+        work.argument_cache_hits,
+        work.edges_emitted,
+        work.edge_repeats,
+        work.relations_examined,
+        work.report_entries_indexed
+    ));
+    for missing in &tree.completeness.unresolved {
+        printer
+            .lines
+            .push(format!("unresolved {}: {}", missing.kind, missing.id));
+    }
     printer.lines.join("\n")
 }
 
@@ -2375,6 +2578,207 @@ mod tests {
         let dir = fixture();
         assert!(
             matches!(build(&dir, "NOPE", Options::default()), Err(UnknownStatement(id)) if id == "NOPE")
+        );
+    }
+
+    #[test]
+    fn work_counters_and_completeness_are_deterministic() {
+        let dir = fixture();
+        let view = build(&dir, "X", Options::default()).unwrap();
+        // Shared premise P, the A <-> C cycle and the dependent U all fit.
+        assert_eq!(view.completeness.status, "complete");
+        assert_eq!(view.completeness.cutoffs, 0);
+        assert!(view.completeness.unresolved.is_empty());
+        let work = &view.work;
+        assert_eq!(work.statements_materialized, view.statements.len());
+        assert_eq!(work.arguments_materialized, view.arguments.len());
+        assert_eq!(work.edges_emitted, view.edges.len());
+        // ARG-4 (C -> A) returns to A, already in view: a node-cache hit.
+        assert!(work.argument_cache_hits + work.statement_cache_hits > 0);
+        // Only REL-S (touching P) and REL-N1 (touching Q) are examined;
+        // REL-N2 touches neither end in view.
+        assert_eq!(work.relations_examined, 2);
+        let again = build(&dir, "X", Options::default()).unwrap();
+        assert_eq!(
+            serde_json::to_value(&view).unwrap(),
+            serde_json::to_value(&again).unwrap()
+        );
+        let text = format_tree(&view);
+        assert!(text.contains("truncation marker(s); complete"));
+        assert!(text.contains("work: "));
+    }
+
+    #[test]
+    fn unrelated_records_do_not_add_per_node_work() {
+        let dir = fixture();
+        // Many unrelated strength relations, outside the view.
+        for i in 0..50 {
+            write(
+                &dir.0,
+                &format!("corpus/statements/Z{i}.json"),
+                json!({"id": format!("Z{i}"), "paraphrase": "p"}),
+            );
+            write(
+                &dir.0,
+                &format!("corpus/relations/REL-Z{i}.json"),
+                json!({"id": format!("REL-Z{i}"), "subject_kind": "statement",
+                    "subject_id": format!("Z{i}"), "predicate": "strengthens",
+                    "object_kind": "statement", "object_id": "N2",
+                    "verification_result_id": "RES-NONE", "note": "n"}),
+            );
+        }
+        let corpus = Corpus::load(&dir.0).unwrap();
+        let mut report = crate::frontier::current_frontier(&dir.0, &corpus, "X", false, false);
+        let base = build(&dir, "X", Options::default()).unwrap();
+        // A long unrelated established list is indexed once per view, not
+        // scanned once per node.
+        let unrelated: Vec<Value> = (0..1000).map(|i| json!(format!("UNRELATED-{i}"))).collect();
+        let listed = report["established_statements"]
+            .as_array()
+            .map_or(0, Vec::len);
+        let reaching = report["reaching_root_statements"]
+            .as_array()
+            .map_or(0, Vec::len);
+        report["established_statements"]
+            .as_array_mut()
+            .unwrap()
+            .extend(unrelated);
+        let view = tree(&corpus, &report, "X", "U", Options::default()).unwrap();
+        assert_eq!(view.work.report_entries_indexed, listed + 1000 + reaching);
+        assert_eq!(view.work.relations_examined, base.work.relations_examined);
+        let counters = |view: &Tree| {
+            let mut work = serde_json::to_value(&view.work).unwrap();
+            work.as_object_mut()
+                .unwrap()
+                .remove("report_entries_indexed");
+            work
+        };
+        assert_eq!(counters(&view), counters(&base));
+        assert_eq!(
+            serde_json::to_value(&view.statements).unwrap(),
+            serde_json::to_value(&base.statements).unwrap()
+        );
+    }
+
+    #[test]
+    fn a_cutoff_carries_a_cursor_that_a_larger_search_continues() {
+        let dir = fixture();
+        // Large branching: R has 12 alternative arguments, 2 premises each.
+        write(
+            &dir.0,
+            "corpus/statements/R.json",
+            json!({"id": "R", "paraphrase": "R holds."}),
+        );
+        for i in 0..12 {
+            let premises = [format!("R{i}a"), format!("R{i}b")];
+            for premise in &premises {
+                write(
+                    &dir.0,
+                    &format!("corpus/statements/{premise}.json"),
+                    json!({"id": premise, "paraphrase": "p"}),
+                );
+            }
+            write(
+                &dir.0,
+                &format!("corpus/inferences/I-R{i:02}.json"),
+                json!({"id": format!("I-R{i:02}"), "input_statement_ids": premises,
+                    "output_statement_id": "R", "rule": "modus ponens", "meaning": "m",
+                    "assumption_statement_ids": [], "discharged_statement_ids": []}),
+            );
+            write(
+                &dir.0,
+                &format!("corpus/arguments/ARG-R{i:02}.json"),
+                json!({"id": format!("ARG-R{i:02}"), "label": format!("argument R{i:02}"),
+                    "premise_statement_ids": premises,
+                    "inference_ids": [format!("I-R{i:02}")],
+                    "conclusion_statement_id": "R", "meaning": "m"}),
+            );
+        }
+        let options = Options {
+            down: 3,
+            up: 0,
+            budget: 10,
+        };
+        let view = build(&dir, "R", options).unwrap();
+        assert_eq!(view.completeness.status, "cutoff");
+        // R plus three arguments with their premises fill the budget.
+        let cut = view
+            .truncated
+            .iter()
+            .find(|t| t.statement_id == "R" && t.side == "down")
+            .unwrap();
+        assert_eq!(cut.reason, "budget");
+        assert_eq!(cut.omitted_arguments, 9);
+        let expected: Vec<String> = (3..12).map(|i| format!("ARG-R{i:02}")).collect();
+        assert_eq!(cut.omitted_ids, expected);
+        assert_eq!(cut.resume, "truth tree R --down 3 --up 0 --budget 10");
+        assert!(view.work.arguments_examined >= 4);
+        // A larger explicit search shows every omitted argument.
+        let larger = build(
+            &dir,
+            "R",
+            Options {
+                budget: 100,
+                ..options
+            },
+        )
+        .unwrap();
+        assert_eq!(larger.completeness.status, "complete");
+        for id in &cut.omitted_ids {
+            assert!(larger.arguments.iter().any(|a| &a.id == id), "{id}");
+        }
+    }
+
+    #[test]
+    fn a_strength_relation_cut_by_the_budget_is_marked() {
+        let dir = fixture();
+        // Budget 4 holds X, ARG-1, A, P: S (strengthens P) does not fit.
+        let view = build(
+            &dir,
+            "X",
+            Options {
+                down: 3,
+                up: 0,
+                budget: 4,
+            },
+        )
+        .unwrap();
+        let cut = view
+            .truncated
+            .iter()
+            .find(|t| t.side == "strength")
+            .unwrap();
+        assert_eq!(
+            (cut.statement_id.as_str(), cut.reason, cut.omitted_arguments),
+            ("P", "budget", 0)
+        );
+        assert_eq!(cut.omitted_ids, ["REL-S"]);
+        assert!(format_tree(&view).contains("strength relation(s) at P not shown (budget): REL-S"));
+    }
+
+    #[test]
+    fn a_dangling_reference_is_unresolved_not_complete() {
+        let dir = fixture();
+        write(
+            &dir.0,
+            "corpus/arguments/ARG-GHOST.json",
+            json!({"id": "ARG-GHOST", "label": "ghost", "premise_statement_ids": ["GHOST"],
+                "inference_ids": ["I-GHOST"], "conclusion_statement_id": "Q", "meaning": "m"}),
+        );
+        let view = build(&dir, "Q", Options::default()).unwrap();
+        assert_eq!(view.completeness.status, "unresolved");
+        assert_eq!(
+            view.completeness.unresolved,
+            [
+                Unresolved {
+                    kind: "inference",
+                    id: "I-GHOST".into()
+                },
+                Unresolved {
+                    kind: "statement",
+                    id: "GHOST".into()
+                },
+            ]
         );
     }
 }
