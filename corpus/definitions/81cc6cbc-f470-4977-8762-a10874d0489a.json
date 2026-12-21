@@ -1,0 +1,9 @@
+{
+  "id": "81cc6cbc-f470-4977-8762-a10874d0489a",
+  "label": "Possibly no concrete GOD_4 exists at the standpoint",
+  "term": "possibly no concrete GOD_4 exists (case instance)",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Modal.ReverseOntologicalSymmetry.GodPossiblyAbsentAt",
+  "definition": "GodPossiblyAbsentAt σ m w is PossibleNonexistence m.ontic.frame (GodConcreteExists σ m) w: some world accessible from w is a world where `GodConcreteExists σ m` fails, so no x there is GOD_4, `m.concrete` and existing there. It is the case instance of the reverse premise of NecessaryIfExistent, Collin's ROA1.",
+  "note": "Analyst formulation for #437 test 5. Accessibility in the case profile's frame, not conceivability. Open; it is the recorded symmetric rival of GodPossiblyExistsAt, and nothing here asserts or supports it."
+}

@@ -1,0 +1,10 @@
+{
+  "id": "3cc037a0-93a1-4da2-b51f-ff8c8cb50228",
+  "label": "Reverse ontological symmetry controls test Euclidean access",
+  "subject_kind": "result",
+  "subject_id": "7535ba48-edb6-413a-846e-f34bed7357a0",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "1b1462e6-c285-448c-87e2-3053bc05a341",
+  "note": "Omission model ascendingLate: the boxed conditional and possible existence hold at false, Euclidean access at false fails (true does not access false), and strict requirement fails at false."
+}

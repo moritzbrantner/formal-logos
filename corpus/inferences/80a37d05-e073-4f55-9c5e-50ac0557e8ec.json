@@ -1,0 +1,10 @@
+{
+  "id": "80a37d05-e073-4f55-9c5e-50ac0557e8ec",
+  "label": "Strict-requirement mirror of the two possibility premises (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "cb36d71c-c842-4d85-9ed4-56f5e3cbbeda",
+  "rule": "Forward by Euclidean access; reverse by reflexivity and the standpoint conditional",
+  "meaning": "Premise-free schema, analyst formulation. Forward: OA1 gives an accessible world v where `GodConcreteExists` holds, the boxed conditional makes it hold at every world v accesses, and Euclidean access at w makes every world accessible from w one of them, so P implies `GodConcreteExists` at each, whatever P is. Reverse: reflexivity and P at w turn STRICT_GOD_REQUIREMENT_1 into `GodConcreteExists` at w, and the standpoint conditional carries it to the world where it fails that ROA1 supplies, a contradiction. So each of OA1 and ROA1, with its frame premises, settles STRICT_GOD_REQUIREMENT_1, in opposite directions; ESSENTIAL_DEPENDENCE_ON_GOD_1 itself is settled only by ROA1 with the bridge (Collin's step) and is left open by the OA1 bundle (controls, model 10).",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

@@ -1,0 +1,10 @@
+{
+  "id": "32691fcd-613f-42d6-bffd-775606ba7494",
+  "label": "Reverse ontological symmetry controls test the boxed conditional",
+  "subject_kind": "result",
+  "subject_id": "7535ba48-edb6-413a-846e-f34bed7357a0",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "b1b17cef-ea68-4dd1-8b3e-9e28c029d289",
+  "note": "Omission model onlyHere: Euclidean access and possible existence hold, the boxed conditional fails, and strict requirement of a concrete GOD_4 by the population true everywhere fails."
+}

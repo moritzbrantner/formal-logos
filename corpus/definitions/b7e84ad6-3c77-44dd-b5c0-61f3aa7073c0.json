@@ -1,0 +1,9 @@
+{
+  "id": "b7e84ad6-3c77-44dd-b5c0-61f3aa7073c0",
+  "label": "Actual conditional for concrete GOD_4 at the standpoint",
+  "term": "standpoint conditional of concrete GOD_4 presence (case instance)",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Modal.ReverseOntologicalSymmetry.GodActualConditionalAt",
+  "definition": "GodActualConditionalAt σ m w is ActualConditional m.ontic.frame (GodConcreteExists σ m) w: if `GodConcreteExists σ m` holds at w, it holds at every world accessible from w. It asserts no conditional at any other world.",
+  "note": "Analyst formulation for #437 test 5. Weaker than the boxed conditional GodNecessaryIfExistentAt together with reflexivity at w (actualConditional_of_boxed). It renders Collin's use of the NECESSARY_17 status of the GOD_4 only as far as his step uses it: `GodConcreteExists` at the standpoint gives it at every accessible world."
+}
