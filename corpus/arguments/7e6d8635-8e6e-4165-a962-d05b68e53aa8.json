@@ -1,0 +1,24 @@
+{
+  "id": "7e6d8635-8e6e-4165-a962-d05b68e53aa8",
+  "label": "The one-way comparison of being and truth, from one-way intelligibility halves",
+  "premise_statement_ids": [
+    "c292731f-0800-4608-aa00-3685b1b0082d",
+    "9e96435c-8b82-4407-8c0d-4cac9fc10947"
+  ],
+  "conclusion_statement_id": "568508e2-fe43-438c-9e73-963eede09394",
+  "inference_ids": [
+    "77977b18-da50-486d-b775-f439b26b6ae8"
+  ],
+  "meaning": "Second derivation of the one-way comparison from being to truth (568508e2), over the grades frame (MoreIn, esse) with supplied respects of truth and of being intelligible. If x is more a being than y, by the first premise x is more intelligible than y, and by the second x is more true than y. It is a weakening of the existing route 2db4a37a, in the same argument family: each premise is the comparative half, read in one direction, of a premise of that route (2a0e7f12 and 1568610e), entailed by it and strictly weaker (controls 1 and 2). No converse direction and no clause about which things have truth, are intelligible or have being is used. Each premise is needed in a checked interpretation (controls 3 and 4), and the conclusion entails neither premise (controls 5 and 6). Different presentations of one assumption are not additional evidence: this route adds no warrant independent of q.16 a.3 and a.1, only a narrower commitment. Conditional consequence only; no premise is established.",
+  "definition_ids": [
+    "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",
+    "347a22c0-55c4-54a4-805f-d6473db878e4",
+    "5766de66-8a37-5b04-aa65-9eec53319f50",
+    "b412016a-43c1-5c4a-abb0-4e53d343d508",
+    "aad0156a-e1eb-5b6a-bb97-526698065277"
+  ],
+  "disambiguation_ids": [
+    "3b0d67c5-59e4-5556-a728-26bd567f0fb1",
+    "80b5fc49-ed55-5c61-b14b-3621d2aa1520"
+  ]
+}

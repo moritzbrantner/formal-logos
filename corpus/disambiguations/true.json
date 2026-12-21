@@ -56,6 +56,10 @@
         {
           "declaration": "TruthCore.Case.Catholicism.MostTrueOneWayBridge.MoreInBeingIsMoreTrueReading",
           "parameter": "verum"
+        },
+        {
+          "declaration": "TruthCore.Case.Catholicism.IntelligibilityOneWayHalves.MoreIntelligibleIsMoreTrueReading",
+          "parameter": "verum"
         }
       ]
     }

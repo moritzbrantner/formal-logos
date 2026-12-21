@@ -1,0 +1,19 @@
+{
+  "id": "5bb6ed09-6d27-4a65-9235-036d7108118e",
+  "label": "The one-way comparison through intelligibility, controls checked",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "cdd47bca-3476-47e9-8a38-0ee0b37e62df",
+  "inference_ids": [
+    "17e03bc4-9611-44f9-9ec8-f617f491d973"
+  ],
+  "meaning": "Strictness, omission and #2190 probe controls listed in the conclusion's paraphrase. A finite countermodel shows that a premise is needed in that interpretation, not that it is false.",
+  "definition_ids": [
+    "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",
+    "347a22c0-55c4-54a4-805f-d6473db878e4",
+    "5766de66-8a37-5b04-aa65-9eec53319f50"
+  ],
+  "disambiguation_ids": [
+    "3b0d67c5-59e4-5556-a728-26bd567f0fb1",
+    "80b5fc49-ed55-5c61-b14b-3621d2aa1520"
+  ]
+}

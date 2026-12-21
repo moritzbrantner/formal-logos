@@ -1,0 +1,12 @@
+{
+  "id": "e33eed12-beb9-449a-8995-066da6fc80c2",
+  "label": "The proportion of intelligibility to being entails its one-way half (inference)",
+  "input_statement_ids": [
+    "2a0e7f12-b07a-5a60-9e25-9ca67f7bb490"
+  ],
+  "output_statement_id": "c292731f-0800-4608-aa00-3685b1b0082d",
+  "rule": "Keep the right-to-left direction of the comparative biconditional",
+  "meaning": "Strength order registration: 2a0e7f12 says that one thing is more intelligible than another exactly when it is more a being; its right-to-left direction is the one-way half. Application only; it establishes neither. Strictness: control 1.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

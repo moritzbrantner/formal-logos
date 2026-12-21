@@ -1,0 +1,127 @@
+# Next test 1 of docs/notes/most-true-one-way-bridge-1840.md (#1840, Lemma DAG
+# Graph 4 of #1832): the one-way comparison from being to truth 568508e2 from
+# one-way halves of the two premises of the existing intelligibility route
+# 2db4a37a (1568610e, 2a0e7f12), each registered as a strictly weaker sibling
+# by a strength order. Analyst formulation, attribution deferred. No premise is
+# established.
+
+[batch]
+vocab = "TruthCore.Case.Catholicism.IntelligibilityOneWayHalves"
+results = "TruthCore.Results.Case.Catholicism.IntelligibilityOneWayHalves"
+
+# ---------------------------------------------------------------- statements
+
+[[statement]]
+id = "Whatever is more a being than another is more intelligible than it"
+lean = "MoreInBeingIsMoreIntelligibleReading"
+paraphrase = "OPEN analyst premise, attribution deferred: whatever is more a being than another is more intelligible than it (MoreIn esse x y implies MoreIn `intel` x y, the primitive comparative MORE_1 at the respect esse and at the respect of being intelligible). Only the order from being to being intelligible is asserted: not its converse (more intelligible, therefore more a being), not that the two comparatives coincide, and nothing about which things are intelligible or have being. It is the comparative half of 2a0e7f12 (a thing is intelligible exactly when it has being, and more intelligible exactly when it is more a being) read from being to being intelligible, entailed by it and strictly weaker (strength order; control 1, whose comparatives are checked irreflexive and transitive). It is the comparative that the grounding reading of ST I q.16 a.3 would give: the passage states no comparative of what is intelligible (claim 191c4ad9, definition 347a22c0), and passing from a thing being intelligible insofar as it has being to this comparative is open bridge (ii) of the note. Only the inclusion of one comparative in another is formalized, not a grounding relation. Intelligible is read as intelligible in itself, not intelligible to us: what is more a being can be less intelligible to us, which would falsify this comparative on that reading (rival 3 of the note); no definition or disambiguation record fixes this yet (#2483). Warrant assessment: docs/notes/most-true-one-way-bridge-1840.md."
+definitions = ["347a22c0-55c4-54a4-805f-d6473db878e4", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72", "5766de66-8a37-5b04-aa65-9eec53319f50"]
+disambiguations = ["3b0d67c5-59e4-5556-a728-26bd567f0fb1"]
+
+[[statement]]
+id = "Whatever is more intelligible than another is more TRUE_3 than it"
+lean = "MoreIntelligibleIsMoreTrueReading"
+paraphrase = "OPEN analyst premise, attribution deferred: whatever is more intelligible than another is more true than it (MoreIn `intel` x y implies MoreIn `verum` x y, the primitive comparative MORE_1 at the respect `intel` of what is intelligible and at the truth respect, truth of things). Only the order from more intelligible to more true is asserted: not its converse (more true, therefore more intelligible), not that the two comparatives coincide, and nothing about which things have truth or are intelligible. It is the comparative half of 1568610e (a thing has truth exactly when it is intelligible, and is more true exactly when it is more intelligible) read from more intelligible to more true, entailed by it and strictly weaker (strength order; control 2, whose comparatives are checked irreflexive and transitive). Intelligible is read as intelligible in itself, not intelligible to us (#2483). As for 1568610e, the Lean truth respect is a supplied thin parameter; its TRUE_3 interpretation is an open bridge (docs/notes/source-fidelity-1849.md). Warrant assessment: docs/notes/most-true-one-way-bridge-1840.md."
+definitions = ["b412016a-43c1-5c4a-abb0-4e53d343d508", "aad0156a-e1eb-5b6a-bb97-526698065277", "347a22c0-55c4-54a4-805f-d6473db878e4", "5766de66-8a37-5b04-aa65-9eec53319f50"]
+disambiguations = ["80b5fc49-ed55-5c61-b14b-3621d2aa1520"]
+
+[[statement]]
+id = "Controls for the one-way comparison of being and truth through intelligibility"
+lean = "Control.Controls"
+paraphrase = "Closed controls on finite interpretations (Bool and a three-element carrier; the respects are truth, being intelligible and being, and every thing has every respect); statements about these interpretations only. (1) Strictness of the first half (more a being, therefore more intelligible): both one-way halves and the one-way comparison from being to truth hold, 1568610e (truth goes with being intelligible, in having and in more and less) holds, and 2a0e7f12 (being intelligible goes with being, in having and in more and less) fails, as does the full truth/being agreement; every comparative is irreflexive and transitive (checked). (2) Strictness of the second half (more intelligible, therefore more true): both halves and the one-way comparison hold, 2a0e7f12 holds, and 1568610e fails, as does the full agreement; every comparative is irreflexive and transitive (checked). (3) Without the first half, the second holds and the one-way comparison fails. (4) Without the second half, the first holds and the one-way comparison fails. (5) and (6), the #2190 probe: the one-way comparison holds, with something more a being than something, while either half fails, so it does not entail the premise bundle."
+definitions = ["347a22c0-55c4-54a4-805f-d6473db878e4", "5766de66-8a37-5b04-aa65-9eec53319f50", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72"]
+disambiguations = ["80b5fc49-ed55-5c61-b14b-3621d2aa1520", "3b0d67c5-59e4-5556-a728-26bd567f0fb1"]
+
+# ---------------------------------------------------------------- arguments
+
+[[argument]]
+id = "The one-way comparison of being and truth, from one-way intelligibility halves"
+theorem = "oneWayOfIntelligibilityHalves"
+premises = ["Whatever is more a being than another is more intelligible than it", "Whatever is more intelligible than another is more TRUE_3 than it"]
+conclusion = "Whatever is more a being than another is more TRUE_3 than it"
+axioms = []
+rule = "Chain the two one-way comparatives through the respect of intelligibility"
+meaning = "Second derivation of the one-way comparison from being to truth (568508e2), over the grades frame (MoreIn, esse) with supplied respects of truth and of being intelligible. If x is more a being than y, by the first premise x is more intelligible than y, and by the second x is more true than y. It is a weakening of the existing route 2db4a37a, in the same argument family: each premise is the comparative half, read in one direction, of a premise of that route (2a0e7f12 and 1568610e), entailed by it and strictly weaker (controls 1 and 2). No converse direction and no clause about which things have truth, are intelligible or have being is used. Each premise is needed in a checked interpretation (controls 3 and 4), and the conclusion entails neither premise (controls 5 and 6). Different presentations of one assumption are not additional evidence: this route adds no warrant independent of q.16 a.3 and a.1, only a narrower commitment. Conditional consequence only; no premise is established."
+
+[[argument]]
+id = "The proportion of intelligibility to being entails its one-way half"
+theorem = "beingIntelOfProportion"
+premises = ["STMT-INTELLIGIBILITY-PROPORTIONED-TO-BEING"]
+conclusion = "Whatever is more a being than another is more intelligible than it"
+weakening = true
+axioms = []
+rule = "Keep the right-to-left direction of the comparative biconditional"
+meaning = "Strength order registration: 2a0e7f12 says that one thing is more intelligible than another exactly when it is more a being; its right-to-left direction is the one-way half. Application only; it establishes neither. Strictness: control 1."
+
+[[argument]]
+id = "Truth of things as intelligibility entails its one-way half"
+theorem = "intelTruthOfTruthIsIntelligibility"
+premises = ["STMT-TRUTH-OF-THINGS-IS-INTELLIGIBILITY"]
+conclusion = "Whatever is more intelligible than another is more TRUE_3 than it"
+weakening = true
+axioms = []
+rule = "Keep the right-to-left direction of the comparative biconditional"
+meaning = "Strength order registration: 1568610e says that one thing is more true than another exactly when it is more intelligible; its right-to-left direction is the one-way half. Application only; it establishes neither. Strictness: control 2."
+
+[[argument]]
+id = "The one-way comparison through intelligibility, controls checked"
+theorem = "controls"
+premises = []
+conclusion = "Controls for the one-way comparison of being and truth through intelligibility"
+axioms = []
+rule = "Explicit finite interpretations over Bool and a three-element carrier, checked by decision"
+meaning = "Strictness, omission and #2190 probe controls listed in the conclusion's paraphrase. A finite countermodel shows that a premise is needed in that interpretation, not that it is false."
+
+# ---------------------------------------------------------------- relations
+
+[[relation]]
+id = "The proportion of intelligibility to being strengthens its one-way half"
+subject_kind = "statement"
+subject_id = "STMT-INTELLIGIBILITY-PROPORTIONED-TO-BEING"
+predicate = "strengthens"
+object_kind = "statement"
+object_id = "Whatever is more a being than another is more intelligible than it"
+verification_result_id = "The proportion of intelligibility to being entails its one-way half"
+strictness_result_id = "The one-way comparison through intelligibility, controls checked"
+note = "Same MoreIn, intelligibility respect and esse; the weak version keeps only the comparative clause read from being to intelligibility, dropping the converse comparative and the presence clause. Strict: control 1 (comparatives checked irreflexive and transitive)."
+
+[[relation]]
+id = "Truth of things as intelligibility strengthens its one-way half"
+subject_kind = "statement"
+subject_id = "STMT-TRUTH-OF-THINGS-IS-INTELLIGIBILITY"
+predicate = "strengthens"
+object_kind = "statement"
+object_id = "Whatever is more intelligible than another is more TRUE_3 than it"
+verification_result_id = "Truth of things as intelligibility entails its one-way half"
+strictness_result_id = "The one-way comparison through intelligibility, controls checked"
+note = "Same MoreIn, truth respect and intelligibility respect; the weak version keeps only the comparative clause read from intelligibility to truth, dropping the converse comparative and the presence clause. Strict: control 2 (comparatives checked irreflexive and transitive)."
+
+[[relation]]
+id = "Test by the intelligibility one-way controls, of the one-way comparison"
+label = "Test by the intelligibility one-way controls, of the one-way comparison"
+subject_kind = "result"
+subject_id = "The one-way comparison through intelligibility, controls checked"
+predicate = "tests"
+object_kind = "statement"
+object_id = "Whatever is more a being than another is more TRUE_3 than it"
+note = "Tests the one-way comparison from being to truth: it fails without either intelligibility half (controls 3 and 4), and it holds while either half fails (controls 5 and 6, the #2190 probe)."
+
+[[relation]]
+id = "Test by the intelligibility one-way controls, of the being-to-intelligibility half"
+label = "Test by the intelligibility one-way controls, of the being-to-intelligibility half"
+subject_kind = "result"
+subject_id = "The one-way comparison through intelligibility, controls checked"
+predicate = "tests"
+object_kind = "statement"
+object_id = "Whatever is more a being than another is more intelligible than it"
+note = "Tests the being-to-intelligibility half: it holds where the proportion of intelligibility to being fails (control 1, strictness), and its omission falsifies the one-way comparison under the other half (control 3)."
+
+[[relation]]
+id = "Test by the intelligibility one-way controls, of the intelligibility-to-truth half"
+label = "Test by the intelligibility one-way controls, of the intelligibility-to-truth half"
+subject_kind = "result"
+subject_id = "The one-way comparison through intelligibility, controls checked"
+predicate = "tests"
+object_kind = "statement"
+object_id = "Whatever is more intelligible than another is more TRUE_3 than it"
+note = "Tests the intelligibility-to-truth half: it holds where truth as intelligibility fails (control 2, strictness), and its omission falsifies the one-way comparison under the other half (control 4)."

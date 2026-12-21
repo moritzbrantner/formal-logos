@@ -1,0 +1,9 @@
+{
+  "challenge_module": "TruthCore.Results.Case.Catholicism.IntelligibilityOneWayHalves.Challenge",
+  "solution_module": "TruthCore.Results.Case.Catholicism.IntelligibilityOneWayHalves.Solution",
+  "theorem_names": [
+    "TruthCore.Results.Case.Catholicism.IntelligibilityOneWayHalves.controls"
+  ],
+  "permitted_axioms": [],
+  "enable_nanoda": true
+}

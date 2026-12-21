@@ -251,6 +251,14 @@
         {
           "declaration": "TruthCore.Latin.Aquinas.SummaTheologiae.NotActAndPotencyInSameRespectReading",
           "parameter": "Being"
+        },
+        {
+          "declaration": "TruthCore.Case.Catholicism.IntelligibilityOneWayHalves.MoreInBeingIsMoreIntelligibleReading",
+          "parameter": "Being"
+        },
+        {
+          "declaration": "TruthCore.Case.Catholicism.IntelligibilityOneWayHalves.MoreIntelligibleIsMoreTrueReading",
+          "parameter": "Being"
         }
       ]
     },

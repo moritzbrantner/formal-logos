@@ -69,19 +69,6 @@ theorem mostTrue_iff_oneWayAtTruthMaxima {W B T R : Type} (F : GradesFrame W B T
   · intro hAt m hm
     exact ⟨hPresence m hm.1, fun y hy => hm.2 y (hAt m hm y hy)⟩
 
-/-- A weakening of the existing intelligibility route (argument 2db4a37a): the
-one-way comparison from one-way halves of its premises, being to intelligibility
-(`IntelligibilityProportionedToBeing`) and intelligibility to truth
-(`TruthOfThingsIsIntelligibility`); no converse half is used. Not a corpus
-result (docs/notes/most-true-one-way-bridge-1840.md). -/
-theorem oneWayOfIntelligibilityHalves {W B T R : Type} (F : GradesFrame W B T R)
-    (verum intel : R)
-    (hBeingIntel : ∀ x y, F.MoreIn F.esse x y → F.MoreIn intel x y)
-    (hIntelTruth : ∀ x y, F.MoreIn intel x y → F.MoreIn verum x y) :
-    MoreInBeingIsMoreTrueReading F.MoreIn verum F.esse := by
-  intro x y h
-  exact hIntelTruth x y (hBeingIntel x y h)
-
 /-- The controls of `MostTrueOneWayBridge.Control.Controls`, checked by decision. -/
 theorem controls : Control.Controls := by
   dsimp only [Control.Controls, ActualityOnlyInsofarAsBeingReading,
