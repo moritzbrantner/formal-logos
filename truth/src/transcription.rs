@@ -2,8 +2,9 @@
 //! `scripts/corpus.py` (`transcription_flags`, `lean_declarations`,
 //! `assembly_of`, `assembled_hypotheses`, `opaque_atoms` and their helpers).
 //!
-//! Two heuristics make a result a transcription: a proof that is a single
-//! application of one hypothesis, and a proof that only assembles hypotheses
+//! Two heuristics make a result a transcription: a proof whose logical shape
+//! is a single application of one hypothesis to arguments supplied verbatim
+//! (#1214, `single_application`), and a proof that only assembles hypotheses
 //! into a tuple. The goal-consequent, opaque-atom and short-proof heuristics
 //! only warn (they appear in the frontier's `transcription_flags`) and change
 //! no closure. The checks read Lean source text; they are deterministic
@@ -362,6 +363,213 @@ fn assembly_of(applied: &[String], hypothesis_names: &HashSet<String>) -> Option
     assembled_hypotheses(term, &names).filter(|found| found.len() >= 2)
 }
 
+/// `keyword` followed by whitespace at the start of `step`: the rest, trimmed.
+fn keyword_rest<'a>(step: &'a str, keyword: &str) -> Option<&'a str> {
+    let rest = step.strip_prefix(keyword)?;
+    let trimmed = rest.trim_start();
+    (trimmed.len() < rest.len()).then_some(trimmed)
+}
+
+/// `text` without enclosing parentheses that match each other.
+fn strip_parens(text: &str) -> &str {
+    let mut text = text.trim();
+    while text.starts_with('(') && text.ends_with(')') && text.len() >= 2 {
+        let mut depth = 0;
+        let encloses = text.char_indices().all(|(index, c)| {
+            if OPEN_BRACKETS.contains(c) {
+                depth += 1;
+            } else if CLOSE_BRACKETS.contains(c) {
+                depth -= 1;
+            }
+            depth > 0 || index == text.len() - 1
+        });
+        if !encloses {
+            break;
+        }
+        text = text[1..text.len() - 1].trim();
+    }
+    text
+}
+
+/// The tactic steps of a proof: a term-mode proof is one step; a `by` block
+/// is split at its lines, with a line indented deeper than the block's
+/// first tactic continuing the step before it (a wrapped argument, a nested
+/// `by`), and at top-level `;`.
+fn logical_steps(proof: &str) -> (bool, Vec<String>) {
+    let proof = proof.trim();
+    if !starts_with_word(proof, "by") {
+        return (false, vec![normalize(proof)]);
+    }
+    let mut steps: Vec<String> = Vec::new();
+    let mut base = None;
+    for (index, line) in split_lines(&proof[2..]).into_iter().enumerate() {
+        let trimmed = line.trim();
+        if trimmed.is_empty() {
+            continue;
+        }
+        let indent = line.len() - line.trim_start().len();
+        if index > 0 {
+            match base {
+                Some(base) if indent > base && !steps.is_empty() => {
+                    let last = steps.last_mut().expect("a step");
+                    last.push(' ');
+                    last.push_str(trimmed);
+                    continue;
+                }
+                None => base = Some(indent),
+                _ => {}
+            }
+        }
+        steps.push(trimmed.to_owned());
+    }
+    let steps = steps
+        .iter()
+        .flat_map(|step| split_top_level(step, ";"))
+        .filter(|step| !step.is_empty())
+        .collect();
+    (true, steps)
+}
+
+/// `term` with each `have` name replaced by its (parenthesized) value.
+fn substitute(term: &str, lets: &[(String, String)]) -> String {
+    replace_identifiers(term, |ident| {
+        let (root, suffix) = ident
+            .split_once('.')
+            .map_or((ident, ""), |(root, rest)| (root, rest));
+        let (_, value) = lets.iter().rev().find(|(name, _)| name == root)?;
+        let value = if full_ident(value) {
+            value.clone()
+        } else {
+            format!("({value})")
+        };
+        Some(if suffix.is_empty() {
+            value
+        } else {
+            format!("{value}.{suffix}")
+        })
+    })
+}
+
+/// Whether `argument` is supplied verbatim: a bound name (a binder, an
+/// introduced variable, a destructured component) or a field of one, `_`, or
+/// an anonymous-constructor tuple of such arguments.
+fn supplied_verbatim(argument: &str, bound: &HashSet<String>) -> bool {
+    let argument = strip_parens(argument);
+    if argument == "_" {
+        return true;
+    }
+    if let Some(inner) = argument
+        .strip_prefix('⟨')
+        .and_then(|rest| rest.strip_suffix('⟩'))
+    {
+        let parts = split_top_level(inner, ",");
+        return !inner.trim().is_empty() && parts.iter().all(|part| supplied_verbatim(part, bound));
+    }
+    full_ident(argument) && bound.contains(argument.split('.').next().unwrap_or(argument))
+}
+
+/// The hypothesis `term` applies when it is one hypothesis (or a logical
+/// projection of one: `.1`, `.left`, `.mp`, …) applied only to arguments
+/// supplied verbatim, under any `fun` binders.
+fn applied_hypothesis(
+    term: &str,
+    hypotheses: &HashSet<String>,
+    bound: &HashSet<String>,
+) -> Option<String> {
+    let mut bound = bound.clone();
+    let mut term = normalize(strip_parens(term));
+    while let Some(rest) = keyword_rest(&term, "fun").or_else(|| keyword_rest(&term, "λ")) {
+        let parts = split_top_level(rest, "=>");
+        if parts.len() < 2 {
+            return None;
+        }
+        bound.extend(find_identifiers(&parts[0]));
+        term = strip_parens(&parts[1..].join("=>")).to_owned();
+    }
+    let parts = split_top_level(&term, " ");
+    let head = projection_head(&parts[0])?;
+    (hypotheses.contains(head)
+        && parts[1..]
+            .iter()
+            .all(|argument| supplied_verbatim(argument, &bound)))
+    .then(|| head.to_owned())
+}
+
+/// The logical-shape single-application criterion (invariant 16, #1214):
+/// the proof, once `intro`, `have`, `obtain`/`rcases` and the definitional
+/// steps (`unfold`, `show`, `change`, `delta`) are read through and every
+/// `have` value is inlined, is one hypothesis applied to arguments the other
+/// hypotheses and bound variables supply verbatim. A hypothesis applied to
+/// another hypothesis's application is a chain through a middle term, a
+/// derivation, however it is written: `exact hBC x (hAB x hx)` and
+/// `have hB := hAB x hx` then `exact hBC x hB` classify alike.
+fn single_application(
+    proof: &str,
+    hypotheses: &HashSet<String>,
+    mut bound: HashSet<String>,
+) -> Option<String> {
+    let (tactics, steps) = logical_steps(proof);
+    if !tactics {
+        return applied_hypothesis(steps.first()?, hypotheses, &bound);
+    }
+    let mut lets: Vec<(String, String)> = Vec::new();
+    for (index, step) in steps.iter().enumerate() {
+        let last = index + 1 == steps.len();
+        if let Some(names) = ["intro", "intros", "rintro"]
+            .iter()
+            .find_map(|keyword| keyword_rest(step, keyword))
+        {
+            bound.extend(find_identifiers(names));
+        } else if ["unfold", "show", "change", "delta"]
+            .iter()
+            .any(|keyword| keyword_rest(step, keyword).is_some())
+        {
+        } else if let Some((pattern, source)) = obtain_step(step).or_else(|| rcases_step(step)) {
+            if let Some((_, value)) = lets.iter().rev().find(|(name, _)| name == source) {
+                // Components of a derived term are derived, not supplied.
+                let derived = format!("({value})");
+                for name in find_identifiers(pattern) {
+                    lets.push((name, derived.clone()));
+                }
+            } else if bound.contains(source) {
+                bound.extend(find_identifiers(pattern));
+            } else {
+                return None;
+            }
+        } else if let Some(rest) = keyword_rest(step, "have") {
+            let parts = split_top_level(rest, ":=");
+            if parts.len() < 2 {
+                return None;
+            }
+            let name = parts[0].split(':').next().unwrap_or_default().trim();
+            let name = if name.is_empty() { "this" } else { name };
+            if !plain_ident(name) {
+                return None;
+            }
+            let value = substitute(&parts[1..].join(":="), &lets);
+            lets.push((name.to_owned(), value));
+        } else if let Some(term) = keyword_rest(step, "exact") {
+            return last
+                .then(|| applied_hypothesis(&substitute(term, &lets), hypotheses, &bound))
+                .flatten();
+        } else if let Some(term) = keyword_rest(step, "apply") {
+            // `apply h` then one `exact` per remaining goal: `h` applied to them.
+            let mut term = substitute(term, &lets);
+            for goal in &steps[index + 1..] {
+                let goal = goal
+                    .strip_prefix('·')
+                    .map_or(goal.as_str(), str::trim_start);
+                let argument = keyword_rest(goal, "exact")?;
+                term = format!("{term} ({})", substitute(argument, &lets));
+            }
+            return applied_hypothesis(&term, hypotheses, &bound);
+        } else {
+            return None;
+        }
+    }
+    None
+}
+
 /// One theorem's parsed proof: what `transcription_flags` reads from it.
 pub struct Analysis {
     pub groups: Vec<(char, Vec<String>, String)>,
@@ -424,16 +632,11 @@ pub fn analyze_source(text: &str, name: &str) -> Option<Analysis> {
         .into_iter()
         .filter(|step| !(starts_with_word(step, "intro") || starts_with_word(step, "intros")))
         .collect();
-    let mut single = None;
-    if let [step] = applied.as_slice() {
-        let step = step.strip_prefix("exact ").unwrap_or(step).trim();
-        if let Some(head) = ident_prefix(step) {
-            let head = head.split('.').next().unwrap_or(head);
-            if hypothesis_names.contains(head) {
-                single = Some(head.to_owned());
-            }
-        }
-    }
+    let bound: HashSet<String> = groups
+        .iter()
+        .flat_map(|(_, names, _)| names.iter().cloned())
+        .collect();
+    let single = single_application(proof, &hypothesis_names, bound);
     let assembly = if single.is_some() {
         None
     } else {
@@ -836,6 +1039,72 @@ mod tests {
         // A commented-out theorem and a longer name are not the theorem.
         let commented = "/- theorem t (h : Q) : Q := h -/\ntheorem t2 (h : Q) : Q := h\n";
         assert_eq!(classify_source(commented, "t"), None);
+    }
+
+    /// #1214: the classification follows the proof's logical shape, so
+    /// equivalent proofs of one shape classify alike however they are written.
+    #[test]
+    fn single_application_follows_logical_shape() {
+        let header = "theorem t {A : Type} (P Q R : A → Prop) (hAB : ∀ x, P x → Q x) \
+                      (hBC : ∀ x, Q x → R x) : ∀ x, P x → R x :=";
+        // A two-premise chain through a middle term is a derivation.
+        for chain in [
+            "by\n  intro x hx\n  exact hBC x (hAB x hx)\n",
+            "by\n  intro x hx\n  have hQ := hAB x hx\n  exact hBC x hQ\n",
+            "by\n  intro x hx\n  have hQ : Q x := hAB x hx\n  exact hBC x hQ\n",
+            "by\n  intro x hx\n  apply hBC x\n  exact hAB x hx\n",
+            "by\n  intro x hx\n  exact hBC x\n    (hAB x hx)\n",
+            "by intro x hx; exact hBC x (hAB x hx)\n",
+            "fun x hx => hBC x (hAB x hx)\n",
+        ] {
+            let source = format!("{header} {chain}");
+            assert_eq!(classify_source(&source, "t"), None, "{chain}");
+        }
+        // A premise supplied through another premise's application is composed.
+        let header = "theorem t {A : Type} (P R : A → Prop) (hBridge : ∀ x, P x ∧ P x → R x) \
+                      (hP : ∀ x, P x) : ∀ x, R x :=";
+        for composed in [
+            "by\n  intro x\n  exact hBridge x ⟨hP x, hP x⟩\n",
+            "fun x => hBridge x ⟨hP x, hP x⟩\n",
+        ] {
+            let source = format!("{header} {composed}");
+            assert_eq!(classify_source(&source, "t"), None, "{composed}");
+        }
+        // One premise applied to what the binders supply verbatim is a
+        // single application, however it is written.
+        let header = "theorem t (A B C : Prop) (hBridge : A ∧ B → C) (a : A) (b : B) : C :=";
+        for single in [
+            "hBridge ⟨a, b⟩\n",
+            "by\n  exact hBridge ⟨a, b⟩\n",
+            "by\n  have hC := hBridge ⟨a, b⟩\n  exact hC\n",
+            "by\n  apply hBridge\n  exact ⟨a, b⟩\n",
+            "by\n  unfold Foo\n  exact (hBridge ⟨a, b⟩)\n",
+        ] {
+            let source = format!("{header} {single}");
+            assert_eq!(
+                classify_source(&source, "t"),
+                Some(Heuristic::SingleApplication),
+                "{single}"
+            );
+        }
+        // Instantiation at introduced variables and projections of them.
+        let source =
+            "theorem t {W : Type} (o : W) (h : Strong o) : Weak o :=\n  fun x hx _ => h x hx.2 x\n";
+        assert_eq!(
+            classify_source(source, "t"),
+            Some(Heuristic::SingleApplication)
+        );
+        let source = "theorem t (h : Strong) : Weak := by\n  intro x hx\n  obtain ⟨a, b⟩ := hx\n  exact h.mp x b\n";
+        assert_eq!(
+            classify_source(source, "t"),
+            Some(Heuristic::SingleApplication)
+        );
+        // A destructured derived term is derived, and a lemma through dot
+        // notation (`.trans`) is not a projection of the hypothesis.
+        let source = "theorem t (hA : A) (hB : B) (h : X → Y) : Y := by\n  have p := g hA\n  obtain ⟨x, _⟩ := p\n  exact h x\n";
+        assert_eq!(classify_source(source, "t"), None);
+        let source = "theorem t (hR : R) (hS : S) : T := by\n  exact hR.trans hS\n";
+        assert_eq!(classify_source(source, "t"), None);
     }
 
     #[test]
