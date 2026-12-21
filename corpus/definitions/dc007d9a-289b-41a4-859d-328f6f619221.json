@@ -1,0 +1,9 @@
+{
+  "id": "dc007d9a-289b-41a4-859d-328f6f619221",
+  "label": "Producing out of a presupposed subject: giving at a first moment, out of a subject present earlier",
+  "term": "produces out of a presupposed subject (Lean `ProducesOutOfSubject`)",
+  "definition": "`ProducesOutOfSubject h G S v c x`: for some m and moment b, `OutOf v x m` (definition ad2df505), `BeginsAt h v x b` (b is a first moment at which x is present in history v), `GivesAt v c x b` (definition 158301bc), and m is present at some moment strictly before b. Ordinary meaning: making something out of something already there. Example: a statue made out of bronze that was there before the statue. Counterexample: a thing given esse with nothing it is made out of; and a thing made out of something that appears only together with it.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.ProductionModes.ProducesOutOfSubject",
+  "note": "Analyst formulation for #462 (Model 4), attribution deferred: the 'event production' profile of the issue, typed as making a beginning out of an earlier subject; no event ontology is added. It entails `OriginatesBeing` (CAUSE_OF_BEING_1, definition 142e451d) and excludes `GivesBeingFromNoSubject` for the same effect (`ProductionModes.Control.Certificate`, part 1). On the inclusive reading of `GivesAt` it covers making a thing come to be, as a builder does; on the strict reading it is giving esse at a first moment out of an earlier subject."
+}

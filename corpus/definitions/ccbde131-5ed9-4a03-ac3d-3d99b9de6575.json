@@ -1,0 +1,9 @@
+{
+  "id": "ccbde131-5ed9-4a03-ac3d-3d99b9de6575",
+  "label": "Co-present in a history: present at a common moment, with no giving required",
+  "term": "co-present in a history (Lean `CoPresent`)",
+  "definition": "`CoPresent h v c x`: c and x are present (`IsAt`) at some common moment t of history v. No `GivesAt`, `Causes`, `CausesIn` or order between them is required. Example: two stones lying side by side on Tuesday. Counterexample: a builder who died before the house was finished, if the house is present only afterwards.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.ProductionModes.CoPresent",
+  "note": "Analyst formulation for #462 (Model 4), attribution deferred: the 'mere co-occurrence' profile of the issue, typed as `IsAt` at a common moment. Under the contact principle (statement c4661518) every giving profile entails it; the converse fails (`ProductionModes.Control.Certificate`, parts 1 and 3). Not `CoPresentEsseCauseIsDependedOn` (`SustainingDependence`), which requires c to be present at every moment of x and a tenseless `CausesIn`."
+}

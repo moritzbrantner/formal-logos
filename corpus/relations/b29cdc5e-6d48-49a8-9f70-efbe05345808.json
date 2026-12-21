@@ -1,0 +1,10 @@
+{
+  "id": "b29cdc5e-6d48-49a8-9f70-efbe05345808",
+  "label": "Ex nihilo giving at onset only tests the weak sustaining reading",
+  "subject_kind": "result",
+  "subject_id": "a4a1fc26-1343-4f52-a515-d8d1e00a898e",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "ce55210c-d3b5-4720-bd83-a3f63c5dc884",
+  "note": "Part 5: with `CausesIn source effect esse`, `GivesBeingFromNoSubject` at the first moment only, and the contact principle, the weak sustaining reading `CausingAnothersBeingIsSustaining` fails. Part 7: with giving at every moment and no subject, it holds. Removing the presupposed subject does not supply the sustaining reading."
+}

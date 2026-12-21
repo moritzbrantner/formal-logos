@@ -1,0 +1,21 @@
+{
+  "id": "34931df4-0127-476f-8c4a-96612b4e2a09",
+  "label": "Co-presence, ex nihilo giving, production out of a subject and conservation: relations and controls",
+  "paraphrase": "Closed mathematical facts, analyst formulation for #462 (Model 4), attribution deferred. (1) For every history, giving relation `GivesAt`, subject relation `OutOf`, world and individuals: if `GivesBeingFromNoSubject h G S v c x`, then `ProducesOutOfSubject h G S v c' x` fails for every c'; `ProducesOutOfSubject` entails `OriginatesBeing` (CAUSE_OF_BEING_1); `SustainsBeing` (CAUSE_OF_BEING_2) of an x with no m such that `OutOf v x m` entails `GivesBeingFromNoSubject`; and under the contact principle `GiverPresentWhenGiving` each of `GivesBeingFromNoSubject`, `ProducesOutOfSubject` and `SustainsBeing` entails `CoPresent`. (2) One shared `Ontic` on two mutually accessible worlds, used by every control: `SoundDistinctCauses`, `NecessaryAt` of the source at world `true`, `ContingentAt` of the effect at `true`, and a `Causes` edge from the source to the effect at `true`. (3) With the effect present from time 1 on and no giving: `CoPresent` of source and effect at `true` and the contact principle hold, while `GivesBeingFromNoSubject`, `ProducesOutOfSubject`, `OriginatesBeing` and `SustainsBeing` all fail. (4) With giving at time 1 only and the effect out of a subject present earlier: `ProducesOutOfSubject` holds, `GivesBeingFromNoSubject` and `SustainsBeing` fail. (5) With giving at time 1 only and no subject: `GivesBeingFromNoSubject`, `OriginatesBeing` and the contact principle hold, `SustainsBeing` and `ProducesOutOfSubject` fail, and the weak sustaining reading `CausingAnothersBeingIsSustaining` (ce55210c) fails for a source with `CausesIn source effect esse`. (6) With giving at every time from 1 on and the effect out of the subject: `SustainsBeing` and `ProducesOutOfSubject` hold and `GivesBeingFromNoSubject` fails. (7) With the effect present at every integer time, giving at every time and no subject: `SustainsBeing` and `GivesBeingFromNoSubject` hold, the effect has no first moment (`BeginsAt` holds at no time, so `OriginatesBeing` fails), the contact principle holds, and `CausingAnothersBeingIsSustaining` holds for that `CausesIn`. Parts 2 to 7 are facts about these finite interpretations only.",
+  "lean_declaration": "TruthCore.Causality.ProductionModes.Control.Certificate",
+  "definition_ids": [
+    "ad2df505-6b2b-4272-a5ed-eff83f97054d",
+    "ccbde131-5ed9-4a03-ac3d-3d99b9de6575",
+    "cc06cd75-4dc3-415f-9c2f-17b0ab2f97bd",
+    "dc007d9a-289b-41a4-859d-328f6f619221",
+    "158301bc-9585-4145-be60-34f08c9f922c",
+    "142e451d-a24f-4aa1-b38b-344e5f235e72",
+    "ed47a5a7-fa84-43cb-950b-2552b33b99ff",
+    "60b36398-a152-552a-a413-ef649e5b7b1f",
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
+    "97f37f5c-7f82-5077-9bb9-6cfc8673631d"
+  ],
+  "disambiguation_ids": [
+    "88a8fba7-f1a1-4340-8a7f-41dd39bbbe7d"
+  ]
+}

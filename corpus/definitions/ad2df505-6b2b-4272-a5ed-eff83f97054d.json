@@ -1,0 +1,28 @@
+{
+  "id": "ad2df505-6b2b-4272-a5ed-eff83f97054d",
+  "label": "Out of a presupposed subject: the primitive relation of an effect to that out of which it is",
+  "term": "out of a presupposed subject (Lean `PresupposedSubject.OutOf`)",
+  "definition": "`PresupposedSubject.OutOf v x m`: in history v, x is given esse or comes to be out of m, a subject presupposed to it. Explicitly identified PRIMITIVE relation; no axiom constrains it. Ordinary meaning: a statue is out of bronze, a fire out of wood. It is not grounding (`grounds`), not any of `Causes`, `CausesIn` or `GivesAt`, not temporal precedence and not parthood: nothing in the type says that m is present at any moment, satisfies `ExistsAt`, stands in `Causes` to anything, or is a part of x.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.ProductionModes.PresupposedSubject.OutOf",
+  "note": "Analyst primitive for #462 (Model 4), attribution deferred. It carries the clause 'production from no presupposed subject' that definitions 92c03350 and 80dea550 record as not encoded, and the 'presupposed subject' of DEF-TOTAL-CAUSE-OF-BEING. Would be sourced by a reading of ST I q.45 a.1-2 that types the subject of making; no passage is pinned and no claim states it.",
+  "formal_gap": {
+    "kind": "primitive",
+    "meaning": "PresupposedSubject.OutOf v x m says that in history v the effect x is out of the subject m, presupposed to it. The structure only supplies the relation; nothing in Lean says when it holds.",
+    "examples": [
+      "A bronze statue is out of the bronze.",
+      "A fire is out of the wood it burns.",
+      "On the creation account, a creature is out of no presupposed subject."
+    ],
+    "exclusions": [
+      "Grounding or causation of x by m: the bronze does not make the statue.",
+      "Mere temporal precedence: the sculptor's earlier lunch is not that out of which the statue is.",
+      "Parthood: the relation does not say that m is a part of x."
+    ],
+    "open_obligations": [
+      "No structural property is built in: it is not assumed functional, irreflexive or transitive, and an effect may be out of several subjects.",
+      "No link to presence (History.IsAt) or existence (Ontic.ExistsAt) of the subject is assumed; ProducesOutOfSubject adds presence at an earlier moment explicitly.",
+      "Whether any actual effect is out of no presupposed subject is OPEN."
+    ]
+  }
+}
