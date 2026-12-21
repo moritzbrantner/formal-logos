@@ -1,0 +1,25 @@
+{
+  "id": "25aa07cb-bf7c-4ec9-a79a-28008092da58",
+  "label": "ESSENTIAL_DEPENDENCE_ON_GOD_1: a population's primitive essential dependence on a concrete GOD_4",
+  "term": "essential dependence of a population on a concrete GOD_4 (primitive)",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Modal.ReverseOntologicalSymmetry.DependenceReading.dependsOnGodAt",
+  "definition": "ESSENTIAL_DEPENDENCE_ON_GOD_1: a DependenceReading supplies a primitive relation dependsOnGodAt P w between a world proposition P and a world w, read as: the population P stands in ESSENTIAL_DEPENDENCE_ON_GOD_1 to a GOD_4 at w. EssentiallyDependsAt d P w is that relation; NotEssentiallyDependentAt d P w is its negation. No analysis of the relation is given.",
+  "note": "Primitive for Collin's relation of the things of his empirical description to a PERFECT_2 GOD_4 (2022, pp.413–415), which he leaves undefined beyond the remarks of his footnote 2. Its only recorded constraint is the open bridge DependenceGivesActualGodAt. Whether it goes beyond STRICT_GOD_REQUIREMENT_1, and how it relates to it beyond that bridge, is left open. Stipulative: no source defines the relation in these terms.",
+  "formal_gap": {
+    "kind": "primitive",
+    "meaning": "DependenceReading.dependsOnGodAt P w says that the things the world proposition P describes depend, by what they are, on a GOD_4 at w: Collin's 'essentially dependent on a perfect Being', with the dependence asymmetric and the GOD_4 outside them.",
+    "examples": [
+      "The perfect-being theist's view that the things of our empirical description could not be without the GOD_4 they depend on (Collin 2022, pp.413–414)."
+    ],
+    "exclusions": [
+      "Strict requirement alone (PopulationRequiresGodAt): a GOD_4 at every accessible world makes it hold for every P without any relation of P to the GOD_4.",
+      "Mere co-presence of P and a GOD_4 at w."
+    ],
+    "open_obligations": [
+      "Its relation to strict requirement is fixed only by the local bridge DependenceGivesActualGodAt; it is not assumed to entail or to follow from PopulationRequiresGodAt.",
+      "Whether it is hyperintensional, and how it relates to grounding or causal dependence in the corpus, is not settled.",
+      "No formalization candidate from existing vocabulary."
+    ]
+  }
+}

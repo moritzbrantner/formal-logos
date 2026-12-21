@@ -1,0 +1,11 @@
+{
+  "id": "55323511-c688-458a-8e70-9b3dceb002b1",
+  "label": "Collin's step from possible absence to no essential dependence",
+  "argument_id": "3dc0f6f3-d0ce-4075-b658-3cb4c207b14c",
+  "challenge_module": "TruthCore.Results.Modal.ReverseOntologicalSymmetry.Challenge",
+  "solution_module": "TruthCore.Results.Modal.ReverseOntologicalSymmetry.Solution",
+  "theorem": "TruthCore.Results.Modal.ReverseOntologicalSymmetry.reverseExcludesDependence",
+  "comparator_config": "results/55323511-c688-458a-8e70-9b3dceb002b1/comparator.json",
+  "status": "solution-present",
+  "description": "Schema of Collin's step from ROA1 on the case instance: with the standpoint conditional, P holding at the standpoint and the bridge, ROA1 rules out ESSENTIAL_DEPENDENCE_ON_GOD_1 of P. Asserts neither ROA1 nor OA1."
+}

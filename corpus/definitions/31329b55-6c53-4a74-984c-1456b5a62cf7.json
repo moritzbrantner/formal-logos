@@ -1,0 +1,9 @@
+{
+  "id": "31329b55-6c53-4a74-984c-1456b5a62cf7",
+  "label": "STRICT_GOD_REQUIREMENT_1: every accessible world where a population holds has a concrete GOD_4",
+  "term": "strict requirement of a concrete GOD_4 by a population proposition",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Modal.ReverseOntologicalSymmetry.PopulationRequiresGodAt",
+  "definition": "STRICT_GOD_REQUIREMENT_1: PopulationRequiresGodAt σ m P w holds when every world accessible from w at which the world proposition P holds is a world where `GodConcreteExists σ m` holds (the frame box of P → GodConcreteExists σ m at w). P is a supplied world proposition, for example the proposition that the things of Collin's empirical description are there.",
+  "note": "Analyst formulation for #437 test 5. The NECESSARY_17 consequence that ESSENTIAL_DEPENDENCE_ON_GOD_1 would have if it entailed `GodConcreteExists` at every accessible world where P holds; it is neither ESSENTIAL_DEPENDENCE_ON_GOD_1 nor grounding. It holds whenever `GodConcreteExists` holds at every accessible world, whatever P says, so it records no relation between P and the GOD_4."
+}

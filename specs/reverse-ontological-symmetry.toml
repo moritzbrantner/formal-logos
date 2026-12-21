@@ -1,0 +1,99 @@
+# Issue #437, test 5: Collin's reverse ontological argument and proposed
+# Collin's asymmetry claim, on the case instance of G (some concrete GOD_4 exists).
+[batch]
+vocab = "TruthCore.Modal.ReverseOntologicalSymmetry"
+results = "TruthCore.Results.Modal.ReverseOntologicalSymmetry"
+
+[[statement]]
+id = "Possible absence of a concrete GOD_4 excludes essential dependence of an actual population"
+lean = "ReverseExcludesDependence"
+paraphrase = "For every case signature, profile, primitive reading d of ESSENTIAL_DEPENDENCE_ON_GOD_1, world proposition P and standpoint w: if `GodConcreteExists` at w would give `GodConcreteExists` at every world accessible from w (the standpoint conditional), P holds at w, and P standing in ESSENTIAL_DEPENDENCE_ON_GOD_1 at w while holding there would give `GodConcreteExists` at w (the bridge), then an accessible world where `GodConcreteExists` fails (ROA1) rules out ESSENTIAL_DEPENDENCE_ON_GOD_1 of P at w. A schema of Collin's step from ROA1 to the failure of ESSENTIAL_DEPENDENCE_ON_GOD_1; it asserts neither ROA1 nor OA1."
+definitions = ["81cc6cbc-f470-4977-8762-a10874d0489a", "b7e84ad6-3c77-44dd-b5c0-61f3aa7073c0", "25aa07cb-bf7c-4ec9-a79a-28008092da58", "3becbd9d-c231-4883-a91a-a2b819a5848c", "539443e8-0f99-4cb9-925f-fb522d3cc042", "c9576df7-8e9e-4ecc-a031-cc1560c733d9", "6f7a4ccc-10de-52fb-af44-41dcb793d8c9", "f8948e28-b13a-5244-95f1-41a05cd4fff2"]
+
+[[statement]]
+id = "Possible existence and possible absence of a concrete GOD_4 decide strict requirement oppositely"
+lean = "StrictRequirementMirror"
+paraphrase = "For every case signature, profile, world proposition P and standpoint w: (a) with Euclidean access at w and the boxed conditional at w, an accessible world where `GodConcreteExists` holds (OA1) gives STRICT_GOD_REQUIREMENT_1 of P at w; (b) with the standpoint conditional, reflexivity at w and P holding at w, an accessible world where `GodConcreteExists` fails (ROA1) gives that STRICT_GOD_REQUIREMENT_1 of P at w fails. Each half carries its own premises; neither OA1 nor ROA1 is asserted."
+definitions = ["31329b55-6c53-4a74-984c-1456b5a62cf7", "81cc6cbc-f470-4977-8762-a10874d0489a", "b7e84ad6-3c77-44dd-b5c0-61f3aa7073c0", "337b660c-ffd3-4316-af08-424ca641d6c9", "a09a6897-aec8-45f2-8cfe-5ae7bab3b8d4", "5f4f8c56-51f8-43e2-8862-6e3152609c3c", "735d59a6-61de-5e43-bcf6-4ff64bceb90d", "539443e8-0f99-4cb9-925f-fb522d3cc042", "c9576df7-8e9e-4ecc-a031-cc1560c733d9", "6f7a4ccc-10de-52fb-af44-41dcb793d8c9", "f8948e28-b13a-5244-95f1-41a05cd4fff2"]
+disambiguations = ["7181df76-d6ed-5226-a34b-08910ddbe6a0"]
+
+[[statement]]
+id = "Reverse ontological symmetry omission and agnosticism controls"
+lean = "Controls"
+paraphrase = "In two-world models over the case signature at standpoint false: each premise of Collin's step (the standpoint conditional, the bridge, P holding at w) and each premise of both halves of the STRICT_GOD_REQUIREMENT_1 schema can fail while the others hold and the conclusion fails; every premise and both conclusions hold together in one model; and in one model OA1, the boxed conditional, Euclidean access and reflexivity hold while ESSENTIAL_DEPENDENCE_ON_GOD_1 holds under one primitive reading and fails under another, the bridge holding under both. Formal models only."
+definitions = ["81cc6cbc-f470-4977-8762-a10874d0489a", "b7e84ad6-3c77-44dd-b5c0-61f3aa7073c0", "31329b55-6c53-4a74-984c-1456b5a62cf7", "25aa07cb-bf7c-4ec9-a79a-28008092da58", "3becbd9d-c231-4883-a91a-a2b819a5848c", "337b660c-ffd3-4316-af08-424ca641d6c9", "a09a6897-aec8-45f2-8cfe-5ae7bab3b8d4", "57a59849-0854-494d-b3ef-34942dd11812"]
+
+[[argument]]
+id = "Collin's step from possible absence to no essential dependence"
+theorem = "reverseExcludesDependence"
+premises = []
+conclusion = "Possible absence of a concrete GOD_4 excludes essential dependence of an actual population"
+axioms = []
+rule = "The bridge gives `GodConcreteExists` at w; the standpoint conditional carries it to the world ROA1 supplies"
+meaning = "Premise-free schema. Suppose P stands in ESSENTIAL_DEPENDENCE_ON_GOD_1 at w. With P holding at w the bridge gives `GodConcreteExists` at w; the standpoint conditional then gives it at every world accessible from w, including the world where it fails that ROA1 supplies, a contradiction. Reflexivity, Euclidean access and the boxed conditional are not used. The relation is a primitive constrained only by the bridge, so the schema shows how far Collin's step runs on that bridge, not what the relation is."
+description = "Schema of Collin's step from ROA1 on the case instance: with the standpoint conditional, P holding at the standpoint and the bridge, ROA1 rules out ESSENTIAL_DEPENDENCE_ON_GOD_1 of P. Asserts neither ROA1 nor OA1."
+
+[[argument]]
+id = "Strict-requirement mirror of the two possibility premises"
+theorem = "strictRequirementMirror"
+premises = []
+conclusion = "Possible existence and possible absence of a concrete GOD_4 decide strict requirement oppositely"
+axioms = []
+rule = "Forward by Euclidean access; reverse by reflexivity and the standpoint conditional"
+meaning = "Premise-free schema, analyst formulation. Forward: OA1 gives an accessible world v where `GodConcreteExists` holds, the boxed conditional makes it hold at every world v accesses, and Euclidean access at w makes every world accessible from w one of them, so P implies `GodConcreteExists` at each, whatever P is. Reverse: reflexivity and P at w turn STRICT_GOD_REQUIREMENT_1 into `GodConcreteExists` at w, and the standpoint conditional carries it to the world where it fails that ROA1 supplies, a contradiction. So each of OA1 and ROA1, with its frame premises, settles STRICT_GOD_REQUIREMENT_1, in opposite directions; ESSENTIAL_DEPENDENCE_ON_GOD_1 itself is settled only by ROA1 with the bridge (Collin's step) and is left open by the OA1 bundle (controls, model 10)."
+description = "Two-sided schema on the case instance: OA1 with Euclidean access and the boxed conditional gives STRICT_GOD_REQUIREMENT_1 of every world proposition P; ROA1 with the standpoint conditional, reflexivity and P holding at the standpoint gives its failure. Asserts neither OA1 nor ROA1."
+
+[[argument]]
+id = "Reverse ontological symmetry controls"
+theorem = "controls"
+premises = []
+conclusion = "Reverse ontological symmetry omission and agnosticism controls"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Evaluate the finite models by simp"
+meaning = "Premise-free finite models over boolSignature at standpoint false. nobody satisfies every premise of Collin's step and of the reverse half with both conclusions. onlyHere omits the standpoint conditional of Collin's step (ESSENTIAL_DEPENDENCE_ON_GOD_1 holds); nobody with dependsAlways omits the bridge, and with an empty population omits P at w (ESSENTIAL_DEPENDENCE_ON_GOD_1 holds). onlyHere with population onlyFalse omits the standpoint conditional of the reverse half and toTrueNobody omits reflexivity (STRICT_GOD_REQUIREMENT_1 holds). onlyHere omits the boxed conditional, nobody OA1 and ascendingLate Euclidean access of the forward half (STRICT_GOD_REQUIREMENT_1 fails). fixedOne satisfies the whole forward bundle with reflexivity, STRICT_GOD_REQUIREMENT_1 and the bridge under dependsAlways and dependsNever, so the forward bundle settles ESSENTIAL_DEPENDENCE_ON_GOD_1 neither way. Models witness only their formal interpretation."
+description = "Omission controls for every premise of Collin's step and of both halves of the STRICT_GOD_REQUIREMENT_1 schema, nonvacuity models, and a pair of models in which the OA1 bundle holds while ESSENTIAL_DEPENDENCE_ON_GOD_1 holds under one primitive reading and fails under another."
+
+[[relation]]
+id = "Collin's step schema tests the possibility premise"
+subject_kind = "result"
+subject_id = "Collin's step from possible absence to no essential dependence"
+predicate = "tests"
+object_kind = "statement"
+object_id = "2f681b7b-e81c-4e5c-8431-74426ac20f7f"
+note = "Formal half of Collin's symmetry breaker for the possibility premise: its recorded rival, possible absence, settles essential dependence of an actual population (given the actual conditional and the dependence bridge), so warrant for the rival waits on warrant for that negative dependence claim. The schema certifies the entailment only, not the epistemic claim."
+
+[[relation]]
+id = "Strict-requirement mirror tests the possibility premise"
+subject_kind = "result"
+subject_id = "Strict-requirement mirror of the two possibility premises"
+predicate = "tests"
+object_kind = "statement"
+object_id = "2f681b7b-e81c-4e5c-8431-74426ac20f7f"
+note = "With the route's own frame premises (Euclidean access at w, the boxed conditional) the possibility premise entails strict requirement of a concrete GOD_4 by every population, while its rival entails the negation for any population holding at w. This is the formal basis of the recorded parity reply to Collin's symmetry breaker; it shows the commitment, not that either side lacks warrant."
+
+[[relation]]
+id = "Reverse ontological symmetry controls test the possibility premise"
+subject_kind = "result"
+subject_id = "Reverse ontological symmetry controls"
+predicate = "tests"
+object_kind = "statement"
+object_id = "2f681b7b-e81c-4e5c-8431-74426ac20f7f"
+note = "Omission model nobody: Euclidean access and the boxed conditional hold, possible existence fails, and strict requirement fails. Model fixedOne: the possibility premise with its frame premises holds while essential dependence holds under one primitive reading and fails under another."
+
+[[relation]]
+id = "Reverse ontological symmetry controls test the boxed conditional"
+subject_kind = "result"
+subject_id = "Reverse ontological symmetry controls"
+predicate = "tests"
+object_kind = "statement"
+object_id = "b1b17cef-ea68-4dd1-8b3e-9e28c029d289"
+note = "Omission model onlyHere: Euclidean access and possible existence hold, the boxed conditional fails, and strict requirement of a concrete GOD_4 by the population true everywhere fails."
+
+[[relation]]
+id = "Reverse ontological symmetry controls test Euclidean access"
+subject_kind = "result"
+subject_id = "Reverse ontological symmetry controls"
+predicate = "tests"
+object_kind = "statement"
+object_id = "1b1462e6-c285-448c-87e2-3053bc05a341"
+note = "Omission model ascendingLate: the boxed conditional and possible existence hold at false, Euclidean access at false fails (true does not access false), and strict requirement fails at false."

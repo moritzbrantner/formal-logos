@@ -1,0 +1,20 @@
+{
+  "id": "0d093024-8f06-478d-83b5-52659f530213",
+  "label": "Reverse ontological symmetry controls",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "d17fb8a4-6d95-4484-83af-87c3c267edaf",
+  "inference_ids": [
+    "d9dd5330-41e6-4773-8ed8-42f0772f050b"
+  ],
+  "meaning": "Premise-free finite models over boolSignature at standpoint false. nobody satisfies every premise of Collin's step and of the reverse half with both conclusions. onlyHere omits the standpoint conditional of Collin's step (ESSENTIAL_DEPENDENCE_ON_GOD_1 holds); nobody with dependsAlways omits the bridge, and with an empty population omits P at w (ESSENTIAL_DEPENDENCE_ON_GOD_1 holds). onlyHere with population onlyFalse omits the standpoint conditional of the reverse half and toTrueNobody omits reflexivity (STRICT_GOD_REQUIREMENT_1 holds). onlyHere omits the boxed conditional, nobody OA1 and ascendingLate Euclidean access of the forward half (STRICT_GOD_REQUIREMENT_1 fails). fixedOne satisfies the whole forward bundle with reflexivity, STRICT_GOD_REQUIREMENT_1 and the bridge under dependsAlways and dependsNever, so the forward bundle settles ESSENTIAL_DEPENDENCE_ON_GOD_1 neither way. Models witness only their formal interpretation.",
+  "definition_ids": [
+    "25aa07cb-bf7c-4ec9-a79a-28008092da58",
+    "31329b55-6c53-4a74-984c-1456b5a62cf7",
+    "337b660c-ffd3-4316-af08-424ca641d6c9",
+    "3becbd9d-c231-4883-a91a-a2b819a5848c",
+    "57a59849-0854-494d-b3ef-34942dd11812",
+    "81cc6cbc-f470-4977-8762-a10874d0489a",
+    "a09a6897-aec8-45f2-8cfe-5ae7bab3b8d4",
+    "b7e84ad6-3c77-44dd-b5c0-61f3aa7073c0"
+  ]
+}

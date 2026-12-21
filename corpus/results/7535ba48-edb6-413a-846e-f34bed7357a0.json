@@ -1,0 +1,11 @@
+{
+  "id": "7535ba48-edb6-413a-846e-f34bed7357a0",
+  "label": "Reverse ontological symmetry controls",
+  "argument_id": "0d093024-8f06-478d-83b5-52659f530213",
+  "challenge_module": "TruthCore.Results.Modal.ReverseOntologicalSymmetry.Challenge",
+  "solution_module": "TruthCore.Results.Modal.ReverseOntologicalSymmetry.Solution",
+  "theorem": "TruthCore.Results.Modal.ReverseOntologicalSymmetry.controls",
+  "comparator_config": "results/7535ba48-edb6-413a-846e-f34bed7357a0/comparator.json",
+  "status": "solution-present",
+  "description": "Omission controls for every premise of Collin's step and of both halves of the STRICT_GOD_REQUIREMENT_1 schema, nonvacuity models, and a pair of models in which the OA1 bundle holds while ESSENTIAL_DEPENDENCE_ON_GOD_1 holds under one primitive reading and fails under another."
+}

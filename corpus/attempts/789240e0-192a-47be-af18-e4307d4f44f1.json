@@ -1,0 +1,30 @@
+{
+  "id": "789240e0-192a-47be-af18-e4307d4f44f1",
+  "label": "Issue #437 test 5: Collin's reverse ontological argument and his proposed asymmetry",
+  "date": "2026-12-21",
+  "statement_ids": [
+    "2f681b7b-e81c-4e5c-8431-74426ac20f7f",
+    "ec33b74e-2c74-4d0c-86ed-f0c15242507f",
+    "cb36d71c-c842-4d85-9ed4-56f5e3cbbeda",
+    "0a322516-e2db-4f6d-b916-105a6297483c",
+    "0701bfcf-5ee8-4bb8-9286-bd4b3a2fde54"
+  ],
+  "kind": "reading",
+  "outcome": "succeeded",
+  "summary": "Pinned and read Collin, The reverse ontological argument (Analysis 82(3), 2022, pp.410–416), from the author archive (passage 9b2ecaeb, open access, Wayback copy byte-identical). Reading: §1 gives OA1 and ROA1 and their S5 derivations, which the #632 matrix already covers (positive and negative results); footnote 3 notes that the boxed conditional can replace transitivity, as NecessaryIf does. §2 gives the test from Kripke's examples of origin: coherent descriptions on both sides plus no a posteriori warrant leave a modal claim without entitlement, and warrant then passes only from the claim it entails back to the modal claim. §3 is the asymmetry claim: ROA1 entails that the things of our empirical description do not stand in ESSENTIAL_DEPENDENCE_ON_GOD_1 (his `NED`), that claim fails the test, so prima facie entitlement to ROA1 meets an undercutting defeater, while OA1 waits on neither `NED` nor its negation. Collin limits the result to prima facie entitlement and leaves open other defeaters for ROA1 (p.415); footnote 8 grants that the defeater strictly concerns a GOD_4 from itself known independently of experience. Formal work (ReverseOntologicalSymmetry, on the case instance of the modal route): Collin's step holds as a schema from the standpoint conditional, P holding at w and a local bridge from ESSENTIAL_DEPENDENCE_ON_GOD_1 to `GodConcreteExists` at w, with no reflexivity, Euclidean access or boxed conditional; the relation itself is a primitive. The strict-requirement schema shows that OA1 with Euclidean access and the boxed conditional gives STRICT_GOD_REQUIREMENT_1 of every world proposition, and ROA1 with the standpoint conditional, reflexivity and P at w gives its failure. The controls give an omission model for each premise and a pair of models in which the OA1 bundle holds while ESSENTIAL_DEPENDENCE_ON_GOD_1 holds under one reading and fails under the other, the formal part of Collin's claim that OA1 leaves `NED` open. Strongest opposing reply recorded (0701bfcf, analyst formulation, attribution deferred): Collin's test, applied without restriction, also meets OA1, because OA1 settles STRICT_GOD_REQUIREMENT_1 for the same things and that claim fails the test by Collin's own coherent descriptions; the asymmetry then needs an extra premise restricting the test to claims like ESSENTIAL_DEPENDENCE_ON_GOD_1. Assessment: Collin's asymmetry claim is a separate epistemic premise (0a322516), not a consequence of the modal matrix; it gives the possibility premise 2f681b7b only defeasible support and only against the parity objection from ROA1. Its asymmetry rests on the gap between ESSENTIAL_DEPENDENCE_ON_GOD_1 and STRICT_GOD_REQUIREMENT_1, which the controls show is real in the formal models but which Collin's test is not shown to respect. Both OA1 and ROA1 stay open premises; no premise is discharged and the frontier of the root is unchanged. Next test: state Collin's warrant transmission principle formally, with the class of entailed claims it applies to as a parameter, and check whether any class that covers `NED` but not STRICT_GOD_REQUIREMENT_1 has an independent reason behind it; then search for a published reply to Collin that takes this line or another.",
+  "evidence": [
+    "55323511-c688-458a-8e70-9b3dceb002b1",
+    "a7258acc-52df-4cb6-863e-733849a3c9b7",
+    "7535ba48-edb6-413a-846e-f34bed7357a0",
+    "7fdfd0fe-03a3-4c5b-8ee9-69cd3bad7a12",
+    "677da7ee-08bc-4883-a440-942aed88a3a5"
+  ],
+  "workers": [
+    {
+      "role": "author",
+      "provider": "claude",
+      "model": "claude-opus-5-5",
+      "date": "2026-12-21"
+    }
+  ]
+}

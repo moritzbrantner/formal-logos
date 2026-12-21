@@ -1,0 +1,11 @@
+{
+  "id": "0701bfcf-5ee8-4bb8-9286-bd4b3a2fde54",
+  "label": "Parity reply: possible God existence entails a strict requirement no coherence test settles",
+  "paraphrase": "Analyst formulation, attribution deferred. Applied without restriction, the test Collin uses against ROA1 also undercuts coherence-based entitlement to OA1. With the frame premises of the modal route (Euclidean access and the boxed conditional), OA1 entails STRICT_GOD_REQUIREMENT_1 of every world proposition, including the one saying that the things of our empirical description are there (`StrictRequirementMirror`, forward half). That requirement has coherent descriptions on both sides by Collin's own examples (a world of only those things, an empty world, a world where they stand in ESSENTIAL_DEPENDENCE_ON_GOD_1), and our empirical description gives it no a posteriori warrant. So the asymmetry holds only if the test is restricted to claims like ESSENTIAL_DEPENDENCE_ON_GOD_1 and not applied to modal claims like STRICT_GOD_REQUIREMENT_1; that restriction is an extra premise Collin does not state or defend, and the reverse half of the schema shows that ROA1 settles the same requirement from the other side.",
+  "definition_ids": [
+    "337b660c-ffd3-4316-af08-424ca641d6c9",
+    "81cc6cbc-f470-4977-8762-a10874d0489a",
+    "31329b55-6c53-4a74-984c-1456b5a62cf7",
+    "25aa07cb-bf7c-4ec9-a79a-28008092da58"
+  ]
+}

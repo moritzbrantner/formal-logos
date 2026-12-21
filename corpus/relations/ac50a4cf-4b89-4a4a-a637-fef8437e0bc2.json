@@ -1,0 +1,10 @@
+{
+  "id": "ac50a4cf-4b89-4a4a-a637-fef8437e0bc2",
+  "label": "Collin's symmetry breaker supports the possibility premise against its reverse",
+  "subject_kind": "claim",
+  "subject_id": "677da7ee-08bc-4883-a440-942aed88a3a5",
+  "predicate": "supports",
+  "object_kind": "statement",
+  "object_id": "2f681b7b-e81c-4e5c-8431-74426ac20f7f",
+  "note": "Partial, defeasible support. Collin offers no positive argument for possible existence; he argues that the parity objection from the reverse premise does not cancel its prima facie warrant, because that reverse premise meets an undercutting defeater via NED and possible existence meets none. The formal step it relies on is the schema ec33b74e (result 55323511); the epistemic premises (the coherence test, the absence of a posteriori warrant for NED, and the claim that possible existence entails nothing in NED's position) are not formalized. The parity reply 0701bfcf attacks the last of these. Formal possibility here is accessibility in the case profile's frame, while Collin's is objective metaphysical possibility; the support transfers only on that reading. It closes nothing."
+}

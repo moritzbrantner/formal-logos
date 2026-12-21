@@ -1,0 +1,10 @@
+{
+  "id": "4183de82-b5ba-486a-9d3c-5a253eecb773",
+  "label": "Reverse ontological symmetry controls test the possibility premise",
+  "subject_kind": "result",
+  "subject_id": "7535ba48-edb6-413a-846e-f34bed7357a0",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "2f681b7b-e81c-4e5c-8431-74426ac20f7f",
+  "note": "Omission model nobody: Euclidean access and the boxed conditional hold, possible existence fails, and strict requirement fails. Model fixedOne: the possibility premise with its frame premises holds while essential dependence holds under one primitive reading and fails under another."
+}

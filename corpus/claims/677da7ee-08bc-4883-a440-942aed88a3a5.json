@@ -1,0 +1,15 @@
+{
+  "id": "677da7ee-08bc-4883-a440-942aed88a3a5",
+  "label": "Collin: an undercutting defeater meets possible absence of a perfect being, not possible existence",
+  "statement_id": "0a322516-e2db-4f6d-b916-105a6297483c",
+  "source_id": "91b3e210-cef9-431e-8aa7-06284a058550",
+  "locator": "pp.410–416 §3, pp.413–415 (NED; 'Entitlement to ROA1 depends then on prior entitlement to NED, and this is entitlement we do not have', p.414; 'Entitlement to OA1 is compatible with agnosticism about NED', p.415; 'there is an undercutting defeater for taking any accessible world without a perfect Being to be objectively possible, but no similar undercutting defeater for taking any accessible world with a perfect Being to be objectively possible', p.415; ultima facie entitlement left open, p.415)",
+  "interpretation": "Collin's asymmetry claim, as his own conclusion states it: a prima facie undercutting defeater against coherence-based entitlement to ROA1, with none of that kind against OA1. Its support is the model of §2, taken from Kripke's examples of origin (coherent descriptions on both sides plus no a posteriori warrant leave a modal claim without entitlement, pp.412–413), applied to the failure of ESSENTIAL_DEPENDENCE_ON_GOD_1 (pp.413–414). The claim concerns prima facie entitlement only: Collin leaves open whether other defeaters count for ROA1 and so whether OA1 has entitlement all things considered (p.415). His footnote 8 grants that the defeater strictly concerns a GOD_4 that is from itself independently of experience, which carries over to a PERFECT_2 GOD_4 only if such a GOD_4 could be PERFECT_2. Collin speaks of objective modal status; its formal counterpart in the corpus is accessibility in the case profile's frame, which states no epistemic claim.",
+  "attribution": "The passage states that there is an undercutting defeater for prima facie entitlement to ROA1, through the failure of ESSENTIAL_DEPENDENCE_ON_GOD_1, and no defeater of that kind for prima facie entitlement to OA1, which is the premise.",
+  "status": "formalized",
+  "definition_ids": [
+    "337b660c-ffd3-4316-af08-424ca641d6c9",
+    "81cc6cbc-f470-4977-8762-a10874d0489a",
+    "25aa07cb-bf7c-4ec9-a79a-28008092da58"
+  ]
+}
