@@ -993,14 +993,35 @@ support walk expands every premise that has no `down_depth` yet, whichever
 walk admitted it: a `dependent` it reaches keeps its role (the first walk to
 admit a statement names it) and carries both `up_depth` and `down_depth`. Every cut leaves
 a `truncated` entry (`side`, `reason` `depth` or `budget`, `omitted_arguments`)
-and a `… truncated` text line.
+and a `… truncated` text line; a `strengthens` relation whose missing end the
+budget does not admit leaves a `strength` entry (reason `budget`, its relation
+IDs) and a `… strength relation(s) … not shown` line. Each entry is a cursor:
+`omitted_ids` lists the omitted arguments (or relations) in walk order, and
+`resume` is the explicit command continuing the cut branch, the view
+re-rooted at that statement on that side with the same limits (statuses there
+come from that statement's own frontier report). A larger `--budget`, `--down`
+or `--up` is the other explicit way to search further.
 
-JSON (`schema_version` 2, with `input_identity`): `root`, `case_root`,
+`completeness.status` is `cutoff` when any limit cut the walk, else
+`unresolved` when a premise, conclusion or inference ID in view has no record
+(`completeness.unresolved`), else `complete`. `complete` only says the walk
+showed every registered record it reaches; no status is a refutation, a Lean
+proof, a closure of root premises or evidence that no further support exists
+(`completeness.scope`). `work` holds deterministic counters of what the walk
+did (#1118): expansions per side, arguments examined, node materializations
+and node-cache hits, edges emitted and repeated edge requests, `strengthens`
+relations examined, and frontier-report entries indexed. The report's
+statement lists are indexed once per view and the `strengthens` relations
+through the shared index, so unrelated records add no per-node work; the
+counters describe one run and are no complexity guarantee. The text ends with
+the status and a `work:` line.
+
+JSON (`schema_version` 3, with `input_identity`): `root`, `case_root`,
 `options`, `statements` (status, depth, closed reason, established,
 `reaches_tree_root`, role, depths, definitions, senses), `arguments` (premises,
 steps, results with theorem, Solution module and transcription kind, the root
 route entry), `edges`, `definitions`, `disambiguations`, `truncated`,
-`node_count`. Each edge has a `kind` (`supports`: argument → conclusion,
+`node_count`, `completeness`, `work`. Each edge has a `kind` (`supports`: argument → conclusion,
 `uses`: argument → premise, `strengthens`: strong → weak statement, and the
 derived kinds below), `extra_premises`, `verified`, `derivation`, `cycle` and
 `inversion` (`null` for record edges).
