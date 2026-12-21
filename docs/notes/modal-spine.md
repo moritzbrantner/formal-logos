@@ -254,19 +254,23 @@ Two first-version premises were dropped, each for a substantive objection:
 - *Empty moment versus empty history* (#436; spec
   `specs/empty-moment-empty-history.toml`, result `5e0c3715`, attempt
   [`a998b173`](../../corpus/attempts/a998b173-c768-49ac-8e90-cf0acd1d5097.json)).
-  A2 is checked equivalent to "no populated moment has a concrete-empty moment
-  before it in its history", so A2 with present activity gives only that this
-  history did not pass from an empty moment to the present one. A2 is
-  independent of the possibility of an empty complete history in both
-  directions (`initialState`, `emptyStartEverywhere`), and changing only the
-  accessibility relation changes which empty histories are possible without
-  changing A2: accessibility is not a temporal transition. If a non-concrete
-  item present at an empty moment may ground a later concrete beginning, A2ab
-  minus its concreteness clause and A2c hold while A2 fails (`exogenous`), so
-  the concreteness of A2ab's ground carries the route. Unlike the finite-past
-  horn of #372, which starts from a first time with no earlier moment, A2 is
-  silent about a first state; no empty moment is identified with non-being
-  before a first time.
+  A2 is checked equivalent to its populated-moment version, "no populated moment has a
+  concrete-empty moment before it in its history". Applied to the present
+  moment, A2 gives that this history did not pass from an empty moment to the
+  present one, by an endogenous transition or otherwise; A2 also constrains
+  later moments and every other history, which Arrival A uses with A3. A2 and
+  the possibility of an empty complete history are independent: all four
+  combinations occur (`initialState`, `initialStateDisjoint`,
+  `emptyStartEverywhere`, `exNihilo`). A2 never mentions the frame, so by
+  definition it treats accessibility as no temporal transition;
+  `initialStateDisjoint` illustrates this. If a non-concrete item present at an
+  empty moment may ground a later concrete beginning, A2ab minus its
+  concreteness clause and A2c hold while A2 fails (`exogenous`), so that clause
+  is one of those the grounding route needs, beside the presence clause and
+  A2c. A2 does not entail A2ab (`rooted` without grounds). Unlike the
+  finite-past horn of #372, which starts from a first time with no earlier
+  moment, A2 is silent about a first state; no empty moment is identified with
+  nothing at all before a first time.
 
 A3 is itself derived (`ContingentComingToBe.possibleContingentFreePast`,
 spec `specs/modal-spine-coming-to-be.toml`) from one open possibility premise:

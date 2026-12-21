@@ -6,5 +6,5 @@
   "predicate": "tests",
   "object_kind": "statement",
   "object_id": "395cb0f6-0352-47b1-8996-918468cc716a",
-  "note": "Part 1: A2 holds exactly when every populated moment has no concrete-empty moment strictly before it. Part 3: A2 holds while a concrete-empty complete history is accessible from the populated world and the populated world from it. Part 5: no concrete-empty complete history is accessible from any world while A2 fails."
+  "note": "Part 1: A2 holds exactly when every populated moment has no concrete-empty moment strictly before it. Part 3: A2 holds while a concrete-empty complete history is accessible from the populated world and the populated world from it. Part 5: no concrete-empty complete history is accessible from any world while A2 fails. Part 7: one is accessible while A2 fails. Part 8: A2 holds while A2ab fails."
 }

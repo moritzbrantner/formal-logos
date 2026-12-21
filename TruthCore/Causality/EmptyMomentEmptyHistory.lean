@@ -22,23 +22,32 @@ things that A2 could be taken to be about:
   present at any time of the history;
 * the **possibility of an empty complete history** (`PossiblyConcreteEmptyHistory`):
   some history accessible from the selected world is wholly concrete-empty.
-  Accessibility is the frame's modal relation, not a passage of time or a
-  causal transition: no moment of one history comes after a moment of another.
+  Accessibility is the frame's modal relation. A2 compares moments only within
+  one history and never mentions the frame, so by its definition it treats
+  accessibility as no passage of time or causal transition (the stipulated
+  separation of worlds and histories); `Control.initialStateDisjoint`
+  illustrates this.
 
-**What A2 says about activity.** A2 is equivalent to: every moment at which
-something concrete is present (`PopulatedAt`) has no concrete-empty moment
-strictly before it in the same history (`NoEmptyMomentBefore`). So A2 together
-with present activity yields exactly that this history did not pass from a
-concrete-empty moment to its populated one; the checked controls show it does
-not exclude a possible empty complete history and, alone, yields no necessary
-concrete being (`InertEmptiness.Control.initialState`).
+**What A2 says about activity.** A2 is equivalent to its populated-moment version: for
+every history and every moment at which something concrete is present
+(`PopulatedAt`), no moment strictly before it in that history is
+concrete-empty (`NoEmptyMomentBefore`). Applied to the present moment of one
+history, A2 gives that this history did not pass from a concrete-empty moment
+to the present one. A2 says more than that one instance: it also constrains
+later moments and every other history, which Arrival A uses together with A3.
+The checked controls show A2 is independent of a possible empty complete
+history and, without A3, yields no necessary concrete being
+(`InertEmptiness.Control.initialState`).
 
-**Abstract items at an empty moment.** `ConcreteEmptyAt` lets non-concrete
-items (a law, a proposition, a number) be present at a concrete-empty moment.
-If such an item may count as the ground of a later concrete beginning
-(`BeginningsHaveLastingGroundOfAnyKind`), the grounding route to A2 fails: the
-concreteness of the ground in `GroundedBeginnings.BeginningsHaveLastingGround`
-(statement `71df1177`) is needed, not decoration.
+**Non-concrete items at an empty moment.** `ConcreteEmptyAt` lets non-concrete
+items be present at a concrete-empty moment. If such an item may count as the
+ground of a later concrete beginning (`BeginningsHaveLastingGroundOfAnyKind`),
+the grounding route to A2 fails: the concreteness of the ground in
+`GroundedBeginnings.BeginningsHaveLastingGround` (statement `71df1177`) is one
+of the clauses the route needs, beside the presence clause and well-founded
+grounding. Under the inclusive reading of `IsAt`, a source of a beginning
+after a concrete-empty moment that is present at that moment can only be
+non-concrete.
 
 `ConcreteEmptyHistory` is the special case of `EmptyTruthmaker.Empty` for the
 presence predicate "concrete and present at some time of the history", and
@@ -91,9 +100,9 @@ def BeginningsHaveLastingGroundOfAnyKind {W B T : Type} [Preorder T]
 
 namespace Control
 
-open TruthCore.Causality.InertEmptiness.Control (universal all initialState)
+open TruthCore.Causality.InertEmptiness.Control (universal all initialState exNihilo rooted)
 open TruthCore.Causality.GroundedBeginnings
-open TruthCore.Causality.GroundedBeginnings.Control (falseGroundsTrue)
+open TruthCore.Causality.GroundedBeginnings.Control (falseGroundsTrue noGrounds)
 
 /-- Only individual `true` is concrete; individual `false` is a non-concrete
 item (read as a law or proposition). -/
@@ -144,7 +153,14 @@ emptiness fails.
 (6) `exogenous` with `false` grounding `true`: lasting grounds of any kind and
 post-absence well-founded grounding hold, lasting concrete grounds fail, time 0
 of world `true` is concrete-empty while the non-concrete `false` is present
-there, presence-to-existence holds and inert emptiness fails. -/
+there, presence-to-existence holds and inert emptiness fails. Post-absence
+well-founded grounding holds here because the grounding relation restricted to
+concrete things relates nothing.
+(7) `exNihilo`: an empty complete history is accessible from world `true`, and
+inert emptiness fails. With (3), (4) at world `true` and (5), all four
+combinations of inert emptiness and an accessible empty complete history occur.
+(8) `rooted` without grounds: inert emptiness holds and lasting concrete
+grounds fail, so inert emptiness does not entail the lasting-ground premise. -/
 def Certificate : Prop :=
   (∀ {W B T : Type} [Preorder T] (h : History W B T) (Concrete : B → Prop),
     EmptinessStaysEmpty h Concrete ↔
@@ -176,7 +192,9 @@ def Certificate : Prop :=
     ¬ BeginningsHaveLastingGround exogenous concreteTrue falseGroundsTrue ∧
     (ConcreteEmptyAt exogenous concreteTrue true 0 ∧ exogenous.IsAt true false 0) ∧
     CountTemporalNecessity.HistoryPresenceActual exogenous ∧
-    ¬ EmptinessStaysEmpty exogenous concreteTrue)
+    ¬ EmptinessStaysEmpty exogenous concreteTrue) ∧
+  (PossiblyConcreteEmptyHistory exNihilo all true ∧ ¬ EmptinessStaysEmpty exNihilo all) ∧
+  (EmptinessStaysEmpty rooted all ∧ ¬ BeginningsHaveLastingGround rooted all noGrounds)
 
 end Control
 

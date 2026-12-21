@@ -10,20 +10,21 @@ namespace TruthCore.Results.Causality.EmptyMomentEmptyHistory
 open TruthCore.Causality.EmptyMomentEmptyHistory
 open TruthCore.Causality.EmptyMomentEmptyHistory.Control
 open TruthCore.Causality.InertEmptiness (EmptinessStaysEmpty ConcreteEmptyAt)
-open TruthCore.Causality.InertEmptiness.Control (universal all initialState)
+open TruthCore.Causality.InertEmptiness.Control (universal all initialState exNihilo rooted)
 open TruthCore.Causality.GroundedBeginnings (BeginningsHaveLastingGround PostAbsenceGroundingWellFounded)
-open TruthCore.Causality.GroundedBeginnings.Control (falseGroundsTrue)
+open TruthCore.Causality.GroundedBeginnings.Control (falseGroundsTrue noGrounds)
 
 /-- Scope of inert emptiness: the equivalence with "no concrete-empty moment
 before a populated one", the reuse of `EmptyTruthmaker`'s empty and
-possibly-empty predicates, and four finite controls. Facts about
+possibly-empty predicates, and finite controls. Facts about
 `initialState` already checked in `InertEmptiness.controls` and
 `GroundedBeginnings.controls` are reused. -/
 theorem controls : TruthCore.Causality.EmptyMomentEmptyHistory.Control.Certificate := by
   have hIE := TruthCore.Results.Causality.InertEmptiness.controls
   have hGB := TruthCore.Results.Causality.GroundedBeginnings.controls
   refine ⟨?_, ?_, ⟨hIE.2.2.1.2.1, hIE.2.2.1.1, ?_, ?_, ?_, trivial, ?_⟩,
-    ⟨?_, ?_, ?_, ?_⟩, ⟨?_, ?_, ?_⟩, ⟨?_, ?_, ?_, ⟨?_, ?_⟩, ?_, ?_⟩⟩
+    ⟨?_, ?_, ?_, ?_⟩, ⟨?_, ?_, ?_⟩, ⟨?_, ?_, ?_, ⟨?_, ?_⟩, ?_, ?_⟩,
+    ⟨?_, hIE.2.1.2.2.2.1⟩, ⟨hGB.2.2.2.2.1.1, ?_⟩⟩
   -- (1) inert emptiness is "no empty moment before a populated one"
   · intro W B T _ h Concrete
     constructor
@@ -104,5 +105,17 @@ theorem controls : TruthCore.Causality.EmptyMomentEmptyHistory.Control.Certifica
     rcases hp.2 with h1 | h1
     · exact Bool.noConfusion h1
     · exact absurd h1 (by decide)
+  -- (7) exNihilo: an empty complete history is accessible from `true`
+  · refine ⟨false, trivial, fun t x _ hx => ?_⟩
+    exact Bool.noConfusion hx.1
+  -- (8) rooted without grounds: inert emptiness without lasting concrete grounds
+  · intro hLasting
+    obtain ⟨_, _, hg, _⟩ := hLasting true true 0 1 trivial Nat.zero_lt_one
+      (fun hp => by
+        rcases hp with h1 | ⟨_, h1⟩
+        · exact Bool.noConfusion h1
+        · exact absurd h1 (by decide))
+      (Or.inr ⟨rfl, rfl⟩)
+    exact hg
 
 end TruthCore.Results.Causality.EmptyMomentEmptyHistory
