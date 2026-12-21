@@ -1,0 +1,12 @@
+{
+ "id": "7f5746c9-f26b-4f34-8577-0413c7f6206a",
+ "label": "Populated moment of a history",
+ "term": "populated moment",
+ "definition": "PopulatedAt h Concrete v t holds when some individual satisfying the supplied Concrete predicate is present (`History.IsAt`) at time t of history v: the negation of a concrete-empty moment (1345e373). NoEmptyMomentBefore h Concrete v t, built from it, holds when no moment strictly before t in v is concrete-empty; moments incomparable with t are unconstrained.",
+ "basis": "stipulative",
+ "lean_declaration": "TruthCore.Causality.EmptyMomentEmptyHistory.PopulatedAt",
+ "note": "Analyst formulation for #436; attribution deferred. Used to state A2 (395cb0f6) in its populated-moment version: A2 holds exactly when every populated moment has no concrete-empty moment strictly before it (`EmptyMomentEmptyHistory.Control.Certificate`, part 1). `IsAt` is read as in A2 (inclusive reading, attempt c94eed5b).",
+ "disambiguation_ids": [
+  "623ddbf6-9683-5361-bae4-e348a00ec680"
+ ]
+}

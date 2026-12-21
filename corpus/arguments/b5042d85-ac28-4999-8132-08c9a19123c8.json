@@ -1,0 +1,26 @@
+{
+  "id": "b5042d85-ac28-4999-8132-08c9a19123c8",
+  "label": "Empty moment versus empty history: scope of inert emptiness checked",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "1cc3babb-d661-4394-9254-0c08ffc1f387",
+  "inference_ids": [
+    "30a76c1b-1e45-4d53-8be5-0a22e37c2e0a"
+  ],
+  "meaning": "Issue #436, analyst formulation with attribution deferred; no premise is used and none is established. Part 1 shows A2 (395cb0f6) is equivalent to its populated-moment version: for every history and every populated moment, no moment strictly before it in that history is concrete-empty. Applied to the present moment of one history, A2 gives that this history did not pass from a concrete-empty moment to the present one, whether by a transition inside the history or otherwise. A2 says more than that one instance: it also constrains later moments and every other history, which Arrival A uses together with A3 (0cb07f05). Parts 3, 4, 5 and 7 separate an empty moment, an empty complete history and an empty complete history accessible from a world: all four cases of A2 holding or failing with an empty complete history accessible or not occur (part 3, part 4 at world `true`, part 5, part 7), so A2 and an accessible empty complete history are independent. A2 compares moments only within one history and never mentions the frame, so by definition it treats modal accessibility as no passage of time (6e811e85); part 4 illustrates this, since the same `IsAt` relation over a frame of two disjoint components makes a difference to which empty complete histories are accessible but none to whether A2 holds. Part 3 also shows that A2 with a populated present moment gives no concrete individual that is necessary in the sense of `NecessaryAt` without A3; the frame premises hold there. Part 6 is an omission test of the clause of A2ab (71df1177) that the ground is concrete: if a non-concrete item present at a concrete-empty moment may count as the ground of a later concrete beginning, the rest of A2ab and A2c (bf18a0d0) hold while A2 fails. So that clause is one of the clauses the grounding route needs, beside the clause that the ground is present at the absence or later and A2c; whether such an item, read as a law or proposition, is abstract in the adopted sense is not decided. Under the inclusive reading of `IsAt`, a source of a beginning after a concrete-empty moment that is present at that moment can only be non-concrete. Part 8 shows A2 does not entail A2ab: the grounding route is sufficient for A2, not necessary. The finite models witness only their own interpretations; they are not evidence that any premise is false. Comparison with the finite-past horn of #372 (`TertiaViaFinitePastHorn`): that horn starts from a first time at which temporal things began with time, with no earlier moment; A2 is silent about such a first state, and no concrete-empty moment is identified here with nothing at all before a first time.",
+  "definition_ids": [
+    "1345e373-a92a-43ab-a6d0-84d7f8f0338e",
+    "1f4f5228-45e8-4e5d-beda-e918c5808ec0",
+    "2a3d1736-0f63-4a15-859f-f9775a6301e2",
+    "4def9a83-f8e7-4675-84f8-532c7ef946f5",
+    "7f5746c9-f26b-4f34-8577-0413c7f6206a",
+    "9c097ca8-c5e0-4cdf-90e6-8f84058afd74",
+    "d487d4fb-82ae-5ec1-a669-8df201ea2bd7",
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
+    "6e811e85-b983-5988-b20a-f4f3ee83c50e",
+    "a602f759-091e-4ccb-aae8-d6a1d570c014",
+    "acea334a-be00-43f5-b279-2d3d596a4b69"
+  ],
+  "disambiguation_ids": [
+    "623ddbf6-9683-5361-bae4-e348a00ec680"
+  ]
+}

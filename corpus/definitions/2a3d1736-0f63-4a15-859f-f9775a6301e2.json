@@ -1,0 +1,12 @@
+{
+ "id": "2a3d1736-0f63-4a15-859f-f9775a6301e2",
+ "label": "Beginnings have a ground of any kind present at the absence or later",
+ "term": "lasting ground of any kind of a beginning",
+ "definition": "BeginningsHaveLastingGroundOfAnyKind h Concrete grounds holds when, in every history v, a concrete individual x that is not present at a moment s and is present at a strictly later moment t has some individual y, concrete or not, with grounds v y x that is present at s or at some moment strictly after s (in v). It is the lasting-ground principle 1f4f5228 with the clause that the ground is concrete dropped: a law, proposition or other non-concrete item present at an empty moment may serve as the ground.",
+ "basis": "stipulative",
+ "lean_declaration": "TruthCore.Causality.EmptyMomentEmptyHistory.BeginningsHaveLastingGroundOfAnyKind",
+ "note": "Analyst formulation for #436, used only in the controls; attribution deferred and no position on file is claimed to hold it. In `EmptyMomentEmptyHistory.Control.exogenous` it holds together with A2c (bf18a0d0) while the concrete lasting-ground principle A2ab (71df1177) and A2 (395cb0f6) fail (A2c holds there because no two concrete individuals are related by grounding): the clause that the ground is concrete is one of the clauses the grounding route needs to exclude a beginning after a concrete-empty moment. Whether a non-concrete item can be a ground of a concrete beginning is not decided here.",
+ "disambiguation_ids": [
+  "623ddbf6-9683-5361-bae4-e348a00ec680"
+ ]
+}

@@ -182,6 +182,7 @@ public import TruthCore.Results.Causality.DivineVeracityContent1410.Solution
 public import TruthCore.Results.Causality.DivineVeracitySelectedExistence1732.Solution
 public import TruthCore.Results.Causality.DoxasticVeracity.Solution
 public import TruthCore.Results.Causality.DurationMeasureCandidates.Solution
+public import TruthCore.Results.Causality.EmptyMomentEmptyHistory.Solution
 public import TruthCore.Results.Causality.EndSetting.Applications
 public import TruthCore.Results.Causality.EndSetting.Solution
 public import TruthCore.Results.Causality.EpisodeDecision.Solution

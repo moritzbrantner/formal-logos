@@ -1,0 +1,48 @@
+# Empty moment versus empty history (#436): what inert emptiness (A2, 395cb0f6)
+# says and does not say. Analyst formulation, attribution deferred. One checked
+# certificate, placed as a test of A2 and of the lasting-ground premise A2ab
+# (71df1177). No premise is established.
+
+[batch]
+vocab = "TruthCore.Causality.EmptyMomentEmptyHistory"
+results = "TruthCore.Results.Causality.EmptyMomentEmptyHistory"
+definitions = []
+disambiguations = ["DISAMB-CONCRETE-ABSTRACT-CRITERIA"]
+
+[[statement]]
+id = "Inert emptiness concerns empty moments, not empty histories: scope controls checked"
+label = "Inert emptiness concerns empty moments, not empty histories: scope controls checked"
+lean = "Control.Certificate"
+paraphrase = "Closed mathematical facts, analyst formulation for #436, attribution deferred. (1) For every history, Concrete predicate and preorder of times, inert emptiness (A2, 395cb0f6) holds exactly when every moment at which something concrete is present has no concrete-empty moment strictly before it in the same history. (2) A concrete-empty complete history, and the claim that one is accessible from a world, are the cases of `EmptyTruthmaker.Empty` and `EmptyTruthmaker.EmptyPossible` for the predicate 'concrete and present at some time of the history'. (3) On two mutually accessible worlds with natural-number times and one individual present at every time of world `true` and at no time of world `false` (`InertEmptiness.Control.initialState`): A2 and A1 (`HistoryPresenceActual`) hold, world `true` is populated at every time, world `false` is a concrete-empty complete history accessible from `true`, `true` is accessible from `false`, and no concrete individual is necessary at `true` in the sense of `NecessaryAt`. (4) The same `IsAt` relation over a frame in which each world accesses only itself: A2 holds, no concrete-empty complete history is accessible from `true`, and one is accessible from `false`. (5) Two mutually accessible worlds, one individual that `ExistsAt` both and is present at each from time 1 on: A1 holds and no concrete-empty complete history is accessible from either world, while A2 fails. (6) Two mutually accessible worlds; at world `true` a non-concrete individual is present at every time and a concrete one only at time 1, the former grounding the latter: the lasting-ground principle with grounds of any kind and A2c (bf18a0d0) hold, the concrete lasting-ground principle A2ab (71df1177) fails, time 0 of world `true` is concrete-empty while the non-concrete individual is present there, A1 holds and A2 fails; A2c holds there because no two concrete individuals are related by grounding. (7) On `InertEmptiness.Control.exNihilo` a concrete-empty complete history is accessible from world `true` and A2 fails. (8) On `InertEmptiness.Control.rooted` with no grounding links, A2 holds and A2ab fails. Parts 3 to 8 are facts about these finite interpretations only."
+definitions = ["38b92bb6-33ae-5817-85c6-b5a1afa63bd1", "6e811e85-b983-5988-b20a-f4f3ee83c50e","1345e373-a92a-43ab-a6d0-84d7f8f0338e", "acea334a-be00-43f5-b279-2d3d596a4b69", "a602f759-091e-4ccb-aae8-d6a1d570c014", "7f5746c9-f26b-4f34-8577-0413c7f6206a", "2a3d1736-0f63-4a15-859f-f9775a6301e2", "1f4f5228-45e8-4e5d-beda-e918c5808ec0", "Inert emptiness: a concrete-empty moment is followed only by concrete-empty moments", "Grounding among concrete things that come to be after a moment is well-founded", "DEF-COUNT-TEMPORAL-HISTORY-PRESENCE"]
+disambiguations = ["DISAMB-CONCRETE-ABSTRACT-CRITERIA", "DISAMB-CAUSAL-SERIES"]
+
+[[argument]]
+id = "Empty moment versus empty history: scope of inert emptiness checked"
+label = "Empty moment versus empty history: scope of inert emptiness checked"
+theorem = "controls"
+premises = []
+conclusion = "Inert emptiness concerns empty moments, not empty histories: scope controls checked"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Unfolding of the definitions for parts 1 and 2; explicit finite interpretations checked by case analysis for parts 3 to 8, reusing the initialState, exNihilo and rooted facts of InertEmptiness.controls and GroundedBeginnings.controls"
+meaning = "Issue #436, analyst formulation with attribution deferred; no premise is used and none is established. Part 1 shows A2 (395cb0f6) is equivalent to its populated-moment version: for every history and every populated moment, no moment strictly before it in that history is concrete-empty. Applied to the present moment of one history, A2 gives that this history did not pass from a concrete-empty moment to the present one, whether by a transition inside the history or otherwise. A2 says more than that one instance: it also constrains later moments and every other history, which Arrival A uses together with A3 (0cb07f05). Parts 3, 4, 5 and 7 separate an empty moment, an empty complete history and an empty complete history accessible from a world: all four cases of A2 holding or failing with an empty complete history accessible or not occur (part 3, part 4 at world `true`, part 5, part 7), so A2 and an accessible empty complete history are independent. A2 compares moments only within one history and never mentions the frame, so by definition it treats modal accessibility as no passage of time (6e811e85); part 4 illustrates this, since the same `IsAt` relation over a frame of two disjoint components makes a difference to which empty complete histories are accessible but none to whether A2 holds. Part 3 also shows that A2 with a populated present moment gives no concrete individual that is necessary in the sense of `NecessaryAt` without A3; the frame premises hold there. Part 6 is an omission test of the clause of A2ab (71df1177) that the ground is concrete: if a non-concrete item present at a concrete-empty moment may count as the ground of a later concrete beginning, the rest of A2ab and A2c (bf18a0d0) hold while A2 fails. So that clause is one of the clauses the grounding route needs, beside the clause that the ground is present at the absence or later and A2c; whether such an item, read as a law or proposition, is abstract in the adopted sense is not decided. Under the inclusive reading of `IsAt`, a source of a beginning after a concrete-empty moment that is present at that moment can only be non-concrete. Part 8 shows A2 does not entail A2ab: the grounding route is sufficient for A2, not necessary. The finite models witness only their own interpretations; they are not evidence that any premise is false. Comparison with the finite-past horn of #372 (`TertiaViaFinitePastHorn`): that horn starts from a first time at which temporal things began with time, with no earlier moment; A2 is silent about such a first state, and no concrete-empty moment is identified here with nothing at all before a first time."
+
+[[relation]]
+id = "Empty-moment scope controls test inert emptiness"
+label = "Empty-moment scope controls test inert emptiness"
+subject_kind = "result"
+subject_id = "Empty moment versus empty history: scope of inert emptiness checked"
+predicate = "tests"
+object_kind = "statement"
+object_id = "395cb0f6-0352-47b1-8996-918468cc716a"
+note = "Part 1: A2 holds exactly when every populated moment has no concrete-empty moment strictly before it. Part 3: A2 holds while a concrete-empty complete history is accessible from the populated world and the populated world from it. Part 5: no concrete-empty complete history is accessible from any world while A2 fails. Part 7: one is accessible while A2 fails. Part 8: A2 holds while A2ab fails."
+
+[[relation]]
+id = "Exogenous non-concrete ground control tests the lasting-ground premise"
+label = "A non-concrete ground control tests the lasting-ground premise"
+subject_kind = "result"
+subject_id = "Empty moment versus empty history: scope of inert emptiness checked"
+predicate = "tests"
+object_kind = "statement"
+object_id = "71df1177-b082-46e9-ab85-6815b3ed1650"
+note = "Omit the concreteness of the ground. At world `true` a non-concrete individual present at every time grounds a concrete one present only at time 1: A2c holds, because no two concrete individuals are related by grounding, and every beginning has a lasting ground of some kind, while time 0 is concrete-empty and time 1 is populated."
