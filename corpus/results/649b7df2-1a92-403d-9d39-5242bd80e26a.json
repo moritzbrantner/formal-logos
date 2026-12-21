@@ -7,5 +7,5 @@
   "theorem": "TruthCore.Results.Logic.DomainWeightedReliability.evolutionBridge",
   "comparator_config": "results/649b7df2-1a92-403d-9d39-5242bd80e26a/comparator.json",
   "status": "solution-present",
-  "description": "If low moral accuracy is likely only given N together with an evolutionary hypothesis E, it is likely given N with probability at least (1 − δ₁)·(1 − δ₂), so the conclusion holds with δ = 1 − (1 − δ₁)·(1 − δ₂). The bound uses only the cases where E holds; it exposes the further input that E is likely given N, which the low-accuracy premise given N and E does not supply."
+  "description": "If low moral accuracy is likely given N together with an evolutionary hypothesis E, it is likely given N with probability at least (1 − δ₁)·(1 − δ₂), so the conclusion holds with δ = 1 − (1 − δ₁)·(1 − δ₂). The bound uses only the cases where E holds; it exposes the further input that E is likely given N, which the low-accuracy premise given N and E does not supply."
 }

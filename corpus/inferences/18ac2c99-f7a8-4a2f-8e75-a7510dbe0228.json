@@ -1,13 +1,13 @@
 {
   "id": "18ac2c99-f7a8-4a2f-8e75-a7510dbe0228",
-  "label": "A threshold above the moral ceiling defeats general reliability (inference)",
+  "label": "A threshold above the moral ceiling rules out general reliability in the threshold sense (inference)",
   "input_statement_ids": [
     "e1054f88-4e6b-4234-a2a3-85b863fc1cd4",
     "82af67f8-719f-43e0-97df-9f703889a1dc"
   ],
   "output_statement_id": "3a5b538a-b8f8-4b00-a2fb-a669af135653",
   "rule": "Strict and weak order of the reals",
-  "meaning": "If overall accuracy is at most 1 − w·(1 − a) and the threshold τ exceeds that ceiling, overall accuracy is below τ, so cognition is not generally reliable in the threshold sense. Composed with the ceiling theorem: moral accuracy at most a defeats general reliability exactly when τ > 1 − w·(1 − a). The survivor model shows that with a small moral weight a threshold below the ceiling is met despite low moral accuracy.",
+  "meaning": "If overall accuracy is at most 1 − w·(1 − a) and the threshold τ exceeds that ceiling, overall accuracy is below τ, so cognition is not generally reliable in the threshold sense. Composed with the ceiling theorem and the converse result thresholdAtMostCeilingSurvives, and with other-domain accuracy bounded only by 1: moral accuracy at most a rules out general reliability for every such profile exactly when τ > 1 − w·(1 − a). If other-domain accuracy is also bounded below 1, low moral accuracy can rule it out at a lower threshold; that case is not stated here.",
   "assumption_statement_ids": [],
   "discharged_statement_ids": []
 }

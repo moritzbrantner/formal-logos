@@ -1,0 +1,16 @@
+{
+  "id": "6c3c869e-265c-4eab-8c00-b88fc044d2b8",
+  "label": "A threshold at most the moral ceiling is met at moral accuracy a and other accuracy 1",
+  "premise_statement_ids": [
+    "8f2bd5dd-2e87-4dc5-9022-a39228da124d"
+  ],
+  "conclusion_statement_id": "3105fda4-85bb-4dbb-a98b-36547e13d001",
+  "inference_ids": [
+    "ef44c26e-a655-45a2-a7c4-4e5aff3bd3c7"
+  ],
+  "meaning": "Converse of the threshold result: for every w and a, if τ is at most 1 − w·(1 − a), the profile with moral accuracy exactly a and other-domain accuracy 1 meets the threshold, so it is generally reliable in the threshold sense. The theorem instantiates the conclusion at aM = a and aO = 1 only; it says nothing about other profiles, about probabilities or about which τ is right.",
+  "definition_ids": [
+    "5baddc15-4954-43d1-ab39-a005f7521b42",
+    "d7b38ea2-9e4f-4f6c-990a-9fa3cff0b18d"
+  ]
+}

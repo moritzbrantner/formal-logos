@@ -11,8 +11,9 @@
   "inference_ids": [
     "24586731-45e6-43e9-a3f1-1efc00f575c9"
   ],
-  "meaning": "On any measure over scenarios, with w and τ fixed and τ above the ceiling 1 − w·(1 − a), if moral accuracy is at most a with probability at least 1 − δ given N, then general reliability in the threshold sense has probability at most δ given N. It turns a likelihood of low moral accuracy into the low P(R | N) of the N half of 988873c7, under the open threshold premise; it gives no bound on P(R | T), no ratio of the two likelihoods and no conclusion about theism.",
+  "meaning": "On any measure over scenarios, with w and τ fixed and τ above the ceiling 1 − w·(1 − a), if moral accuracy is at most a with probability at least 1 − δ given N, then general reliability in the threshold sense has probability at most δ given N. It turns a likelihood of low moral accuracy into one threshold-sense reading of the N half of 988873c7, with no value of δ supplied, under the open threshold premise; it gives no bound on P(R | T), no ratio of the two likelihoods and no conclusion about theism.",
   "definition_ids": [
-    "5baddc15-4954-43d1-ab39-a005f7521b42"
+    "5baddc15-4954-43d1-ab39-a005f7521b42",
+    "d7b38ea2-9e4f-4f6c-990a-9fa3cff0b18d"
   ]
 }

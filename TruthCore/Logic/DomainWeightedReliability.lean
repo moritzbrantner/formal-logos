@@ -26,7 +26,15 @@ The domain weight `w`, the moral accuracy bound `a`, the threshold `τ` and the
 probability bounds `δ`, `δ₁`, `δ₂` are inputs. Their calibration is open: which
 weighting of questions defines general reliability, how large the moral share
 of that weighting is, and how likely low moral accuracy is on a hypothesis.
-The finite models are stipulated comparison values, not estimates.
+The finite models are stipulated comparison values, not estimates. Nothing in
+the theorems is specific to moral questions: the split into two domains is a
+parameter, and analyses of moral accuracy (#1585, #1586) enter only through the
+open values of `a` and the probability bounds.
+
+The averaging sense makes low accuracy on a lightly weighted domain compatible
+with general reliability. A rival, domain-wise sense (accuracy at least `τ` in
+each specified domain) is not encoded here; under it, moral accuracy below `τ`
+rules out general reliability for every positive `w`.
 -/
 
 @[expose] public section
@@ -41,7 +49,7 @@ def overallAccuracy (w aM aO : ℝ) : ℝ := w * aM + (1 - w) * aO
 /-- The moral domain weight is a proportion: `0 ≤ w ≤ 1`. -/
 def DomainWeightIsProportion (w : ℝ) : Prop := 0 ≤ w ∧ w ≤ 1
 
-/-- Other-domain accuracy is a share of true verdicts, so at most one. -/
+/-- Other-domain accuracy is a share of correct verdicts, so at most one. -/
 def OtherAccuracyAtMostOne (aO : ℝ) : Prop := aO ≤ 1
 
 /-- Accuracy on the specified moral questions is at most `a`. -/
@@ -61,6 +69,9 @@ def NotGenerallyReliable (τ w aM aO : ℝ) : Prop := ¬ GenerallyReliable τ w 
 /-- The reliability threshold exceeds the ceiling `1 - w * (1 - a)`. -/
 def ReliabilityThresholdAboveCeiling (τ w a : ℝ) : Prop := 1 - w * (1 - a) < τ
 
+/-- The reliability threshold is at most the ceiling `1 - w * (1 - a)`. -/
+def ReliabilityThresholdAtMostCeiling (τ w a : ℝ) : Prop := τ ≤ 1 - w * (1 - a)
+
 /-! ### The probabilistic form
 
 `μ` is a measure on scenarios, `N : Set Ω` a hypothesis (for #121, naturalism),
@@ -78,16 +89,18 @@ def LowMoralAccuracyLikelyGiven {Ω : Type} [MeasurableSpace Ω] (μ : Measure �
   MeasurableSet {ω | aM ω ≤ a} ∧ 1 - δ ≤ μ[{ω | aM ω ≤ a} | N]
 
 /-- Given `N`, general reliability in the threshold sense has probability at
-most `δ`. -/
+most `δ`. If `μ N` is `0` or `∞`, `μ[· | N]` is the zero measure and this holds
+for every `δ`; as a reading of a low probability given `N` it needs
+`0 < μ N < ∞`. -/
 def GeneralReliabilityUnlikelyGiven {Ω : Type} [MeasurableSpace Ω] (μ : Measure Ω)
     (N : Set Ω) (τ w : ℝ) (aM aO : Ω → ℝ) (δ : ℝ≥0∞) : Prop :=
   μ[{ω | GenerallyReliable τ w (aM ω) (aO ω)} | N] ≤ δ
 
 /-! ### The evolution bridge
 
-If low moral accuracy is made likely only by an evolutionary hypothesis `E`
-(likely given `N ∩ E`), it is likely given `N` only through the further input
-that `E` is likely given `N`. -/
+If low moral accuracy is likely given `N` only together with an evolutionary
+hypothesis `E` (likely given `N ∩ E`), the bound given `N` below uses the
+further input that `E` is likely given `N`. -/
 
 /-- `N` and `E` are measurable, `N` has finite mass, and given `N` the
 hypothesis `E` has probability at least `1 - δ₂`. -/

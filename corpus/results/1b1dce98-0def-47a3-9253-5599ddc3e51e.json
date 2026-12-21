@@ -1,0 +1,11 @@
+{
+  "id": "1b1dce98-0def-47a3-9253-5599ddc3e51e",
+  "label": "A threshold at most the moral ceiling is met at moral accuracy a and other accuracy 1",
+  "argument_id": "6c3c869e-265c-4eab-8c00-b88fc044d2b8",
+  "challenge_module": "TruthCore.Results.Logic.DomainWeightedReliability.Challenge",
+  "solution_module": "TruthCore.Results.Logic.DomainWeightedReliability.Solution",
+  "theorem": "TruthCore.Results.Logic.DomainWeightedReliability.thresholdAtMostCeilingSurvives",
+  "comparator_config": "results/1b1dce98-0def-47a3-9253-5599ddc3e51e/comparator.json",
+  "status": "solution-present",
+  "description": "Converse of the threshold result: for every w and a, if τ is at most 1 − w·(1 − a), the profile with moral accuracy exactly a and other-domain accuracy 1 meets the threshold, so it is generally reliable in the threshold sense. The theorem instantiates the conclusion at aM = a and aO = 1 only; it says nothing about other profiles, about probabilities or about which τ is right."
+}

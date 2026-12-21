@@ -6,8 +6,9 @@
   "inference_ids": [
     "0014651f-f888-406c-9757-ab74f8a425ec"
   ],
-  "meaning": "A nonvacuous survivor: low moral accuracy (1/5) with moral weight 1/20 leaves overall accuracy 24/25, attaining the ceiling and meeting a 9/10 threshold, so low moral accuracy does not by itself defeat general reliability in the threshold sense. An adverse control: the same accuracies with moral weight 1/2 give 3/5, below the threshold. Which weight and threshold are right is open.",
+  "meaning": "A nonvacuous survivor: low moral accuracy (1/5) with moral-domain weight 1/20 leaves overall accuracy 24/25, attaining the ceiling and meeting a 9/10 threshold, so low moral accuracy does not by itself rule out general reliability in the threshold sense. It is an omission model for the threshold premise 82af67f8 in the pointwise route, not a model of the probabilistic route. An adverse control: the same accuracies with moral-domain weight 1/2 give 3/5, below the threshold, an instance of the threshold result. The pair shows that the value of w decides between them. Survival holds only in the averaging sense of 5baddc15; in a sense requiring accuracy at least τ in each domain, moral accuracy 1/5 would rule out reliability at every w above 0. Which weight, sense and threshold are right is open.",
   "definition_ids": [
-    "5baddc15-4954-43d1-ab39-a005f7521b42"
+    "5baddc15-4954-43d1-ab39-a005f7521b42",
+    "d7b38ea2-9e4f-4f6c-990a-9fa3cff0b18d"
   ]
 }

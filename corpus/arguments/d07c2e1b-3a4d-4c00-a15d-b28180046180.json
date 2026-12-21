@@ -9,5 +9,8 @@
   "inference_ids": [
     "250808df-832c-442c-9cd7-ae82f5199c3e"
   ],
-  "meaning": "If low moral accuracy is likely only given N together with an evolutionary hypothesis E, it is likely given N with probability at least (1 − δ₁)·(1 − δ₂), so the conclusion holds with δ = 1 − (1 − δ₁)·(1 − δ₂). The bound uses only the cases where E holds; it exposes the further input that E is likely given N, which the low-accuracy premise given N and E does not supply."
+  "meaning": "If low moral accuracy is likely given N together with an evolutionary hypothesis E, it is likely given N with probability at least (1 − δ₁)·(1 − δ₂), so the conclusion holds with δ = 1 − (1 − δ₁)·(1 − δ₂). The bound uses only the cases where E holds; it exposes the further input that E is likely given N, which the low-accuracy premise given N and E does not supply.",
+  "definition_ids": [
+    "d7b38ea2-9e4f-4f6c-990a-9fa3cff0b18d"
+  ]
 }

@@ -17,11 +17,19 @@ theorem overallAccuracyCeiling (w aM aO a : ℝ) :
     OverallAccuracyAtMostMoralCeiling w aM aO a := by
   sorry
 
-/-- A threshold above the ceiling makes the faculties not generally reliable. -/
-theorem thresholdAboveCeilingDefeatsReliability (τ w aM aO a : ℝ) :
+/-- With overall accuracy at most the ceiling, a threshold above the ceiling is
+not met. -/
+theorem thresholdAboveCeilingExcludesReliability (τ w aM aO a : ℝ) :
     OverallAccuracyAtMostMoralCeiling w aM aO a →
     ReliabilityThresholdAboveCeiling τ w a →
     NotGenerallyReliable τ w aM aO := by
+  sorry
+
+/-- Converse: a threshold at most the ceiling is met by the profile with moral
+accuracy `a` and other-domain accuracy `1`. -/
+theorem thresholdAtMostCeilingSurvives (τ w a : ℝ) :
+    ReliabilityThresholdAtMostCeiling τ w a →
+    GenerallyReliable τ w a 1 := by
   sorry
 
 /-- Given `N`, low moral accuracy with probability at least `1 - δ` and a

@@ -1,9 +1,10 @@
 {
   "id": "0d8d4615-88ed-4578-a8f9-984160c262bf",
-  "label": "Survivor and adverse values of moral weight under low moral accuracy",
-  "paraphrase": "With moral accuracy 1/5, other-domain accuracy 1 and threshold 9/10: for moral weight 1/20 overall accuracy is 24/25, equal to the ceiling 1 − (1/20)·(1 − 1/5), and cognition is generally reliable in the threshold sense; for moral weight 1/2 overall accuracy is 3/5 and it is not. The values are stipulations, not estimates of accuracies or weights.",
+  "label": "Survivor and adverse values of moral-domain weight under low moral accuracy",
+  "paraphrase": "With moral accuracy 1/5, other-domain accuracy 1 and threshold 9/10: for moral-domain weight 1/20 overall accuracy is 24/25, equal to the ceiling 1 − (1/20)·(1 − 1/5), and cognition is generally reliable in the threshold sense; for moral-domain weight 1/2 overall accuracy is 3/5 and it is not. The values are stipulations, not estimates of accuracies or weights.",
   "lean_declaration": "TruthCore.Logic.DomainWeightedReliability.DomainWeightModels",
   "definition_ids": [
+    "d7b38ea2-9e4f-4f6c-990a-9fa3cff0b18d",
     "5baddc15-4954-43d1-ab39-a005f7521b42"
   ],
   "connection_plan": {

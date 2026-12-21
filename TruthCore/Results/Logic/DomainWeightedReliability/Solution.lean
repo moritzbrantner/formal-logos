@@ -24,8 +24,9 @@ theorem overallAccuracyCeiling (w aM aO a : ℝ) :
   have h2 : (1 - w) * aO ≤ (1 - w) * 1 := mul_le_mul_of_nonneg_left hO (by linarith)
   nlinarith
 
-/-- A threshold above the ceiling makes the faculties not generally reliable. -/
-theorem thresholdAboveCeilingDefeatsReliability (τ w aM aO a : ℝ) :
+/-- With overall accuracy at most the ceiling, a threshold above the ceiling is
+not met. -/
+theorem thresholdAboveCeilingExcludesReliability (τ w aM aO a : ℝ) :
     OverallAccuracyAtMostMoralCeiling w aM aO a →
     ReliabilityThresholdAboveCeiling τ w a →
     NotGenerallyReliable τ w aM aO := by
@@ -34,6 +35,22 @@ theorem thresholdAboveCeilingDefeatsReliability (τ w aM aO a : ℝ) :
   unfold ReliabilityThresholdAboveCeiling at hT
   unfold GenerallyReliable at hR
   linarith
+
+/-- The profile with moral accuracy `a` and other-domain accuracy `1` attains
+the ceiling. -/
+theorem ceilingAttained (w a : ℝ) : overallAccuracy w a 1 = 1 - w * (1 - a) := by
+  unfold overallAccuracy
+  ring
+
+/-- Converse: a threshold at most the ceiling is met by the profile with moral
+accuracy `a` and other-domain accuracy `1`. -/
+theorem thresholdAtMostCeilingSurvives (τ w a : ℝ) :
+    ReliabilityThresholdAtMostCeiling τ w a →
+    GenerallyReliable τ w a 1 := by
+  intro h
+  unfold GenerallyReliable
+  rw [ceilingAttained]
+  exact h
 
 /-- Given `N`, low moral accuracy with probability at least `1 - δ` and a
 threshold above the ceiling give general reliability probability at most `δ`. -/
@@ -49,7 +66,7 @@ theorem reliabilityUnlikelyGiven {Ω : Type} [MeasurableSpace Ω] (μ : Measure 
   set L : Set Ω := {ω | aM ω ≤ a} with hLdef
   have hsub : {ω | GenerallyReliable τ w (aM ω) (aO ω)} ⊆ Lᶜ := by
     intro ω hR hLω
-    exact thresholdAboveCeilingDefeatsReliability τ w (aM ω) (aO ω) a
+    exact thresholdAboveCeilingExcludesReliability τ w (aM ω) (aO ω) a
       (overallAccuracyCeiling w (aM ω) (aO ω) a hw (hO ω) hLω) hT hR
   calc μ[{ω | GenerallyReliable τ w (aM ω) (aO ω)} | N]
       ≤ μ[Lᶜ | N] := measure_mono hsub

@@ -10,5 +10,8 @@
   "inference_ids": [
     "196fbe26-5350-49f0-8a44-7dc1af933c94"
   ],
-  "meaning": "For real numbers, a moral weight w from 0 to 1, other-domain accuracy at most 1 and moral accuracy at most a give overall accuracy at most 1 − w·(1 − a). The ceiling is attained when aO = 1 and aM = a (DomainWeightModels). Analyst arithmetic; nothing is derived about the values of w or a."
+  "meaning": "For real numbers, a moral-domain weight w from 0 to 1, other-domain accuracy at most 1 and moral accuracy at most a give overall accuracy at most 1 − w·(1 − a). The profile aM = a, aO = 1 attains the ceiling for every w and a (used by the converse result thresholdAtMostCeilingSurvives). If other-domain accuracy is also bounded, aO ≤ b < 1, the ceiling falls to 1 − w·(1 − a) − (1 − w)·(1 − b), which this result does not state. Analyst arithmetic; nothing is derived about the values of w or a.",
+  "definition_ids": [
+    "d7b38ea2-9e4f-4f6c-990a-9fa3cff0b18d"
+  ]
 }

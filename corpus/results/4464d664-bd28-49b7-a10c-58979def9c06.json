@@ -7,5 +7,5 @@
   "theorem": "TruthCore.Results.Logic.DomainWeightedReliability.overallAccuracyCeiling",
   "comparator_config": "results/4464d664-bd28-49b7-a10c-58979def9c06/comparator.json",
   "status": "solution-present",
-  "description": "For real numbers, a moral weight w from 0 to 1, other-domain accuracy at most 1 and moral accuracy at most a give overall accuracy at most 1 − w·(1 − a). The ceiling is attained when aO = 1 and aM = a (DomainWeightModels). Analyst arithmetic; nothing is derived about the values of w or a."
+  "description": "For real numbers, a moral-domain weight w from 0 to 1, other-domain accuracy at most 1 and moral accuracy at most a give overall accuracy at most 1 − w·(1 − a). The profile aM = a, aO = 1 attains the ceiling for every w and a (used by the converse result thresholdAtMostCeilingSurvives). If other-domain accuracy is also bounded, aO ≤ b < 1, the ceiling falls to 1 − w·(1 − a) − (1 − w)·(1 − b), which this result does not state. Analyst arithmetic; nothing is derived about the values of w or a."
 }

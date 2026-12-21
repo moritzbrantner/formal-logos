@@ -1,0 +1,10 @@
+{
+  "id": "da8fa0c0-20ba-49c1-871e-0b21cc5e162c",
+  "label": "Domain-weight models test the moral-accuracy route to the N half of 988873c7",
+  "subject_kind": "result",
+  "subject_id": "ebcf7d37-c2e9-4ed8-813a-84900b6256ed",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "988873c7-c06a-54b0-bd74-21c11c6d1699",
+  "note": "Navigation only; the models contain no probability and no N. With other-domain accuracy bounded only by 1, the survivor shows that low moral accuracy alone does not rule out general reliability in the threshold sense when the moral-domain weight is small, so a route to a low probability of R given N through low moral accuracy alone uses the threshold premise above the ceiling 1 − w·(1 − a), as reliabilityUnlikelyGiven makes explicit. If other-domain accuracy is also bounded below 1, moral accuracy can make the difference at lower thresholds. The adverse model shows the same accuracies fail the threshold with moral-domain weight 1/2."
+}

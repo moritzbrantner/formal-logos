@@ -1,8 +1,11 @@
 {
   "id": "82af67f8-719f-43e0-97df-9f703889a1dc",
   "label": "The reliability threshold tau exceeds the moral ceiling 1 - w(1 - a)",
-  "paraphrase": "OPEN analyst premise for #1587, attribution deferred. The threshold τ that overall accuracy must reach for general reliability exceeds 1 − w·(1 − a). With a small moral weight w this needs a threshold close to 1: for w = 1/20 and a = 1/5 it needs τ above 24/25. No value of τ is supplied.",
+  "paraphrase": "OPEN analyst premise for #1587, attribution deferred. The threshold τ that overall accuracy must reach for general reliability exceeds 1 − w·(1 − a). With a small moral-domain weight w this needs a threshold close to 1: for w = 1/20 and a = 1/5 it needs τ above 24/25. No value of τ is supplied.",
   "lean_declaration": "TruthCore.Logic.DomainWeightedReliability.ReliabilityThresholdAboveCeiling",
+  "definition_ids": [
+    "d7b38ea2-9e4f-4f6c-990a-9fa3cff0b18d"
+  ],
   "connection_plan": {
     "target_statement_id": "8626f8a5-9531-5da7-9ebd-f901e74b1129",
     "missing_bridge": "These results bear on GOD_4 exists only through the comparative reliability route of McIntosh's argument #121: the naturalism half of 988873c7 read as a bound on the probability of R given N in the threshold sense of 5baddc15, the confirmation rule 25fe060e, a matching bound on the probability of R given theism, and a further bridge from comparative confirmation of theism over naturalism to GOD_4 exists, which confirmation alone does not give.",

@@ -1,9 +1,10 @@
 {
   "id": "8b89d62d-2703-4e27-baf0-f6342d157433",
   "label": "Given hypothesis N, general reliability in the threshold sense has probability at most delta",
-  "paraphrase": "On one measure over scenarios, the probability conditional on the hypothesis N that domain-weighted overall accuracy reaches the threshold τ is at most δ. It is one quantified reading of the N half of 988873c7 (a low probability of R given N) and says nothing about the probability of R given theism.",
+  "paraphrase": "On one measure over scenarios, the probability conditional on the hypothesis N that domain-weighted overall accuracy reaches the threshold τ is at most δ. If μ(N) = 0 or μ(N) = ∞, the conditional measure is zero and the statement holds for every δ; as a reading of the N half of 988873c7 (a low probability of R given N) it needs 0 < μ(N) < ∞. It says nothing about the probability of R given theism.",
   "lean_declaration": "TruthCore.Logic.DomainWeightedReliability.GeneralReliabilityUnlikelyGiven",
   "definition_ids": [
+    "d7b38ea2-9e4f-4f6c-990a-9fa3cff0b18d",
     "5baddc15-4954-43d1-ab39-a005f7521b42"
   ],
   "connection_plan": {

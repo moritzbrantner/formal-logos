@@ -1,0 +1,10 @@
+{
+  "id": "78c34043-7eee-48ae-ab8a-4197b6d8167c",
+  "label": "Domain-weight models test the threshold-above-ceiling premise",
+  "subject_kind": "result",
+  "subject_id": "ebcf7d37-c2e9-4ed8-813a-84900b6256ed",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "82af67f8-719f-43e0-97df-9f703889a1dc",
+  "note": "Omission model: in the survivor every premise of the pointwise route (overallAccuracyCeiling, thresholdAboveCeilingExcludesReliability) holds except the threshold premise, and cognition is generally reliable in the threshold sense. The adverse model is an instance of the route."
+}

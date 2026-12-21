@@ -1,11 +1,11 @@
 {
   "id": "926a76e0-d56e-497e-b60d-70df58a5becc",
-  "label": "A threshold above the moral ceiling defeats general reliability",
+  "label": "A threshold above the moral ceiling rules out general reliability in the threshold sense",
   "argument_id": "2e8d0d7f-95aa-4a20-9c3b-7a7b201edf57",
   "challenge_module": "TruthCore.Results.Logic.DomainWeightedReliability.Challenge",
   "solution_module": "TruthCore.Results.Logic.DomainWeightedReliability.Solution",
-  "theorem": "TruthCore.Results.Logic.DomainWeightedReliability.thresholdAboveCeilingDefeatsReliability",
+  "theorem": "TruthCore.Results.Logic.DomainWeightedReliability.thresholdAboveCeilingExcludesReliability",
   "comparator_config": "results/926a76e0-d56e-497e-b60d-70df58a5becc/comparator.json",
   "status": "solution-present",
-  "description": "If overall accuracy is at most 1 − w·(1 − a) and the threshold τ exceeds that ceiling, overall accuracy is below τ, so cognition is not generally reliable in the threshold sense. Composed with the ceiling theorem: moral accuracy at most a defeats general reliability exactly when τ > 1 − w·(1 − a). The survivor model shows that with a small moral weight a threshold below the ceiling is met despite low moral accuracy."
+  "description": "If overall accuracy is at most 1 − w·(1 − a) and the threshold τ exceeds that ceiling, overall accuracy is below τ, so cognition is not generally reliable in the threshold sense. Composed with the ceiling theorem and the converse result thresholdAtMostCeilingSurvives, and with other-domain accuracy bounded only by 1: moral accuracy at most a rules out general reliability for every such profile exactly when τ > 1 − w·(1 − a). If other-domain accuracy is also bounded below 1, low moral accuracy can rule it out at a lower threshold; that case is not stated here."
 }
