@@ -1,0 +1,10 @@
+{
+  "id": "3464509d-192e-4ac6-9e32-26b4516ca8e3",
+  "label": "Test by the intelligibility one-way controls, of the being-to-intelligibility half",
+  "subject_kind": "result",
+  "subject_id": "06c0f20a-2030-4340-b06f-9dd46fc00980",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "c292731f-0800-4608-aa00-3685b1b0082d",
+  "note": "Tests the being-to-intelligibility half: it holds where the proportion of intelligibility to being fails (control 1, strictness), and its omission falsifies the one-way comparison under the other half (control 3)."
+}

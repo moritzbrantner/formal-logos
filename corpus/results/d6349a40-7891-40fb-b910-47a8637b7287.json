@@ -1,0 +1,11 @@
+{
+  "id": "d6349a40-7891-40fb-b910-47a8637b7287",
+  "label": "The proportion of intelligibility to being entails its one-way half",
+  "argument_id": "94fbef8e-c587-43fa-84c9-df3e2f7e9287",
+  "challenge_module": "TruthCore.Results.Case.Catholicism.IntelligibilityOneWayHalves.Challenge",
+  "solution_module": "TruthCore.Results.Case.Catholicism.IntelligibilityOneWayHalves.Solution",
+  "theorem": "TruthCore.Results.Case.Catholicism.IntelligibilityOneWayHalves.beingIntelOfProportion",
+  "comparator_config": "results/d6349a40-7891-40fb-b910-47a8637b7287/comparator.json",
+  "status": "solution-present",
+  "description": "Strength order registration: the proportion says that one thing is more intelligible than another exactly when it is more a being; its right-to-left direction is the one-way half. Application only; it establishes neither. Strictness: control 1."
+}

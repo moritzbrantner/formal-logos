@@ -1,0 +1,11 @@
+{
+  "id": "06c0f20a-2030-4340-b06f-9dd46fc00980",
+  "label": "The one-way comparison through intelligibility, controls checked",
+  "argument_id": "5bb6ed09-6d27-4a65-9235-036d7108118e",
+  "challenge_module": "TruthCore.Results.Case.Catholicism.IntelligibilityOneWayHalves.Challenge",
+  "solution_module": "TruthCore.Results.Case.Catholicism.IntelligibilityOneWayHalves.Solution",
+  "theorem": "TruthCore.Results.Case.Catholicism.IntelligibilityOneWayHalves.controls",
+  "comparator_config": "results/06c0f20a-2030-4340-b06f-9dd46fc00980/comparator.json",
+  "status": "solution-present",
+  "description": "Strictness, omission and #2190 probe controls listed in the conclusion's paraphrase. A finite countermodel shows that a premise is needed in that interpretation, not that it is false."
+}

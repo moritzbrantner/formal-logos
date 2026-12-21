@@ -47,6 +47,7 @@ public import TruthCore.Results.Case.Catholicism.GodIsOneFromEsse.Solution
 public import TruthCore.Results.Case.Catholicism.GodSenseBridgesFromMaximeEns.Solution
 public import TruthCore.Results.Case.Catholicism.GoedelDeadEndExclusion.Solution
 public import TruthCore.Results.Case.Catholicism.ImmanentOrigins.Solution
+public import TruthCore.Results.Case.Catholicism.IntelligibilityOneWayHalves.Solution
 public import TruthCore.Results.Case.Catholicism.MaximalBeingCauseExclusion.Solution
 public import TruthCore.Results.Case.Catholicism.MaximeEnsIsGodStrength.Solution
 public import TruthCore.Results.Case.Catholicism.MaximeEnsSummaGod.Solution

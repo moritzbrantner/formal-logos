@@ -1,0 +1,10 @@
+{
+  "id": "17e03bc4-9611-44f9-9ec8-f617f491d973",
+  "label": "The one-way comparison through intelligibility, controls checked (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "cdd47bca-3476-47e9-8a38-0ee0b37e62df",
+  "rule": "Explicit finite interpretations over Bool and a three-element carrier, checked by decision",
+  "meaning": "Strictness, omission and #2190 probe controls listed in the conclusion's paraphrase. A finite countermodel shows that a premise is needed in that interpretation, not that it is false.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

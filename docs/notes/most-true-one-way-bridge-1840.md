@@ -24,7 +24,7 @@ Can `MostTrueIsMostBeingReading` (statement `101bdd62`, *quae sunt maxime vera, 
 
 So the weak version has no textual support that the strong one lacks. Its gain is a **narrower commitment**: the route no longer needs the claim that being is the sole source of knowability, only that it is a monotone ground of it.
 
-`oneWayOfIntelligibilityHalves` derives the one-way comparison from the being→intelligibility half of `2a0e7f12` and the intelligibility→truth half of `1568610e`. This is a **weakening of the existing route `2db4a37a`**, in the same argument family, not support from another family. Different presentations of one assumption are not additional evidence.
+Argument `7e6d8635` (result `173125e4`) derives the one-way comparison from two OPEN statements: `c292731f`, the being→intelligibility half of `2a0e7f12`, and `9e96435c`, the intelligibility→truth half of `1568610e` ([the weakened intelligibility route](#the-weakened-intelligibility-route-next-test-1)). This is a **weakening of the existing route `2db4a37a`**, in the same argument family, not support from another family. Different presentations of one assumption are not additional evidence.
 
 Navigation lead, not read here and not attributed: ST I q.12 a.1 co. reportedly argues from *pure act* to *maximally knowable in itself*. Materialize it before any claim.
 
@@ -47,9 +47,25 @@ Navigation lead, not read here and not attributed: ST I q.12 a.1 co. reportedly 
 - A case, at the knowability-in-itself reading, of x more in act than y without being more knowable in itself would defeat the one-way comparison.
 - A defended within-kind or flat conformity reading of the Fourth Way's verum would defeat the truth step under both versions.
 
+## The weakened intelligibility route (next test 1)
+
+Formal content: `TruthCore/Case/Catholicism/IntelligibilityOneWayHalves.lean` and its results module; records from `specs/intelligibility-one-way-halves.toml`.
+
+- **Derivation.** Argument `7e6d8635`, result `173125e4` (`oneWayOfIntelligibilityHalves`): `c292731f` (whatever is more a being than another is more intelligible than it) and `9e96435c` (whatever is more intelligible than another is more true than it) give `568508e2` by chaining the two comparatives through the respect of intelligibility. No converse direction and no presence clause is used. With `7067553d`, the existing derivation `d42d6c33` then gives `101bdd62`. So a route from the q.16 readings to the Fourth Way's step now runs through one-way premises only.
+- **Strength orders.** `2a0e7f12 strengthens c292731f` (backing result `d6349a40`) and `1568610e strengthens 9e96435c` (backing result `db839e1a`). Each is strict by the controls result `06c0f20a` (controls 1 and 2). In both strictness fixtures every comparative is checked irreflexive and transitive, the other old premise holds, and `568508e2` holds while the full agreement `5a948c37` fails. So the weakened route does not deliver the full agreement. Each new premise is entailed by an old one, and in control 1 the new pair holds while `2a0e7f12` fails, so the new pair is strictly weaker than the old pair {`1568610e`, `2a0e7f12`} as a whole.
+- **Controls.** Omitting either half, the other holds and `568508e2` fails (controls 3 and 4). #2190 probe: `568508e2` holds, with something more a being than something, while either half fails (controls 5 and 6). So the result is not a restatement and carries no `restates_conclusion` marker.
+- **Not claimed.** No minimality of the two halves for `568508e2` is claimed or tested.
+
+**Fidelity check of the halves (analyst formulations, attribution deferred).**
+
+- `c292731f` against q.16 a.3 (*unumquodque inquantum habet de esse, intantum est cognoscibile*, claim `191c4ad9`): the *inquantum … intantum* construction supports at least the monotone direction, from more being to more knowability. This is the grounding reading above. The claim's interpretation fixes no numerical scale and no total comparison, and the half asserts neither. The exact-proportion reading of `2a0e7f12` adds the converse, which the grounding reading does not require.
+- `9e96435c` against q.16 a.1 (claim `c9ad52b9`) and q.16 a.3 (*verum addit comparationem ad intellectum*): the texts relate truth of things to an intellect and state no comparative of truth. The half asserts only that greater intelligibility brings greater truth, not that truth is intelligibility. Like `1568610e`, it depends on the TRUE_3 / knowability-in-itself interpretation, an open bridge (docs/notes/source-fidelity-1849.md). The conformity rivals above (flat and within-kind) defeat it exactly as they defeat `1568610e`, so they do not discriminate between the halves and the old premises.
+
+**Assessment.** A route from the q.16 readings to the Fourth Way's maximal-truth step is now verified with three one-way OPEN premises (`c292731f`, `9e96435c`, `7067553d`) in place of the two biconditionals and their consequence `5a948c37`. The gain is again a narrower commitment, not new warrant: the same two articles are cited for both versions, and different presentations of one assumption are not additional evidence. No premise is established.
+
 ## Next tests
 
-1. Weaken the existing intelligibility route `2db4a37a`: register the two one-way intelligibility halves as weak siblings of `2a0e7f12` and `1568610e` (strength orders), with `oneWayOfIntelligibilityHalves` as a result. This gives a strictly weaker version of that route in the same family. It needs two new statements and a fidelity check of the halves against q.16 a.3 and a.1.
+1. Done: [the weakened intelligibility route](#the-weakened-intelligibility-route-next-test-1).
 2. Materialize ST I q.12 a.1 and q.5 a.2 for the grounding direction (source task, selected only).
 3. Monotonicity of grounding: state and test a bridge from "x is knowable insofar as it is in act" to the comparative clause, over the represented-degree comparative MORE_2 (`GradesFrame.DegreeComparative`).
 4. Certified difference for `2ba15206` (#1598): delta = the presence biconditional ∧ the converse comparative, with a premise-free equivalence certificate `5a948c37 ↔ 568508e2 ∧ Δ`.

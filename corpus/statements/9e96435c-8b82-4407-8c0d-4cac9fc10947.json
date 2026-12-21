@@ -1,0 +1,15 @@
+{
+  "id": "9e96435c-8b82-4407-8c0d-4cac9fc10947",
+  "label": "Whatever is more intelligible than another is more TRUE_3 than it",
+  "paraphrase": "OPEN analyst premise, attribution deferred: whatever is more intelligible than another is more true than it (MoreIn intel x y implies MoreIn verum x y, the primitive comparative MORE_1 at the respect of intelligibility and at the truth respect, truth of things). Only the order from intelligibility to truth is asserted: not its converse (more true, therefore more intelligible), not that the two comparatives coincide, and nothing about which things have truth or are intelligible. It is the comparative half of 1568610e (truth said of things is intelligibility, in having and in more and less) read from intelligibility to truth, entailed by it and strictly weaker (strength order; control 2, whose comparatives are checked irreflexive and transitive). As for 1568610e, the Lean truth respect is a supplied thin parameter; its TRUE_3 interpretation is an open bridge (docs/notes/source-fidelity-1849.md). Warrant assessment: docs/notes/most-true-one-way-bridge-1840.md.",
+  "lean_declaration": "TruthCore.Case.Catholicism.IntelligibilityOneWayHalves.MoreIntelligibleIsMoreTrueReading",
+  "definition_ids": [
+    "b412016a-43c1-5c4a-abb0-4e53d343d508",
+    "aad0156a-e1eb-5b6a-bb97-526698065277",
+    "347a22c0-55c4-54a4-805f-d6473db878e4",
+    "5766de66-8a37-5b04-aa65-9eec53319f50"
+  ],
+  "disambiguation_ids": [
+    "80b5fc49-ed55-5c61-b14b-3621d2aa1520"
+  ]
+}

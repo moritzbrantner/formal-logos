@@ -1,0 +1,10 @@
+{
+  "id": "ebea5a73-ba2a-4b71-b356-f5a8a3678576",
+  "label": "Test by the intelligibility one-way controls, of the one-way comparison",
+  "subject_kind": "result",
+  "subject_id": "06c0f20a-2030-4340-b06f-9dd46fc00980",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "568508e2-fe43-438c-9e73-963eede09394",
+  "note": "Tests the one-way comparison from being to truth: it fails without either intelligibility half (controls 3 and 4), and it holds while either half fails (controls 5 and 6, the #2190 probe)."
+}

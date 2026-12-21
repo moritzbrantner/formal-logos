@@ -1,0 +1,15 @@
+{
+  "id": "cdd47bca-3476-47e9-8a38-0ee0b37e62df",
+  "label": "Controls for the one-way comparison of being and truth through intelligibility",
+  "paraphrase": "Closed controls on finite interpretations (Bool and a three-element carrier, respects truth, intelligibility and being, everything having every perfection); statements about these interpretations only. (1) Strictness of the being-to-intelligibility half: both one-way halves and the one-way comparison from being to truth hold, truth goes with intelligibility in having and in more and less, and the proportion of intelligibility to being fails, as does the full truth/being agreement; every comparative is irreflexive and transitive (checked). (2) Strictness of the intelligibility-to-truth half: both halves and the one-way comparison hold, the proportion of intelligibility to being holds, and truth as intelligibility fails, as does the full agreement; every comparative is irreflexive and transitive (checked). (3) Without the being-to-intelligibility half, the other half holds and the one-way comparison fails. (4) Without the intelligibility-to-truth half, the other half holds and the one-way comparison fails. (5) and (6), the #2190 probe: the one-way comparison holds, with something more a being than something, while either half fails, so it does not entail the premise bundle.",
+  "lean_declaration": "TruthCore.Case.Catholicism.IntelligibilityOneWayHalves.Control.Controls",
+  "definition_ids": [
+    "347a22c0-55c4-54a4-805f-d6473db878e4",
+    "5766de66-8a37-5b04-aa65-9eec53319f50",
+    "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72"
+  ],
+  "disambiguation_ids": [
+    "80b5fc49-ed55-5c61-b14b-3621d2aa1520",
+    "3b0d67c5-59e4-5556-a728-26bd567f0fb1"
+  ]
+}

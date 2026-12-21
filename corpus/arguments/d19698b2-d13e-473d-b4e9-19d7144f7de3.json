@@ -1,0 +1,22 @@
+{
+  "id": "d19698b2-d13e-473d-b4e9-19d7144f7de3",
+  "label": "Truth of things as intelligibility entails its one-way half",
+  "premise_statement_ids": [
+    "1568610e-4df8-5f90-8200-8446b1cda8fb"
+  ],
+  "conclusion_statement_id": "9e96435c-8b82-4407-8c0d-4cac9fc10947",
+  "inference_ids": [
+    "45406bf7-7599-4d91-83b2-9c29a347b573"
+  ],
+  "meaning": "Strength order registration: truth of things as intelligibility says that one thing is more true than another exactly when it is more intelligible; its right-to-left direction is the one-way half. Application only; it establishes neither. Strictness: control 2.",
+  "definition_ids": [
+    "347a22c0-55c4-54a4-805f-d6473db878e4",
+    "5766de66-8a37-5b04-aa65-9eec53319f50",
+    "b412016a-43c1-5c4a-abb0-4e53d343d508",
+    "aad0156a-e1eb-5b6a-bb97-526698065277"
+  ],
+  "disambiguation_ids": [
+    "80b5fc49-ed55-5c61-b14b-3621d2aa1520"
+  ],
+  "weakening": true
+}

@@ -1,0 +1,12 @@
+{
+  "id": "14e10a85-1649-4ebe-af51-0b09955d2055",
+  "label": "The proportion of intelligibility to being strengthens its one-way half",
+  "subject_kind": "statement",
+  "subject_id": "2a0e7f12-b07a-5a60-9e25-9ca67f7bb490",
+  "predicate": "strengthens",
+  "object_kind": "statement",
+  "object_id": "c292731f-0800-4608-aa00-3685b1b0082d",
+  "verification_result_id": "d6349a40-7891-40fb-b910-47a8637b7287",
+  "strictness_result_id": "06c0f20a-2030-4340-b06f-9dd46fc00980",
+  "note": "Same MoreIn, intelligibility respect and esse; the weak version keeps only the comparative clause read from being to intelligibility, dropping the converse comparative and the presence clause. Strict: control 1 (comparatives checked irreflexive and transitive)."
+}

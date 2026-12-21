@@ -1,0 +1,14 @@
+{
+  "id": "c292731f-0800-4608-aa00-3685b1b0082d",
+  "label": "Whatever is more a being than another is more intelligible than it",
+  "paraphrase": "OPEN analyst premise, attribution deferred: whatever is more a being than another is more intelligible than it (MoreIn esse x y implies MoreIn intel x y, the primitive comparative MORE_1 at the respect esse and at the respect of intelligibility, knowability by intellect). Only the order from being to intelligibility is asserted: not its converse (more intelligible, therefore more a being), not that the two comparatives coincide, and nothing about which things are intelligible or have being. It is the comparative half of 2a0e7f12 (a thing is intelligible exactly when it has being, and more intelligible exactly when it is more a being) read from being to intelligibility, entailed by it and strictly weaker (strength order; control 1, whose comparatives are checked irreflexive and transitive). It is the grounding (monotone) reading of ST I q.16 a.3: being is a ground of knowability, not its sole measure. Warrant assessment: docs/notes/most-true-one-way-bridge-1840.md.",
+  "lean_declaration": "TruthCore.Case.Catholicism.IntelligibilityOneWayHalves.MoreInBeingIsMoreIntelligibleReading",
+  "definition_ids": [
+    "347a22c0-55c4-54a4-805f-d6473db878e4",
+    "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",
+    "5766de66-8a37-5b04-aa65-9eec53319f50"
+  ],
+  "disambiguation_ids": [
+    "3b0d67c5-59e4-5556-a728-26bd567f0fb1"
+  ]
+}
