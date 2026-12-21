@@ -1,0 +1,32 @@
+{
+  "id": "380ad280-92fb-4fff-a65c-c98f5193abe2",
+  "label": "The one-way comparison of being and truth from one-way intelligibility halves (#1840, next test 1)",
+  "statement_ids": [
+    "568508e2-fe43-438c-9e73-963eede09394",
+    "c292731f-0800-4608-aa00-3685b1b0082d",
+    "9e96435c-8b82-4407-8c0d-4cac9fc10947",
+    "2a0e7f12-b07a-5a60-9e25-9ca67f7bb490",
+    "1568610e-4df8-5f90-8200-8446b1cda8fb",
+    "5a948c37-a0c3-5438-87e6-b797b529f76e"
+  ],
+  "date": "2026-12-21",
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "summary": "Next test 1 of attempt 2b1d7c60 (#1840, Graph 4 of #1832), base 73269e7f5. Derived 568508e2 (more a being, therefore more true) over the grades frame from two new OPEN one-way halves: c292731f (more a being, therefore more intelligible) and 9e96435c (more intelligible, therefore more true), result 173125e4. Registered 2a0e7f12 strengthens c292731f (backing d6349a40) and 1568610e strengthens 9e96435c (backing db839e1a), both strict by the controls result 06c0f20a: in controls 1 and 2 every comparative is checked irreflexive and transitive, the other old premise holds, 568508e2 holds and 5a948c37 fails, so the new pair is strictly weaker than the old pair and does not give the full agreement. Omitting either half falsifies 568508e2 under the other (controls 3 and 4); the #2190 probe (controls 5 and 6) shows 568508e2 entails neither half, so no restates_conclusion marker. This is a weakening of the existing route 2db4a37a in the same argument family, not support from another family. Fidelity: q.16 a.3 (claim 191c4ad9) supports the first half on its grounding reading; the texts state no comparative of truth, so the second half, like 1568610e, depends on the open TRUE_3 bridge. No minimality of the halves is claimed. Assessment in docs/notes/most-true-one-way-bridge-1840.md.",
+  "blocker": "No blocker for the derivation. Open: c292731f, 9e96435c and 7067553d stay OPEN, and the TRUE_3 bridge of the truth respect stays open. The other next tests of attempt 2b1d7c60 (source reading of q.12 a.1, q.5 a.2 and q.17 a.1; a grounding bridge over MORE_2; certified differences under #1598; comparisons of truth across kinds on aad0156a) remain.",
+  "evidence": [
+    "173125e4-35dc-4873-8fe3-c97ec7e40032",
+    "d6349a40-7891-40fb-b910-47a8637b7287",
+    "db839e1a-20e9-4161-a4d9-967e800099d0",
+    "06c0f20a-2030-4340-b06f-9dd46fc00980"
+  ],
+  "workers": [
+    {
+      "role": "author",
+      "provider": "claude",
+      "model": "claude-opus-5-5",
+      "effort": "low",
+      "date": "2026-12-21"
+    }
+  ]
+}

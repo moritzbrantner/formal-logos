@@ -49,7 +49,7 @@ Navigation lead, not read here and not attributed: ST I q.12 a.1 co. reportedly 
 
 ## The weakened intelligibility route (next test 1)
 
-Formal content: `TruthCore/Case/Catholicism/IntelligibilityOneWayHalves.lean` and its results module; records from `specs/intelligibility-one-way-halves.toml`.
+Formal content: `TruthCore/Case/Catholicism/IntelligibilityOneWayHalves.lean` and its results module; records from `specs/intelligibility-one-way-halves.toml`; attempt `380ad280-92fb-4fff-a65c-c98f5193abe2`.
 
 - **Derivation.** Argument `7e6d8635`, result `173125e4` (`oneWayOfIntelligibilityHalves`): `c292731f` (whatever is more a being than another is more intelligible than it) and `9e96435c` (whatever is more intelligible than another is more true than it) give `568508e2` by chaining the two comparatives through the respect of intelligibility. No converse direction and no presence clause is used. With `7067553d`, the existing derivation `d42d6c33` then gives `101bdd62`. So a route from the q.16 readings to the Fourth Way's step now runs through one-way premises only.
 - **Strength orders.** `2a0e7f12 strengthens c292731f` (backing result `d6349a40`) and `1568610e strengthens 9e96435c` (backing result `db839e1a`). Each is strict by the controls result `06c0f20a` (controls 1 and 2). In both strictness fixtures every comparative is checked irreflexive and transitive, the other old premise holds, and `568508e2` holds while the full agreement `5a948c37` fails. So the weakened route does not deliver the full agreement. Each new premise is entailed by an old one, and in control 1 the new pair holds while `2a0e7f12` fails, so the new pair is strictly weaker than the old pair {`1568610e`, `2a0e7f12`} as a whole.
