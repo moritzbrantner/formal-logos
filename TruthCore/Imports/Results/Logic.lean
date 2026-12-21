@@ -34,6 +34,7 @@ public import TruthCore.Results.Logic.DarwinianEpistemicDebunking.BasisDefeat.So
 public import TruthCore.Results.Logic.DarwinianEpistemicDebunking.CrossHistory.Solution
 public import TruthCore.Results.Logic.DarwinianEpistemicDebunking.Solution
 public import TruthCore.Results.Logic.DetectorReturn.Solution
+public import TruthCore.Results.Logic.DomainWeightedReliability.Solution
 public import TruthCore.Results.Logic.EpistemicAccuracy.BayesianRefinement.Solution
 public import TruthCore.Results.Logic.EpistemicAccuracy.Refinement.Solution
 public import TruthCore.Results.Logic.EpistemicAccuracy.Solution

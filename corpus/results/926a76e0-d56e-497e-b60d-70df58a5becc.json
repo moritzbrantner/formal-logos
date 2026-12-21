@@ -1,0 +1,11 @@
+{
+  "id": "926a76e0-d56e-497e-b60d-70df58a5becc",
+  "label": "A threshold above the moral ceiling defeats general reliability",
+  "argument_id": "2e8d0d7f-95aa-4a20-9c3b-7a7b201edf57",
+  "challenge_module": "TruthCore.Results.Logic.DomainWeightedReliability.Challenge",
+  "solution_module": "TruthCore.Results.Logic.DomainWeightedReliability.Solution",
+  "theorem": "TruthCore.Results.Logic.DomainWeightedReliability.thresholdAboveCeilingDefeatsReliability",
+  "comparator_config": "results/926a76e0-d56e-497e-b60d-70df58a5becc/comparator.json",
+  "status": "solution-present",
+  "description": "If overall accuracy is at most 1 − w·(1 − a) and the threshold τ exceeds that ceiling, overall accuracy is below τ, so cognition is not generally reliable in the threshold sense. Composed with the ceiling theorem: moral accuracy at most a defeats general reliability exactly when τ > 1 − w·(1 − a). The survivor model shows that with a small moral weight a threshold below the ceiling is met despite low moral accuracy."
+}

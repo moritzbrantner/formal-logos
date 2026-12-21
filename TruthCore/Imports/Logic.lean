@@ -34,6 +34,7 @@ public import TruthCore.Logic.DarwinianEpistemicDebunking
 public import TruthCore.Logic.DarwinianEpistemicDebunking.BasisDefeat
 public import TruthCore.Logic.DetectorReturn
 public import TruthCore.Logic.DistributedKnowledge
+public import TruthCore.Logic.DomainWeightedReliability
 public import TruthCore.Logic.Doxastic
 public import TruthCore.Logic.DoxasticThreshold
 public import TruthCore.Logic.EpistemicAccuracy

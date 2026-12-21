@@ -1,0 +1,13 @@
+{
+  "challenge_module": "TruthCore.Results.Logic.DomainWeightedReliability.Challenge",
+  "solution_module": "TruthCore.Results.Logic.DomainWeightedReliability.Solution",
+  "theorem_names": [
+    "TruthCore.Results.Logic.DomainWeightedReliability.thresholdAboveCeilingDefeatsReliability"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}

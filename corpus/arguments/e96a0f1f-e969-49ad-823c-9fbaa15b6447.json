@@ -1,0 +1,13 @@
+{
+  "id": "e96a0f1f-e969-49ad-823c-9fbaa15b6447",
+  "label": "Survivor and adverse domain-weight models",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "0d8d4615-88ed-4578-a8f9-984160c262bf",
+  "inference_ids": [
+    "0014651f-f888-406c-9757-ab74f8a425ec"
+  ],
+  "meaning": "A nonvacuous survivor: low moral accuracy (1/5) with moral weight 1/20 leaves overall accuracy 24/25, attaining the ceiling and meeting a 9/10 threshold, so low moral accuracy does not by itself defeat general reliability in the threshold sense. An adverse control: the same accuracies with moral weight 1/2 give 3/5, below the threshold. Which weight and threshold are right is open.",
+  "definition_ids": [
+    "5baddc15-4954-43d1-ab39-a005f7521b42"
+  ]
+}

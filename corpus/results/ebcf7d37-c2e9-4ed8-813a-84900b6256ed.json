@@ -1,0 +1,11 @@
+{
+  "id": "ebcf7d37-c2e9-4ed8-813a-84900b6256ed",
+  "label": "Survivor and adverse domain-weight models",
+  "argument_id": "e96a0f1f-e969-49ad-823c-9fbaa15b6447",
+  "challenge_module": "TruthCore.Results.Logic.DomainWeightedReliability.Challenge",
+  "solution_module": "TruthCore.Results.Logic.DomainWeightedReliability.Solution",
+  "theorem": "TruthCore.Results.Logic.DomainWeightedReliability.domainWeightModels",
+  "comparator_config": "results/ebcf7d37-c2e9-4ed8-813a-84900b6256ed/comparator.json",
+  "status": "solution-present",
+  "description": "A nonvacuous survivor: low moral accuracy (1/5) with moral weight 1/20 leaves overall accuracy 24/25, attaining the ceiling and meeting a 9/10 threshold, so low moral accuracy does not by itself defeat general reliability in the threshold sense. An adverse control: the same accuracies with moral weight 1/2 give 3/5, below the threshold. Which weight and threshold are right is open."
+}

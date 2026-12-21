@@ -1,0 +1,11 @@
+{
+  "id": "649b7df2-1a92-403d-9d39-5242bd80e26a",
+  "label": "Low moral accuracy likely given N through the evolutionary hypothesis E",
+  "argument_id": "d07c2e1b-3a4d-4c00-a15d-b28180046180",
+  "challenge_module": "TruthCore.Results.Logic.DomainWeightedReliability.Challenge",
+  "solution_module": "TruthCore.Results.Logic.DomainWeightedReliability.Solution",
+  "theorem": "TruthCore.Results.Logic.DomainWeightedReliability.evolutionBridge",
+  "comparator_config": "results/649b7df2-1a92-403d-9d39-5242bd80e26a/comparator.json",
+  "status": "solution-present",
+  "description": "If low moral accuracy is likely only given N together with an evolutionary hypothesis E, it is likely given N with probability at least (1 − δ₁)·(1 − δ₂), so the conclusion holds with δ = 1 − (1 − δ₁)·(1 − δ₂). The bound uses only the cases where E holds; it exposes the further input that E is likely given N, which the low-accuracy premise given N and E does not supply."
+}

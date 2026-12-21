@@ -1,0 +1,11 @@
+{
+  "id": "40c66d8f-d502-40f5-87df-f1bf59de61b5",
+  "label": "Likely low moral accuracy given N makes general reliability unlikely given N",
+  "argument_id": "03443acf-e5db-4590-9321-033fe98985ac",
+  "challenge_module": "TruthCore.Results.Logic.DomainWeightedReliability.Challenge",
+  "solution_module": "TruthCore.Results.Logic.DomainWeightedReliability.Solution",
+  "theorem": "TruthCore.Results.Logic.DomainWeightedReliability.reliabilityUnlikelyGiven",
+  "comparator_config": "results/40c66d8f-d502-40f5-87df-f1bf59de61b5/comparator.json",
+  "status": "solution-present",
+  "description": "On any measure over scenarios, with w and τ fixed and τ above the ceiling 1 − w·(1 − a), if moral accuracy is at most a with probability at least 1 − δ given N, then general reliability in the threshold sense has probability at most δ given N. It turns a likelihood of low moral accuracy into the low P(R | N) of the N half of 988873c7, under the open threshold premise; it gives no bound on P(R | T), no ratio of the two likelihoods and no conclusion about theism."
+}

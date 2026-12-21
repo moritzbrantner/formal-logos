@@ -1,0 +1,11 @@
+{
+  "id": "3d66c4f1-fcb6-4fb6-8616-7c17cd46c94d",
+  "label": "Given N and E, moral accuracy is at most a with probability at least 1 - delta1",
+  "paraphrase": "OPEN analyst premise for #1587, attribution deferred. On one measure over scenarios, the event that moral accuracy is at most a is measurable and its probability conditional on N together with the evolutionary hypothesis E is at least 1 − δ₁. No value of δ₁ is supplied; it is where an evolutionary argument against moral accuracy would enter.",
+  "lean_declaration": "TruthCore.Logic.DomainWeightedReliability.LowMoralAccuracyLikelyGivenEvolution",
+  "connection_plan": {
+    "target_statement_id": "8626f8a5-9531-5da7-9ebd-f901e74b1129",
+    "missing_bridge": "These results bear on GOD_4 exists only through the comparative reliability route of McIntosh's argument #121: the naturalism half of 988873c7 read as a bound on the probability of R given N in the threshold sense of 5baddc15, the confirmation rule 25fe060e, a matching bound on the probability of R given theism, and a further bridge from comparative confirmation of theism over naturalism to GOD_4 exists, which confirmation alone does not give.",
+    "blocker": "No value of the domain weight w, the moral accuracy bound a, the threshold tau or the probability bounds is supplied, and 988873c7 and 25fe060e have no Lean declaration, so no typed argument can yet use these results as an input to them."
+  }
+}

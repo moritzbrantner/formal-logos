@@ -1,0 +1,14 @@
+{
+  "id": "8b89d62d-2703-4e27-baf0-f6342d157433",
+  "label": "Given hypothesis N, general reliability in the threshold sense has probability at most delta",
+  "paraphrase": "On one measure over scenarios, the probability conditional on the hypothesis N that domain-weighted overall accuracy reaches the threshold τ is at most δ. It is one quantified reading of the N half of 988873c7 (a low probability of R given N) and says nothing about the probability of R given theism.",
+  "lean_declaration": "TruthCore.Logic.DomainWeightedReliability.GeneralReliabilityUnlikelyGiven",
+  "definition_ids": [
+    "5baddc15-4954-43d1-ab39-a005f7521b42"
+  ],
+  "connection_plan": {
+    "target_statement_id": "8626f8a5-9531-5da7-9ebd-f901e74b1129",
+    "missing_bridge": "These results bear on GOD_4 exists only through the comparative reliability route of McIntosh's argument #121: the naturalism half of 988873c7 read as a bound on the probability of R given N in the threshold sense of 5baddc15, the confirmation rule 25fe060e, a matching bound on the probability of R given theism, and a further bridge from comparative confirmation of theism over naturalism to GOD_4 exists, which confirmation alone does not give.",
+    "blocker": "No value of the domain weight w, the moral accuracy bound a, the threshold tau or the probability bounds is supplied, and 988873c7 and 25fe060e have no Lean declaration, so no typed argument can yet use these results as an input to them."
+  }
+}

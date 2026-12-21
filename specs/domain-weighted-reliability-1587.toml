@@ -1,0 +1,179 @@
+[batch]
+vocab = "TruthCore.Logic.DomainWeightedReliability"
+results = "TruthCore.Results.Logic.DomainWeightedReliability"
+definitions = []
+disambiguations = []
+
+[[statement]]
+id = "The moral domain weight w is a proportion from zero to one"
+lean = "DomainWeightIsProportion"
+paraphrase = "OPEN analyst premise for #1587, attribution deferred. The share w of the specified moral questions in the weighting that defines overall accuracy is at least 0 and at most 1. Which weighting of questions defines general reliability, and so the value of w, is open."
+definitions = []
+[statement.connection_plan]
+target_statement_id = "8626f8a5-9531-5da7-9ebd-f901e74b1129"
+missing_bridge = "These results bear on GOD_4 exists only through the comparative reliability route of McIntosh's argument #121: the naturalism half of 988873c7 read as a bound on the probability of R given N in the threshold sense of 5baddc15, the confirmation rule 25fe060e, a matching bound on the probability of R given theism, and a further bridge from comparative confirmation of theism over naturalism to GOD_4 exists, which confirmation alone does not give."
+blocker = "No value of the domain weight w, the moral accuracy bound a, the threshold tau or the probability bounds is supplied, and 988873c7 and 25fe060e have no Lean declaration, so no typed argument can yet use these results as an input to them."
+
+[[statement]]
+id = "Accuracy on the questions outside the moral domain is at most one"
+lean = "OtherAccuracyAtMostOne"
+paraphrase = "The accuracy aO on the questions outside the specified moral domain, a share of correct verdicts, is at most 1. It holds for every share by the definition of accuracy."
+definitions = []
+[statement.connection_plan]
+target_statement_id = "8626f8a5-9531-5da7-9ebd-f901e74b1129"
+missing_bridge = "These results bear on GOD_4 exists only through the comparative reliability route of McIntosh's argument #121: the naturalism half of 988873c7 read as a bound on the probability of R given N in the threshold sense of 5baddc15, the confirmation rule 25fe060e, a matching bound on the probability of R given theism, and a further bridge from comparative confirmation of theism over naturalism to GOD_4 exists, which confirmation alone does not give."
+blocker = "No value of the domain weight w, the moral accuracy bound a, the threshold tau or the probability bounds is supplied, and 988873c7 and 25fe060e have no Lean declaration, so no typed argument can yet use these results as an input to them."
+
+[[statement]]
+id = "Accuracy on the specified moral questions is at most a"
+lean = "MoralAccuracyAtMost"
+paraphrase = "OPEN analyst premise for #1587, attribution deferred. The accuracy aM on the specified moral questions, a share of correct verdicts, is at most a. No value of a is supplied, and whether moral accuracy is in fact low is open."
+definitions = []
+[statement.connection_plan]
+target_statement_id = "8626f8a5-9531-5da7-9ebd-f901e74b1129"
+missing_bridge = "These results bear on GOD_4 exists only through the comparative reliability route of McIntosh's argument #121: the naturalism half of 988873c7 read as a bound on the probability of R given N in the threshold sense of 5baddc15, the confirmation rule 25fe060e, a matching bound on the probability of R given theism, and a further bridge from comparative confirmation of theism over naturalism to GOD_4 exists, which confirmation alone does not give."
+blocker = "No value of the domain weight w, the moral accuracy bound a, the threshold tau or the probability bounds is supplied, and 988873c7 and 25fe060e have no Lean declaration, so no typed argument can yet use these results as an input to them."
+
+[[statement]]
+id = "Overall accuracy is at most the ceiling 1 - w(1 - a) left by low moral accuracy"
+lean = "OverallAccuracyAtMostMoralCeiling"
+paraphrase = "The domain-weighted overall accuracy w·aM + (1 − w)·aO is at most 1 − w·(1 − a). The ceiling falls below 1 only by w·(1 − a), so a small moral weight leaves it close to 1 however low the moral accuracy a is."
+definitions = []
+[statement.connection_plan]
+target_statement_id = "8626f8a5-9531-5da7-9ebd-f901e74b1129"
+missing_bridge = "These results bear on GOD_4 exists only through the comparative reliability route of McIntosh's argument #121: the naturalism half of 988873c7 read as a bound on the probability of R given N in the threshold sense of 5baddc15, the confirmation rule 25fe060e, a matching bound on the probability of R given theism, and a further bridge from comparative confirmation of theism over naturalism to GOD_4 exists, which confirmation alone does not give."
+blocker = "No value of the domain weight w, the moral accuracy bound a, the threshold tau or the probability bounds is supplied, and 988873c7 and 25fe060e have no Lean declaration, so no typed argument can yet use these results as an input to them."
+
+[[argument]]
+id = "Low moral accuracy caps domain-weighted overall accuracy"
+theorem = "overallAccuracyCeiling"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+premises = ["The moral domain weight w is a proportion from zero to one", "Accuracy on the questions outside the moral domain is at most one", "Accuracy on the specified moral questions is at most a"]
+conclusion = "Overall accuracy is at most the ceiling 1 - w(1 - a) left by low moral accuracy"
+rule = "Monotonicity of multiplication by the nonnegative factors w and 1 − w, and real arithmetic"
+meaning = "For real numbers, a moral weight w from 0 to 1, other-domain accuracy at most 1 and moral accuracy at most a give overall accuracy at most 1 − w·(1 − a). The ceiling is attained when aO = 1 and aM = a (DomainWeightModels). Analyst arithmetic; nothing is derived about the values of w or a."
+
+[[statement]]
+id = "The reliability threshold tau exceeds the moral ceiling 1 - w(1 - a)"
+lean = "ReliabilityThresholdAboveCeiling"
+paraphrase = "OPEN analyst premise for #1587, attribution deferred. The threshold τ that overall accuracy must reach for general reliability exceeds 1 − w·(1 − a). With a small moral weight w this needs a threshold close to 1: for w = 1/20 and a = 1/5 it needs τ above 24/25. No value of τ is supplied."
+definitions = []
+[statement.connection_plan]
+target_statement_id = "8626f8a5-9531-5da7-9ebd-f901e74b1129"
+missing_bridge = "These results bear on GOD_4 exists only through the comparative reliability route of McIntosh's argument #121: the naturalism half of 988873c7 read as a bound on the probability of R given N in the threshold sense of 5baddc15, the confirmation rule 25fe060e, a matching bound on the probability of R given theism, and a further bridge from comparative confirmation of theism over naturalism to GOD_4 exists, which confirmation alone does not give."
+blocker = "No value of the domain weight w, the moral accuracy bound a, the threshold tau or the probability bounds is supplied, and 988873c7 and 25fe060e have no Lean declaration, so no typed argument can yet use these results as an input to them."
+
+[[statement]]
+id = "Cognition is not generally reliable in the threshold sense"
+lean = "NotGenerallyReliable"
+paraphrase = "Domain-weighted overall accuracy w·aM + (1 − w)·aO is below the threshold τ, so cognition is not generally reliable in the threshold sense of 5baddc15. This is a claim about one numeric accuracy measure, not a self-undermining defeater."
+definitions = ["5baddc15-4954-43d1-ab39-a005f7521b42"]
+[statement.connection_plan]
+target_statement_id = "8626f8a5-9531-5da7-9ebd-f901e74b1129"
+missing_bridge = "These results bear on GOD_4 exists only through the comparative reliability route of McIntosh's argument #121: the naturalism half of 988873c7 read as a bound on the probability of R given N in the threshold sense of 5baddc15, the confirmation rule 25fe060e, a matching bound on the probability of R given theism, and a further bridge from comparative confirmation of theism over naturalism to GOD_4 exists, which confirmation alone does not give."
+blocker = "No value of the domain weight w, the moral accuracy bound a, the threshold tau or the probability bounds is supplied, and 988873c7 and 25fe060e have no Lean declaration, so no typed argument can yet use these results as an input to them."
+
+[[argument]]
+id = "A threshold above the moral ceiling defeats general reliability"
+theorem = "thresholdAboveCeilingDefeatsReliability"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+premises = ["Overall accuracy is at most the ceiling 1 - w(1 - a) left by low moral accuracy", "The reliability threshold tau exceeds the moral ceiling 1 - w(1 - a)"]
+conclusion = "Cognition is not generally reliable in the threshold sense"
+rule = "Strict and weak order of the reals"
+meaning = "If overall accuracy is at most 1 − w·(1 − a) and the threshold τ exceeds that ceiling, overall accuracy is below τ, so cognition is not generally reliable in the threshold sense. Composed with the ceiling theorem: moral accuracy at most a defeats general reliability exactly when τ > 1 − w·(1 − a). The survivor model shows that with a small moral weight a threshold below the ceiling is met despite low moral accuracy."
+
+[[statement]]
+id = "Accuracy on the questions outside the moral domain is at most one in every scenario"
+lean = "OtherAccuracyAtMostOneEverywhere"
+paraphrase = "In every scenario of the measure space, the accuracy aO on the questions outside the specified moral domain, a share of correct verdicts, is at most 1. It holds by the definition of accuracy."
+definitions = []
+[statement.connection_plan]
+target_statement_id = "8626f8a5-9531-5da7-9ebd-f901e74b1129"
+missing_bridge = "These results bear on GOD_4 exists only through the comparative reliability route of McIntosh's argument #121: the naturalism half of 988873c7 read as a bound on the probability of R given N in the threshold sense of 5baddc15, the confirmation rule 25fe060e, a matching bound on the probability of R given theism, and a further bridge from comparative confirmation of theism over naturalism to GOD_4 exists, which confirmation alone does not give."
+blocker = "No value of the domain weight w, the moral accuracy bound a, the threshold tau or the probability bounds is supplied, and 988873c7 and 25fe060e have no Lean declaration, so no typed argument can yet use these results as an input to them."
+
+[[statement]]
+id = "Given hypothesis N, moral accuracy is at most a with probability at least 1 - delta"
+lean = "LowMoralAccuracyLikelyGiven"
+paraphrase = "OPEN analyst premise for #1587, attribution deferred. On one measure over scenarios, the event that moral accuracy is at most a is measurable and its probability conditional on the hypothesis N (for argument #121, the N of 988873c7) is at least 1 − δ. No value of δ is supplied; whether N makes low moral accuracy likely is open, and if only an evolutionary hypothesis E does, the bridge theorem from E is needed."
+definitions = []
+[statement.connection_plan]
+target_statement_id = "8626f8a5-9531-5da7-9ebd-f901e74b1129"
+missing_bridge = "These results bear on GOD_4 exists only through the comparative reliability route of McIntosh's argument #121: the naturalism half of 988873c7 read as a bound on the probability of R given N in the threshold sense of 5baddc15, the confirmation rule 25fe060e, a matching bound on the probability of R given theism, and a further bridge from comparative confirmation of theism over naturalism to GOD_4 exists, which confirmation alone does not give."
+blocker = "No value of the domain weight w, the moral accuracy bound a, the threshold tau or the probability bounds is supplied, and 988873c7 and 25fe060e have no Lean declaration, so no typed argument can yet use these results as an input to them."
+
+[[statement]]
+id = "Given hypothesis N, general reliability in the threshold sense has probability at most delta"
+lean = "GeneralReliabilityUnlikelyGiven"
+paraphrase = "On one measure over scenarios, the probability conditional on the hypothesis N that domain-weighted overall accuracy reaches the threshold τ is at most δ. It is one quantified reading of the N half of 988873c7 (a low probability of R given N) and says nothing about the probability of R given theism."
+definitions = ["5baddc15-4954-43d1-ab39-a005f7521b42"]
+[statement.connection_plan]
+target_statement_id = "8626f8a5-9531-5da7-9ebd-f901e74b1129"
+missing_bridge = "These results bear on GOD_4 exists only through the comparative reliability route of McIntosh's argument #121: the naturalism half of 988873c7 read as a bound on the probability of R given N in the threshold sense of 5baddc15, the confirmation rule 25fe060e, a matching bound on the probability of R given theism, and a further bridge from comparative confirmation of theism over naturalism to GOD_4 exists, which confirmation alone does not give."
+blocker = "No value of the domain weight w, the moral accuracy bound a, the threshold tau or the probability bounds is supplied, and 988873c7 and 25fe060e have no Lean declaration, so no typed argument can yet use these results as an input to them."
+
+[[argument]]
+id = "Likely low moral accuracy given N makes general reliability unlikely given N"
+theorem = "reliabilityUnlikelyGiven"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+premises = ["The moral domain weight w is a proportion from zero to one", "Accuracy on the questions outside the moral domain is at most one in every scenario", "The reliability threshold tau exceeds the moral ceiling 1 - w(1 - a)", "Given hypothesis N, moral accuracy is at most a with probability at least 1 - delta"]
+conclusion = "Given hypothesis N, general reliability in the threshold sense has probability at most delta"
+rule = "Pointwise ceiling and threshold theorems give the inclusion of the reliability event in the complement of the low-moral-accuracy event; monotonicity of the conditional measure, its complement rule and its total mass at most 1"
+meaning = "On any measure over scenarios, with w and τ fixed and τ above the ceiling 1 − w·(1 − a), if moral accuracy is at most a with probability at least 1 − δ given N, then general reliability in the threshold sense has probability at most δ given N. It turns a likelihood of low moral accuracy into the low P(R | N) of the N half of 988873c7, under the open threshold premise; it gives no bound on P(R | T), no ratio of the two likelihoods and no conclusion about theism."
+
+[[statement]]
+id = "Given hypothesis N, evolutionary hypothesis E has probability at least 1 - delta2"
+lean = "EvolutionLikelyGiven"
+paraphrase = "OPEN analyst premise for #1587, attribution deferred. On one measure over scenarios, the hypothesis N and an evolutionary hypothesis E are measurable events, N has finite measure, and the probability of E conditional on N is at least 1 − δ₂. No value of δ₂ is supplied."
+definitions = []
+[statement.connection_plan]
+target_statement_id = "8626f8a5-9531-5da7-9ebd-f901e74b1129"
+missing_bridge = "These results bear on GOD_4 exists only through the comparative reliability route of McIntosh's argument #121: the naturalism half of 988873c7 read as a bound on the probability of R given N in the threshold sense of 5baddc15, the confirmation rule 25fe060e, a matching bound on the probability of R given theism, and a further bridge from comparative confirmation of theism over naturalism to GOD_4 exists, which confirmation alone does not give."
+blocker = "No value of the domain weight w, the moral accuracy bound a, the threshold tau or the probability bounds is supplied, and 988873c7 and 25fe060e have no Lean declaration, so no typed argument can yet use these results as an input to them."
+
+[[statement]]
+id = "Given N and E, moral accuracy is at most a with probability at least 1 - delta1"
+lean = "LowMoralAccuracyLikelyGivenEvolution"
+paraphrase = "OPEN analyst premise for #1587, attribution deferred. On one measure over scenarios, the event that moral accuracy is at most a is measurable and its probability conditional on N together with the evolutionary hypothesis E is at least 1 − δ₁. No value of δ₁ is supplied; it is where an evolutionary argument against moral accuracy would enter."
+definitions = []
+[statement.connection_plan]
+target_statement_id = "8626f8a5-9531-5da7-9ebd-f901e74b1129"
+missing_bridge = "These results bear on GOD_4 exists only through the comparative reliability route of McIntosh's argument #121: the naturalism half of 988873c7 read as a bound on the probability of R given N in the threshold sense of 5baddc15, the confirmation rule 25fe060e, a matching bound on the probability of R given theism, and a further bridge from comparative confirmation of theism over naturalism to GOD_4 exists, which confirmation alone does not give."
+blocker = "No value of the domain weight w, the moral accuracy bound a, the threshold tau or the probability bounds is supplied, and 988873c7 and 25fe060e have no Lean declaration, so no typed argument can yet use these results as an input to them."
+
+[[argument]]
+id = "Low moral accuracy likely given N through the evolutionary hypothesis E"
+theorem = "evolutionBridge"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+premises = ["Given hypothesis N, evolutionary hypothesis E has probability at least 1 - delta2", "Given N and E, moral accuracy is at most a with probability at least 1 - delta1"]
+conclusion = "Given hypothesis N, moral accuracy is at most a with probability at least 1 - delta"
+rule = "Conditioning on N and then on E is conditioning on N and E (Mathlib cond_cond_eq_cond_inter'), the product rule cond_mul_eq_inter', and monotonicity of the conditional measure"
+meaning = "If low moral accuracy is likely only given N together with an evolutionary hypothesis E, it is likely given N with probability at least (1 − δ₁)·(1 − δ₂), so the conclusion holds with δ = 1 − (1 − δ₁)·(1 − δ₂). The bound uses only the cases where E holds; it exposes the further input that E is likely given N, which the low-accuracy premise given N and E does not supply."
+
+[[statement]]
+id = "Survivor and adverse values of moral weight under low moral accuracy"
+lean = "DomainWeightModels"
+paraphrase = "With moral accuracy 1/5, other-domain accuracy 1 and threshold 9/10: for moral weight 1/20 overall accuracy is 24/25, equal to the ceiling 1 − (1/20)·(1 − 1/5), and cognition is generally reliable in the threshold sense; for moral weight 1/2 overall accuracy is 3/5 and it is not. The values are stipulations, not estimates of accuracies or weights."
+definitions = ["5baddc15-4954-43d1-ab39-a005f7521b42"]
+[statement.connection_plan]
+target_statement_id = "8626f8a5-9531-5da7-9ebd-f901e74b1129"
+missing_bridge = "These results bear on GOD_4 exists only through the comparative reliability route of McIntosh's argument #121: the naturalism half of 988873c7 read as a bound on the probability of R given N in the threshold sense of 5baddc15, the confirmation rule 25fe060e, a matching bound on the probability of R given theism, and a further bridge from comparative confirmation of theism over naturalism to GOD_4 exists, which confirmation alone does not give."
+blocker = "No value of the domain weight w, the moral accuracy bound a, the threshold tau or the probability bounds is supplied, and 988873c7 and 25fe060e have no Lean declaration, so no typed argument can yet use these results as an input to them."
+
+[[argument]]
+id = "Survivor and adverse domain-weight models"
+theorem = "domainWeightModels"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+premises = []
+conclusion = "Survivor and adverse values of moral weight under low moral accuracy"
+rule = "Rational arithmetic (norm_num)"
+meaning = "A nonvacuous survivor: low moral accuracy (1/5) with moral weight 1/20 leaves overall accuracy 24/25, attaining the ceiling and meeting a 9/10 threshold, so low moral accuracy does not by itself defeat general reliability in the threshold sense. An adverse control: the same accuracies with moral weight 1/2 give 3/5, below the threshold. Which weight and threshold are right is open."
+
+[[relation]]
+id = "Domain-weight models test the N half of the reliability likelihoods"
+subject_kind = "result"
+subject_id = "Survivor and adverse domain-weight models"
+predicate = "tests"
+object_kind = "statement"
+object_id = "988873c7-c06a-54b0-bd74-21c11c6d1699"
+note = "The survivor model shows that low moral accuracy alone does not make cognition fail general reliability in the threshold sense when the moral weight is small; a route to the low P(R | N) of 988873c7 through low moral accuracy needs the threshold premise above the ceiling 1 − w·(1 − a), which reliabilityUnlikelyGiven makes explicit. The adverse model shows the same accuracies do fail it with moral weight 1/2."

@@ -1,0 +1,32 @@
+{
+  "id": "ed252c31-ccf6-4284-b6e0-07d9ba7adec0",
+  "label": "Moral accuracy and general reliability: domain-weighted ceiling, threshold and probability bounds",
+  "statement_ids": [
+    "988873c7-c06a-54b0-bd74-21c11c6d1699",
+    "25fe060e-273b-502e-877d-dfd919c48bd4",
+    "cb01d22a-e6a9-4d15-bae5-b08dccae61bd",
+    "08c516dc-6b0d-412c-aa1e-65e7c87f72ef",
+    "e57973ff-6361-4aa8-86ff-4ed5226e562e",
+    "e1054f88-4e6b-4234-a2a3-85b863fc1cd4",
+    "82af67f8-719f-43e0-97df-9f703889a1dc",
+    "3a5b538a-b8f8-4b00-a2fb-a669af135653",
+    "b2331794-5986-4e84-92b6-ab598138dd3c",
+    "f6a1321c-86ef-4a4a-b956-5859a7f24976",
+    "8b89d62d-2703-4e27-baf0-f6342d157433",
+    "f57dceb2-ef1a-4d97-83cd-33d494a31d45",
+    "3d66c4f1-fcb6-4fb6-8616-7c17cd46c94d",
+    "0d8d4615-88ed-4578-a8f9-984160c262bf"
+  ],
+  "date": "2026-12-21",
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "summary": "Issue #1587, analyst formulation with attribution deferred; no source reading. Reuse check: truth novelty found no prior result on domain-weighted accuracy; the #1585 and #1586 modules concern selective histories and error sets on one case distribution, not a weighting of domains, and Mathlib conditional probability is reused. Certified: (1) with moral weight w from 0 to 1, other-domain accuracy at most 1 and moral accuracy at most a, overall accuracy w·aM + (1 − w)·aO is at most 1 − w·(1 − a); (2) a threshold τ above that ceiling makes the threshold sense of general reliability fail; (3) on one measure over scenarios, if moral accuracy is at most a with probability at least 1 − δ given N and τ is above the ceiling, general reliability has probability at most δ given N; (4) if low moral accuracy is likely only given N and an evolutionary hypothesis E, it is likely given N with probability at least (1 − δ₁)·(1 − δ₂), which needs the further input that E is likely given N; (5) survivor model: moral accuracy 1/5 with weight 1/20 gives overall accuracy 24/25, attaining the ceiling and meeting a 9/10 threshold; adverse model: weight 1/2 gives 3/5. Finding: low moral accuracy lowers general reliability in this sense only through the threshold premise τ > 1 − w·(1 − a), which with a small moral weight needs a threshold close to 1; so a route to the low P(R | N) of 988873c7 through moral accuracy carries the open weight and threshold premises, and the survivor shows they are not idle. The threshold sense is a numeric accuracy measure and is kept apart from the self-undermining defeater of 9071c980, which concerns the subject's reliability judgment about a basis. Nothing bounds P(R | T), compares the two likelihoods or uses the confirmation rule 25fe060e; no root premise changes.",
+  "evidence": [
+    "4464d664-bd28-49b7-a10c-58979def9c06",
+    "926a76e0-d56e-497e-b60d-70df58a5becc",
+    "40c66d8f-d502-40f5-87df-f1bf59de61b5",
+    "649b7df2-1a92-403d-9d39-5242bd80e26a",
+    "ebcf7d37-c2e9-4ed8-813a-84900b6256ed"
+  ],
+  "blocker": "No value of the moral weight w, the bound a, the threshold τ or the probability bounds δ, δ₁, δ₂ is supplied, and which weighting of questions defines general reliability is open. 988873c7 and 25fe060e have no Lean declaration, so the results cannot yet be typed inputs to argument #121; a matching bound on P(R | T) and the step from comparative confirmation to theism are further open bridges."
+}
