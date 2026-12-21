@@ -76,6 +76,15 @@ otherwise. Duplicates are dropped. One extra array element
 the pairs that do not name a binder of the declaration's type (a structure field is a
 projection, not a binder of the structure's type).
 
+Inconsistency shapes (#548). When the result type, after unfolding project
+(`TruthCore.`) definitions at its head that are not theory definitions (at most
+eight steps), is `False` or `¬ X`, the result gets `core`: `{"shape": "false"}`
+or `{"shape": "negation", "negated": ...}`, where `negated` describes `X` like a
+propositional binder (with `bundle` when `X` is a theory definition). The
+theorem then says that its propositional hypotheses (and `X`) are jointly
+inconsistent; `truth bind-check` binds them to a result's recorded
+`inconsistent_cores`.
+
 Restating lemmas (#2190). The input may list `restating`, objects
 `{"result": id, "lemma": name, "dischargers": [[hypothesis, name], ...]}` taken from
 results that declare `restates_conclusion`. For each, one extra array element
@@ -252,6 +261,32 @@ def resultBundle (prefixes : Array String) (ty : Expr) : MetaM (Option Json) := 
         out := out.push c
     describeConjuncts out
   return some items
+
+/-- The inconsistency shape of a result type (#548): `some none` for `False`,
+`some (some X)` for `¬ X`, after unfolding at most `fuel` project definitions
+at the head that are not theory definitions; `none` for any other type. -/
+partial def coreShape (prefixes : Array String) (fuel : Nat) (e : Expr) :
+    MetaM (Option (Option Expr)) := do
+  let e := e.consumeMData
+  if e.isConstOf ``False then return some none
+  if e.isAppOfArity ``Not 1 then return some (some e.appArg!)
+  if fuel == 0 || isBundle prefixes e then return none
+  let some n := headConst? e | return none
+  if !"TruthCore.".isPrefixOf n.toString then return none
+  match ← unfoldOnce e with
+  | some e' => coreShape prefixes (fuel - 1) e'
+  | none => return none
+
+/-- The `core` description of a result type, if it has an inconsistency shape. -/
+def coreJson (prefixes : Array String) (body : Expr) : MetaM (Option Json) := do
+  match ← coreShape prefixes 8 body with
+  | none => return none
+  | some none => return some (Json.mkObj [("shape", Json.str "false")])
+  | some (some x) =>
+    let mut d ← describeType x
+    if let some b ← hypothesisBundle prefixes x then
+      d := d.mergeObj (Json.mkObj [("bundle", b)])
+    return some (Json.mkObj [("shape", Json.str "negation"), ("negated", d)])
 
 /-- Sense constants reached from `e` (see the module docstring). -/
 def senseConstants (senses : NameSet) (e : Expr) : MetaM (Array Name) := do
@@ -454,6 +489,8 @@ def describeTheorem (prefixes : Array String) (contracts : Array String) (senses
       result := result.mergeObj (Json.mkObj [("instantiations", instantiationsJson env index xs names body)])
     if let some b ← resultBundle prefixes body then
       result := result.mergeObj (Json.mkObj [("bundle", b)])
+    if let some c ← coreJson prefixes body then
+      result := result.mergeObj (Json.mkObj [("core", c)])
     let mut out := Json.mkObj [
       ("theorem", Json.str thm.toString),
       ("binders", Json.arr binders),

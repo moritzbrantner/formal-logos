@@ -8,5 +8,15 @@
   "theorem": "TruthCore.Results.Alternatives.McTaggartDefeatedByChange.bundleDefeatedByChange",
   "comparator_config": "results/MCTAGGART-BUNDLE-DEFEATED-BY-CHANGE/comparator.json",
   "status": "solution-present",
-  "description": "Derived, not a transcription: the premise F3 is an existential about change, and the conclusion follows only through both of McTaggart's commitments. needsSomethingChanges (in the Comparator config) is a model where one being opines and nothing changes, so the bundle holds and F3 is needed. The refutes relation counts only once F3 is established (#999)."
+  "description": "Derived, not a transcription: the premise F3 is an existential about change, and the conclusion follows only through both of McTaggart's commitments. needsSomethingChanges (in the Comparator config) is a model where one being opines and nothing changes, so the bundle holds and F3 is needed. The refutes relation counts only once F3 is established (#999).",
+  "inconsistent_cores": [
+    {
+      "theorem": "TruthCore.Results.Alternatives.McTaggartDefeatedByChange.bundleDefeatedByChange",
+      "statement_ids": [
+        "bef22027-4f6d-5722-9597-e4dec273ebdd",
+        "1f0978a8-aecc-5793-b386-caec409bdeee",
+        "26246200-0d03-55c3-9413-fa61087e363e"
+      ]
+    }
+  ]
 }
