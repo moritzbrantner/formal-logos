@@ -1,0 +1,12 @@
+{
+  "id": "ef44c26e-a655-45a2-a7c4-4e5aff3bd3c7",
+  "label": "A threshold at most the moral ceiling is met at moral accuracy a and other accuracy 1 (inference)",
+  "input_statement_ids": [
+    "8f2bd5dd-2e87-4dc5-9022-a39228da124d"
+  ],
+  "output_statement_id": "3105fda4-85bb-4dbb-a98b-36547e13d001",
+  "rule": "The profile aM = a, aO = 1 has overall accuracy exactly 1 − w·(1 − a) (ring), and the order of the reals",
+  "meaning": "Converse of the threshold result: for every w and a, if τ is at most 1 − w·(1 − a), the profile with moral accuracy exactly a and other-domain accuracy 1 meets the threshold, so it is generally reliable in the threshold sense. The theorem instantiates the conclusion at aM = a and aO = 1 only; it says nothing about other profiles, about probabilities or about which τ is right.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

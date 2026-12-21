@@ -1,0 +1,15 @@
+{
+  "id": "0d8d4615-88ed-4578-a8f9-984160c262bf",
+  "label": "Survivor and adverse values of moral-domain weight under low moral accuracy",
+  "paraphrase": "With moral accuracy 1/5, other-domain accuracy 1 and threshold 9/10: for moral-domain weight 1/20 overall accuracy is 24/25, equal to the ceiling 1 − (1/20)·(1 − 1/5), and cognition is generally reliable in the threshold sense; for moral-domain weight 1/2 overall accuracy is 3/5 and it is not. The values are stipulations, not estimates of accuracies or weights.",
+  "lean_declaration": "TruthCore.Logic.DomainWeightedReliability.DomainWeightModels",
+  "definition_ids": [
+    "d7b38ea2-9e4f-4f6c-990a-9fa3cff0b18d",
+    "5baddc15-4954-43d1-ab39-a005f7521b42"
+  ],
+  "connection_plan": {
+    "target_statement_id": "8626f8a5-9531-5da7-9ebd-f901e74b1129",
+    "missing_bridge": "These results bear on GOD_4 exists only through the comparative reliability route of McIntosh's argument #121: the naturalism half of 988873c7 read as a bound on the probability of R given N in the threshold sense of 5baddc15, the confirmation rule 25fe060e, a matching bound on the probability of R given theism, and a further bridge from comparative confirmation of theism over naturalism to GOD_4 exists, which confirmation alone does not give.",
+    "blocker": "No value of the domain weight w, the moral accuracy bound a, the threshold tau or the probability bounds is supplied, and 988873c7 and 25fe060e have no Lean declaration, so no typed argument can yet use these results as an input to them."
+  }
+}

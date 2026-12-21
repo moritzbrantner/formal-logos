@@ -1,0 +1,17 @@
+{
+  "id": "819c627c-8449-4dae-9bf8-a1d7188eae4a",
+  "label": "Low moral accuracy caps domain-weighted overall accuracy",
+  "premise_statement_ids": [
+    "cb01d22a-e6a9-4d15-bae5-b08dccae61bd",
+    "08c516dc-6b0d-412c-aa1e-65e7c87f72ef",
+    "e57973ff-6361-4aa8-86ff-4ed5226e562e"
+  ],
+  "conclusion_statement_id": "e1054f88-4e6b-4234-a2a3-85b863fc1cd4",
+  "inference_ids": [
+    "196fbe26-5350-49f0-8a44-7dc1af933c94"
+  ],
+  "meaning": "For real numbers, a moral-domain weight w from 0 to 1, other-domain accuracy at most 1 and moral accuracy at most a give overall accuracy at most 1 − w·(1 − a). The profile aM = a, aO = 1 attains the ceiling for every w and a (used by the converse result thresholdAtMostCeilingSurvives). If other-domain accuracy is also bounded, aO ≤ b < 1, the ceiling falls to 1 − w·(1 − a) − (1 − w)·(1 − b), which this result does not state. Analyst arithmetic; nothing is derived about the values of w or a.",
+  "definition_ids": [
+    "d7b38ea2-9e4f-4f6c-990a-9fa3cff0b18d"
+  ]
+}

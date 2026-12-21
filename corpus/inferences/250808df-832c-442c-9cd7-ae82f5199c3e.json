@@ -1,0 +1,13 @@
+{
+  "id": "250808df-832c-442c-9cd7-ae82f5199c3e",
+  "label": "Low moral accuracy likely given N through the evolutionary hypothesis E (inference)",
+  "input_statement_ids": [
+    "f57dceb2-ef1a-4d97-83cd-33d494a31d45",
+    "3d66c4f1-fcb6-4fb6-8616-7c17cd46c94d"
+  ],
+  "output_statement_id": "f6a1321c-86ef-4a4a-b956-5859a7f24976",
+  "rule": "Conditioning on N and then on E is conditioning on N and E (Mathlib cond_cond_eq_cond_inter'), the product rule cond_mul_eq_inter', and monotonicity of the conditional measure",
+  "meaning": "If low moral accuracy is likely given N together with an evolutionary hypothesis E, it is likely given N with probability at least (1 − δ₁)·(1 − δ₂), so the conclusion holds with δ = 1 − (1 − δ₁)·(1 − δ₂). The bound uses only the cases where E holds; it exposes the further input that E is likely given N, which the low-accuracy premise given N and E does not supply.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

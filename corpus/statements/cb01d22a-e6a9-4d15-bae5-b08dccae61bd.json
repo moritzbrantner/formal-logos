@@ -1,0 +1,14 @@
+{
+  "id": "cb01d22a-e6a9-4d15-bae5-b08dccae61bd",
+  "label": "The moral domain weight w is a proportion from zero to one",
+  "paraphrase": "OPEN analyst premise for #1587, attribution deferred. The share w of the specified moral questions in the weighting that defines overall accuracy is at least 0 and at most 1. Which weighting of questions defines general reliability, and so the value of w, is open.",
+  "lean_declaration": "TruthCore.Logic.DomainWeightedReliability.DomainWeightIsProportion",
+  "definition_ids": [
+    "d7b38ea2-9e4f-4f6c-990a-9fa3cff0b18d"
+  ],
+  "connection_plan": {
+    "target_statement_id": "8626f8a5-9531-5da7-9ebd-f901e74b1129",
+    "missing_bridge": "These results bear on GOD_4 exists only through the comparative reliability route of McIntosh's argument #121: the naturalism half of 988873c7 read as a bound on the probability of R given N in the threshold sense of 5baddc15, the confirmation rule 25fe060e, a matching bound on the probability of R given theism, and a further bridge from comparative confirmation of theism over naturalism to GOD_4 exists, which confirmation alone does not give.",
+    "blocker": "No value of the domain weight w, the moral accuracy bound a, the threshold tau or the probability bounds is supplied, and 988873c7 and 25fe060e have no Lean declaration, so no typed argument can yet use these results as an input to them."
+  }
+}

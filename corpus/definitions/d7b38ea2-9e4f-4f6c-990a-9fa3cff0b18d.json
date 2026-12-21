@@ -1,0 +1,9 @@
+{
+  "id": "d7b38ea2-9e4f-4f6c-990a-9fa3cff0b18d",
+  "label": "Domain-weighted overall accuracy as a weighted average of per-domain shares of correct verdicts",
+  "term": "domain-weighted overall accuracy",
+  "definition": "The questions are split into two specified domains, here the moral questions and all other questions. The accuracy on a domain is the share of correct verdicts on its questions: aM on the moral questions, aO on the others. The moral-domain weight w, a number from 0 to 1, is the share of the moral questions in the weighting that defines overall accuracy, and overall accuracy is the weighted average w·aM + (1 − w)·aO.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Logic.DomainWeightedReliability.overallAccuracy",
+  "note": "Analyst vocabulary for #1587, attribution deferred. Accuracy here is a 0/1 share of correct verdicts, not the squared-error accuracy of credences in TruthCore.Logic.EpistemicAccuracy. In the Lean, aM, aO and a are reals; that they are shares from 0 to 1 is the intended reading, and the theorems use only the listed bound aO ≤ 1. Nothing is specific to moral questions: the split into two domains is a parameter. Which weighting of questions (for example by belief or by question) is the right one is open (#2484)."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "24586731-45e6-43e9-a3f1-1efc00f575c9",
+  "label": "Likely low moral accuracy given N makes general reliability unlikely given N (inference)",
+  "input_statement_ids": [
+    "cb01d22a-e6a9-4d15-bae5-b08dccae61bd",
+    "b2331794-5986-4e84-92b6-ab598138dd3c",
+    "82af67f8-719f-43e0-97df-9f703889a1dc",
+    "f6a1321c-86ef-4a4a-b956-5859a7f24976"
+  ],
+  "output_statement_id": "8b89d62d-2703-4e27-baf0-f6342d157433",
+  "rule": "Pointwise ceiling and threshold theorems give the inclusion of the reliability event in the complement of the low-moral-accuracy event; monotonicity of the conditional measure, its complement rule and its total mass at most 1",
+  "meaning": "On any measure over scenarios, with w and τ fixed and τ above the ceiling 1 − w·(1 − a), if moral accuracy is at most a with probability at least 1 − δ given N, then general reliability in the threshold sense has probability at most δ given N. It turns a likelihood of low moral accuracy into one threshold-sense reading of the N half of 988873c7, with no value of δ supplied, under the open threshold premise; it gives no bound on P(R | T), no ratio of the two likelihoods and no conclusion about theism.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}
