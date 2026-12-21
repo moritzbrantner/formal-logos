@@ -11,6 +11,7 @@ import { StatementLink } from "@/components/statement-link";
 import { TermsSection } from "@/components/terms-section";
 import { claimsForResult, comparatorForResult, findResult, findStatement, getCorpus, idOf, nameOf } from "@/lib/corpus";
 import { caseArgumentHref, GOD_EXISTS } from "@/lib/current-case";
+import { ForkContinuationNote, ForkScope, ForkUsedBy } from "@/components/fork-use";
 import { forkUses } from "@/lib/fork-use";
 import { theoremInModule } from "@/lib/lean-source";
 import { resultProjectionProps } from "@/lib/result-projection";
@@ -229,15 +230,14 @@ export default async function ResultPage({ params }: ResultPageProps) {
                   </li>
                 ))}
               </ul>
-              <p className="mt-4 text-sm">
-                Branch consequence: <Link className="link-quiet font-mono text-xs break-all" href={`/statements/${step.output_statement_id}`}>
-                  {nameOf(step.output_statement_id)}
-                </Link>
-              </p>
+              <ForkContinuationNote corpus={corpus} report={report} statementId={step.output_statement_id} />
             </div>
           ))}
+          <ForkScope />
         </section>
       ) : null}
+
+      {supersession ? null : <ForkUsedBy corpus={corpus} report={report} result={result} />}
 
       {projection ? <section id="proof-projection" className="record-section">
         <p className="eyebrow">Argument composition</p>

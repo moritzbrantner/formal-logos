@@ -66,3 +66,32 @@ test("fork use leads from consumed inference to coverage theorem and back to its
   expect(errors).toEqual([]);
   await page.close();
 }, 60000);
+
+test("fork result lists the verified results that case-split it and leads to each consumer", async () => {
+  const page = await browser.newPage({ viewport: { width: 1280, height: 900 } });
+  const errors: string[] = [];
+  page.on("pageerror", (error) => errors.push(error.message));
+  const base = `${server.url}${basePath.replace(/^\//, "")}${basePath ? "/" : ""}`;
+  await page.goto(`${base}results/${uid("result", "TEMPORAL-DIRECTION-FRAMEWORK")}/`);
+  const usedBy = page.getByRole("region", { name: "Fork used by", exact: true });
+  await usedBy.waitFor();
+  const text = await usedBy.innerText();
+  expect(text).toContain(label("inference", "INF-TEMPORAL-RECIPROCAL-FORK-USE"));
+  expect(text).toContain(label("inference", "INF-FIRST-WAY-SLICE-FORK-USE"));
+  expect(text).toContain("Semantic profile");
+  expect(text).not.toContain("No verified use yet");
+  const consumer = usedBy.getByRole("link", { name: label("result", "FIRST-WAY-SLICE-ROUTE"), exact: true });
+  expect(await consumer.getAttribute("href")).toBe(`${basePath}/results/${uid("result", "FIRST-WAY-SLICE-ROUTE")}/`);
+  await consumer.focus();
+  await page.keyboard.press("Enter");
+  await page.waitForURL((url) => url.pathname.endsWith(`/results/${uid("result", "FIRST-WAY-SLICE-ROUTE")}/`));
+  const marker = page.getByRole("region", { name: "Fork applied here", exact: true });
+  await marker.waitFor();
+  expect(await marker.getByRole("link", { name: label("result", "TEMPORAL-DIRECTION-FRAMEWORK"), exact: true }).count()).toBe(1);
+  await page.goBack();
+  await usedBy.waitFor();
+  await page.setViewportSize({ width: 390, height: 844 });
+  expect(await usedBy.evaluate((element) => element.scrollWidth <= element.clientWidth + 1 && element.getBoundingClientRect().right <= window.innerWidth + 1)).toBe(true);
+  expect(errors).toEqual([]);
+  await page.close();
+}, 60000);
