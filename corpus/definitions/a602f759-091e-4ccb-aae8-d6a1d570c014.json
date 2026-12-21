@@ -1,0 +1,12 @@
+{
+ "id": "a602f759-091e-4ccb-aae8-d6a1d570c014",
+ "label": "A concrete-empty complete history is accessible",
+ "term": "accessible concrete-empty complete history",
+ "definition": "PossiblyConcreteEmptyHistory h Concrete w holds when some history v accessible from w under the frame of h is a concrete-empty complete history (acea334a). It is a modal claim about which histories the frame makes accessible from w; it says nothing about any moment of w, and accessibility is not a passage of time or a `Causes` link from w to v.",
+ "basis": "stipulative",
+ "lean_declaration": "TruthCore.Causality.EmptyMomentEmptyHistory.PossiblyConcreteEmptyHistory",
+ "note": "Analyst formulation for #436; attribution deferred. It is the case of `EmptyTruthmaker.EmptyPossible` for the predicate 'concrete and present at some time of the history' (checked in `EmptyMomentEmptyHistory.Control.Certificate`, part 2). The checked controls show A2 (395cb0f6) neither excludes nor requires it: it holds at world `true` of `InertEmptiness.Control.initialState`, where A2 holds, and fails at every world of `EmptyMomentEmptyHistory.Control.emptyStartEverywhere`, where A2 fails.",
+ "disambiguation_ids": [
+  "623ddbf6-9683-5361-bae4-e348a00ec680"
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "id": "acea334a-be00-43f5-b279-2d3d596a4b69",
+ "label": "Concrete-empty complete history",
+ "term": "concrete-empty complete history",
+ "definition": "ConcreteEmptyHistory h Concrete v holds when history v is concrete-empty (1345e373) at every moment: no individual satisfying the supplied Concrete predicate is present (`History.IsAt`) at any time of v. Non-concrete individuals may be present at its moments, and an individual may satisfy `ExistsAt` at v while present at no moment, since `IsAt` and `ExistsAt` are linked only by the separate premise A1 (`HistoryPresenceActual`). A world whose history has a stone present at some moment is not one; a world with nothing concrete present at any of its times is.",
+ "basis": "stipulative",
+ "lean_declaration": "TruthCore.Causality.EmptyMomentEmptyHistory.ConcreteEmptyHistory",
+ "note": "Analyst formulation for #436; attribution deferred. It is a condition on a whole history, distinct from a concrete-empty moment inside a history (1345e373), which A2 (395cb0f6) concerns, and from an empty world in the sense of `OriginDeletion.EmptyWorld` (no individual satisfies `ExistsAt` at the world at all). It is the case of `EmptyTruthmaker.Empty` for the predicate 'concrete and present at some time of the history' (checked in `EmptyMomentEmptyHistory.Control.Certificate`, part 2). Whether any history accessible from the selected world is concrete-empty remains OPEN.",
+ "disambiguation_ids": [
+  "623ddbf6-9683-5361-bae4-e348a00ec680"
+ ]
+}

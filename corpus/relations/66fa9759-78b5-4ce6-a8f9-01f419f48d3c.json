@@ -1,0 +1,10 @@
+{
+  "id": "66fa9759-78b5-4ce6-a8f9-01f419f48d3c",
+  "label": "A non-concrete ground control tests the lasting-ground premise",
+  "subject_kind": "result",
+  "subject_id": "5e0c3715-fdd8-4ee9-a875-5e1c666c3a36",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "71df1177-b082-46e9-ab85-6815b3ed1650",
+  "note": "Omit the concreteness of the ground. At world `true` a non-concrete individual present at every time grounds a concrete one present only at time 1: A2c holds and every beginning has a lasting ground of some kind, while time 0 is concrete-empty and time 1 is populated."
+}

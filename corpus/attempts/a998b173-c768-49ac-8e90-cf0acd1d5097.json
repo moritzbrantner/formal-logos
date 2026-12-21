@@ -1,0 +1,29 @@
+{
+  "id": "a998b173-c768-49ac-8e90-cf0acd1d5097",
+  "label": "Empty moment versus empty history: what inert emptiness gives and what it leaves open (#436)",
+  "statement_ids": [
+    "1cc3babb-d661-4394-9254-0c08ffc1f387",
+    "395cb0f6-0352-47b1-8996-918468cc716a",
+    "71df1177-b082-46e9-ab85-6815b3ed1650",
+    "bf18a0d0-f43c-49a6-9876-0dbdf5c5f98a",
+    "0cb07f05-5268-4685-8213-0eefa9ec4255"
+  ],
+  "date": "2026-12-21",
+  "kind": "countermodel",
+  "outcome": "succeeded",
+  "summary": "Issue #436, analyst formulation with attribution deferred. Reuse first: the first two formal questions of the issue were already answered on main by `GroundedBeginnings` (attempt 67abe57d): the closure rule is the pair A2ab (71df1177, a concrete ground present at the absence or later) and A2c (bf18a0d0), which give inert emptiness A2 (395cb0f6), with checked controls for a ground-free beginning, a ground that ceased before an empty moment and an endless compressed chain. This attempt adds what was missing, in one checked certificate (`EmptyMomentEmptyHistory.controls`, result 5e0c3715). (a) A2 holds exactly when every populated moment has no concrete-empty moment strictly before it; so A2 plus a populated present moment yields exactly that this history did not pass from an empty moment to the present one (issue question 5). (b) An empty complete history, and the claim that one is accessible, are kept apart from an empty moment and checked to be independent of A2 in both directions: A2 holds where an empty complete history is accessible from a populated one and the populated one from it (`initialState`), the same presence over a frame of two disjoint components makes a difference only to which empty complete histories are accessible, and with no empty complete history accessible from any world A2 can still fail (`emptyStartEverywhere`) (issue question 3). (c) A non-concrete source from outside the concrete things: if a non-concrete item present at an empty moment may ground a later concrete beginning, A2ab without the clause that the ground is concrete and A2c hold while A2 fails (`exogenous`), so an abstract law or proposition does not do the work of a concrete ground on this route (issue questions 2 and 4). The empty complete-history predicates are checked to be cases of `EmptyTruthmaker.Empty` and `EmptyPossible`. Comparison with the finite-past horn of #372 is recorded in prose only: that horn assumes a first time with no earlier moment, about which A2 is silent; no empty moment is identified with there being nothing before a first time.",
+  "blocker": "No premise is established. A2, A2ab and A2c stay OPEN. Whether a non-concrete item can be a ground of a concrete beginning is not decided (DISAMB-CONCRETE-ABSTRACT-CRITERIA); the `exogenous` control only shows the clause that the ground is concrete is needed for the grounding route. Issue question 4 is answered only for abstract items present at an empty moment: what laws, modal truths or powers amount to in an otherwise empty model, beyond not counting as concrete, is not formalized. For issue question 2, the ground-free beginning and the ceased-ground countermodels are the existing `GroundedBeginnings` controls 1 and 2, reused rather than built again.",
+  "evidence": [
+    "5e0c3715-fdd8-4ee9-a875-5e1c666c3a36",
+    "d3d432c9-4a65-466d-9dff-5e4dc6f9d24a"
+  ],
+  "workers": [
+    {
+      "role": "author",
+      "provider": "anthropic",
+      "model": "claude-opus-5-5",
+      "effort": "low",
+      "date": "2026-12-21"
+    }
+  ]
+}

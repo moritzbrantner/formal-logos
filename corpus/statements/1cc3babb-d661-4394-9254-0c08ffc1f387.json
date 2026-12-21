@@ -1,0 +1,21 @@
+{
+  "id": "1cc3babb-d661-4394-9254-0c08ffc1f387",
+  "label": "Inert emptiness concerns empty moments, not empty histories: scope controls checked",
+  "paraphrase": "Closed mathematical facts, analyst formulation for #436, attribution deferred. (1) For every history, Concrete predicate and preorder of times, inert emptiness (A2, 395cb0f6) holds exactly when every moment at which something concrete is present has no concrete-empty moment strictly before it in the same history. (2) A concrete-empty complete history, and the claim that one is accessible from a world, are the cases of `EmptyTruthmaker.Empty` and `EmptyTruthmaker.EmptyPossible` for the predicate 'concrete and present at some time of the history'. (3) On two mutually accessible worlds with natural-number times and one individual present at every time of world `true` and at no time of world `false` (`InertEmptiness.Control.initialState`): A2 and A1 (`HistoryPresenceActual`) hold, world `true` is populated at every time, world `false` is a concrete-empty complete history accessible from `true`, `true` is accessible from `false`, and no concrete individual is necessary at `true` in the sense of `NecessaryAt`. (4) The same `IsAt` relation over a frame in which each world accesses only itself: A2 holds, no concrete-empty complete history is accessible from `true`, and one is accessible from `false`. (5) Two mutually accessible worlds, one individual that `ExistsAt` both and is present at each from time 1 on: A1 holds and no concrete-empty complete history is accessible from either world, while A2 fails. (6) Two mutually accessible worlds; at world `true` a non-concrete individual is present at every time and a concrete one only at time 1, the former grounding the latter: the lasting-ground principle with grounds of any kind and A2c (bf18a0d0) hold, the concrete lasting-ground principle A2ab (71df1177) fails, time 0 of world `true` is concrete-empty while the non-concrete individual is present there, A1 holds and A2 fails. Parts 3 to 6 are facts about these finite interpretations only.",
+  "lean_declaration": "TruthCore.Causality.EmptyMomentEmptyHistory.Control.Certificate",
+  "definition_ids": [
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
+    "1345e373-a92a-43ab-a6d0-84d7f8f0338e",
+    "acea334a-be00-43f5-b279-2d3d596a4b69",
+    "a602f759-091e-4ccb-aae8-d6a1d570c014",
+    "7f5746c9-f26b-4f34-8577-0413c7f6206a",
+    "2a3d1736-0f63-4a15-859f-f9775a6301e2",
+    "1f4f5228-45e8-4e5d-beda-e918c5808ec0",
+    "4def9a83-f8e7-4675-84f8-532c7ef946f5",
+    "9c097ca8-c5e0-4cdf-90e6-8f84058afd74",
+    "d487d4fb-82ae-5ec1-a669-8df201ea2bd7"
+  ],
+  "disambiguation_ids": [
+    "623ddbf6-9683-5361-bae4-e348a00ec680"
+  ]
+}
