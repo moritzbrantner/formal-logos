@@ -107,5 +107,6 @@ public import TruthCore.Results.Aquinas.SummaTheologiae.TertiaViaFinitePastExclu
 public import TruthCore.Results.Aquinas.SummaTheologiae.TertiaViaFinitePastHorn.Solution
 public import TruthCore.Results.Aquinas.SummaTheologiae.TertiaViaNecessaryBeing.Solution
 public import TruthCore.Results.Aquinas.SummaTheologiae.TertiaViaNecessaryPerSe.Solution
+public import TruthCore.Results.Aquinas.SummaTheologiae.TertiaViaNecessaryPerSeIsMaximal.Solution
 public import TruthCore.Results.Aquinas.SummaTheologiae.TertiaViaNecessaryPerSeIsMaximeEns.Solution
 public import TruthCore.Results.Aquinas.SummaTheologiae.TertiaViaSuccessionNeedsInfinitePast.Solution

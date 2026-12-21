@@ -1,0 +1,41 @@
+{
+  "id": "8da39ccf-12a7-4380-add0-3581dd63c899",
+  "label": "Some being is MAXIME_1 in being, from the tertia via's NECESSARY_PER_SE_2 being",
+  "premise_statement_ids": [
+    "60c2be13-8123-5683-ab39-b8b1421e695f",
+    "f29a6b53-475f-5a28-9224-8ca5d7484366",
+    "79281639-e09b-569c-a2b3-bb32fdc3b951",
+    "3c468121-b8fe-5342-a1ab-d35009e5fdd4"
+  ],
+  "conclusion_statement_id": "fad8af3e-3e4e-582a-a592-0164bdd62527",
+  "inference_ids": [
+    "0cff3cf3-1215-463e-9404-ee8270b7e6f4"
+  ],
+  "meaning": "Third Way route to the root (#372), analyst composition with attribution deferred. Let n be NECESSARY_PER_SE_2, given by the tertia via's conclusion 60c2be13; only its first conjunct (something is NECESSARY_PER_SE_2) is used, not the clause that every NECESSARY_3 being has its necessity from a NECESSARY_PER_SE_2 one. By 79281639, n, being NECESSARY_3, has being (InAct n esse). If something were more a being than n (MoreIn esse y n), then by f29a6b53, read at the respect esse, n would have its being from some cause c other than n; by 3c468121, c would cause the necessity of n, so n would have a cause of its necessity from elsewhere, against its being NECESSARY_PER_SE_2. So nothing is more a being than n, and n is MAXIME_ENS_1, maximal in being (fad8af3e): it has being and nothing exceeds it in being. No excluded middle is used. Not that n exceeds every other being, nor that it is the only NECESSARY_PER_SE_2 being, nor that it is GOD_4. fad8af3e is existential and does not say that its witness is NECESSARY_PER_SE_2. Its consumers 8c0cce46, 14cbab05 and e7278952 conclude about some maximal witness and about GOD_4 (0881e859, 4c79298d, 33b18ae7), not about the NECESSARY_PER_SE_2 being. With a76215f2 there would be at most one NECESSARY_PER_SE_2 being; no argument composes the two, and no argument on this route identifies the NECESSARY_PER_SE_2 being with GOD_4. The convergence argument 1b9cd51e (result bf7c011f, conclusion a76215f2) identifies every NECESSARY_PER_SE_2 being with every MAXIME_ENS_1 being but does not give that there is one: in the companion countermodel convergenceWithoutExceededCausedNoMaximal (the natural numbers, every one NECESSARY_PER_SE_2, each more a being than every smaller one, an irreflexive and asymmetric comparative) the tertia via's conclusion, a76215f2 and both bridges 79281639 and 3c468121 hold while no being is maximal in being; there f29a6b53 fails. So f29a6b53 at esse is a link that gives that some being is maximal on this route; the countermodel does not show that no other link would. Senses of NECESSARY: the argument passes from NECESSARY_4 (NECESSARY_PER_SE_2, 60c2be13) to NECESSARY_3 (79281639, 3c468121) only through the definition itself: IsNecessaryPerSe is IsNecessary together with having no cause of its necessity from elsewhere, and the proof takes that first conjunct. The sense_bridges entry on 60c2be13 records that projection and adds no premise; it is no further relation between the senses (the case docs/corpus-model.md leaves open, as in docs/reviews/pr-2468.md B-2). The second conjunct of 60c2be13, which states NECESSARY_3, is not used; it only lets the bridge check see both senses. The tertia via's own premises about the past (d256e6d2, b9baf50d) stay explicit premises of the argument 9806d3ca for 60c2be13. Conditional consequence only; no premise is established.",
+  "definition_ids": [
+    "d77ab971-b9cb-5b31-85f7-7bf7f39fb237",
+    "2282c0ee-9da9-5c8b-9f37-cb312ed4b676",
+    "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",
+    "5766de66-8a37-5b04-aa65-9eec53319f50",
+    "211a6432-8b8f-53ed-85e3-75173bb15b24",
+    "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
+    "a2a8de58-42e0-5481-b7fb-848ae8602036",
+    "ad844320-77ce-5786-96d7-4b02f874269d"
+  ],
+  "disambiguation_ids": [
+    "83264cf5-01fe-52fc-9a00-eeb024f6496e",
+    "002f42cb-3015-5644-80b3-d408538394e6",
+    "00e0d443-eb39-56a3-9179-9c8852ca4a2b",
+    "4f1d0cf6-88ba-59e3-814d-01450c2bf282",
+    "d16b94fa-886f-54f3-85a3-7fc0c43d2b58"
+  ],
+  "sense_bridges": [
+    {
+      "term": "NECESSARY",
+      "from": "7db71fb6-3f3b-49fc-9152-d214b3032ff8",
+      "to": "e0c9b653-4077-4942-95fc-574e857a8439",
+      "statement_id": "60c2be13-8123-5683-ab39-b8b1421e695f",
+      "role": "premise"
+    }
+  ]
+}
