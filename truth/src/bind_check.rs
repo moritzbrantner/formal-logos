@@ -975,16 +975,17 @@ pub fn core_records(result: &Obj) -> Vec<&Obj> {
 /// to the listed statements' `lean_declaration`s, one hypothesis to one
 /// statement, covering the list exactly. No logical-form or pinned binding is
 /// accepted. The theorem is then a proof that the listed statements are
-/// jointly inconsistent (for every interpretation of the theorem's
-/// parameters), which is all `truth territory` reads from the record.
+/// jointly inconsistent, provided each hypothesis applies its declaration to
+/// the theorem's own vocabulary parameters (not checked, below); that is all
+/// `truth territory` reads from the record.
 ///
 /// The invariant: a result theorem whose type is the negation of a theory
-/// bundle (a bundle elimination, #497) must record a core for that theorem,
-/// so no checked elimination is missing from the territory matrix.
+/// bundle (a bundle elimination, #497) must record a core for that theorem.
+/// A core proved by another theorem of the config is not required.
 ///
 /// Not checked: the hypotheses' arguments (a head binds whatever it is
-/// applied to, as for premises), and whether the set is inclusion-minimal
-/// (the result's countermodels and review carry that).
+/// applied to, as for premises), non-propositional binders such as an
+/// element of `Being`, and whether the set is inclusion-minimal.
 fn add_core_problems(
     corpus: &Corpus,
     statements: &HashMap<&str, &Obj>,
