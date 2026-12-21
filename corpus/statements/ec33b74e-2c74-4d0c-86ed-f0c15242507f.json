@@ -1,0 +1,19 @@
+{
+  "id": "ec33b74e-2c74-4d0c-86ed-f0c15242507f",
+  "label": "Possible absence of a concrete GOD_4 excludes essential dependence of a population at the standpoint",
+  "paraphrase": "For every case signature, profile, primitive reading d of ESSENTIAL_DEPENDENCE_ON_GOD_1, world proposition P and standpoint w: if `GodConcreteExists` at w would give `GodConcreteExists` at every world accessible from w (the standpoint conditional), P holds at w, and P standing in ESSENTIAL_DEPENDENCE_ON_GOD_1 at w while holding there would give `GodConcreteExists` at w (the bridge), then an accessible world where `GodConcreteExists` fails (ROA1) rules out ESSENTIAL_DEPENDENCE_ON_GOD_1 of P at w. A schema of Collin's step from ROA1 to the failure of ESSENTIAL_DEPENDENCE_ON_GOD_1; it asserts neither ROA1 nor OA1.",
+  "lean_declaration": "TruthCore.Modal.ReverseOntologicalSymmetry.ReverseExcludesDependence",
+  "definition_ids": [
+    "81cc6cbc-f470-4977-8762-a10874d0489a",
+    "b7e84ad6-3c77-44dd-b5c0-61f3aa7073c0",
+    "25aa07cb-bf7c-4ec9-a79a-28008092da58",
+    "3becbd9d-c231-4883-a91a-a2b819a5848c",
+    "539443e8-0f99-4cb9-925f-fb522d3cc042",
+    "c9576df7-8e9e-4ecc-a031-cc1560c733d9",
+    "6f7a4ccc-10de-52fb-af44-41dcb793d8c9",
+    "f8948e28-b13a-5244-95f1-41a05cd4fff2"
+  ],
+  "disambiguation_ids": [
+    "fbc72cd9-5964-4c86-a799-984a66509ec4"
+  ]
+}

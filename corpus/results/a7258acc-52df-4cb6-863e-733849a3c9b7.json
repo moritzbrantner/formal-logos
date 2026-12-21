@@ -1,0 +1,11 @@
+{
+  "id": "a7258acc-52df-4cb6-863e-733849a3c9b7",
+  "label": "Strict-requirement mirror of the two possibility premises",
+  "argument_id": "2c6e325a-58ae-4c28-a03d-6449daa1524d",
+  "challenge_module": "TruthCore.Results.Modal.ReverseOntologicalSymmetry.Challenge",
+  "solution_module": "TruthCore.Results.Modal.ReverseOntologicalSymmetry.Solution",
+  "theorem": "TruthCore.Results.Modal.ReverseOntologicalSymmetry.strictRequirementMirror",
+  "comparator_config": "results/a7258acc-52df-4cb6-863e-733849a3c9b7/comparator.json",
+  "status": "solution-present",
+  "description": "Two-sided schema on the case instance: OA1 with Euclidean access and the boxed conditional gives STRICT_GOD_REQUIREMENT_1 of every world proposition P; ROA1 with the standpoint conditional, reflexivity and P holding at the standpoint gives its failure. Asserts neither OA1 nor ROA1."
+}

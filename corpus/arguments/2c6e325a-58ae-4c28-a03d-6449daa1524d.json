@@ -1,0 +1,26 @@
+{
+  "id": "2c6e325a-58ae-4c28-a03d-6449daa1524d",
+  "label": "Strict-requirement mirror of the two possibility premises",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "cb36d71c-c842-4d85-9ed4-56f5e3cbbeda",
+  "inference_ids": [
+    "80a37d05-e073-4f55-9c5e-50ac0557e8ec"
+  ],
+  "meaning": "Premise-free schema, analyst formulation. Forward: OA1 gives an accessible world v where `GodConcreteExists` holds, the boxed conditional makes it hold at every world v accesses, and Euclidean access at w makes every world accessible from w one of them, so P implies `GodConcreteExists` at each, whatever P is. Reverse: reflexivity and P at w turn STRICT_GOD_REQUIREMENT_1 into `GodConcreteExists` at w, and the standpoint conditional carries it to the world where it fails that ROA1 supplies, a contradiction. So each of OA1 and ROA1, with its frame premises, settles STRICT_GOD_REQUIREMENT_1, in opposite directions; ESSENTIAL_DEPENDENCE_ON_GOD_1 itself is settled only by ROA1 with the bridge (Collin's step) and is left open by the OA1 bundle (controls, model 10).",
+  "definition_ids": [
+    "31329b55-6c53-4a74-984c-1456b5a62cf7",
+    "337b660c-ffd3-4316-af08-424ca641d6c9",
+    "539443e8-0f99-4cb9-925f-fb522d3cc042",
+    "5f4f8c56-51f8-43e2-8862-6e3152609c3c",
+    "81cc6cbc-f470-4977-8762-a10874d0489a",
+    "735d59a6-61de-5e43-bcf6-4ff64bceb90d",
+    "f8948e28-b13a-5244-95f1-41a05cd4fff2",
+    "6f7a4ccc-10de-52fb-af44-41dcb793d8c9",
+    "a09a6897-aec8-45f2-8cfe-5ae7bab3b8d4",
+    "b7e84ad6-3c77-44dd-b5c0-61f3aa7073c0",
+    "c9576df7-8e9e-4ecc-a031-cc1560c733d9"
+  ],
+  "disambiguation_ids": [
+    "7181df76-d6ed-5226-a34b-08910ddbe6a0"
+  ]
+}

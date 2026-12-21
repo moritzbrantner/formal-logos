@@ -1,0 +1,9 @@
+{
+  "id": "3becbd9d-c231-4883-a91a-a2b819a5848c",
+  "label": "Bridge from essential dependence of a population to a concrete GOD_4 at the standpoint",
+  "term": "bridge from ESSENTIAL_DEPENDENCE_ON_GOD_1 to GOD_4 presence at the standpoint",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Modal.ReverseOntologicalSymmetry.DependenceGivesActualGodAt",
+  "definition": "DependenceGivesActualGodAt d σ m P w holds when, if P stands in ESSENTIAL_DEPENDENCE_ON_GOD_1 under d at w and P holds at w, then `GodConcreteExists σ m` holds at w.",
+  "note": "Analyst formulation of the step in Collin 2022, p.414: a population that holds and stands in ESSENTIAL_DEPENDENCE_ON_GOD_1 needs the GOD_4 it relates to at that same world. Local only: it does not say that ESSENTIAL_DEPENDENCE_ON_GOD_1 entails STRICT_GOD_REQUIREMENT_1 at other worlds. Open premise."
+}

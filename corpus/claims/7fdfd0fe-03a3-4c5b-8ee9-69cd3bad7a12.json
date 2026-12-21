@@ -1,0 +1,19 @@
+{
+  "id": "7fdfd0fe-03a3-4c5b-8ee9-69cd3bad7a12",
+  "label": "Collin: possible absence of a perfect being means physical things do not essentially depend on it",
+  "statement_id": "ec33b74e-2c74-4d0c-86ed-f0c15242507f",
+  "source_id": "91b3e210-cef9-431e-8aa7-06284a058550",
+  "locator": "pp.410–416 p.414 ('If the actual physical things do essentially depend on a perfect Being then, since that Being is ex hypothesi necessary, there are no worlds in which it does not exist. So if there is a world in which a perfect Being does not exist, NED must be true.'); ROA1 entails NED, p.413",
+  "interpretation": "Collin argues from the ESSENTIAL_DEPENDENCE_ON_GOD_1 of the things of his empirical description, together with the NECESSARY_17 status of the `perfect Being` they would relate to, that it is at every world, and turns it around: a world without it makes the relation fail, which is his `NED`. Read on the case instance: the `perfect Being` as a GOD_4 where `GodConcreteExists` holds (an open reading step: Collin's `perfect Being` has `all perfections essentially` and is `a se`, and his footnote 2 does not require simplicity), those things as a world proposition P holding at the standpoint, the NECESSARY_17 status only as far as the step uses it (the standpoint conditional), and the passage from the relation of a population that holds to `GodConcreteExists` at that same world as the explicit bridge DependenceGivesActualGodAt. The relation stays a primitive (COLLIN_ESSENTIAL_DEPENDENCE_2): Collin leaves it undefined, and the formal statement constrains it by the bridge alone. The schema concludes the failure of ESSENTIAL_DEPENDENCE_ON_GOD_1, not the stronger failure of STRICT_GOD_REQUIREMENT_1.",
+  "attribution": "The passage states that if some world lacks a `perfect Being`, the things of our empirical description do not stand in ESSENTIAL_DEPENDENCE_ON_GOD_1, given its NECESSARY_17 status, which is the premise.",
+  "status": "formalized",
+  "definition_ids": [
+    "81cc6cbc-f470-4977-8762-a10874d0489a",
+    "b7e84ad6-3c77-44dd-b5c0-61f3aa7073c0",
+    "25aa07cb-bf7c-4ec9-a79a-28008092da58",
+    "3becbd9d-c231-4883-a91a-a2b819a5848c"
+  ],
+  "disambiguation_ids": [
+    "fbc72cd9-5964-4c86-a799-984a66509ec4"
+  ]
+}

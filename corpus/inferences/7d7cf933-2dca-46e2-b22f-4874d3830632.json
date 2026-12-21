@@ -1,0 +1,10 @@
+{
+  "id": "7d7cf933-2dca-46e2-b22f-4874d3830632",
+  "label": "Collin's step from possible absence to no essential dependence (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "ec33b74e-2c74-4d0c-86ed-f0c15242507f",
+  "rule": "The bridge gives `GodConcreteExists` at w; the standpoint conditional carries it to the world ROA1 supplies",
+  "meaning": "Premise-free schema. Suppose P stands in ESSENTIAL_DEPENDENCE_ON_GOD_1 at w. With P holding at w the bridge gives `GodConcreteExists` at w; the standpoint conditional then gives it at every world accessible from w, including the world where it fails that ROA1 supplies, a contradiction. Reflexivity, Euclidean access and the boxed conditional are not used. The relation is a primitive constrained only by the bridge, so the schema shows how far Collin's step runs on that bridge, not what the relation is.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}
