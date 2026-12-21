@@ -48,37 +48,39 @@ theorem tertiaViaSomeBeingMaximalInBeing {Being Time Respect : Type}
   obtain ⟨c, hOther, hCauses⟩ := hExceeded esse n y (hHasBeing n hNecessary) hMore
   exact hNoCause ⟨c, hOther, hCauseNecessity c n hNecessary hCauses⟩
 
-/-- The earlier convergence result does not supply this existence. On two beings,
-both necessary per se (nothing is possible and nothing causes necessity), each is
-more a being than the other: the *tertia via*'s conclusion holds, so does
-`NecessaryPerSeIsMaximeEns` (vacuously, since nothing is maximal in being) and
-the bridge from causing being to causing necessity (nothing causes being), yet no
-being is maximal in being. Here the exceeded-perfection premise fails. -/
+/-- The earlier convergence result does not supply this existence. On the natural
+numbers, every being is necessary per se (nothing is possible and nothing causes
+necessity), and each is more a being than every smaller one, so the comparative is
+irreflexive and asymmetric and every being is exceeded by its successor. The
+*tertia via*'s conclusion holds, so does `NecessaryPerSeIsMaximeEns` (vacuously,
+since nothing is maximal in being) and the bridge from causing being to causing
+necessity (nothing causes being), yet no being is maximal in being. Here the
+exceeded-perfection premise fails. A statement about this interpretation only. -/
 theorem convergenceWithoutExceededCausedNoMaximal :
-    ∃ (Possible : (Unit → Prop) → Prop) (IsAt : Bool → Unit → Prop)
-      (CausesNecessityOf : Bool → Bool → Prop) (InAct : Bool → Unit → Prop)
-      (MoreIn : Unit → Bool → Bool → Prop) (CausesIn : Bool → Bool → Unit → Prop),
+    ∃ (Possible : (Unit → Prop) → Prop) (IsAt : Nat → Unit → Prop)
+      (CausesNecessityOf : Nat → Nat → Prop) (InAct : Nat → Unit → Prop)
+      (MoreIn : Unit → Nat → Nat → Prop) (CausesIn : Nat → Nat → Unit → Prop),
+      (∀ x, ¬ MoreIn () x x) ∧ (∀ x y, MoreIn () x y → ¬ MoreIn () y x) ∧
       NecessaryPerSeBeingReading Possible IsAt CausesNecessityOf ∧
       NecessaryPerSeIsMaximeEns Possible IsAt CausesNecessityOf InAct MoreIn () ∧
       NecessaryBeingHasBeing Possible IsAt InAct () ∧
       CauseOfNecessaryBeingCausesItsNecessity Possible IsAt CausesIn () CausesNecessityOf ∧
       ¬ ExceededPerfectionIsCausedReading InAct MoreIn CausesIn ∧
       ¬ SomeBeingMaximalInBeing InAct MoreIn () := by
-  have hNec : ∀ x : Bool, IsNecessary (fun (_ : Unit → Prop) => False)
-      (fun (_ : Bool) (_ : Unit) => True) x := fun _ h => h
-  have hPerSe : ∀ x : Bool, IsNecessaryPerSe (fun (_ : Unit → Prop) => False)
-      (fun (_ : Bool) (_ : Unit) => True) (fun _ _ => False) x :=
-    fun x => ⟨hNec x, fun ⟨_, _, h⟩ => h⟩
+  have hPerSe : ∀ x : Nat, IsNecessaryPerSe (fun (_ : Unit → Prop) => False)
+      (fun (_ : Nat) (_ : Unit) => True) (fun _ _ => False) x :=
+    fun _ => ⟨fun h => h, fun ⟨_, _, h⟩ => h⟩
   refine ⟨fun _ => False, fun _ _ => True, fun _ _ => False, fun _ _ => True,
-    fun _ y x => y ≠ x, fun _ _ _ => False,
-    ⟨⟨true, hPerSe true⟩, fun x _ => ⟨x, hPerSe x, Or.inl rfl⟩⟩, ?_,
+    fun _ y x => x < y, fun _ _ _ => False,
+    fun x => Nat.lt_irrefl x, fun _ _ h h' => Nat.lt_asymm h h',
+    ⟨⟨0, hPerSe 0⟩, fun x _ => ⟨x, hPerSe x, Or.inl rfl⟩⟩, ?_,
     fun _ _ => trivial, fun _ _ _ h => h, ?_, ?_⟩
-  · intro n _ m hMax
-    exact absurd (show (!m) ≠ m by cases m <;> decide) (hMax.2 (!m))
+  · intro _ _ m hMax
+    exact absurd (Nat.lt_succ_self m) (hMax.2 (m + 1))
   · intro h
-    obtain ⟨_, _, hc⟩ := h () false true trivial (by decide)
+    obtain ⟨_, _, hc⟩ := h () 0 1 trivial Nat.zero_lt_one
     exact hc
   · rintro ⟨m, _, hTop⟩
-    exact hTop (!m) (by cases m <;> decide)
+    exact hTop (m + 1) (Nat.lt_succ_self m)
 
 end TruthCore.Results.Aquinas.SummaTheologiae.TertiaViaNecessaryPerSeIsMaximal

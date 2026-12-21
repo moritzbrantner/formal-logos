@@ -41,16 +41,19 @@ theorem tertiaViaSomeBeingMaximalInBeing {Being Time Respect : Type}
     SomeBeingMaximalInBeing InAct MoreIn esse := by
   sorry
 
-/-- The earlier convergence result does not supply this existence. On two beings,
-both necessary per se (nothing is possible and nothing causes necessity), each is
-more a being than the other: the *tertia via*'s conclusion holds, so does
-`NecessaryPerSeIsMaximeEns` (vacuously, since nothing is maximal in being) and
-the bridge from causing being to causing necessity (nothing causes being), yet no
-being is maximal in being. Here the exceeded-perfection premise fails. -/
+/-- The earlier convergence result does not supply this existence. On the natural
+numbers, every being is necessary per se (nothing is possible and nothing causes
+necessity), and each is more a being than every smaller one, so the comparative is
+irreflexive and asymmetric and every being is exceeded by its successor. The
+*tertia via*'s conclusion holds, so does `NecessaryPerSeIsMaximeEns` (vacuously,
+since nothing is maximal in being) and the bridge from causing being to causing
+necessity (nothing causes being), yet no being is maximal in being. Here the
+exceeded-perfection premise fails. A statement about this interpretation only. -/
 theorem convergenceWithoutExceededCausedNoMaximal :
-    ∃ (Possible : (Unit → Prop) → Prop) (IsAt : Bool → Unit → Prop)
-      (CausesNecessityOf : Bool → Bool → Prop) (InAct : Bool → Unit → Prop)
-      (MoreIn : Unit → Bool → Bool → Prop) (CausesIn : Bool → Bool → Unit → Prop),
+    ∃ (Possible : (Unit → Prop) → Prop) (IsAt : Nat → Unit → Prop)
+      (CausesNecessityOf : Nat → Nat → Prop) (InAct : Nat → Unit → Prop)
+      (MoreIn : Unit → Nat → Nat → Prop) (CausesIn : Nat → Nat → Unit → Prop),
+      (∀ x, ¬ MoreIn () x x) ∧ (∀ x y, MoreIn () x y → ¬ MoreIn () y x) ∧
       NecessaryPerSeBeingReading Possible IsAt CausesNecessityOf ∧
       NecessaryPerSeIsMaximeEns Possible IsAt CausesNecessityOf InAct MoreIn () ∧
       NecessaryBeingHasBeing Possible IsAt InAct () ∧
