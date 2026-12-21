@@ -371,7 +371,7 @@ export function WorldviewDeck({ core }: { core: DeckCore }) {
   return (
     <div className={styles.deck}>
       <div className={styles.top}>
-        <span><b>Worldview Explorer</b> · one proposition at a time</span>
+        <span><b>Worldview Explorer</b> · one proposition at a time · <Link href="/cruxes">Cruxes of the case</Link></span>
         <span>
           {answered} answered · {checkedCount} follow (checked) · {candidateCount} candidate · saved on this device ·{" "}
           <Link href="/answers">Review answers</Link>{" "}

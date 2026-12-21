@@ -8,6 +8,7 @@ const links = [
   { href: "/", label: "Propositions" },
   { href: "/investigation", label: "Investigation" },
   { href: "/arguments", label: "Arguments" },
+  { href: "/cruxes", label: "Cruxes" },
   { href: "/answers", label: "Your answers" },
   { href: "/lexicon", label: "Lexicon" },
 ];

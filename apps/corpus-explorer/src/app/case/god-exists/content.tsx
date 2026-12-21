@@ -48,6 +48,7 @@ export function CaseOverview({ view }: { view: Case }) {
     <p className="mt-4 text-xl">{view.target.paraphrase}</p>
     <p className="mt-3"><StatementLink id={view.target.id} names={names} /> · <code>{view.target.id}</code></p>
     <Revision revision={view.revision} />
+    <p className="mt-3"><Link className="link-quiet font-medium" href="/cruxes">Cruxes: the open premises these routes share, with their chains, judgments, rivals and next tests</Link></p>
     <section className="record-section">
       <h2 className="eyebrow">Selected meaning and current conclusion</h2>
       <p className="mt-3">{view.sense.definition}</p>
