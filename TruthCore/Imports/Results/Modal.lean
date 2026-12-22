@@ -59,6 +59,7 @@ public import TruthCore.Results.Modal.NecessaryIfExistent.Solution
 public import TruthCore.Results.Modal.NecessaryPotentialCausers.Solution
 public import TruthCore.Results.Modal.OptimalCreationChoice.Solution
 public import TruthCore.Results.Modal.PastSeriality.Solution
+public import TruthCore.Results.Modal.PointedActuality.Solution
 public import TruthCore.Results.Modal.PopulationClosureExactImpliesAmalgamation.Solution
 public import TruthCore.Results.Modal.PopulationClosureSeparation.Solution
 public import TruthCore.Results.Modal.PopulationRequirements.Solution

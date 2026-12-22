@@ -1,0 +1,9 @@
+{
+  "id": "8c844734-724b-4e8c-8b60-5eb0b6e3160a",
+  "label": "Valuation-preserving frame automorphism: a permutation of worlds keeping access and atoms",
+  "term": "valuation-preserving frame automorphism (Lean `PointedActuality.Automorphism`)",
+  "definition": "`Automorphism frame val`: a map `map : W ≃ W` with `frame.access (map v) (map w) ↔ frame.access v w` for all worlds v and w, and `val (map w) p ↔ val w p` for every world w and atom p. Example: on two worlds that access each other, with every atom holding at both, the swap of the two. Counterexample: the same swap when some atom holds at the first world only.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Modal.PointedActuality.Automorphism",
+  "note": "Analyst formulation for #467, attribution deferred. It is stated over the Kripke frame and valuation of `TruthCore.Modal.Kripke` (definition f8948e28) and keeps only what they record. Unlike `Fission1397.Equivariant` (af3c27e5), it is a map of worlds, not a property of a selection function. Unlike the world maps of `MirrorCollapse`, it leaves every atom as it is."
+}

@@ -1,0 +1,9 @@
+{
+  "id": "740d67c1-5d3a-477d-8852-5ea2cc3b7189",
+  "label": "Designated world selected by a standard: it has rivals, each contrastively disfavoured",
+  "term": "selection of a designated world by a standard (Lean `PointedActuality.Selected`)",
+  "definition": "`Selected E frame a`: `NoRival frame a` fails, and `Contrastive E a v` holds for every world v accessible from a and different from a. Example: two worlds that access each other, with E holding only of the first and the second and the first designated. Counterexample: the same frame with E empty.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Modal.PointedActuality.Selected",
+  "note": "Analyst formulation for #467, attribution deferred. This is the selection branch of the fork, relative to the supplied E only. Success is formal discrimination, not adequacy, and nothing says why E itself holds."
+}

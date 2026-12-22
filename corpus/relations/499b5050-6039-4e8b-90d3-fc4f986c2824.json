@@ -1,0 +1,10 @@
+{
+  "id": "499b5050-6039-4e8b-90d3-fc4f986c2824",
+  "label": "A swapped twin of the designated world tests the contingent-proposition PSR's scope",
+  "subject_kind": "result",
+  "subject_id": "0d6e7c39-1ddb-4334-ab69-f8f6c3898802",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "5a07cebc-9d3a-438c-8a32-940e9f4e2502",
+  "note": "In the swapped pair every formula holds at both worlds or at neither (part 3), so no proposition of the language is contingent there and the contingent-proposition PSR is not even asked why the designated world rather than its twin. Posing that question needs a fact that singles out a world; answering it with a `Contrastive` standard needs one that is not `Invariant` under the swap (parts 1(d) and 4). This separates the twin contrast from the principle's scope. It does not refute the principle, whose explanation relation is supplied and need not be contrastive or invariant."
+}

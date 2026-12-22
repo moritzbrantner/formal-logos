@@ -1,0 +1,9 @@
+{
+  "id": "55dd1cfd-8897-45e7-9c7f-bcbf0d7468a4",
+  "label": "Observer question answered by the indexical: from a one observes a",
+  "term": "indexical answer to the observer question (Lean `PointedActuality.ObserverAnswered`)",
+  "definition": "`ObserverAnswered obs a`: `obs a = a`, where `obs w` is the world whose history is observed from w. With `Indexical obs`, which says `obs w = w` for every world w, the epistemic question 'why do I observe this history?' gets the answer 'because this is the world one is at', at whichever world is designated. Example: the identity map. Counterexample: a map that sends each of two worlds to the other one.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Modal.PointedActuality.ObserverAnswered",
+  "note": "Analyst formulation for #467, attribution deferred. The answer holds at every designated world in the same way, so it does not say why one world rather than another is designated. It is kept apart from `SelectionMet` (definition 9cc304f2)."
+}
