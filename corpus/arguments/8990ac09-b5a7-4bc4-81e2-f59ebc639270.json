@@ -1,0 +1,28 @@
+{
+  "id": "8990ac09-b5a7-4bc4-81e2-f59ebc639270",
+  "label": "Local, law and concrete makers of one necessary concrete-existential fact checked",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "55963916-0d1f-4548-827b-fb58f184771f",
+  "inference_ids": [
+    "fcbcfb96-511a-42ee-9152-8e1ab9a8727f"
+  ],
+  "meaning": "Issue #485, selected integration, analyst formulation with attribution deferred; no premise is used and none is established. One fixed interpretation carries three accounts of the same fact, that some concrete candidate exists, which holds at every world, and the comparison asks what each puts behind that, not only which disjunct holds at a world. Here the law is a bearer (a candidate that exists at every world and is not concrete), not the law-fact of `DisjunctionGround.lawGround`, which gives no uniform maker that meets `WorldImmanent` (`TheoryMap`, last clause); its existence at a world uses `Ontic.ExistsAt` for a candidate that is not concrete, which the calibration 2d9807a5 of the root route, with the existence-in-act contract, excludes, so this rival rejects that calibration. Part 1: given `TruthSound` and coverage, a maker at every accessible world is equivalent to d holding at every accessible world; this holds for all three relations, so the local account, which has nothing beyond it, restates that d holds everywhere as a maker at each world. Part 2: on a uniform account, one making at the selected world, `MakerNecessitation` and the maker existing at every accessible world give d at every accessible world, so the load passes to that one bearer existing at every world, which the account itself leaves unexplained. Part 3: in `full` all three accounts meet the same `TruthSound`, `WorldImmanent`, coverage and `MakerNecessitation` conditions; among the conditions checked, the law and the concrete account differ only in whether the uniform maker meets `ConcreteMaker`. In `full` the candidate g exists at every world whatever making relation is chosen, so the profile meets `NecessaryConcreteAt` under all three accounts; the local and law accounts sit beside g without using it as a maker, as `switchingFixedMaking` of `TruthmakerTheories` already showed for one such individual. The comparison in `full` is between making relations, not ontologies. Part 4: deleting g leaves the local and law accounts and d at every world, and no profile meets `NecessaryConcreteAt`, so the conditions of neither account entail a candidate meeting it. Part 5: no one of the four adapter premises can be dropped, given the other three, in these finite interpretations, with the concrete account of part 3 as the joint model. Parts 1 and 2 follow by unfolding the definitions and count as no discovery; their use is to state the load of each account in one vocabulary. In every model `explains` is empty and `Causes` is empty, so the comparison is about making only; `MakerNecessitation` holds in each model because d holds at every world there, so it does not discriminate; candidates and the concreteness predicate are rigid by construction. The interpretations are finite fragments; access between worlds is not shown to represent what could be.",
+  "definition_ids": [
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "070437c5-bd65-46e9-958a-c6a2be5c0a0d",
+    "aab6fdee-e29d-58d1-b7d7-baee6d81f73e",
+    "af6281dc-b6a1-573f-b1ea-d04f0194889f",
+    "0c3c8234-269b-55f6-8c96-34522dda62bf",
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
+    "1b8baf77-84fa-5513-a138-7fa14840dd87",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "f8948e28-b13a-5244-95f1-41a05cd4fff2"
+  ],
+  "disambiguation_ids": [
+    "7507d645-874d-5434-add8-2f49c2801d36",
+    "8bf8ec83-1cfe-5094-9c31-fa62a8ff1d78",
+    "ec276045-4055-565e-89b4-75ee5897ecea",
+    "623ddbf6-9683-5361-bae4-e348a00ec680"
+  ]
+}

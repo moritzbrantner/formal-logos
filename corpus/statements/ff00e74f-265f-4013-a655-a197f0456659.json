@@ -1,0 +1,17 @@
+{
+  "id": "ff00e74f-265f-4013-a655-a197f0456659",
+  "label": "One and the same bearer makes the fact true at every world accessible from the selected world",
+  "paraphrase": "OPEN. `UniformMaker A M a d`: some single bearer b is such that, at every world accessible from the selected world a, M makes the fact d true with b. The bearer is fixed before the worlds are quantified (exists-box), unlike `LocalMaker`, where the bearer may differ from world to world (box-exists). It says nothing about whether b exists at those worlds or whether b satisfies a supplied predicate such as the one of `ConcreteMaker`; those are separate conditions, and no `Causes` relation is involved.",
+  "lean_declaration": "TruthCore.Explanation.TruthmakerTheories.UniformMaker",
+  "definition_ids": [
+    "af6281dc-b6a1-573f-b1ea-d04f0194889f",
+    "aab6fdee-e29d-58d1-b7d7-baee6d81f73e",
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "070437c5-bd65-46e9-958a-c6a2be5c0a0d",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d"
+  ],
+  "disambiguation_ids": [
+    "8bf8ec83-1cfe-5094-9c31-fa62a8ff1d78",
+    "ec276045-4055-565e-89b4-75ee5897ecea"
+  ]
+}

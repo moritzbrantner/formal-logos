@@ -1,0 +1,11 @@
+{
+  "id": "0e1fd62f-a897-4622-b5e3-704a766177fd",
+  "label": "A necessary concretum from a uniform concrete maker that exists where it makes",
+  "argument_id": "682e8441-2c1b-4988-81f9-66977f52070f",
+  "challenge_module": "TruthCore.Results.Explanation.MatchedMakers.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.MatchedMakers.Solution",
+  "theorem": "TruthCore.Results.Explanation.MatchedMakers.necessaryConcrete",
+  "comparator_config": "results/0e1fd62f-a897-4622-b5e3-704a766177fd/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation. Attribution deferred. See docs/notes/disjunction-ground-485.md."
+}

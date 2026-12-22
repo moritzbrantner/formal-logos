@@ -72,6 +72,7 @@ public import TruthCore.Results.Explanation.LawActuality.Solution
 public import TruthCore.Results.Explanation.LimitPersistenceLaw.Solution
 public import TruthCore.Results.Explanation.LocalDescent.Solution
 public import TruthCore.Results.Explanation.LocationPersistence.Solution
+public import TruthCore.Results.Explanation.MatchedMakers.Solution
 public import TruthCore.Results.Explanation.MechanismInterventionParity.Solution
 public import TruthCore.Results.Explanation.NecessaryFactBoundary.Solution
 public import TruthCore.Results.Explanation.NecessaryUltimateSource.Solution

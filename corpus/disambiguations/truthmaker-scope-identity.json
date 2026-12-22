@@ -50,5 +50,17 @@
       "definition_id": "ea6239a8-8662-5732-904b-d8121799b1fe",
       "lean_declaration": "TruthCore.Explanation.TruthmakerSourceScopes.EveryTruthHasMakerAt"
     }
+  ],
+  "neutral_parameters": [
+    {
+      "declaration": "TruthCore.Explanation.TruthmakerTheories.ConcreteMaker",
+      "parameter": "M",
+      "reason": "M : Making W B F is the primitive making relation itself (bearer truthmaking, aab6fdee, not a sense of this record); ConcreteMaker only requires each of its makers to fall in the concrete extension, so neither M, M applied to a world, bearer and fact, nor the implication ConcreteMaker builds from it states coverage, uniformity, emptiness, guarded necessitation or every-truth coverage; in every current filling (a theorem variable in EMPTY-TRUTHMAKER-CONCRETE-INCOMPATIBLE and in MatchedMakers.necessaryConcrete) it is the supplied relation (#485)."
+    },
+    {
+      "declaration": "TruthCore.Explanation.TruthmakerTheories.ConcreteMaker",
+      "parameter": "concrete",
+      "reason": "concrete : W → B → Prop is the supplied world-relative concrete extension, a classification of bearers; ConcreteMaker uses it only as the consequent membership condition of each making, so it states neither concrete-only emptiness of a fact (sense 4, ConcreteEmptyFact, which needs a fact true exactly where the extension is empty) nor absolute emptiness or any coverage, uniformity or necessitation sense; in every current filling (a theorem variable C in EMPTY-TRUTHMAKER-CONCRETE-INCOMPATIBLE, the constant lift fun _ x => C x of a rigid predicate in MatchedMakers.necessaryConcrete) it is a bearer classification (#485)."
+    }
   ]
 }
