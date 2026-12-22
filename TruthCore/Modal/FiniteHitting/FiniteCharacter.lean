@@ -10,7 +10,11 @@ complete existence profiles `S ⊆ I → Bool` with the Mathlib product of
 discrete Bool spaces, rigid candidates and universal accessibility on `S`.
 Closedness of `S` is an OPEN modal policy, never inferred from a frame,
 from finite omission or from a finitely written sentence. Nothing here says
-which profiles are metaphysically possible. -/
+which profiles are metaphysically possible. Finite character is relative to
+the chosen coordinates (presence of roster candidates); it is not Tukey's
+finite character of a family of sets. #561's `CompactLaws` uses genuine
+`IsCompact`; `ClosedIffCompact` and `ClosedIffFiniteCharacter` show that in
+this arena the two coincide with finite character. -/
 
 @[expose] public section
 namespace TruthCore.Modal.FiniteHitting.FiniteCharacter
@@ -21,7 +25,8 @@ open TruthCore.Modal.FiniteHitting
 def emptyProfile (I : Type) : I → Bool := fun _ => false
 
 /-- A finite impossibility certificate for the complete profile `v`: a finite
-list of candidates on which every admissible profile differs from `v`. The
+list of candidates such that every admissible profile differs from `v` at
+some candidate of the list (which one may depend on the profile). The
 certificate is about coordinates of profiles, not about the length of any
 sentence describing `S`. -/
 def FiniteCertificate {I : Type} (S : Set (I → Bool)) (v : I → Bool) : Prop :=
@@ -78,9 +83,12 @@ def Controls : Prop :=
     emptyProfile ℕ ∉ {v : ℕ → Bool | ∃ x, v x = true} ∧
     ¬ HasFiniteCharacter {v : ℕ → Bool | ∃ x, v x = true})
 
-/-- Full #484 targets 2–3 certificate. -/
+/-- Full #484 targets 2–3 certificate. The last conjunct is the existing #486
+`ModalTransfer` (closed admission over the tail worlds), recovered here as a
+special case of `EmptyAdmission` rather than kept as a parallel law. -/
 def Package : Prop :=
   ClosedIffFiniteCharacter ∧ ClosedIffCompact ∧ EmptyCertificate ∧
-  EmptyAdmission ∧ FiniteDomain ∧ Controls
+  EmptyAdmission ∧ FiniteDomain ∧ Controls ∧
+  TruthCore.Logic.LimitAdmission.ModalTransfer
 
 end TruthCore.Modal.FiniteHitting.FiniteCharacter

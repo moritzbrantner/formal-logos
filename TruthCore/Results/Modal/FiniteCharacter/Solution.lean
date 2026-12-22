@@ -119,9 +119,19 @@ theorem controls : Controls := by
       simp [emptyProfile] at hx
     exact ⟨someOmit, someEmpty, not_finiteCharacter _ someOmit someEmpty⟩
 
+/-- The #486 modal transfer as a special case: any set containing the tail
+worlds inherits their finite joint omission. -/
+theorem modalTransfer : TruthCore.Logic.LimitAdmission.ModalTransfer := by
+  intro W hclosed hW
+  apply empty_admission W hclosed
+  intro xs
+  obtain ⟨n, hn⟩ := TruthCore.Results.Logic.LimitAdmission.modalBoundary.2.2.1 xs
+  refine ⟨⟨TruthCore.Logic.LimitAdmission.tailProfile n, hW ⟨n, rfl⟩⟩, fun x hx => ?_⟩
+  simp [profilePresent, hn x hx]
+
 theorem checks : TruthCore.Modal.FiniteHitting.FiniteCharacter.Package :=
   ⟨fun _ => closed_iff, fun _ => closed_iff_compact,
     fun _ S => ⟨certificate_iff_hitting S, hitting_iff_not_omission S⟩,
-    fun _ => empty_admission, fun _ _ => finite_domain, controls⟩
+    fun _ => empty_admission, fun _ _ => finite_domain, controls, modalTransfer⟩
 
 end TruthCore.Results.Modal.FiniteCharacter

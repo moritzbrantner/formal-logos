@@ -1,15 +1,18 @@
 {
   "id": "70fa3688-b2c1-4d84-b06f-ff629bd0242e",
   "label": "Finite character of admissible profiles: closedness, finite certificates and the empty profile",
-  "paraphrase": "Closed mathematical facts, analyst formulation for #484 (targets 2 and 3), attribution deferred. For every candidate type I and every set S of complete profiles I → Bool (a profile says which candidates are present), with the product of discrete Bool spaces: (1) S is closed exactly when it has finite character, that is, every complete profile outside S is ruled out by finitely many candidates at which every profile in S differs from it; (2) S is closed exactly when it is compact (the #561 premise K); (3) a finite certificate against the empty profile is exactly a finite list of candidates at least one of which is present at every profile in S (`Hitting`), and such a list is available exactly when finite joint omission (`FiniteOmission`: every finite list of candidates is jointly absent at some profile in S) fails; (4) if S is closed and has finite joint omission, the empty profile belongs to S; (5) if I is finite, every S has finite character. (6) Controls: the earlier tail worlds over ℕ (`tailWorlds`) have finite joint omission, do not contain the empty profile, are not closed and lack finite character; the closed singleton of the everywhere-present profile over one candidate lacks finite joint omission and does not contain the empty profile; the set of profiles over ℕ at which some candidate is present has finite joint omission, does not contain the empty profile and lacks finite character. Part 6 states facts about these particular sets only.",
+  "paraphrase": "Closed mathematical facts, analyst formulation for #484 (targets 2 and 3), attribution deferred. For every candidate type I and every set S of complete profiles I → Bool (a profile says which candidates are present), with the product of discrete Bool spaces: (1) S is closed exactly when it has finite character, that is, every complete profile v outside S has a finite list of candidates such that each profile in S differs from v at some candidate of the list (which candidate may depend on the profile); (2) S is closed exactly when it is compact (the #561 premise K); (3) a finite certificate against the empty profile is exactly a finite list of candidates such that at each profile in S some member of the list is present (`Hitting`: a disjunction over a finite list that holds at every profile in S, not one member present at every profile), and such a list is available exactly when finite joint omission (`FiniteOmission`: every finite list of candidates is jointly absent at some profile in S) fails; (4) if S is closed and has finite joint omission, the empty profile belongs to S; (5) if I is finite, every S has finite character. (6) Controls: the earlier tail worlds over ℕ (`tailWorlds`) have finite joint omission, do not contain the empty profile, are not closed and lack finite character; the closed singleton of the everywhere-present profile over one candidate lacks finite joint omission and does not contain the empty profile; the set of profiles over ℕ at which some candidate is present has finite joint omission, does not contain the empty profile and lacks finite character. Part 6 states facts about these particular sets only. (7) The #486 closed-admission transfer (`ModalTransfer`: every closed set of profiles over ℕ that contains the tail worlds contains the empty profile) follows from part 4. Here closed is CLOSED_ADMISSION_1 (`ClosedAdmission` is `IsClosed`).",
   "lean_declaration": "TruthCore.Modal.FiniteHitting.FiniteCharacter.Package",
   "definition_ids": [
     "ba5e74bc-ec3a-4ebd-a547-e3ff49b56e29",
+    "9cc187cb-2e07-413e-9c51-c5686e65fe52",
+    "e45c109e-0311-5d0e-868b-49791595a013",
     "6f1b9a55-01d5-5894-95fc-f067077e2bda",
     "287f30f5-1a1c-52ad-b245-dc8de2a99e8e",
     "e1ff44df-ed97-5990-8424-1abd720f23ea"
   ],
   "disambiguation_ids": [
-    "e0c88ff5-5878-5ab9-ac83-bb9314ed6dc0"
+    "e0c88ff5-5878-5ab9-ac83-bb9314ed6dc0",
+    "909b6e8d-ab8d-5466-8a43-5351cc339328"
   ]
 }
