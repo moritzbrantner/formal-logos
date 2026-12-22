@@ -1,0 +1,10 @@
+{
+  "id": "ad396a10-9443-418e-b2aa-e9ee2a1d6c92",
+  "label": "A uniform law maker that is not concrete keeps the fact without a necessary concretum",
+  "subject_kind": "argument",
+  "subject_id": "8990ac09-b5a7-4bc4-81e2-f59ebc639270",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "c3e23569-d097-50e2-91ab-cad094e79162",
+  "note": "Diagnostic of the concrete-maker policy as a premise of the adapter to `NecessaryConcreteAt`. In the pruned interpretation the law relation is `TruthSound`, `WorldImmanent`, uniform, covers the fact and meets `MakerNecessitation`; its maker is a bearer that is not concrete, and no profile meets `NecessaryConcreteAt`. The policy suffices to exclude this account given the other adapter premises; it is not the only premise that does (the calibration 2d9807a5 with the existence-in-act contract, and `InstanceGrounding` for the law-fact reading, also do). Its warrant is open."
+}

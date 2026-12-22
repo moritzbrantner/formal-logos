@@ -2,6 +2,7 @@ module
 
 public import TruthCore.Explanation.TruthmakerTheories
 public import TruthCore.Causality.BruteFoundationBoundary
+public import TruthCore.Causality.NecessarilyUnderived
 
 /-!
 # Three matched truthmaker accounts of one necessary concrete-existential fact (#485)
@@ -13,8 +14,12 @@ making relations for that same fact:
 
 * a **local** account: the contingent concretum existing at each world makes the
   fact true there;
-* a **uniform lawlike** account: one necessarily existing nonconcrete candidate
-  (`law`) makes the fact true at every world;
+* a **uniform law** account: one necessarily existing nonconcrete candidate
+  (`law`) makes the fact true at every world. Here the law is a *bearer*, a member
+  of the roster that exists at every world, not the law-fact of
+  `DisjunctionGround.lawGround`; a law-fact gives no world-immanent uniform maker
+  (`TheoryMap`, last clause). Its existence uses `Ontic.ExistsAt` for a candidate
+  that is not concrete;
 * a **uniform concrete** account: one necessarily existing concretum (`g`) makes
   the fact true at every world.
 
@@ -28,9 +33,11 @@ at every accessible world is equivalent to the fact's necessity: the account
 restates the necessity as a maker at each world. On a uniform account, one actual
 making fact, maker necessitation and the maker's necessary existence give the
 fact's necessity: the necessity moves to one bearer's necessary existence, which the
-account leaves unexplained. The adapter `NecessaryConcreteAt` holds for the profile
-read off the arena when a world-immanent uniform maker belongs to a rigid concrete
-extension and the selected world accesses itself.
+account leaves unexplained. The adapter: `NecessaryConcreteAt` holds for the profile
+read off the arena when there is a world-immanent uniform maker, every maker (by the
+global `ConcreteMaker` policy) falls under a rigid concreteness predicate, and the
+selected world accesses itself. The proof uses only that the uniform maker is
+concrete, so the policy is stronger than needed.
 
 The models certify satisfiability of encoded bundles. They are not claims that the
 interpretation is metaphysically possible. See `docs/notes/disjunction-ground-485.md`.
@@ -133,19 +140,22 @@ Matched comparison in `full` (one interpretation, three making relations of the
 same fact `some`): each account is sound, covers `some` and necessitates it; `some`
 is necessary and holds exactly where a concrete candidate exists. The local account
 has makers at every world, no uniform maker, and no maker at world `false` that
-exists necessarily. The lawlike account is uniform with a necessary maker and fails
-`ConcreteMaker`. The concrete account is uniform, `ConcreteMaker` and world-immanent,
-and the profile has a necessary concretum for every grounding relation.
+exists necessarily. The law account is uniform with a necessary maker and fails
+`ConcreteMaker`. The concrete account is uniform, `ConcreteMaker` and world-immanent.
+The profile read off `full` has a necessary concretum (`g`) for every grounding
+relation, independently of the making relation: the comparison in `full` is between
+making relations, not ontologies.
 
-Deleting `g` (`pruned`): the local and lawlike accounts keep soundness, coverage,
+Deleting `g` (`pruned`): the local and law accounts keep soundness, coverage,
 necessitation and necessity of `some`, and no profile has a necessary concretum.
 
 Adapter controls, each keeping the other three adapter premises and failing
 `NecessaryConcreteAt` at world `false`: `alternatingMaking` in `pruned` drops uniformity,
 `lawMaking` in `pruned` drops `ConcreteMaker`, `concreteMaking` in `pruned` drops
 world immanence, `alternatingMaking` in `unseen` drops self-access. With `concreteMaking`
-in `full`, which satisfies all four, these show that no adapter premise can be
-dropped in this language. -/
+in `full`, which satisfies all four, these show that no one of the four adapter
+premises can be dropped, given the other three, in these finite interpretations.
+They do not show that none can be weakened. -/
 def MatchedMap : Prop :=
   -- 1. local relocation
   (∀ (W B F : Type) (A : Arena W B F) (M : Making W B F) (a : W) (d : F),

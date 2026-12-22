@@ -358,7 +358,8 @@ uniform ground and which supply an actual necessary concrete bearer. Two results
 answer it. Both are in `TruthCore.Explanation.MatchedMakers` and
 `TruthCore.Results.Explanation.MatchedMakers.Solution`, reuse the `Making`
 vocabulary of #941 unchanged, and are analyst formulations with attribution
-deferred. No source was read for them.
+deferred. No source was read for them. The independent challenge is
+[pr-2497](../reviews/pr-2497.md).
 
 ### The adapter
 
@@ -369,102 +370,152 @@ premises:
 | premise | statement | what it adds |
 | --- | --- | --- |
 | world immanence | `307185eb` | a maker exists where it makes |
-| concrete-maker policy | `c3e23569` | every maker is concrete (applied with the constant extension of the profile's rigid concreteness) |
-| self-access of the selected world | `8062c4f9` | the selected world is among the accessible ones |
+| concrete-maker policy | `c3e23569` | every maker of every fact is concrete (applied with the constant extension of the profile's rigid concreteness) |
+| self-access of the selected world | `2b20b5af` (`ActualReflexive`) | the selected world is among the accessible ones |
 | uniform maker | `ff00e74f` | one bearer makes the fact at every accessible world |
 
-The witness is the uniform maker itself. The profile's grounding relation is
-arbitrary, so the consumers of `NecessaryConcreteAt` keep all their own premises:
-the coverage route to `NecessaryConcreteUnderivedAt` (`36c6b111`) still needs
-well-founded actual grounding, no contingent concrete support, coverage and its
-logic premise. This is the exact, adopted adapter the selected integration asked
-for. It is not new strength over TheoryMap part 3: that result already gives an
-actual necessary individual from immanence, self-access and uniformity. The
-addition is that the witness stays the maker, so the concrete-maker policy makes it
-concrete, and the conclusion has the profile type the root route consumes.
+The witness is the uniform maker itself. The concrete-maker policy is global, but
+the proof uses it only for the uniform maker, so that premise is stronger than
+needed. The profile's grounding relation is arbitrary, so the consumers of
+`NecessaryConcreteAt` keep all their own premises. For example, the coverage
+route to `NecessaryConcreteUnderivedAt` (`36c6b111`) still needs well-founded
+actual grounding, no contingent concrete support, coverage and its logic premise.
+This is the exact, adopted adapter that the selected integration asked for.
 
 ### What each account puts behind the necessity
 
 `MatchedMap` (argument `8990ac09`) fixes one interpretation, `full`: two worlds
 that see each other, concreta `a` (world false only), `b` (world true only) and
-`g` (both), a nonconcrete candidate `law` (both), and the fact `some`, true where
-a concrete candidate exists. Three making relations of `some` are compared in it.
+`g` (both), a candidate `law` (both) that is not concrete, and the fact `some`,
+true where a concrete candidate exists. Three making relations of `some` are
+compared in it.
 
 | account | maker | sound, covers `some`, necessitates | uniform | maker necessary | concrete maker |
 | --- | --- | --- | --- | --- | --- |
 | local | `a` at false, `b` at true | yes | no | no | yes |
-| uniform lawlike | `law` everywhere | yes | yes | yes | no |
+| uniform law | `law` everywhere | yes | yes | yes | no |
 | uniform concrete | `g` everywhere | yes | yes | yes | yes |
 
-Two general results say where each puts the necessity of the fact:
+In `full`, `g` exists at every world whatever making relation is chosen, so the
+profile meets `NecessaryConcreteAt` under all three accounts. The comparison in
+`full` is between making relations, not ontologies. `pruned` is where the local
+and law accounts are tested without `g`.
 
-1. **Local.** Given truth soundness and coverage of the fact, a maker at every
-   accessible world is equivalent to the fact's necessity. The local account
-   restates the necessity as "some maker at each world". It does not reduce it to
-   anything about a fixed bearer, and it offers no further reason why every world
-   has a concrete inhabitant.
+**The law here is a bearer.** It is a candidate of the roster that exists at every
+world. It is not the law-fact of `DisjunctionGround.lawGround`, which is a reason
+among facts. A law-fact gives no world-immanent uniform maker at all (`TheoryMap`,
+last clause), so on that reading the rival fails uniformity, not the
+concrete-maker policy. The bearer reading uses `Ontic.ExistsAt` for a candidate
+that is not concrete. The root route's calibration `2d9807a5`, with the
+existence-in-act contract, reads existence at a world as existence in re, so that
+nothing non-concrete exists there. The bearer-law rival therefore rejects that
+calibration.
+
+Two general results say where each account puts the necessity of the fact:
+
+1. **Maker at each world.** Given truth soundness and coverage of the fact, a
+   maker at every accessible world is equivalent to the fact's necessity. This
+   holds for all three relations. The local account has nothing beyond it, so it
+   restates the necessity as "some maker at each world".
 2. **Uniform.** One actual making fact, maker necessitation and the maker's
-   necessary existence give the fact's necessity. A uniform account moves the
-   necessity to one bearer's necessary existence. The lawlike and the concrete
-   account both leave that existence unexplained.
+   necessary existence give the fact's necessity. A uniform account exchanges the
+   necessity of the de dicto fact for one bearer's necessary existence. The law
+   and the concrete account both leave that existence unexplained.
 
-So no account derives the necessity from something modally weaker. They differ
-in where the remaining necessity sits: in the modal space as a whole (local), in a
-nonconcrete necessary existent (lawlike), or in a concrete one (concrete). Only
-the last feeds the root route, through the adapter.
+Each account's premises include a claim about every accessible world: a maker at
+each world, or one maker existing at each. None derives the fact's necessity from
+premises about the selected world alone. Both results follow by unfolding the
+definitions and are no discovery. Their use is that they state each account's
+load in one vocabulary.
 
-Both results follow by unfolding the definitions; they are no discovery. Their use
-is that they state each account's explanatory load in one vocabulary. Encoding
-artifacts to keep in view: in every model the arena's `explains` relation is empty
-and there is no causation, so the comparison is about making only. Maker
-necessitation holds in each model because `some` is true at every world there; it
-does not discriminate between the accounts here. Candidates and concreteness are
-rigid by construction.
+Encoding artifacts to keep in view:
+- In every model the arena's `explains` relation is empty and there is no
+  causation, so the comparison is about making only.
+- Maker necessitation holds in each model because `some` is true at every world
+  there, so it does not discriminate between the accounts here.
+- Candidates and concreteness are rigid by construction.
 
-`pruned` deletes `g`. The local and lawlike accounts keep soundness, coverage,
+`pruned` deletes `g`. The local and law accounts keep soundness, coverage,
 necessitation and the necessity of `some`, and no profile has a necessary
-concretum. Neither account needs one or supplies one. Four omission
-interpretations show that each adapter premise is needed in this language:
-`alternatingMaking` in `pruned` (no uniform maker), `lawMaking` in `pruned` (no concrete
-maker), `concreteMaking` in `pruned` (not immanent, since `g` is absent) and
-`alternatingMaking` in `unseen` (world false does not access itself). `concreteMaking` in
-`full` satisfies all four.
+concretum, so the conditions of neither account entail one. Four omission
+interpretations show that no one of the four adapter premises can be dropped,
+given the other three, in these finite interpretations:
+
+- `alternatingMaking` in `pruned`: no uniform maker;
+- `lawMaking` in `pruned`: no concrete maker;
+- `concreteMaking` in `pruned`: not immanent, since `g` is absent;
+- `alternatingMaking` in `unseen`: world false does not access itself.
+
+`concreteMaking` in `full` satisfies all four premises. The controls do not show
+that a premise cannot be weakened.
+
+### Reuse
+
+Parts 1 and 2 and the models restate existing results in one vocabulary:
+
+- The adapter is `TheoryMap` part 3 with concreteness added and with the `Profile`
+  conclusion type. That part's existential conclusion drops the maker identity
+  that the concrete-maker policy needs, so the three-line step is reproved here.
+- The backward half of part 1 is `TheoryMap` part 4, there under `Maximalist`. The
+  forward half is the making analogue of `DisjunctionGroundMap` part 2.
+- Part 2 is the making analogue of the necessary-being horn of the fork in
+  `DisjunctionGroundMap` part 5.
+- `alternatingMaking` in `full` (a necessary individual beside a maker that is not
+  uniform) repeats `fixedBearer` with `switchingFixedMaking`.
+- `TheoryMap`'s last clause already compares `lawGround` with bearer making.
 
 ### Positive and rival assessment
 
-- **Strongest support for the uniform concrete account.** Both uniform accounts
-  answer why every world has a concrete inhabitant with one item that makes the
-  fact true at every world. The local account gives no such item. Part 1 shows
-  that its "explanation" of the necessity is the necessity itself, spread over the
-  worlds. That is the explanatory gap a necessity-PSR (#312) would press. Whether
-  that gap is a defect depends on the PSR, which is open. Of the two uniform
-  accounts, only the concrete one's maker is itself a concrete inhabitant of every
-  world, so it needs no account of how a nonconcrete item makes a concrete-existence
-  fact true.
-- **Strongest rival: the lawlike account.** It has the same explanatory structure
-  as the concrete account (part 2) without a concrete bearer. What excludes it is
-  exactly the concrete-maker policy for this fact. The empty-world work above
-  also needed that policy (`EMPTY-TRUTHMAKER-CONCRETE-INCOMPATIBLE`). This is now
-  the single premise that separates a necessary law from a necessary concretum on
-  both questions. Its warrant is open. No substantive objection to it has been
-  recorded here, and none is invented. The lawlike account owes an answer to how
-  a nonconcrete item makes true a fact about concrete existence. Its defender
-  must say what that making is, which the corpus does not yet state.
-- **The local account** (an Oppy-style rival) survives every model. Its price is
-  part 1: it takes the necessity of the existential fact as given. Under a
-  necessity-PSR that is a brute necessary fact. Without such a PSR it is no cost.
+| | local | uniform law | uniform concrete |
+| --- | --- | --- | --- |
+| primitive necessity | de dicto population (the fact at every world) | a bearer that is not concrete exists at every world | a concretum exists at every world |
+| still to supply | nothing further on its own terms | how a bearer that is not concrete makes a concrete-existence fact true, and existence that is not in re | why a concretum exists at every world |
+| yields `b19ffd92` | no (`pruned`) | no (`pruned`) | yes (adapter) |
+
+- **What the uniform accounts add.** Both name one item that makes the fact true
+  at every world. The local account names none. Part 1 holds for all three
+  accounts, so it is uniformity, not part 1, that differs. By part 2 a uniform
+  account exchanges the primitive necessity of the de dicto fact for the primitive
+  necessary existence of one bearer, together with maker necessitation. In these
+  models maker necessitation holds only because the fact is true everywhere.
+  Neither primitive is explained here. Under a necessity-PSR (#312) the bearer's
+  necessary existence is itself a necessary fact owing a reason, unless a further
+  premise such as self-explanation is supplied, and none is stated. On the
+  criterion "leaves a necessity unexplained" the three accounts are at parity in
+  this slice. They differ in which necessity is primitive, and only the concrete
+  account's is the conclusion the root route consumes.
+- **Strongest rival: the law account.** On the reading modelled here, it has the
+  structure of the concrete account (part 2) without a concrete bearer. Of the
+  adapter's four premises it fails only the concrete-maker policy `c3e23569`,
+  which is global over all makers and facts. That policy suffices to exclude it,
+  but it is not the only premise that does. The root calibration `2d9807a5` with
+  the existence-in-act contract excludes a non-concrete existent. On the law-fact
+  reading, the instance reading `InstanceGrounding` excludes it in the fork. The
+  empty-world work above also used the concrete-maker policy
+  (`EMPTY-TRUTHMAKER-CONCRETE-INCOMPATIBLE`). Its warrant is open.
+- **The local account** (a rival of the kind associated with Oppy; no passage was
+  read) survives every model. It takes the necessity of the existential fact as
+  given, just as the uniform accounts take a bearer's necessary existence as
+  given. Under a necessity-PSR each owes a reason; without one, neither is a cost.
 
 ### Next discriminating test
 
-Separate the two open premises that do the work. (a) Does a necessary fact need a
-uniform maker, or is a maker at each world enough? This is the necessity-PSR
-question of #312, asked of truthmaking, and it decides between the local account
-and both uniform ones. (b) Can a nonconcrete maker make a concrete-existence fact
-true? Try to state the concrete-maker policy for concrete-existence facts only.
-Then test whether the lawlike account must give its law a relation to concrete
-existents that is causal or constitutive. If it must, the concrete-maker policy
-reduces to the existing distinction between truthmaking and production
-(`ec276045`). Neither test is attempted in this slice.
+Two open premises do separate work. Separate them.
+
+(a) Does a necessary fact need a uniform maker, or is a maker at each world
+enough? This is the necessity-PSR question of #312, asked of truthmaking. It
+decides between the local account and both uniform ones. It must also say
+whether the bearer's necessary existence then owes a reason.
+
+(b) Can a maker that is not concrete make a concrete-existence fact true? Two
+candidates already in the corpus answer no: the instance reading
+`InstanceGrounding` (`DisjunctionGround`) and the root calibration `2d9807a5`.
+Try stating the concrete-maker policy for concrete-existence facts only. Compare
+it with these two, and test whether the law account must give its law a relation
+to concreta that is production or grounding. If it must, the policy reduces to
+the existing distinction between truthmaking and production (`ec276045`).
+
+Neither test is attempted in this slice.
 
 Root frontier: this PR adds a derivation under `NecessaryConcreteAt`. Its four
 premises are open; the computed `frontier-diff` is in the PR. No premise is
