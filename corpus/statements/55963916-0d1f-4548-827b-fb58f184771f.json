@@ -1,0 +1,24 @@
+{
+  "id": "55963916-0d1f-4548-827b-fb58f184771f",
+  "label": "Local, law and concrete makers of one necessary concrete-existential fact, matched",
+  "paraphrase": "Closed facts, analyst formulation for #485, attribution deferred. (1) For every arena A, making relation M, world a and fact d: if M makes only true facts true (`TruthSound`) and every true d has some maker (`Covers` for d), then d has a maker at every world accessible from a (`LocalMaker`) exactly when d holds at every such world (`NecessaryFact`). (2) For every A, M, a, bearer b and d: if M makes d true with b at a, M has `MakerNecessitation`, and b exists at every world accessible from a (`NecessaryAt`), then d holds at every world accessible from a. (3) In one two-world interpretation `full` (each world sees both; the concrete candidates a at world false only, b at world true only and g at both; a candidate law, not concrete, at both; the fact some true where some concrete candidate exists), three making relations of the fact some are each `TruthSound`, `WorldImmanent`, cover it and meet `MakerNecessitation`, and some holds at every world: the local relation (a at false, b at true) has a maker at every world, no uniform maker, and no maker at false that exists at every world; the law relation (law everywhere) is uniform, its maker exists at every world, and it fails `ConcreteMaker`; the concrete relation (g everywhere) is uniform and meets `ConcreteMaker`, and the profile read off `full` meets `NecessaryConcreteAt` at false for every grounding relation. (4) In `pruned`, the same interpretation with g existing nowhere, the local and law relations keep these conditions, some still holds at every world, and no profile read off `pruned` meets `NecessaryConcreteAt` at false. (5) Four omission interpretations each keep three of `WorldImmanent`, `ConcreteMaker`, self-access of world false and a uniform maker of some, and fail the fourth: the local relation in `pruned` (not uniform), the law relation in `pruned` (fails `ConcreteMaker`), the concrete relation in `pruned` (fails `WorldImmanent`, since g is absent) and the local relation in `unseen`, where both worlds see only world true (no self-access); the last has no profile meeting `NecessaryConcreteAt` at false. Parts 3 to 5 are facts about these finite interpretations only.",
+  "lean_declaration": "TruthCore.Explanation.MatchedMakers.MatchedMap",
+  "definition_ids": [
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "070437c5-bd65-46e9-958a-c6a2be5c0a0d",
+    "aab6fdee-e29d-58d1-b7d7-baee6d81f73e",
+    "af6281dc-b6a1-573f-b1ea-d04f0194889f",
+    "0c3c8234-269b-55f6-8c96-34522dda62bf",
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
+    "1b8baf77-84fa-5513-a138-7fa14840dd87",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "f8948e28-b13a-5244-95f1-41a05cd4fff2"
+  ],
+  "disambiguation_ids": [
+    "8bf8ec83-1cfe-5094-9c31-fa62a8ff1d78",
+    "ec276045-4055-565e-89b4-75ee5897ecea",
+    "7507d645-874d-5434-add8-2f49c2801d36",
+    "623ddbf6-9683-5361-bae4-e348a00ec680"
+  ]
+}

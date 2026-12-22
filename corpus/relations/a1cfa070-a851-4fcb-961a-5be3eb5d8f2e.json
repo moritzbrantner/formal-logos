@@ -1,0 +1,10 @@
+{
+  "id": "a1cfa070-a851-4fcb-961a-5be3eb5d8f2e",
+  "label": "Local and law makers keep a necessary concrete-existential fact without a necessary concretum",
+  "subject_kind": "argument",
+  "subject_id": "8990ac09-b5a7-4bc4-81e2-f59ebc639270",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "ff00e74f-265f-4013-a655-a197f0456659",
+  "note": "Diagnostic of the uniform-maker premise of the adapter to `NecessaryConcreteAt`. In the pruned interpretation the local and the law accounts keep their conditions and the fact holds at every world, and no profile meets `NecessaryConcreteAt`; the local account there has no uniform maker and the law one fails `ConcreteMaker`. The models show that the premise is needed in this language, not that it is false: a rival that rejects it carries the fact at every world as a maker at each world (part 1) or as a maker, not concrete, that exists at every world (part 2)."
+}

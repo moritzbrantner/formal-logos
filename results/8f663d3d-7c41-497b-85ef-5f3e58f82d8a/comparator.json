@@ -1,0 +1,9 @@
+{
+  "challenge_module": "TruthCore.Results.Explanation.MatchedMakers.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.MatchedMakers.Solution",
+  "theorem_names": [
+    "TruthCore.Results.Explanation.MatchedMakers.matched"
+  ],
+  "permitted_axioms": [],
+  "enable_nanoda": true
+}

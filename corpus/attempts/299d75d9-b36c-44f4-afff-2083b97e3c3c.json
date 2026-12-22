@@ -1,0 +1,27 @@
+{
+  "id": "299d75d9-b36c-44f4-afff-2083b97e3c3c",
+  "label": "Matched local, law and concrete makers and the adapter to NecessaryConcreteAt (#485)",
+  "date": "2026-12-22",
+  "statement_ids": [
+    "b19ffd92-01bd-5c0b-9643-e7407137ea5e",
+    "ff00e74f-265f-4013-a655-a197f0456659",
+    "55963916-0d1f-4548-827b-fb58f184771f"
+  ],
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "summary": "Selected integration of #485 (2026-11-17). Adapter `necessaryConcrete`: `WorldImmanent`, `ConcreteMaker` with the constant extension of a rigid predicate, self-access of the selected world and a uniform maker give `NecessaryConcreteAt` for the profile read off the arena, with the uniform maker as witness and an arbitrary grounding relation. Certificate `MatchedMap`: one two-world interpretation carries a local, a uniform law and a uniform concrete making relation of the same fact (some concrete candidate exists), each `TruthSound`, `WorldImmanent`, covering it and meeting `MakerNecessitation`. General parts: on the local account, given `TruthSound` and coverage, a maker at every accessible world is equivalent to the fact holding at every accessible world; on a uniform account, one making at the selected world, `MakerNecessitation` and the maker existing at every accessible world give it. Deleting the candidate g leaves the local and law accounts and the fact at every world, with no profile meeting `NecessaryConcreteAt`. Four omission interpretations show each adapter premise is needed in this language. Rejected: another alternating or quantifier-gap theorem (the issue excludes it; `TheoryMap` and `DisjunctionGroundMap` already have it); taking the witness from `TheoryMap` part 3, whose existential conclusion loses the link to the maker that `ConcreteMaker` needs. No source was read, so nothing is attributed.",
+  "blocker": "The uniform-maker premise and `ConcreteMaker` are open. The next discriminating tests are (a) the question of #312 asked of making: does a fact that holds at every world need a uniform maker? and (b) can a maker that is not concrete make a concrete-existence fact true without a relation of production or grounding to concrete candidates? Neither is attempted here.",
+  "evidence": [
+    "0e1fd62f-a897-4622-b5e3-704a766177fd",
+    "8f663d3d-7c41-497b-85ef-5f3e58f82d8a"
+  ],
+  "workers": [
+    {
+      "role": "author",
+      "provider": "anthropic",
+      "model": "claude-opus-5-5",
+      "effort": "low",
+      "date": "2026-12-22"
+    }
+  ]
+}
