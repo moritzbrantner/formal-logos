@@ -1,0 +1,9 @@
+{
+  "id": "d8dc38c2-f111-4232-bcbd-0abe29c4aba7",
+  "label": "A relation between worlds unchanged when both worlds are permuted",
+  "term": "permutation-invariant relation between worlds (Lean `PointedActuality.Invariant`)",
+  "definition": "`Invariant e E`: `E (e a) (e b) ↔ E a b` for all worlds a and b. Example: a relation read off a valuation that the map e preserves, such as 'the atom holds at the first world and fails at the second'. Counterexample: a relation that singles out one world by its label, such as 'the first world is `true`'.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Modal.PointedActuality.Invariant",
+  "note": "Analyst formulation for #467, attribution deferred. Reading invariance under every `Automorphism` as the mark of a relation that the frame and valuation alone fix is an open assumption of the note on #467. The certificate uses one `Automorphism` at a time, and it does not assume that every invariant relation is fixed in this way."
+}
