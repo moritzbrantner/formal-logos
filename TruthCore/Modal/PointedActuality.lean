@@ -172,8 +172,10 @@ theorem invariant_not_contrastive (e : W ≃ W) (E : W → W → Prop)
   have := (inv a b).2 hab
   rwa [sa, sb] at this
 
-/-- Necessity branch: every world accessible from `a` is `a` (#1049's
-`IdentitySuccessors` at the single designation `a`). -/
+/-- No-rival branch: every world accessible from `a` is `a` (#1049's
+`IdentitySuccessors` at the single designation `a`). It also holds at a world
+with no successors, and it is relative to the supplied access only: it is not
+a claim that rivals are metaphysically impossible. -/
 def NoRival (frame : Frame W) (a : W) : Prop :=
   DesignatedValidity.IdentitySuccessors frame (· = a)
 
@@ -275,6 +277,9 @@ def Certificate : Prop :=
   (∀ (W : Type) (e : W ≃ W) (E : W → W → Prop) (a b : W),
       Invariant e E → e a = b → e b = a → ¬ Contrastive E a b) ∧
   (∀ (W : Type) (E : W → W → Prop) (frame : Frame W) (a : W), Fork E frame a) ∧
+  (∀ (W : Type) (E : W → W → Prop) (frame : Frame W) (a : W),
+      ¬ (NoRival frame a ∧ Selected E frame a) ∧ ¬ (NoRival frame a ∧ Brute E frame a) ∧
+        ¬ (Selected E frame a ∧ Brute E frame a)) ∧
   (∀ (W Atom : Type) (frame : Frame W) (val : Valuation W Atom)
       (σ : Automorphism frame val) (E : W → W → Prop) (a : W),
       Invariant σ.map E → σ.map a ≠ a → σ.map (σ.map a) = a →
@@ -286,7 +291,7 @@ def Certificate : Prop :=
   -- control 2 and the omission control: same unpointed data, different designation
   SameUnpointed (twin true) (twin false) ∧ (twin true).actual ≠ (twin false).actual ∧
   (∀ φ, ActuallyTrue (twin true) φ ↔ ActuallyTrue (twin false) φ) ∧
-  SameUnpointed (asym true) (asym false) ∧
+  SameUnpointed (asym true) (asym false) ∧ Defines univ asymVal p true ∧
   ActuallyTrue (asym true) p ∧ ¬ ActuallyTrue (asym false) p ∧
   PossibleFromActual (asym true) p ∧ PossibleFromActual (asym false) p ∧
   ¬ GloballyTrue (asym true) p ∧ ¬ GloballyTrue (asym false) p ∧

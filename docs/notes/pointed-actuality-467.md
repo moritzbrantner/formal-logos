@@ -29,8 +29,11 @@ satisfiable, not metaphysically possible.
    universal access, one atom true at both) no formula defines either world.
    Through #1397's `Fission1397.no_choice` no selection function from frame and
    valuation that commutes with relabelling the worlds picks one of them
-   (`no_equivariant_choice`). Picking out one twin needs a name, an indexical or
-   an actuality operator, which `Formula` lacks.
+   (`no_equivariant_choice`). `Formula` cannot pick out one twin. A language
+   with a name for the world or an actuality operator could; nothing here shows
+   that only such additions would, and a bare 'here' operator, which holds at
+   every world, would not. In the asymmetric model the atom does define `true`,
+   so nondefinability is not a feature of every model.
 2. **Three notions and the omission control (control 2).** The twin models
    designating `true` and `false` share frame and valuation and make the same
    formulas true at the designated world. In the asymmetric model (the atom true
@@ -50,8 +53,12 @@ satisfiable, not metaphysically possible.
    observation map, 'why do I observe this history?' has the indexical answer
    at every designation alike. On the same frame and valuation, a selection fact
    true of `true` only meets the metaphysical selection demand at `true`. The
-   empty selection fact meets it nowhere: that is the reading of a theory on
-   which the demand is ill-posed. The epistemic answer does not settle which.
+   empty selection fact meets it nowhere. That fits a theory on which the demand
+   is ill-posed, and equally one on which the demand stands and nothing meets
+   it; the model does not tell these apart. The epistemic answer settles none
+   of the three. This control is thin: `ObserverAnswered id` holds by
+   definition, the selection fact is an unconnected predicate, and a "history"
+   here is a bare world, not one of #440's temporal histories.
 
 ## The fork
 
@@ -60,7 +67,7 @@ accessible rival (`NoRival`, #1049's `IdentitySuccessors` at the designation a),
 every rival contrastively favoured against (`Selected`), or some rival not
 (`Brute`, relative to E only). Coverage (`fork_coverage`) and pairwise exclusion
 (`fork_exclusive`) follow from classical logic and the definitions alone. That
-trichotomy is no discovery.
+trichotomy is no discovery. Both theorems are part of the certificate.
 
 The discriminating bridge is `symmetric_rival_brute`. Suppose an automorphism
 swaps the designated world with an accessible twin. Then every standard
@@ -71,23 +78,32 @@ invariant under it falls in the brute branch. Each branch is occupied:
   valuation-read relation in the asymmetric model;
 - the brute branch by every invariant standard on the twin.
 
-So whether the selection branch is open to a standard fixed by frame and
-valuation turns on whether the designated world has a qualitatively
-indiscernible accessible twin. With a twin, selection needs an input beyond the
-unpointed data, such as the designation itself or a primitive that names a
-world. Without one, a valuation-read relation can discriminate, but formal
-discrimination is not adequacy: as #736 found, an actuality marker also passes.
+So when an automorphism swaps the designated world with an accessible twin,
+the selection branch is closed to every standard invariant under it, and
+selection needs an input beyond the unpointed data, such as the designation
+itself or a primitive that names a world. The bridge needs the swap, not just a
+twin. On a directed three-cycle with one atom holding everywhere, every world
+has indiscernible accessible twins and no formula defines any world, yet the
+access relation itself is an invariant standard that puts every designated
+world in the selection branch. (The reviewer checked this outside the
+certificate; it is not part of it.) Without any twin, a valuation-read relation
+can discriminate, as in the asymmetric model, but formal discrimination is not
+adequacy: as #736 found, an actuality marker also passes.
 
 ## Placement
 
-The result `tests` the contingent-proposition PSR (5a07cebc). In the twin model
-every formula has the same truth value at both worlds. So no proposition of the
-language is contingent there, and the principle is not even asked why this twin
-rather than the other. Posing that question needs a fact that names a world.
-Answering it contrastively needs a standard that is not invariant under the
-swap. This separates the twin contrast from the principle's scope. It is no
-evidence against the principle, whose explanation relation is supplied and need
-be neither contrastive nor invariant.
+The result `tests` the contingent-proposition PSR (5a07cebc), as a diagnostic
+with an OPEN bridge. No Lean here builds an `Arena` or mentions `ContingentPSR`,
+whose facts are those of an arena, not modal formulas. If the formulas of the
+language are read as the facts, the twin model has no contingent fact, because
+every formula has the same value at both worlds, and the principle would not ask
+why this twin rather than the other. If a fact that names a world is admitted,
+as the haecceitist assumption below allows, that fact is contingent and the
+principle does ask. An answer by a contrastive standard invariant under the swap
+is then excluded by `symmetric_rival_brute`, if the arena's explanation relation
+is read as such a standard. Which reading the principle takes is not settled
+here. This is no evidence against the principle, whose explanation relation is
+supplied and need be neither contrastive nor invariant.
 
 ## Reuse
 
@@ -96,9 +112,19 @@ be neither contrastive nor invariant.
   of `MirrorCollapse`, which reverse handedness instead of preserving the
   valuation. Not `TimeSymmetricGiving`'s order automorphisms of time.
 - **`Contrastive`.** Not `ActualWorldGap.ContrastiveClosure` (#751), which asks
-  for reasons for each fact true at a and false at b. On the twin there is no
-  such fact in the modal language, so that closure holds vacuously for formula
-  facts; the twin question lies outside it.
+  for reasons for each fact true at a and false at b. If formulas are read as
+  the facts, the twin has no such fact and the closure has nothing to ask; no
+  Lean relates the two.
+- **`not_definable` and #736.** `HistorySelection.Certificate` clause 2 has the
+  same shape on a different carrier: when an accessible rival with a different
+  history shares the whole vector of admitted reason truths, no proposition
+  fixed by that vector selects. Here the carrier is a Kripke model and the
+  invariance comes from an automorphism, not from a shared evidence vector, and
+  the rival may share every qualitative feature. No lemma relates the two.
+- **`no_equivariant_choice`.** It reuses #1397's `no_choice` and so
+  `FixedPointSelection.fixed_output`. #1397's `VerdictInvariant` is the
+  analogous invariance of a verdict across contexts, for bearers rather than
+  worlds.
 - **`NoRival`.** It is `DesignatedValidity.IdentitySuccessors` at one
   designation, not a new frame condition.
 - **The designation.** It is the single-designation case of #1049's designation
@@ -119,6 +145,12 @@ be neither contrastive nor invariant.
 - That invariance under automorphisms marks what frame and valuation fix. This
   is used one automorphism at a time; no claim is made that every invariant
   relation is definable.
+- That the rivals that matter are the accessible ones. `Selected` and `Brute`
+  look only at worlds the designated world accesses; a world it does not access
+  is no rival here.
+- That the symmetry is an exchange. The bridge `symmetric_rival_brute` needs an
+  automorphism sending the designated world to an accessible twin and back; a
+  cyclic symmetry is not covered and can leave the selection branch open.
 - That accessibility represents real possibility. It is supplied, and the
   no-rival branch is relative to it.
 - Whether the demand for a selection fact is well-posed is left open; both
