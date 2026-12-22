@@ -2,7 +2,7 @@
   "id": "9cc304f2-b9e4-4460-b980-cc591ae83a30",
   "label": "Selection demand met at a world: a supplied selection fact holds of it and of no other",
   "term": "metaphysical selection demand met (Lean `PointedActuality.SelectionMet`)",
-  "definition": "`SelectionMet sel a`: `sel a` holds, and every world v with `sel v` is a, for a supplied predicate `sel` read as 'is selected'. Example: `sel` holding of the first world only, with the first designated. Counterexample: `sel` holding of no world. That is the reading of a theory on which the demand for a selection fact is rejected.",
+  "definition": "`SelectionMet sel a`: `sel a` holds, and every world v with `sel v` is a, for a supplied predicate `sel` read as 'is selected'. Example: `sel` holding of the first world only, with the first designated. Counterexample: `sel` holding of no world. That fits a theory on which the demand for a selection fact is rejected, and equally one on which the demand stands and nothing meets it.",
   "basis": "stipulative",
   "lean_declaration": "TruthCore.Modal.PointedActuality.SelectionMet",
   "note": "Analyst formulation for #467, attribution deferred. `sel` is uninterpreted, and nothing assumes that some world satisfies it. The controls give the same frame, valuation and observation map `id` both with `sel` empty and with `sel` holding of one world."

@@ -127,8 +127,8 @@ supplied and need be neither contrastive nor invariant.
   worlds.
 - **`NoRival`.** It is `DesignatedValidity.IdentitySuccessors` at one
   designation, not a new frame condition.
-- **The designation.** It is the single-designation case of #1049's designation
-  policies, with no two-index content.
+- **The designation.** It corresponds to #1049's designation policies with one
+  designated world and no two-index content; no lemma relates the two.
 
 ## Open philosophical assumptions
 
