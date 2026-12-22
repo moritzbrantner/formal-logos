@@ -1,0 +1,10 @@
+{
+  "id": "499b5050-6039-4e8b-90d3-fc4f986c2824",
+  "label": "A swapped twin of the designated world tests the contingent-proposition PSR's scope",
+  "subject_kind": "result",
+  "subject_id": "0d6e7c39-1ddb-4334-ab69-f8f6c3898802",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "5a07cebc-9d3a-438c-8a32-940e9f4e2502",
+  "note": "Diagnostic with an OPEN bridge: no Lean here builds an `Arena` or mentions `ContingentPSR`, whose facts are those of an arena, not modal formulas. Read with the formulas of `Formula` as the facts, the swapped pair has no contingent fact (part 3), so the principle would not ask why the designated world rather than its twin. Read with a fact that singles out a world (the haecceitist reading of docs/notes/pointed-actuality-467.md), that fact is contingent and the principle does ask; a `Contrastive` answer that is `Invariant` under the swap is then excluded by part 1(d), if the arena's explanation relation is read as such a standard. Which reading the principle takes is not settled here, and nothing here refutes it: its explanation relation is supplied and need be neither contrastive nor invariant."
+}

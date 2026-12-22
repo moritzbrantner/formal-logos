@@ -1,0 +1,9 @@
+{
+  "id": "af791a28-fdc0-436a-8882-1b84bc60451b",
+  "label": "Designated world brute relative to a standard: some rival is not contrastively disfavoured",
+  "term": "brute relative to a standard (Lean `PointedActuality.Brute`)",
+  "definition": "`Brute E frame a`: some world v accessible from a and different from a has `Contrastive E a v` failing. Example: two worlds that access each other and E empty. Counterexample: one world that accesses only itself, which has no rival.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Modal.PointedActuality.Brute",
+  "note": "Analyst formulation for #467, attribution deferred. The branch is relative to this E only: another standard, or a fact the model does not record, may still single out a. That no discriminator was found does not mean that none is to be had."
+}

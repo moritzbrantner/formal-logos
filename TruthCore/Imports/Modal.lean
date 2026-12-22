@@ -60,6 +60,7 @@ public import TruthCore.Modal.NecessaryPotentialCausers
 public import TruthCore.Modal.NecessaryVariableEffects
 public import TruthCore.Modal.OptimalCreationChoice
 public import TruthCore.Modal.PastSerialityCertificate
+public import TruthCore.Modal.PointedActuality
 public import TruthCore.Modal.PopulationRequirements
 public import TruthCore.Modal.PossibilityTransfer
 public import TruthCore.Modal.PossibleImpossibility

@@ -1,0 +1,9 @@
+{
+  "id": "4f669d5b-9fea-4731-afe1-ca1d5d0412ad",
+  "label": "No rival at a world: every world it accesses is that world",
+  "term": "no accessible rival (Lean `PointedActuality.NoRival`)",
+  "definition": "`NoRival frame a`: every world accessible from a is a; it is #1049's `IdentitySuccessors` (b98dbaf6) for the single designated world a. Example: one world that accesses only itself. Counterexample: two worlds that access each other.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Modal.PointedActuality.NoRival",
+  "note": "Analyst formulation for #467, attribution deferred. This is the no-rival branch of the fork: relative to the frame, no other world is an alternative. Access between worlds is supplied and not shown to represent what could be, so the branch says nothing about what is metaphysically excluded."
+}

@@ -1,0 +1,9 @@
+{
+  "id": "6c1e49d2-cd41-4d2f-91ab-b494bf219e95",
+  "label": "A modal formula defines a world: it holds at that world and at no other",
+  "term": "formula defining a world (Lean `PointedActuality.Defines`)",
+  "definition": "`Defines frame val φ a`: for every world w, the formula φ of the modal language `Formula` holds at w in the model with frame `frame` and valuation `val` exactly when w is a. Example: when an atom holds at one world only, that atom defines it. Counterexample: an atom that holds at two worlds defines neither.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Modal.PointedActuality.Defines",
+  "note": "Analyst formulation for #467, attribution deferred. This is relative to the fixed language `TruthCore.Modal.Formula`, with atoms, `falsum`, implication, box and diamond. A larger language with a constant for each world, or with an operator for the designated world, is not covered."
+}

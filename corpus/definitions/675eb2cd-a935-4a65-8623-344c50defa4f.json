@@ -1,0 +1,9 @@
+{
+  "id": "675eb2cd-a935-4a65-8623-344c50defa4f",
+  "label": "One world contrastively favoured over another: a over b and not b over a",
+  "term": "contrastive favouring of one world over another (Lean `PointedActuality.Contrastive`)",
+  "definition": "`Contrastive E a b`: `E a b` holds and `E b a` fails, for a supplied relation E read as 'a rather than b'. Example: E holds of a and b because an atom holds at a and fails at b. Counterexample: E holds of a and b and also of b and a.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Modal.PointedActuality.Contrastive",
+  "note": "Analyst formulation for #467, attribution deferred. E is uninterpreted: it is a formal discriminator and not a measure of adequacy. As #736 found, a marker of the designated world passes such a test. It differs from `ActualWorldGap.ContrastiveClosure` (bcca2db5), which asks, for each fact holding at a and failing at b, for something at a that fails at b. Read with formulas as the facts, the swapped pair of #467 has no such fact: no formula holds at one world and fails at the other. No Lean relates the two."
+}
