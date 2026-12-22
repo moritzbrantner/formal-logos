@@ -403,9 +403,10 @@ and law accounts are tested without `g`.
 
 **The law here is a bearer.** It is a candidate of the roster that exists at every
 world. It is not the law-fact of `DisjunctionGround.lawGround`, which is a reason
-among facts. A law-fact gives no world-immanent uniform maker at all (`TheoryMap`,
-last clause), so on that reading the rival fails uniformity, not the
-concrete-maker policy. The bearer reading uses `Ontic.ExistsAt` for a candidate
+among facts. A law-fact is a fact, not a bearer, so it is no maker in a `Making`
+relation; in `lawGround` no world-immanent making relation has a uniform maker at
+all (`TheoryMap`, last clause). On that reading the rival is not a uniform-maker
+account, and the concrete-maker policy does not bear on it. The bearer reading uses `Ontic.ExistsAt` for a candidate
 that is not concrete. The root route's calibration `2d9807a5`, with the
 existence-in-act contract, reads existence at a world as existence in re, so that
 nothing non-concrete exists there. The bearer-law rival therefore rejects that
@@ -469,7 +470,9 @@ Parts 1 and 2 and the models restate existing results in one vocabulary:
 | | local | uniform law | uniform concrete |
 | --- | --- | --- | --- |
 | primitive necessity | de dicto population (the fact at every world) | a bearer that is not concrete exists at every world | a concretum exists at every world |
-| still to supply | nothing further on its own terms | how a bearer that is not concrete makes a concrete-existence fact true, and existence that is not in re | why a concretum exists at every world |
+| still to supply on its own terms | nothing further | how a bearer that is not concrete makes a concrete-existence fact true | nothing further |
+| owed under a necessity-PSR (#312) | why every world has some concretum | why the law exists at every world | why the concretum exists at every world |
+| compatible with the root calibration 2d9807a5 | yes | no (a non-concrete existent) | yes |
 | yields `b19ffd92` | no (`pruned`) | no (`pruned`) | yes (adapter) |
 
 - **What the uniform accounts add.** Both name one item that makes the fact true

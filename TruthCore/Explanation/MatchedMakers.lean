@@ -17,8 +17,8 @@ making relations for that same fact:
 * a **uniform law** account: one necessarily existing nonconcrete candidate
   (`law`) makes the fact true at every world. Here the law is a *bearer*, a member
   of the roster that exists at every world, not the law-fact of
-  `DisjunctionGround.lawGround`; a law-fact gives no world-immanent uniform maker
-  (`TheoryMap`, last clause). Its existence uses `Ontic.ExistsAt` for a candidate
+  `DisjunctionGround.lawGround`; a law-fact is no bearer, and in `lawGround` no
+  world-immanent making relation has a uniform maker (`TheoryMap`, last clause). Its existence uses `Ontic.ExistsAt` for a candidate
   that is not concrete;
 * a **uniform concrete** account: one necessarily existing concretum (`g`) makes
   the fact true at every world.
