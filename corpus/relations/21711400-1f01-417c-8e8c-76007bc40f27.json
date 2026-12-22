@@ -1,0 +1,10 @@
+{
+  "id": "21711400-1f01-417c-8e8c-76007bc40f27",
+  "label": "Finite character identifies the compactness premise of finite hitting",
+  "subject_kind": "result",
+  "subject_id": "5c4598b0-1d1b-41bc-943c-8f6847332a06",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "35ea71e7-c17d-5e83-a8d9-3d3dc666ea59",
+  "note": "The #561 package uses K (the admissible profile set is compact), together with necessary population (every admissible profile populated), as one sufficient route to `Hitting` (`compact_hitting`). Parts 1 to 3 show that in that arena K is the set being closed and of finite character, and that `Hitting` is the failure of finite joint omission, so the empty-profile theorem of #484 (part 4) is the contrapositive of `compact_hitting`: K and the failure of `Hitting` leave some admissible profile unpopulated, that is, the empty profile (Lean: `empty_admission` composes `compact_hitting`). This tests what K demands: a finite impossibility certificate for every excluded profile, including the empty one. It neither establishes K nor shows it false."
+}

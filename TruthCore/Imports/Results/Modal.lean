@@ -31,6 +31,7 @@ public import TruthCore.Results.Modal.ExistenceDegreeAttainment.Solution
 public import TruthCore.Results.Modal.ExistenceDegreeUnboundedWorldControl.Solution
 public import TruthCore.Results.Modal.ExistenceDegrees.Solution
 public import TruthCore.Results.Modal.ExistenceDegreesActual.Solution
+public import TruthCore.Results.Modal.FiniteCharacter.Solution
 public import TruthCore.Results.Modal.FiniteHitting.Solution
 public import TruthCore.Results.Modal.FixedInitial535.Solution
 public import TruthCore.Results.Modal.FrameBoxSchemaRelations.Solution

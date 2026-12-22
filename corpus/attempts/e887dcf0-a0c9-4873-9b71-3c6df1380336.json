@@ -1,0 +1,25 @@
+{
+  "id": "e887dcf0-a0c9-4873-9b71-3c6df1380336",
+  "label": "Finite character of admissible profiles and the empty profile (#484, targets 2 and 3)",
+  "statement_ids": [
+    "70fa3688-b2c1-4d84-b06f-ff629bd0242e",
+    "35ea71e7-c17d-5e83-a8d9-3d3dc666ea59"
+  ],
+  "date": "2026-12-22",
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "summary": "Issue #484, targets 2 and 3, analyst formulation with attribution deferred. Reuse first: the #561 arena (`profilePresent`, `FiniteOmission`, `Hitting`, `compact_hitting`) and the #486 tail worlds (`tailWorlds`, `false_not_tail`, `modalBoundary`) are reused unchanged; one sibling vocabulary module adds `emptyProfile`, `FiniteCertificate` and `HasFiniteCharacter` (definition ba5e74bc), and `FiniteOmission` gets its definition record (9cc187cb). The earlier #486 `ModalTransfer` (stated over the closed-admission policy, which is `IsClosed`: closed sets containing the tail worlds contain the empty profile) is recovered as a special case of the new empty-profile theorem rather than kept as a parallel law. One checked certificate (`FiniteCharacter.checks`): over any candidate type, an admissible profile set is closed exactly when it has finite character and exactly when it is compact (#561's K), so these are one modal policy here; a finite certificate against the empty profile is exactly a `Hitting` list and exactly the failure of finite joint omission; a closed admissible set with finite joint omission contains the empty profile (composed from `compact_hitting`); over a finite candidate type every set has finite character. Controls: tail worlds (not closed), the everywhere-present singleton (no finite joint omission), and 'some candidate is present' over ℕ (finitely written, no finite character).",
+  "blocker": "No premise is established. Whether the metaphysically possible profiles make up a closed set (equivalently of finite character, equivalently compact) and whether they have finite joint omission stay OPEN; a stipulation that only nonempty profiles count as worlds is not refuted. Remaining #484 work: target 5 (minimal finite `Hitting` lists), target 7 (the second route by induction and minimal worlds) and the explanation-space application of the finite intersection theorem with its four omission controls (#484 comment of 2026-10-27). No Lean bridge yet from this profile arena to the profile vocabulary of the earlier route from possible absence (`PossiblyNoConcrete`, 80b3e9bf).",
+  "evidence": [
+    "5c4598b0-1d1b-41bc-943c-8f6847332a06"
+  ],
+  "workers": [
+    {
+      "role": "author",
+      "provider": "anthropic",
+      "model": "claude-opus-5-5",
+      "effort": "low",
+      "date": "2026-12-22"
+    }
+  ]
+}
