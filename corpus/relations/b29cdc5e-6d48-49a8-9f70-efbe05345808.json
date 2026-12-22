@@ -1,0 +1,10 @@
+{
+  "id": "b29cdc5e-6d48-49a8-9f70-efbe05345808",
+  "label": "Ex nihilo giving at onset only tests the weak sustaining reading",
+  "subject_kind": "result",
+  "subject_id": "a4a1fc26-1343-4f52-a515-d8d1e00a898e",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "ce55210c-d3b5-4720-bd83-a3f63c5dc884",
+  "note": "Part 5 has the shape of the `inertia` control (relations 215c3a79, e2dcccba) with `OutOf` empty: with `CausesIn source effect esse`, `GivesBeingFromNoSubject` at the first moment only, and the contact principle, `CausingAnothersBeingIsSustaining` fails. Part 1(f) and part 8: the candidate bridge `NoSubjectGivingPersists`, when every cause of another's esse originates it out of no subject, yields it. Part 4: for an effect out of a subject that bridge holds and the reading still fails. So the bridge, not the mere absence of a subject, would carry the reading here; this is no evidence against such a bridge."
+}

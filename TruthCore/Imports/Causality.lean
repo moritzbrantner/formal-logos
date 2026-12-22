@@ -313,6 +313,7 @@ public import TruthCore.Causality.PreservationCandidates
 public import TruthCore.Causality.PreservationMeaning
 public import TruthCore.Causality.PrimaViaCertificates
 public import TruthCore.Causality.PriorityInBeing
+public import TruthCore.Causality.ProductionModes
 public import TruthCore.Causality.ProductiveDegree
 public import TruthCore.Causality.ProductiveDeletion
 public import TruthCore.Causality.ProductiveDeletionCensus
