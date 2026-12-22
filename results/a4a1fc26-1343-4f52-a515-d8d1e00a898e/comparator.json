@@ -1,0 +1,13 @@
+{
+  "challenge_module": "TruthCore.Results.Causality.ProductionModes.Challenge",
+  "solution_module": "TruthCore.Results.Causality.ProductionModes.Solution",
+  "theorem_names": [
+    "TruthCore.Results.Causality.ProductionModes.controls"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}

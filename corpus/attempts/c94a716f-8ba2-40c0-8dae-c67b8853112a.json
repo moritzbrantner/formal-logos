@@ -1,0 +1,34 @@
+{
+  "id": "c94a716f-8ba2-40c0-8dae-c67b8853112a",
+  "label": "Ex nihilo giving, production out of a subject, conservation and co-presence over one ontology (#462)",
+  "statement_ids": [
+    "34931df4-0127-476f-8c4a-96612b4e2a09",
+    "ce55210c-d3b5-4720-bd83-a3f63c5dc884",
+    "2757f6a3-2d14-5033-9740-2c36a678ce73"
+  ],
+  "date": "2026-12-22",
+  "kind": "countermodel",
+  "outcome": "succeeded",
+  "summary": "Issue #462, Model 4, analyst formulation with attribution deferred. Reuse first: the temporal `History`, the primitive `GivesAt` (158301bc), `OriginatesBeing` and `SustainsBeing` (CAUSE_OF_BEING, 88a8fba7) and the contact principle (c4661518) are reused; one primitive is added, `PresupposedSubject.OutOf` (ad2df505), with three defined profiles: `CoPresent` (ccbde131), `GivesBeingFromNoSubject` (cc06cd75) and `ProducesOutOfSubject` (dc007d9a), and the candidate bridge `NoSubjectGivingPersists` (3231cfb9), which nothing asserts. One checked certificate (`ProductionModes.controls`, result a4a1fc26): `GivesBeingFromNoSubject` and `ProducesOutOfSubject` exclude each other; production out of a subject entails `OriginatesBeing`; `SustainsBeing` of an effect out of no subject entails `GivesBeingFromNoSubject`; under the contact principle each giving profile entails `CoPresent`, which entails none of them; in a history `CoherentAtNow` a sound `Causes` edge entails `CoPresent`. The controls share one `Ontic` with a necessary source, a contingent effect and one sound `Causes` edge, and both histories are coherent: the #462 world-level facts settle none of the three giving profiles, and `CoPresent` is the floor they give. `GivesBeingFromNoSubject` and `SustainsBeing` are independent in both directions, and `GivesBeingFromNoSubject` needs no first moment. The weak sustaining reading ce55210c fails in the control with giving from no subject at the first moment only (the shape of the earlier `inertia` control); with `NoSubjectGivingPersists` and every cause of another's esse originating it out of no subject it holds; for an effect out of a subject the bridge gives nothing. Reconciliation: the third stage of Model 3 (a full explanation that strictly suffices) was already delivered by #555 (`SimplicityCollapse`, results SIMPLICITY-COLLAPSE-CORE and SIMPLICITY-BRANCH-COSTS). Independent challenge: docs/reviews/pr-2494.md.",
+  "blocker": "No premise is established; ce55210c and 40a97664 stay OPEN, and `NoSubjectGivingPersists` is a candidate bridge with no warrant recorded. Not encoded: a free choice, the making of a whole order, a beginning of the world, or that any profile is the act of the root. Whether any actual effect is out of no presupposed subject is OPEN. The world-level `Causes` of the #462 models has no bridge to `GivesAt`; adding one would be a further open premise.",
+  "evidence": [
+    "a4a1fc26-1343-4f52-a515-d8d1e00a898e"
+  ],
+  "workers": [
+    {
+      "role": "author",
+      "provider": "anthropic",
+      "model": "claude-opus-5-5",
+      "effort": "low",
+      "date": "2026-12-22",
+      "pr": "PR-2494"
+    },
+    {
+      "role": "review",
+      "provider": "anthropic",
+      "model": "claude-opus-5-5",
+      "date": "2026-12-22",
+      "pr": "PR-2494"
+    }
+  ]
+}

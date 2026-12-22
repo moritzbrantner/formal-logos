@@ -1,0 +1,9 @@
+{
+  "id": "3231cfb9-27d9-46af-aa0b-42116370938c",
+  "label": "Giving persists for what is out of no subject: an originating giver of it is a sustaining giver",
+  "term": "giving persists for what is out of no subject (Lean `NoSubjectGivingPersists`)",
+  "definition": "`NoSubjectGivingPersists h G S`: in every history v, if `OriginatesBeing h G v c x` (CAUSE_OF_BEING_1, definition 142e451d) and there is no m with `OutOf v x m` (definition ad2df505), then `SustainsBeing h G v c x` (CAUSE_OF_BEING_2, definition ed47a5a7). Ordinary meaning: whatever gives a thing esse at its first moment, where the thing is made out of nothing, keeps giving it esse as long as it is present. Holds where whatever gave such a thing esse at its first moment keeps giving it esse; fails where a thing out of no subject, given esse by c at its first moment, is present later while c no longer gives it esse.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.ProductionModes.NoSubjectGivingPersists",
+  "note": "Analyst formulation for #462 (Model 4), attribution deferred: a candidate bridge from 'out of no subject' to conservation, used only in `ProductionModes.Control.Certificate` (parts 1(f), 4, 5 and 8). Nothing asserts it, and it is not a statement of the corpus. With it, and with the condition that for every `CausesIn c x esse` with c distinct from x and x present at some moment, c originates x and x is out of no subject, the weak sustaining reading ce55210c follows (part 1(f)); for an effect out of a subject it holds vacuously and gives nothing (part 4). It is a no-subject analogue of the premise 40a97664, not derived from it. Whether any source supports it is OPEN."
+}

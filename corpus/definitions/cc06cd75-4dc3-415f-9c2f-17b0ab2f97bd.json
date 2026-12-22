@@ -1,0 +1,9 @@
+{
+  "id": "cc06cd75-4dc3-415f-9c2f-17b0ab2f97bd",
+  "label": "Giving being from no presupposed subject: giving at a moment of presence, out of no subject",
+  "term": "gives being from no presupposed subject (ex nihilo giving; Lean `GivesBeingFromNoSubject`)",
+  "definition": "`GivesBeingFromNoSubject h G S v c x`: `GivesAt v c x t` (definition 158301bc) at some moment t at which x is present in history v, and there is no m with `OutOf v x m` (definition ad2df505). Ordinary meaning: making something without making it out of anything. It requires no first moment of x, no moment at which nothing is present, and nothing before x: 'from no subject' negates a subject, not an earlier time. Example: a thing given esse with nothing it is made out of. Counterexample: a statue made out of bronze.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.ProductionModes.GivesBeingFromNoSubject",
+  "note": "Analyst formulation for #462 (Model 4), attribution deferred. It types only the clause 'from no presupposed subject', which definitions 92c03350 and 80dea550 record as not encoded, stated over `GivesAt`, not over `CausesIn`: `IsCreatorOfAll` still does not encode it, and no lemma links the two. It does not encode a free choice, a beginning, the making of a whole order, or what gives, and it is not the full sense of making from nothing in any source. Meant on the strict esse-giving reading of `GivesAt`. `SustainsBeing` of an effect out of no subject entails it (`ProductionModes.Control.Certificate`, part 1); it entails neither `SustainsBeing` nor a first moment (parts 5 and 7)."
+}
