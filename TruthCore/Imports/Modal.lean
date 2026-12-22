@@ -32,6 +32,7 @@ public import TruthCore.Modal.DyadicDeontic
 public import TruthCore.Modal.Examples
 public import TruthCore.Modal.ExistenceDegreeAttainment
 public import TruthCore.Modal.ExistenceDegrees
+public import TruthCore.Modal.FiniteHitting.FiniteCharacter
 public import TruthCore.Modal.FiniteHitting.FiniteControls
 public import TruthCore.Modal.FiniteHitting.Vocabulary
 public import TruthCore.Modal.FixedInitial535

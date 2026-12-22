@@ -1,0 +1,9 @@
+{
+  "id": "ba5e74bc-ec3a-4ebd-a547-e3ff49b56e29",
+  "label": "Finite character of an admissible profile set: finite impossibility certificates",
+  "term": "finite character of admissible profiles (finite impossibility certificate)",
+  "definition": "Over a candidate type I and an admissible set S of complete profiles I → Bool (rigid candidates; a profile says which candidates are present), `FiniteCertificate S v` holds when some finite list of candidates is such that every profile in S differs from v at one of them: checking finitely many candidates already rules v out. `HasFiniteCharacter S` holds when every complete profile not in S has such a certificate. `emptyProfile I` is the profile with no candidate present. The certificate is a fact about coordinates of profiles, not about the length of a sentence describing S: the one-line condition 'some candidate is present' over ℕ has no finite certificate against the empty profile.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Modal.FiniteHitting.FiniteCharacter.HasFiniteCharacter",
+  "note": "Analyst formulation for #484 (targets 2 and 3), attribution deferred. Same arena as #561 (`profilePresent`, `FiniteOmission`, `Hitting`, definition 6f1b9a55). Whether the metaphysically possible profiles make up a set of finite character, equivalently a closed or compact set in the product of discrete Bool spaces, is OPEN; nothing here asserts it or infers it from an accessibility relation."
+}

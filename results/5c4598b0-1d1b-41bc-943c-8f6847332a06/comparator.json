@@ -1,0 +1,13 @@
+{
+  "challenge_module": "TruthCore.Results.Modal.FiniteCharacter.Challenge",
+  "solution_module": "TruthCore.Results.Modal.FiniteCharacter.Solution",
+  "theorem_names": [
+    "TruthCore.Results.Modal.FiniteCharacter.checks"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}
