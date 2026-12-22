@@ -1,0 +1,23 @@
+{
+  "id": "7a2531bc-3f7d-451c-b88a-264aad46d0b7",
+  "label": "Finite character of admissible profiles checked",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "70fa3688-b2c1-4d84-b06f-ff629bd0242e",
+  "inference_ids": [
+    "59f3c44f-d53d-4ad3-a9f1-cb6688654b96"
+  ],
+  "meaning": "Issue #484, targets 2 and 3, analyst formulation with attribution deferred; no premise is used and none is established. In the #561 profile arena, three conditions on an admissible set coincide: closed, of finite character, and compact (#561's premise K). They are one condition, not three, so the closed input of target 3 is K itself; its other input, finite joint omission (#484 target 1), is the failure of #561's `Hitting`. A closed admissible set with finite joint omission contains the empty profile, and this is the contrapositive of the #561 theorem `compact_hitting` (K and every admissible profile populated give `Hitting`): with K fixed, the failure of `Hitting` leaves some admissible profile with no candidate present, which is the empty profile. A finite certificate against the empty profile is exactly a `Hitting` list (a disjunction over a finite list that holds at every admissible profile, not one fixed individual present at all of them). The earlier #486 transfer `ModalTransfer` for closed sets containing the tail worlds is recovered as a special case. Each input is needed: the earlier tail worlds keep finite joint omission and lack the empty profile, so by part 4 they are not closed; the closed everywhere-present singleton lacks finite joint omission, and the one-line condition 'some candidate is present' over ℕ lacks finite character, so a finitely written existential condition is not thereby of finite character. Over a finite candidate type the condition always holds, so it only bites over infinitely many candidates. Finite character is relative to the chosen coordinates, which record only which roster candidates are present: a set of worlds described with more coordinates need not give a closed set of such profiles, so whether an impossibility has a finite certificate in this vocabulary is itself part of the open question. Whether the metaphysically possible profiles make up a closed set, and whether finite joint omission holds of them, stays OPEN; the tail worlds are coherent mathematics, not evidence that either premise is false, and the result does not show that there could be nothing at all.",
+  "definition_ids": [
+    "9cc187cb-2e07-413e-9c51-c5686e65fe52",
+    "6f1b9a55-01d5-5894-95fc-f067077e2bda",
+    "e45c109e-0311-5d0e-868b-49791595a013",
+    "287f30f5-1a1c-52ad-b245-dc8de2a99e8e",
+    "e1ff44df-ed97-5990-8424-1abd720f23ea",
+    "ba5e74bc-ec3a-4ebd-a547-e3ff49b56e29"
+  ],
+  "disambiguation_ids": [
+    "e0c88ff5-5878-5ab9-ac83-bb9314ed6dc0",
+    "909b6e8d-ab8d-5466-8a43-5351cc339328"
+  ],
+  "sense_mixing_control": true
+}

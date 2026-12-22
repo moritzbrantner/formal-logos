@@ -1,0 +1,9 @@
+{
+  "id": "9cc187cb-2e07-413e-9c51-c5686e65fe52",
+  "label": "Finite joint omission: every finite list of candidates is jointly absent at some admissible world",
+  "term": "finite joint omission (Lean `FiniteOmission`)",
+  "definition": "`FiniteOmission p` holds when for every finite list of candidates there is one admissible world at which no candidate of the list is present (`p x v` fails for each x in the list). It implies that each candidate fails at some world (take one-member lists); the converse can fail, for instance with two candidates that alternate across two worlds, and that converse is not proved here. It does not supply one world at which every candidate of an unbounded roster is absent: the tail worlds have finite joint omission and no such world.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Modal.FiniteHitting.FiniteOmission",
+  "note": "Analyst formulation, attribution deferred; target 1 of #484. Declared in #561 (`Survivor`) and used as a hypothesis of the #484 empty-profile theorem (`EmptyAdmission`). Over admissible profiles it is exactly the failure of `Hitting` (FINITE_ALTERNATIVES_VERSUS_FINITE_ROSTER_1). Whether it holds of the metaphysically possible worlds is OPEN."
+}
