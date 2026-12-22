@@ -121,8 +121,8 @@ supplied and need be neither contrastive nor invariant.
   fixed by that vector selects. Here the carrier is a Kripke model and the
   invariance comes from an automorphism, not from a shared evidence vector, and
   the rival may share every qualitative feature. No lemma relates the two.
-- **`no_equivariant_choice`.** It reuses #1397's `no_choice` and so
-  `FixedPointSelection.fixed_output`. #1397's `VerdictInvariant` is the
+- **`no_equivariant_choice`.** It applies #1397's `no_choice` directly, which
+  is itself proved from a fixed-point lemma of #1397's import. #1397's `VerdictInvariant` is the
   analogous invariance of a verdict across contexts, for bearers rather than
   worlds.
 - **`NoRival`.** It is `DesignatedValidity.IdentitySuccessors` at one
