@@ -36,12 +36,11 @@ before replaying commits or restoring a stash. Preserve newer definitions,
 disambiguations, module declarations and verified findings. A commit absent from
 main's history does not mean its result is absent from the corpus.
 
-For sense and identity work, follow the schema actually present in the selected
-checkout. The structure changes are tracked in #1233, with sense indexing in
-#1235, opaque record identity in #1240, and recursive formal meaning in #1242.
-Once available, use the existing identity resolver and batch generator: reuse
-migrated UUIDs and their legacy aliases, give new records UUIDs and human labels,
-and preserve sense UUIDs independently of display labels. Do not recreate an
+For sense and identity work, use the existing identity resolver and batch
+generator: reuse migrated UUIDs and their legacy aliases, give new records UUIDs
+and human labels, and preserve sense UUIDs independently of display labels. An
+older branch may predate this schema; follow what its checkout has until it is
+reconciled. Do not recreate an
 existing result under a fresh identity or treat a label as its meaning.
 
 For each load-bearing word, inspect the definition body and its consequential
@@ -49,7 +48,7 @@ terms recursively, reusing existing vocabulary. Distinguish explicit primitives
 and their open interpretation obligations from completed definitions. Distinct
 names or Lean constants alone do not establish distinct meanings. Keep contested
 bridges as explicit propositions rather than hiding them in definitions.
-Where the sense schema is available, declare the argument's selected senses,
+Declare the argument's selected senses,
 use separate arguments for separate readings, and register an actual premise or
 conclusion bridge when moving between them. Check that bound hypotheses and the
 conclusion instantiate the intended sense, including predicate parameters.
