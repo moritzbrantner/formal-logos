@@ -5,18 +5,21 @@ ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 JOBS="${TRUTH_CORE_VERIFY_JOBS:-$(nproc)}"
 
 usage() {
-  echo "usage: $0 [--results-file FILE] [--shard INDEX/COUNT]" >&2
+  echo "usage: $0 [--results-file FILE] [--shard INDEX/COUNT] [--record FILE]" >&2
   echo "  --results-file  verify only the result IDs listed in FILE (default: every result)" >&2
   echo "  --shard         verify only shard INDEX (0-based) of COUNT balanced shards" >&2
+  echo "  --record        append the ledger key of each accepted result to FILE (verification_ledger.py)" >&2
   exit 2
 }
 
 RESULTS_FILE=""
 SHARD=""
+RECORD=()
 while [[ $# -gt 0 ]]; do
   case "$1" in
     --results-file) [[ $# -ge 2 ]] || usage; RESULTS_FILE="$2"; shift 2 ;;
     --shard) [[ $# -ge 2 && "$2" =~ ^[0-9]+/[1-9][0-9]*$ ]] || usage; SHARD="$2"; shift 2 ;;
+    --record) [[ $# -ge 2 ]] || usage; RECORD=(--record "$2"); shift 2 ;;
     *) usage ;;
   esac
 done
@@ -62,4 +65,4 @@ printf '%s\n' "${results[@]}" > "$RUN_LIST"
 # The Lake environment is the same for every result, so it is computed once here.
 cd "$ROOT"
 TRUTH_CORE_LAKE_ENV="$ROOT" lake env python3 "$ROOT/scripts/verify_results.py" --jobs "$JOBS" \
-  --results-file "$RUN_LIST"
+  --results-file "$RUN_LIST" "${RECORD[@]}"

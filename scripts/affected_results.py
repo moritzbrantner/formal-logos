@@ -65,6 +65,7 @@ ROOT = Path(__file__).resolve().parent.parent
 VERIFICATION_PATH_SCRIPTS = (
     "scripts/verify-all.sh",
     "scripts/verify_results.py",
+    "scripts/verification_ledger.py",
     "scripts/verify-result.sh",
     "scripts/verify-library.sh",
     "scripts/bootstrap-verifier.sh",
@@ -114,6 +115,17 @@ TOOLING_PATTERNS = (
     "scripts/testdata/support-formula-2026-11-13.json",
 )
 
+# Exact paths, so that a new file under deploy/ keeps the full fallback until it is listed.
+DEPLOYMENT_FILES = (
+    "deploy/truth-mcp/Dockerfile",
+    "deploy/truth-mcp/Dockerfile.dockerignore",
+    "deploy/truth-mcp/certbot-hook.sh",
+    "deploy/truth-mcp/compose.yml",
+    "deploy/truth-mcp/deploy.sh",
+    "deploy/truth-mcp/refresh.sh",
+    "deploy/truth-mcp/traefik.yml",
+)
+
 # What the explorer build and its browser tests run, apart from corpus data: the app, the
 # workspace manifests, the data files the Rust CLI it shells out to reads besides the
 # corpus, the Python it imports or shells out to (bundle_audit.py and its imports) and the
@@ -146,10 +158,11 @@ EXPLORER_INPUT_PATTERNS = (
 
 IMPORT_RE = re.compile(r"^\s*(?:public\s+|private\s+)?(?:meta\s+)?import\s+(.+?)\s*(?:--.*)?$")
 
-# Run-time weight used to size the shard count: a Mathlib result costs roughly as much as
-# MATHLIB_WEIGHT plain results, and one shard runs about SHARD_CAPACITY weight comfortably.
-MATHLIB_WEIGHT = 25
-SHARD_CAPACITY = 100
+# Run-time weight used to size the shard count, from the full run of 2026-12-25: a Mathlib result
+# costs about MATHLIB_WEIGHT plain results, and a shard that runs four at a time does
+# SHARD_CAPACITY weight in 10 to 15 minutes. Every further shard costs 2 minutes of setup.
+MATHLIB_WEIGHT = 2
+SHARD_CAPACITY = 400
 MAX_SHARDS = 4
 
 
@@ -173,6 +186,10 @@ def input_kind(path: str) -> str:
         path.startswith(("docs/", ".agents/")) and path.endswith(".md")
     ):
         return "docs"
+    # How the MCP server is packaged and installed: no check builds, runs or reads these files
+    # (test_affected_results.py searches for a reader), so a full run would verify nothing new.
+    if path in DEPLOYMENT_FILES:
+        return "deployment"
     if any(fnmatch.fnmatchcase(path, pattern) for pattern in TOOLING_PATTERNS):
         return "tooling"
     # Any other script (generators, research helpers, discovery, their tests and fixtures)

@@ -265,6 +265,10 @@ class AffectedResultsTest(unittest.TestCase):
     def test_shard_count(self):
         self.assertEqual(ar.shard_count(self.root, []), 0)
         self.assertEqual(ar.shard_count(self.root, ["RESULT-A"]), 1)
+        per_shard = ar.SHARD_CAPACITY // ar.MATHLIB_WEIGHT
+        self.assertEqual(ar.shard_count(self.root, ["RESULT-B"] * per_shard), 1)
+        self.assertEqual(ar.shard_count(self.root, ["RESULT-B"] * (per_shard + 1)), 2)
+        self.assertEqual(ar.shard_count(self.root, ["RESULT-B"] * per_shard * 50), ar.MAX_SHARDS)
 
     def test_external_imports(self):
         (self.root / "TruthCore.lean").write_text("import TruthCore.Results.B.Solution\nimport TruthCore.Mid\n")
@@ -310,6 +314,20 @@ class ImpactPlanTest(unittest.TestCase):
                     plan = self.plan(*paths, main=main)
                     self.assertEqual(plan["selected"], [])
                     self.assertEqual([k for k, v in plan["checks"].items() if v], ["fast"])
+
+    def test_deployment_files_run_only_the_fast_checks_because_nothing_reads_them(self):
+        plan = ar.impact_plan(self.root, list(ar.DEPLOYMENT_FILES))
+        self.assertEqual((plan["mode"], plan["selected"]), ("subset", []))
+        self.assertEqual([key for key, run in plan["checks"].items() if run], ["fast"])
+        self.assertTrue(ar.impact_plan(self.root, ["deploy/truth-mcp/new.sh"])["checks"]["full"])
+        self.assertTrue(ar.impact_plan(self.root, [ar.DEPLOYMENT_FILES[0], "verifier/src/main.rs"])["checks"]["full"])
+        for path in ar.DEPLOYMENT_FILES:
+            self.assertTrue((REPO / path).is_file(), path)
+        # Prose, and the two files of this list, may name them; code and workflows must not.
+        named = subprocess.run(["git", "grep", "-lIF", "deploy/truth-mcp", "--", ":!deploy", ":!*.md",
+                                ":!scripts/affected_results.py", ":!scripts/test_affected_results.py"],
+                               cwd=REPO, capture_output=True, text=True).stdout.split()
+        self.assertEqual(named, [])
 
     def test_leaf_and_shared_lean_keep_binding_results_and_nanoda(self):
         for path in ("TruthCore/Results/A/Solution.lean", "TruthCore/Base.lean"):
@@ -616,7 +634,8 @@ class ComparatorAggregateTest(unittest.TestCase):
 
     def gate(self, **changes):
         environment = {"PLAN": "success", "LIBRARY": "skipped", "SHARDS": "skipped", "MODE": "subset",
-                       "COUNT": "0", "EXPECT_LIBRARY": "false", "EXPECT_REPORT": "false", "EXPLORER": "false"}
+                       "COUNT": "0", "EXPECT_LIBRARY": "false", "EXPECT_REPORT": "false", "EXPLORER": "false",
+                       "REUSE": "skipped", "PENDING": "", "REUSED": ""}
         environment.update(changes)
         result = subprocess.run(["bash", "-euo", "pipefail", "-c", workflow_shell("Check comparator jobs")],
                                 env={**os.environ, **environment}, capture_output=True, text=True)
@@ -626,7 +645,25 @@ class ComparatorAggregateTest(unittest.TestCase):
         self.assertEqual(self.gate(), 0)
         self.assertEqual(self.gate(LIBRARY="success", EXPECT_LIBRARY="true", EXPECT_REPORT="true", EXPLORER="true"), 0)
         self.assertEqual(self.gate(LIBRARY="success", EXPECT_LIBRARY="true", EXPECT_REPORT="true",
-                                   SHARDS="success", COUNT="3", MODE="full"), 0)
+                                   SHARDS="success", COUNT="3", MODE="full", **self.reuse(3, 0)), 0)
+        self.assertEqual(self.gate(COUNT="3", SHARDS="success", **self.reuse(1, 2)), 0)
+        self.assertEqual(self.gate(COUNT="3", SHARDS="skipped", **self.reuse(0, 3)), 0)
+
+    @staticmethod
+    def reuse(pending, reused, result="success"):
+        return {"REUSE": result, "PENDING": str(pending), "REUSED": str(reused)}
+
+    def test_reuse_accounts_for_every_selected_result(self):
+        for change in (self.reuse(1, 1), self.reuse(3, 1), self.reuse(3, 0, "failure"), self.reuse(3, 0, "skipped"),
+                       self.reuse("", ""), self.reuse("", 3), self.reuse(3, "")):
+            with self.subTest(change=change):
+                self.assertEqual(self.gate(COUNT="3", SHARDS="success", **self.reuse(3, 0)), 0)
+                self.assertNotEqual(self.gate(COUNT="3", SHARDS="success", **change), 0)
+        # Pending results need successful shards; a full run never passes on reuse alone.
+        for shards in ("skipped", "failure", "cancelled"):
+            self.assertNotEqual(self.gate(COUNT="3", SHARDS=shards, **self.reuse(1, 2)), 0)
+        self.assertNotEqual(self.gate(COUNT="3", SHARDS="skipped", MODE="full", LIBRARY="success", EXPECT_LIBRARY="true",
+                                      EXPECT_REPORT="true", **self.reuse(0, 3)), 0)
 
     def test_failures_cancellations_and_unexpected_skips_block(self):
         for change in ({"PLAN": "failure"}, {"PLAN": "skipped"}, {"COUNT": ""}, {"MODE": ""},
@@ -636,11 +673,12 @@ class ComparatorAggregateTest(unittest.TestCase):
                        {"EXPECT_REPORT": "true"}):
             with self.subTest(change=change):
                 self.assertNotEqual(self.gate(**change), 0)
-        self.assertNotEqual(self.gate(EXPECT_LIBRARY="true", LIBRARY="failure", COUNT="1", SHARDS="success"), 0)
+        self.assertNotEqual(self.gate(EXPECT_LIBRARY="true", LIBRARY="failure", COUNT="1", SHARDS="success",
+                                     **self.reuse(1, 0)), 0)
         self.assertNotEqual(self.gate(EXPECT_LIBRARY="true", LIBRARY="success", EXPECT_REPORT=""), 0)
         self.assertNotEqual(self.gate(EXPLORER=""), 0)
         self.assertNotEqual(self.gate(EXPECT_LIBRARY="true", LIBRARY="success", COUNT="1", SHARDS="success",
-                                     MODE="full", EXPECT_REPORT="false"), 0)
+                                     MODE="full", EXPECT_REPORT="false", **self.reuse(1, 0)), 0)
 
     def test_nanoda_full_mode_calls_full_verifier_even_with_empty_module_file(self):
         with tempfile.TemporaryDirectory() as directory:

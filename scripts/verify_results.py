@@ -23,8 +23,12 @@ import threading
 import time
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
+from typing import Callable
 
-SCRIPT = Path(__file__).resolve().parent / "verify-result.sh"
+import verification_ledger
+
+ROOT = Path(__file__).resolve().parent.parent
+SCRIPT = ROOT / "scripts/verify-result.sh"
 WATCH_SECONDS = 0.5
 _PRINT = threading.Lock()
 
@@ -56,8 +60,10 @@ def group_memory_kb() -> dict[int, int]:
 
 
 class Verifier:
-    def __init__(self, script: Path = SCRIPT, reserve_mb: int = 0, share_mb: int | None = None):
+    def __init__(self, script: Path = SCRIPT, reserve_mb: int = 0, share_mb: int | None = None,
+                 accepted: Callable[[str], None] = lambda result_id: None):
         self.script = script
+        self.accepted = accepted
         self.reserve_mb = reserve_mb
         self.share_mb = share_mb
         self.lowest_mb: int | None = available_mb()
@@ -89,6 +95,8 @@ class Verifier:
                 return None
             sys.stdout.write(output if output.endswith("\n") or not output else output + "\n")
             print(f"{'verified' if status == 0 else f'exit {status}'} {result_id} in {seconds:.1f} s", flush=True)
+            if status == 0:
+                self.accepted(result_id)
         return status == 0
 
     def _stop_largest(self, short: bool) -> None:
@@ -140,9 +148,19 @@ def main(argv: list[str] | None = None, script: Path = SCRIPT) -> int:
     parser.add_argument("--memory-share-mb", type=int, default=4096,
                         help="stop one of several runs when it uses more memory than this")
     parser.add_argument("--results-file", required=True, help="result IDs, one per line")
+    parser.add_argument("--record", help="append the ledger key of each accepted result to this file")
     args = parser.parse_args(argv)
     ids = [line.strip() for line in Path(args.results_file).read_text().splitlines() if line.strip()]
-    verifier = Verifier(script, args.memory_reserve_mb, args.memory_share_mb)
+    # Taken before any result runs, from the binaries and sources of this checkout.
+    keys = (verification_ledger.result_keys(ROOT, ids, verification_ledger.worker_env_home(ROOT))
+            if args.record else {})
+
+    def record(result_id: str) -> None:
+        if result_id in keys:
+            with open(args.record, "a", encoding="utf-8") as handle:
+                handle.write(keys[result_id] + "\n")
+
+    verifier = Verifier(script, args.memory_reserve_mb, args.memory_share_mb, record)
     failed = verifier.verify(ids, args.jobs)
     print(f"lowest available memory: {verifier.lowest_mb} MB")
     print(f"verified {len(ids) - len(failed)} of {len(ids)} results")
