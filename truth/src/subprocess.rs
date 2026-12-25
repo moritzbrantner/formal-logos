@@ -112,6 +112,54 @@ pub fn run_bounded(mut command: Command, timeout: Duration) -> Result<Option<Fin
     Ok(None)
 }
 
+/// How many `scripts/verify-result.sh` runs a report producer starts at a
+/// time: `TRUTH_CORE_VERIFY_JOBS`, as in `scripts/verify-all.sh`, or 1. A
+/// Comparator run can need several GB, so the caller opts in to more.
+pub fn verify_jobs() -> usize {
+    std::env::var("TRUTH_CORE_VERIFY_JOBS")
+        .ok()
+        .and_then(|value| value.parse().ok())
+        .map_or(1, |jobs: usize| jobs.clamp(1, 16))
+}
+
+/// Runs `step` for every item on up to `jobs` threads. After a failure no
+/// further item starts; the error returned is that of the first failed item
+/// in order. `Ok` means that `step` succeeded for every item.
+pub fn for_each<T: Sync>(
+    items: &[T],
+    jobs: usize,
+    step: impl Fn(&T) -> Result<(), String> + Sync,
+) -> Result<(), String> {
+    use std::sync::{
+        Mutex,
+        atomic::{AtomicBool, AtomicUsize, Ordering},
+    };
+    let next = AtomicUsize::new(0);
+    let stop = AtomicBool::new(false);
+    let failure: Mutex<Option<(usize, String)>> = Mutex::new(None);
+    thread::scope(|scope| {
+        for _ in 0..jobs.clamp(1, items.len().max(1)) {
+            scope.spawn(|| {
+                while !stop.load(Ordering::SeqCst) {
+                    let index = next.fetch_add(1, Ordering::SeqCst);
+                    let Some(item) = items.get(index) else { break };
+                    if let Err(error) = step(item) {
+                        stop.store(true, Ordering::SeqCst);
+                        let mut first = failure.lock().expect("no step panicked");
+                        if first.as_ref().is_none_or(|(at, _)| index < *at) {
+                            *first = Some((index, error));
+                        }
+                    }
+                }
+            });
+        }
+    });
+    match failure.into_inner().expect("no step panicked") {
+        Some((_, error)) => Err(error),
+        None => Ok(()),
+    }
+}
+
 #[cfg(unix)]
 mod sys {
     pub const SIGINT: i32 = 2;
@@ -235,6 +283,37 @@ mod tests {
             (done.stdout.as_str(), done.stderr.as_str()),
             ("out\n", "err\n")
         );
+    }
+
+    #[test]
+    fn for_each_runs_every_item_and_reports_the_first_failure() {
+        use std::sync::{Mutex, atomic::AtomicUsize, atomic::Ordering};
+        let items: Vec<usize> = (0..50).collect();
+        for jobs in [0, 1, 4, 100] {
+            let seen = Mutex::new(Vec::new());
+            let running = AtomicUsize::new(0);
+            let most = AtomicUsize::new(0);
+            let done = for_each(&items, jobs, |item| {
+                most.fetch_max(running.fetch_add(1, Ordering::SeqCst) + 1, Ordering::SeqCst);
+                seen.lock().unwrap().push(*item);
+                running.fetch_sub(1, Ordering::SeqCst);
+                Ok(())
+            });
+            assert_eq!(done, Ok(()));
+            let mut seen = seen.into_inner().unwrap();
+            seen.sort_unstable();
+            assert_eq!(seen, items);
+            assert!(most.into_inner() <= jobs.max(1));
+            let failed = for_each(&items, jobs, |item| {
+                if *item >= 20 {
+                    Err(format!("item {item}"))
+                } else {
+                    Ok(())
+                }
+            });
+            assert_eq!(failed, Err("item 20".to_owned()));
+        }
+        assert_eq!(for_each(&[], 4, |_: &usize| Err("never".into())), Ok(()));
     }
 
     /// A grandchild holding the pipes must not extend the timeout, whether
