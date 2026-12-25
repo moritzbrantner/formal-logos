@@ -1,0 +1,32 @@
+name: Truth CLI
+description: Restore the release build of the Rust `truth` CLI for exactly these sources, or build it.
+runs:
+  using: composite
+  steps:
+    - name: Resolve Cargo cache identity
+      id: cargo
+      shell: bash
+      run: |
+        set -euo pipefail
+        identity=$( { rustc -vV; cargo -vV; } | sha256sum | cut -d ' ' -f 1)
+        echo "compiler=$identity" >> "$GITHUB_OUTPUT"
+    - uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6
+      id: cache
+      with:
+        path: |
+          ~/.cargo/registry/index
+          ~/.cargo/registry/cache
+          ~/.cargo/registry/src
+          target/release
+        key: truth-release-v1-${{ runner.os }}-${{ runner.arch }}-${{ steps.cargo.outputs.compiler }}-${{ hashFiles('Cargo.lock', 'Cargo.toml', '.cargo/**', 'rust-toolchain*') }}-${{ hashFiles('truth/**', 'truth-mcp/Cargo.toml') }}
+        restore-keys: truth-release-v1-${{ runner.os }}-${{ runner.arch }}-${{ steps.cargo.outputs.compiler }}-${{ hashFiles('Cargo.lock', 'Cargo.toml', '.cargo/**', 'rust-toolchain*') }}-
+    # Cargo compares file times, and a checkout gives every file the current one. On an exact hit
+    # the contents are the ones the entry was built from (the key hashes them), so their time is
+    # set back and Cargo reuses the build. After a partial hit Cargo reuses the dependencies only.
+    - name: Keep an exactly matching build fresh
+      if: steps.cache.outputs.cache-hit == 'true'
+      shell: bash
+      run: find Cargo.toml Cargo.lock truth truth-mcp -type f -exec touch -d 2020-01-01T00:00:00Z {} +
+    - name: Build the truth CLI
+      shell: bash
+      run: cargo build --locked --release -p truth
