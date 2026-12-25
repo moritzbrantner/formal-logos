@@ -64,6 +64,7 @@ ROOT = Path(__file__).resolve().parent.parent
 # in test_affected_results.py fails when one of these starts reading an unlisted script.
 VERIFICATION_PATH_SCRIPTS = (
     "scripts/verify-all.sh",
+    "scripts/verify_results.py",
     "scripts/verify-result.sh",
     "scripts/verify-library.sh",
     "scripts/bootstrap-verifier.sh",

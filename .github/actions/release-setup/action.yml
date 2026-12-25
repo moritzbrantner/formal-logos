@@ -18,11 +18,13 @@ runs:
         GH_TOKEN: ${{ github.token }}
         TOOL: ${{ inputs.tool }}
       run: python3 "$GITHUB_ACTION_PATH/acquire.py" resolve "$TOOL"
+    # Name the files: the acquisition tests leave a `__pycache__` here, so a key over the whole
+    # directory differed in the one job that saves, and no other job ever found its entry.
     - uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6
       id: cache
       with:
         path: ~/.cache/truth-core-release/${{ inputs.tool }}
-        key: release-v1-${{ runner.os }}-${{ runner.arch }}-${{ inputs.tool }}-${{ steps.release.outputs.version }}-${{ hashFiles('.github/actions/release-setup/**') }}
+        key: release-v1-${{ runner.os }}-${{ runner.arch }}-${{ inputs.tool }}-${{ steps.release.outputs.version }}-${{ hashFiles('.github/actions/release-setup/action.yml', '.github/actions/release-setup/acquire.py') }}
     - name: Acquire release binaries on cache miss
       if: steps.cache.outputs.cache-hit != 'true'
       shell: bash

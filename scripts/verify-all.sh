@@ -54,16 +54,12 @@ if ! build_log="$(cd "$ROOT" && lake build "${modules[@]}" 2>&1)"; then
   exit 1
 fi
 
-# Each result runs its own Comparator; output is buffered per result so the log stays readable.
-# xargs exits non-zero when any result fails, and every failure prints its full output.
-export VERIFY_RESULT="$ROOT/scripts/verify-result.sh"
-printf '%s\n' "${results[@]}" | xargs -r -P "$JOBS" -I{} bash -c '
-  if out="$("$VERIFY_RESULT" "$1" 2>&1)"; then
-    printf "%s\n" "$out"
-  else
-    printf "%s\n" "$out" >&2
-    echo "::error::Comparator verification failed for $1" >&2
-    exit 1
-  fi
-' _ {}
-echo "verified ${#results[@]} results"
+# Each result runs its own Comparator; scripts/verify_results.py runs JOBS of them at a time,
+# buffers the output per result and exits non-zero when any result fails.
+RUN_LIST="$(mktemp)"
+trap 'rm -f "${SHARD_LIST:-}" "$RUN_LIST"' EXIT
+printf '%s\n' "${results[@]}" > "$RUN_LIST"
+# The Lake environment is the same for every result, so it is computed once here.
+cd "$ROOT"
+TRUTH_CORE_LAKE_ENV="$ROOT" lake env python3 "$ROOT/scripts/verify_results.py" --jobs "$JOBS" \
+  --results-file "$RUN_LIST"
