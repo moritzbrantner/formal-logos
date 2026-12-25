@@ -28,12 +28,12 @@ runs:
       uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6
       with:
         path: .lake/packages
-        # The `zp1` part starts fresh entries that also hold lean-auto's zipperposition binary
-        # (see "Fetch zipperposition once" below); entries saved before it lack the binary.
-        key: lake-packages-zp1-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('lean-toolchain') }}-${{ hashFiles('lake-manifest.json') }}
-        # Until main has saved a `zp1` entry, start from the older entry for the same toolchain
-        # and manifest (packages and Mathlib, no binary) rather than from nothing.
-        restore-keys: lake-packages-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('lean-toolchain') }}-${{ hashFiles('lake-manifest.json') }}
+        # `built1` entries also hold what `lake build` compiles inside the packages (lean-auto and
+        # parts of Batteries, which Mathlib's cache lacks) and lean-auto's zipperposition binary.
+        key: lake-packages-built1-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('lean-toolchain') }}-${{ hashFiles('lake-manifest.json') }}
+        # Until main has saved a `built1` entry, start from the older entry for the same toolchain
+        # and manifest (packages, Mathlib and the binary) rather than from nothing.
+        restore-keys: lake-packages-zp1-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('lean-toolchain') }}-${{ hashFiles('lake-manifest.json') }}
     # lean-toolchain pins the exact Lean version that the Mathlib release in lake-manifest.json
     # requires. `use-mathlib-cache` runs `lake exe cache get`, so Mathlib is downloaded prebuilt
     # rather than compiled.
@@ -52,18 +52,12 @@ runs:
         lake exe cache get
     # lean-auto (through Duper) has a Lake target that downloads the zipperposition prover into
     # .lake/packages/auto/.lake/build unless the binary is already there. Run it once, alone,
-    # before the packages cache is saved: the binary is then cached with the packages, later jobs
-    # skip the download, and the parallel full build can no longer race two downloads into one
+    # before any build: the binary is cached with the packages below, later jobs skip the
+    # download, and the parallel full build can no longer race two downloads into one
     # directory (unzip's overwrite prompt failed comparator-library on 2026-12-03, #2338).
     - name: Fetch zipperposition once
       shell: bash
       run: lake build auto/zipperpositionAutoDownload
-    - name: Save Lake packages and prebuilt Mathlib
-      if: inputs.save == 'true' && github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && steps.packages-restore.outputs.cache-hit != 'true'
-      uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6
-      with:
-        path: .lake/packages
-        key: ${{ steps.packages-restore.outputs.cache-primary-key }}
     - name: Restore TruthCore build output from the latest main build
       id: build-restore
       uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6
@@ -81,6 +75,14 @@ runs:
         echo "Rebuilt $built TruthCore module(s); build cache restored from: ${CACHE_KEY:-nothing}" | tee -a "$GITHUB_STEP_SUMMARY"
       env:
         CACHE_KEY: ${{ steps.build-restore.outputs.cache-matched-key }}
+    # After the build: an entry saved before it lacks the packages' own modules, and every job
+    # that builds then compiles some 460 of them again (4 minutes).
+    - name: Save Lake packages, prebuilt Mathlib and the packages' build output
+      if: inputs.build == 'true' && inputs.save == 'true' && github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && steps.packages-restore.outputs.cache-hit != 'true'
+      uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6
+      with:
+        path: .lake/packages
+        key: ${{ steps.packages-restore.outputs.cache-primary-key }}
     - name: Save TruthCore build output
       if: inputs.build == 'true' && inputs.save == 'true' && github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && steps.build-restore.outputs.cache-hit != 'true'
       uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6

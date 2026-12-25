@@ -51,4 +51,9 @@ export COMPARATOR_NANODA="$NANODA_BIN"
 
 cd "$ROOT"
 echo "==> verifying $RESULT_ID"
-lake env "$COMPARATOR_BIN" "$CONFIG"
+# verify-all.sh already runs inside `lake env` of this checkout.
+if [[ "${TRUTH_CORE_LAKE_ENV:-}" == "$ROOT" ]]; then
+  "$COMPARATOR_BIN" "$CONFIG"
+else
+  lake env "$COMPARATOR_BIN" "$CONFIG"
+fi
