@@ -74,6 +74,7 @@ jobs:
           key: ${{ steps.cargo-cache.outputs.cache-primary-key }}
   corpus-and-lean:
     needs: comparator-plan
+    if: needs.comparator-plan.outputs.same_tree != 'true'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
@@ -89,7 +90,8 @@ jobs:
       - name: Check every library file except Challenges and aggregators is a Lean module
         run: python3 scripts/convert_to_module.py check
       # Prebuilt Mathlib, then an incremental TruthCore build from the latest main build
-      # (.github/actions/lean-setup). This job alone writes the Lean caches, and only on main.
+      # (.github/actions/lean-setup). Only main writes the Lean caches: here, or in
+      # comparator-library when this job is left out.
       - uses: ./.github/actions/lean-setup
         if: needs.comparator-plan.outputs.lean == 'true'
         with:
@@ -467,18 +469,27 @@ jobs:
 
   # One exact-head plan owns all heavyweight decisions. Main formal/corpus changes and
   # nightly/manual runs retain exhaustive verification. Unknown inputs/base run everything.
+  # A push to main leaves out corpus-and-lean, corpus-explorer, the browser jobs and the reports
+  # they read when a pull request's run passed with exactly these jobs, on the same files and
+  # against the same base (docs/axiom-policy.md). Comparator, NanoDa and truth-cli are never left
+  # out that way: main selects more for them than a pull request does.
   comparator-plan:
     runs-on: ubuntu-latest
+    permissions:
+      actions: read
+      contents: read
     outputs:
       mode: ${{ steps.select.outputs.mode }}
       count: ${{ steps.select.outputs.count }}
       library_changed: ${{ steps.select.outputs.library_changed }}
       lean: ${{ steps.select.outputs.lean }}
-      explorer: ${{ steps.select.outputs.explorer }}
-      explorer_tests: ${{ steps.select.outputs.explorer_tests }}
-      report: ${{ steps.select.outputs.report }}
-      comparator_library: ${{ steps.select.outputs.comparator_library }}
+      explorer: ${{ steps.plan.outputs.explorer }}
+      explorer_tests: ${{ steps.plan.outputs.explorer_tests }}
+      report: ${{ steps.plan.outputs.report }}
+      comparator_library: ${{ steps.plan.outputs.comparator_library }}
       truth_cli: ${{ steps.select.outputs.truth_cli }}
+      same_tree: ${{ steps.plan.outputs.same_tree }}
+      tree_key: ${{ steps.tree.outputs.key }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
@@ -498,6 +509,56 @@ jobs:
           else
             python3 scripts/affected_results.py select --all
           fi
+      - name: Name the base this run compares with
+        id: base
+        env:
+          EVENT: ${{ github.event_name }}
+          BEFORE: ${{ github.event.before }}
+        run: |
+          base='HEAD^1'
+          if [[ "$EVENT" == push ]]; then base=$BEFORE; fi
+          tree=$(git rev-parse --verify --quiet "$base^{tree}") || tree=""
+          echo "tree=$tree" >> "$GITHUB_OUTPUT"
+      # The key holds the tree of this checkout, which includes this workflow, and below `extra` the
+      # base and the selection. Any failure here counts as no earlier pass, so everything runs.
+      - name: Look for a pull request run that passed on the same files
+        id: tree
+        continue-on-error: true
+        uses: moritzbrantner/reusable-workflows/.github/actions/passed-before@fba1176f2e1d9dcb5c0ceada4eb082bcdf04dae9
+        with:
+          mode: tree
+          enabled: ${{ steps.base.outputs.tree != '' }}
+          extra: >-
+            base=${{ steps.base.outputs.tree }}
+            lean=${{ steps.select.outputs.lean }}
+            explorer_tests=${{ steps.select.outputs.explorer_tests }}
+            explorer=${{ steps.select.outputs.explorer }}
+            report=${{ steps.select.outputs.report }}
+      - name: Leave out what that run already did
+        id: plan
+        env:
+          EVENT: ${{ github.event_name }}
+          HIT: ${{ steps.tree.outcome == 'success' && steps.tree.outputs.hit }}
+          EXPLORER: ${{ steps.select.outputs.explorer }}
+          EXPLORER_TESTS: ${{ steps.select.outputs.explorer_tests }}
+          REPORT: ${{ steps.select.outputs.report }}
+          COMPARATOR_LIBRARY: ${{ steps.select.outputs.comparator_library }}
+          LIBRARY_CHANGED: ${{ steps.select.outputs.library_changed }}
+        run: |
+          same_tree=false
+          if [[ "$EVENT" == push && "$HIT" == true ]]; then
+            same_tree=true
+            EXPLORER=false EXPLORER_TESTS=false REPORT=false
+            # Without the reports this job is only needed for a changed library.
+            COMPARATOR_LIBRARY=$LIBRARY_CHANGED
+          fi
+          {
+            echo "same_tree=$same_tree"
+            echo "explorer=$EXPLORER"
+            echo "explorer_tests=$EXPLORER_TESTS"
+            echo "report=$REPORT"
+            echo "comparator_library=$COMPARATOR_LIBRARY"
+          } >> "$GITHUB_OUTPUT"
 
   # Whenever needed, produce a live configuration bundle at this workflow's checkout.
   comparator-library:
@@ -515,6 +576,8 @@ jobs:
       - uses: ./.github/actions/lean-setup
         with:
           build: ${{ needs.comparator-plan.outputs.library_changed }}
+          # corpus-and-lean writes the Lean caches on main whenever it runs.
+          save: ${{ needs.comparator-plan.outputs.same_tree }}
       - name: Resolve Lean version
         id: lean
         run: echo "version=$(lean --version | head -n 1 | tr -cs '[:alnum:].' '_')" >> "$GITHUB_OUTPUT"
@@ -732,8 +795,20 @@ jobs:
 
   # Stable aggregate: require exactly the work selected by the successful plan.
   # A skipped producer is accepted only for an explicit unaffected-input decision.
+  # It waits for every other job, so that a pull request cannot merge before its complete pass
+  # is stored for main; the other jobs' results decide only about that.
   comparator:
-    needs: [comparator-plan, comparator-library, comparator-reuse, comparator-shard]
+    needs:
+      - comparator-plan
+      - comparator-library
+      - comparator-reuse
+      - comparator-shard
+      - comparator-ledger
+      - truth-cli
+      - corpus-and-lean
+      - corpus-explorer
+      - corpus-explorer-browser-root
+      - corpus-explorer-browser-pages
     if: always()
     runs-on: ubuntu-latest
     steps:
@@ -750,12 +825,14 @@ jobs:
           EXPECT_LIBRARY: ${{ needs.comparator-plan.outputs.comparator_library }}
           EXPECT_REPORT: ${{ needs.comparator-plan.outputs.report }}
           EXPLORER: ${{ needs.comparator-plan.outputs.explorer }}
+          SAME_TREE: ${{ needs.comparator-plan.outputs.same_tree }}
         run: |
           echo "plan=$PLAN ($MODE, $COUNT results) library=$LIBRARY reuse=$REUSE ($PENDING pending, $REUSED reused) shards=$SHARDS"
           [[ "$PLAN" == success && "$COUNT" =~ ^[0-9]+$ ]] || exit 1
           [[ "$MODE" == full || "$MODE" == subset ]] || exit 1
           [[ "$EXPECT_REPORT" == true || "$EXPECT_REPORT" == false ]] || exit 1
           [[ "$EXPLORER" == true || "$EXPLORER" == false ]] || exit 1
+          [[ "$SAME_TREE" == true || "$SAME_TREE" == false ]] || exit 1
           if [[ "$EXPECT_LIBRARY" == true ]]; then
             [[ "$LIBRARY" == success ]] || exit 1
           elif [[ "$EXPECT_LIBRARY" == false ]]; then
@@ -776,7 +853,42 @@ jobs:
             [[ "$REUSE" == skipped && "$SHARDS" == skipped ]] || exit 1
           fi
           [[ "$EXPLORER" != true || "$EXPECT_REPORT" == true ]] || exit 1
-          [[ "$MODE" != full || ( "$EXPECT_LIBRARY" == true && "$EXPECT_REPORT" == true && "$SHARDS" == success ) ]] || exit 1
+          [[ "$MODE" != full || ( "$EXPECT_LIBRARY" == true && "$SHARDS" == success ) ]] || exit 1
+          # Only a pull request that produced the reports for the same files replaces them.
+          [[ "$MODE" != full || "$EXPECT_REPORT" == true || "$SAME_TREE" == true ]] || exit 1
+      # A failed, cancelled or unexpectedly skipped job leaves no pass; main then runs everything.
+      - name: Check that this pull request ran everything its plan selected
+        id: complete
+        if: github.event_name == 'pull_request'
+        env:
+          KEY: ${{ needs.comparator-plan.outputs.tree_key }}
+          RESULTS: ${{ join(needs.*.result, ' ') }}
+          CORPUS: ${{ needs.corpus-and-lean.result }}
+          EXPLORER: ${{ needs.comparator-plan.outputs.explorer }}
+          EXPLORER_TESTS: ${{ needs.comparator-plan.outputs.explorer_tests }}
+          TESTS: ${{ needs.corpus-explorer.result }}
+          BROWSER_ROOT: ${{ needs.corpus-explorer-browser-root.result }}
+          BROWSER_PAGES: ${{ needs.corpus-explorer-browser-pages.result }}
+        run: |
+          as_planned() { # result, whether the plan selected the job
+            [[ ( "$2" == true && "$1" == success ) || ( "$2" == false && "$1" == skipped ) ]]
+          }
+          complete=false
+          if [[ -n "$KEY" && -n "$RESULTS" && ! "$RESULTS" =~ (failure|cancelled) && "$CORPUS" == success ]] \
+            && as_planned "$TESTS" "$EXPLORER_TESTS" \
+            && as_planned "$BROWSER_ROOT" "$EXPLORER" \
+            && as_planned "$BROWSER_PAGES" "$EXPLORER"; then
+            complete=true
+          fi
+          echo "complete=$complete" | tee -a "$GITHUB_OUTPUT"
+      # A pass that cannot be stored costs main a second run of these jobs, never this check.
+      - name: Store the pass for the run on main
+        if: steps.complete.outputs.complete == 'true'
+        continue-on-error: true
+        uses: moritzbrantner/reusable-workflows/.github/actions/passed-before@fba1176f2e1d9dcb5c0ceada4eb082bcdf04dae9
+        with:
+          mode: record
+          key: ${{ needs.comparator-plan.outputs.tree_key }}
 
   # Saves the keys of this run's accepted verifications, also those of a failed or superseded
   # run. Caches written here are visible to main's later runs only when main wrote them.
