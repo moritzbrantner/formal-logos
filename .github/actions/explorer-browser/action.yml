@@ -18,9 +18,7 @@ runs:
       shell: bash
       run: bun install --frozen-lockfile
     # The explorer reads its frontier and dossiers from the Rust truth CLI.
-    - name: Build the truth CLI
-      shell: bash
-      run: cargo build --locked --release -p truth
+    - uses: ./.github/actions/truth-cli
     - name: Resolve Playwright version
       id: playwright
       shell: bash

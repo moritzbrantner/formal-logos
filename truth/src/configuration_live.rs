@@ -521,12 +521,15 @@ pub fn verify_case(
         .filter(|rid| verified_results.contains(**rid))
         .copied()
         .collect();
-    for rid in &unique {
-        if !verified_results.contains(*rid) {
-            step(argv(&["scripts/verify-result.sh", rid]))?;
-            verified_results.insert(rid.to_string());
-        }
-    }
+    let fresh: Vec<&str> = unique
+        .iter()
+        .filter(|rid| !verified_results.contains(**rid))
+        .copied()
+        .collect();
+    subprocess::for_each(&fresh, subprocess::verify_jobs(), |rid| {
+        step(argv(&["scripts/verify-result.sh", rid])).map(drop)
+    })?;
+    verified_results.extend(fresh.iter().map(|rid| rid.to_string()));
     let statements: HashMap<&str, &Obj> = context
         .statements
         .iter()

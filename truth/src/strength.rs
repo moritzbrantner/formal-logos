@@ -17,6 +17,7 @@ use crate::{
     pyfmt,
     pyjson::Ordered,
     structure::{self, Extractor, Records, Sources, os_error},
+    subprocess,
 };
 use serde_json::{Map, Number, Value};
 use std::{
@@ -1227,9 +1228,10 @@ pub fn verify(
         }
     }
     if lean {
-        for rid in &ids {
-            run(root, &["scripts/verify-result.sh".to_owned(), rid.clone()])?;
-        }
+        let ids: Vec<String> = ids.into_iter().collect();
+        subprocess::for_each(&ids, subprocess::verify_jobs(), |rid| {
+            run(root, &["scripts/verify-result.sh".to_owned(), rid.clone()]).map(drop)
+        })?;
     }
     relations
         .iter()

@@ -99,8 +99,7 @@ jobs:
       # an on-demand source-ingestion operation, not a CI dependency.
       # The Rust CLI (truth/README.md) runs the corpus check and the frontier reports;
       # the truth-cli job runs its Rust tests and replays the frozen golden snapshots.
-      - name: Build the truth CLI
-        run: cargo build --locked --release -p truth
+      - uses: ./.github/actions/truth-cli
       - name: Validate changed batch specs and exploration maps without writing generated files
         env:
           EVENT: ${{ github.event_name }}
@@ -426,8 +425,7 @@ jobs:
       - name: Install workspace dependencies
         run: bun install --frozen-lockfile
       # The explorer reads its frontier and dossiers from the Rust truth CLI.
-      - name: Build the truth CLI
-        run: cargo build --locked --release -p truth
+      - uses: ./.github/actions/truth-cli
       - name: Typecheck explorer
         run: bun run typecheck
       - name: Test explorer
@@ -526,11 +524,12 @@ jobs:
         if: needs.comparator-plan.outputs.library_changed == 'true'
       # The Rust CLI orchestrates Lean, verify-result.sh and scripts/PropositionStructure.lean
       # (truth/README.md).
-      - name: Build the truth CLI
+      - uses: ./.github/actions/truth-cli
         if: needs.comparator-plan.outputs.report == 'true'
-        run: cargo build --locked --release -p truth
       - name: Produce this workflow's verified configuration explorer report
         if: needs.comparator-plan.outputs.report == 'true'
+        env:
+          TRUTH_CORE_VERIFY_JOBS: "4"
         run: target/release/truth configuration-report --output .cache/configuration-explorer.json
       - name: Upload the verified configuration report
         if: needs.comparator-plan.outputs.report == 'true'
@@ -555,6 +554,8 @@ jobs:
           retention-days: 7
       - name: Certify registered proposition strength comparisons
         if: needs.comparator-plan.outputs.report == 'true'
+        env:
+          TRUTH_CORE_VERIFY_JOBS: "4"
         run: target/release/truth strength-report --output .cache/strength-comparisons.json
       - name: Upload certified strength presentation
         if: needs.comparator-plan.outputs.report == 'true'
