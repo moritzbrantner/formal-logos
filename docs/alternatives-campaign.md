@@ -287,6 +287,24 @@ completion still requires the selected research and this reconciliation to be
 merged with required checks, updated handoff and a final requirement audit; this
 table alone is not a completion declaration.
 
+## Rules and leads carried from #497 (2026-10-26 to 2026-11-05)
+
+Historical record, copied from [#497](https://github.com/moritzbrantner/formal-logos/issues/497), which took over the unfinished scope of #387 ([comment of 2026-10-27](https://github.com/moritzbrantner/formal-logos/issues/497#issuecomment-6434618171)). [method.md](method.md) (2026-12-14) now governs which questions are worked on and what a verdict is; nothing below overrides it.
+
+**Owner rules of that time, as the issues report them**
+
+- **Effort (2026-10-27).** Effort follows **stakes × rival seriousness**, not table order. A rival with only fringe support (such as Eleatic or McTaggart-style scepticism about motion) gets **one bounded attempt**. If it does not close, the premise is **parked**: it stays open on the frontier with the rival named and the gap recorded, and no further source hunts follow. Parking is not dismissal. The bulk of the work goes to premises with serious sourced rivals and many dependents: the causal principle against indeterminist and inertial physics, the Fourth Way grades and the priority of act. ([comment](https://github.com/moritzbrantner/formal-logos/issues/497#issuecomment-6430895364))
+- **Demarcation of weaker versions (2026-10-26).** Where a stronger and a weaker version of a claim exist, investigate which propositions people use to adopt only the weaker one. For each surviving weaker version record: (1) the *criterion* that splits the domain, sourced from the rival where possible and otherwise marked unattributed; (2) its *second-order self-application*: on which side the criterion itself falls, and whether it collapses back into the strong version's problem; (3) its *motivation*, independent or ad hoc, as a claim or objection with sources, not as a theorem; (4) its *concessions*, the propositions the weak version puts on the absolute, provable or non-relative side, recorded as statements the rival accepts. Example: "some things cannot be proven" can be split by "not derivable from more basic premises", "not empirically testable" or "not decidable in a formal system"; each criterion gets its own self-application test and concessions. ([comment on #387](https://github.com/moritzbrantner/formal-logos/issues/387#issuecomment-6415370072))
+- **D-I, incomplete worldviews (2026-11-05).** An incomplete worldview never defends a premise by itself. Incompleteness can disqualify a rival but never makes a premise defended, and a premise left with zero recorded rivals is not defended. ([comment](https://github.com/moritzbrantner/formal-logos/issues/497#issuecomment-6660757038)) The companion decision D-L, on classical refutations of a dialetheic rival, is applied in `TruthCore/Logic/CaseNonContradiction.lean`.
+
+**Counts at those dates.** At the #508 count, 42 of the 49 root-path premises had no recorded rival. On 2026-11-05, 28 of the 31 leaves of the cheapest route had none ([defence ranking](https://github.com/moritzbrantner/formal-logos/issues/497#issuecomment-6659812236)). Use `truth frontier` for current numbers.
+
+**Rival leads of #497 that no record named when this section was written.** None is pinned, and each needs a source check before it is recorded as a rival.
+
+- Koons and Pickavance, *The Atlas of Reality*, as a catalogue of rivals (#409).
+- Against `GOD-CONFIRMS-ONLY-TRUTH`: divine deception *de potentia absoluta* in Ockham and Holcot. The ranking notes that this is not common ground.
+- Against `REVELATION-POSSIBLE-AND-RECOGNIZABLE`, beside the pinned Hume (*Enquiry* X): Spinoza, *Tractatus Theologico-Politicus* ch. 6.
+
 ## Research attempts citing this note
 
 - [Bounded owner-authorized Carneades.org intake at 6926980e](../corpus/attempts/carneades-frontier-source-intake.json)

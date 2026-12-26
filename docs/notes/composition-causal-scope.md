@@ -760,7 +760,39 @@ I favor the restricted production inference for genuine cases of constituting ac
 
 ## Immanent and final causes against the cause of esse (#1810)
 
-Two research leads copied from the text of [#1810](https://github.com/moritzbrantner/formal-logos/issues/1810), dated 2026-11-19 and 2026-11-20. They are analyst findings, not owner decisions, and change no premise status. In the first, "§§101–102" are the sections of Aquinas' [*De ente et essentia*](https://laydominicans.ca/aquinas/english/DeEnte&Essentia.htm) that say the substantial existence of a matter/form composite results from their conjunction; §§77–81 deny that an essence efficiently causes its own existence (see the [extrinsic-source note](de-ente-extrinsic-source-1629.md)). Both bear on the bridge `fbee7f15` (*a uniter causes the composite's esse*), which the [modal spine](modal-spine.md) locates in all five registered `ca07cae9` bundles; `58445bd6` supplies only a uniter of diverse components.
+The research question and test plan of [#1810](https://github.com/moritzbrantner/formal-logos/issues/1810), followed by two research leads from the same text, dated 2026-11-19 and 2026-11-20. They are analyst research, not owner decisions, and change no premise status. In the plan and the first lead, "§§101–102" are the sections of Aquinas' [*De ente et essentia*](https://laydominicans.ca/aquinas/english/DeEnte&Essentia.htm) that say the substantial existence of a matter/form composite results from their conjunction; §§77–81 deny that an essence efficiently causes its own existence (see the [extrinsic-source note](de-ente-extrinsic-source-1629.md)). The section numbers follow the linked translation; the extrinsic-source note cites the same argument by its anchor [69874] and the Baur/Koch numbering. Both leads bear on the bridge `fbee7f15` (*a uniter causes the composite's esse*), which occurs in every registered bundle for `ca07cae9` (see the [modal spine](modal-spine.md)); `58445bd6` supplies only a uniter of diverse components. "P1" below is the issue's name for a different open premise, `d1f3ffcc`: every actual thing whose esse is distinct from its essence has some cause of its esse, with the mode of causing not fixed.
+
+### Research question and same-bearer test plan
+
+Where an actual being's *esse* is really distinct from its essence, *De ente* §§77–81 says that the essence cannot **efficiently** cause its own existence and that its being must come from another. Yet §§101–102 say that the substantial existence of a matter/form composite *results from their conjunction*, and Aristotle's *Metaphysics* VIII.6 likewise treats matter and form as already one without an extra uniting bond.
+
+**Discriminator:** Can the immanent, formal-constitutive account explain the **positive actuality of this same composite bearer x**, or does it only specify the unity through which x already has esse, still requiring an efficient source of that actuality? Do not assume that the two texts are contradictory, and do not silently convert formal causation into efficient production.
+
+This is a narrow same-text and same-bearer test **within** the broad causal-coverage warrant of [#1638](https://github.com/moritzbrantner/formal-logos/issues/1638) and the composition program of [#1549](https://github.com/moritzbrantner/formal-logos/issues/1549). It does not repeat the reconstruction completed in #1628.
+
+**Graph destination.** All needed bridges were open when the plan was written.
+
+- **P1:** `DistinctEsseHasSomeCause` (`d1f3ffcc`): `∀ x, DistinctEsseAt p x → ∃ c, p.CausesIn c x p.esse`. The mode of the cause is unspecified and the cause need not be distinct at this step. #1638 is the active owner.
+- With the separate no-self-cause and actuality premises, the existing result reaches a distinct actual cause, mode unspecified. The plan assigned the upgrade to an efficient cause to #1633, which has since been closed.
+- **Composition premise:** `CompositeHasAUnitingCauseReading` (`ca07cae9`): every relevant composite has a numerically distinct cause of its *esse*. A cause of **unity** need not be a cause of the **composite's act of being**.
+- **Downstream:** root noncomposition and the pure-actuality route (`379399d1`, `d8024a38`), ultimately the first-being family (`6c18d52b`). A formal or existential bridge would add warrant; the plan establishes no proposition.
+
+**Primary witnesses.** The links are the issue's. Verify the translation and any existing pinned witness before a new attributed claim.
+
+- Aquinas, [*De ente et essentia*, §§77–81 and §§101–102](https://laydominicans.ca/aquinas/english/DeEnte&Essentia.htm): read both ranges with the preceding chapter context, and distinguish "cause of existence efficiently" (§80) from "substantial existence results from matter/form" (§§101–102).
+- Aristotle, [*Metaphysics* VIII.6](https://classics.mit.edu/Aristotle/metaphysics.8.viii.html), with Aquinas' [commentary, book VIII, lesson 5](https://scottmsullivan.com/AquinasWorks/Metaphysics8.htm): formal unity need not be an additional item.
+- Aquinas, [*De potentia* III.1](https://www.corpusthomisticum.org/qdp3.html), on producing this kind of being from prior actuality against the universal cause of being; [*De potentia* VII.1](https://isidore.co/aquinas/QDdePotentia7.htm), on causes of unity.
+- Reuse #1622 (real distinction to composition, **not its converse**).
+
+**Comparisons.** Hold fixed: actual x, its real essence–esse distinction, the **positive existence of x** (not just the existence of a constituent or a property-fact), and whether `CausesIn` denotes efficient, formal, constitutive or generic causing.
+
+1. **Thomistic two-level account.** Form and matter constitute the unified substance and specify the kind and reception of its actuality; a distinct actualizer accounts for the positive act of being. State the substantive reason why the second does not follow from immanent unity alone.
+2. **Positive immanent rival.** Characterize independently how actual constituents or a structural fact nonproductively but fully ground `E(x)`, with factivity, explanatory direction and no already-given `E(x)` hidden in the premise. If a form is counted as `c ≠ x`, test whether it is merely an internal formal cause and what additional premise yields an external efficient source.
+3. **Brute co-fundamental union.** Separate its lack of a positive ground from the positive immanent case. The possibility of a Bool interpretation alone is no metaphysical objection.
+
+Distinguish (i) *what x is*, (ii) *why its principles are one* and (iii) *why x actually exists*. A successful internal account of (ii) does not automatically solve (iii), and an efficient cause of (iii) need not be an extra formal bond for (ii).
+
+**Useful completion.** One source-faithful two-level interpretation; a concrete explanatory test of the strongest immanent reply; and an **overall provisional warrant judgment** for P1 and `ca07cae9` at this scope, including what would revise it. Introduce only sibling senses or bridges that are really needed.
 
 ### Spinoza as convergence and contrast (2026-11-19)
 
@@ -778,7 +810,7 @@ A further Spinoza connection, [*Ethics* I.24–25, I.28](https://www.dhspriory.o
 
 The Fowler/Baddorf necessary-composite stress test in #1811 sharpens **the existing shared `fbee7f15`** rather than creating a second P1 premise. Baddorf (*Divine Simplicity, Aseity, and Sovereignty*, Sophia 56 (2017), §§2–3, DOI 10.1007/s11841-016-0549-6) grants that God cannot efficiently cause the tropes required for God's own existence without an explanatory circle, then appeals instead to the divine life as their **final cause** and proposed metaphysical ground. Final causality and efficient production answer distinct why-questions in Aristotle's *Parts of Animals* I.1 (639b–642a). The proposed final-to-ontic-ground inference is discussed by Baddorf as contentious, not automatically licensed.
 
-**Test:** For the same actual composite G, determine whether `Unites(c,parts,G)` or `FinalFor(t,G)` establishes `CausesIn(c,G,esse)`. The current `fbee7f15` says that a **uniter** causes **G's own being**, whereas a final account can instead explain the *part's function, individuation or existence* via G. Do not flip effect direction from `G → t` to `c → G`, and do not treat an intrinsic telic account as efficient self-production. Compare the positive Thomistic reading of `ST I q.3 a.4` with this mode-specific reply and the existing H.6 immanent-constitution account. The separate De ente causal-coverage premise `d1f3ffcc` remains OPEN; a valid conditional distinct-esse result does not by itself exclude the rival's account of a *necessary, unreceived* G.
+**Test:** For the same actual composite G, determine whether `Unites(c,parts,G)` or `FinalFor(t,G)` establishes `CausesIn(c,G,esse)`. The current `fbee7f15` says that a **uniter** causes **G's own being**, whereas a final account can instead explain the *part's function, individuation or existence* via G. Do not flip effect direction from `G → t` to `c → G`, and do not treat an intrinsic telic account as efficient self-production. Compare the positive Thomistic reading of `ST I q.3 a.4` with this mode-specific reply and the existing [H.6 immanent-constitution account](aristotelian-unity-h6.md). The separate De ente causal-coverage premise `d1f3ffcc` remains OPEN; a valid conditional distinct-esse result does not by itself exclude the rival's account of a *necessary, unreceived* G.
 
 **Provisional consequence:** This adds an explicit, source-located **explanandum/causal-mode discriminator** for `fbee7f15`, not an independently refuted monist or established universal caused-composition rule. The next useful P1 result would specify the constructive causal mechanism connecting the **same positive esse of G**, rather than count final/functional dependence of G's tropes as a cause of G. No formal or premise-status change is claimed.
 
