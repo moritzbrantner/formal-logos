@@ -635,7 +635,7 @@ class ComparatorAggregateTest(unittest.TestCase):
     def gate(self, **changes):
         environment = {"PLAN": "success", "LIBRARY": "skipped", "SHARDS": "skipped", "MODE": "subset",
                        "COUNT": "0", "EXPECT_LIBRARY": "false", "EXPECT_REPORT": "false", "EXPLORER": "false",
-                       "REUSE": "skipped", "PENDING": "", "REUSED": ""}
+                       "REUSE": "skipped", "PENDING": "", "REUSED": "", "SAME_TREE": "false"}
         environment.update(changes)
         result = subprocess.run(["bash", "-euo", "pipefail", "-c", workflow_shell("Check comparator jobs")],
                                 env={**os.environ, **environment}, capture_output=True, text=True)
@@ -679,6 +679,85 @@ class ComparatorAggregateTest(unittest.TestCase):
         self.assertNotEqual(self.gate(EXPLORER=""), 0)
         self.assertNotEqual(self.gate(EXPECT_LIBRARY="true", LIBRARY="success", COUNT="1", SHARDS="success",
                                      MODE="full", EXPECT_REPORT="false", **self.reuse(1, 0)), 0)
+
+    def test_full_main_run_may_leave_out_only_the_reports_and_only_after_the_same_pass(self):
+        run = dict(LIBRARY="success", EXPECT_LIBRARY="true", SHARDS="success", COUNT="3", MODE="full",
+                   SAME_TREE="true", **self.reuse(1, 2))
+        self.assertEqual(self.gate(**run), 0)
+        for change in ({"SAME_TREE": "false"}, {"SAME_TREE": ""}, {"SHARDS": "skipped"}, {"SHARDS": "failure"},
+                       {"LIBRARY": "skipped"}, {"LIBRARY": "failure"}, {"REUSE": "failure"}, {"EXPLORER": "true"},
+                       {"EXPECT_LIBRARY": "false", "LIBRARY": "skipped"}):
+            with self.subTest(change=change):
+                self.assertNotEqual(self.gate(**{**run, **change}), 0)
+
+    def outputs(self, step, **environment):
+        """The outputs a workflow step writes, run with the workflow's own shell text."""
+        with tempfile.TemporaryDirectory() as directory:
+            file = Path(directory) / "output"
+            file.touch()
+            subprocess.run(["bash", "-e", "-c", workflow_shell(step)], check=True, capture_output=True,
+                           env={**os.environ, "GITHUB_OUTPUT": str(file), **environment})
+            return dict(line.split("=", 1) for line in file.read_text().splitlines())
+
+    def test_only_a_push_with_a_hit_leaves_jobs_out(self):
+        plan = {"EXPLORER": "true", "EXPLORER_TESTS": "true", "REPORT": "true", "COMPARATOR_LIBRARY": "true"}
+        full = {"same_tree": "false", "explorer": "true", "explorer_tests": "true", "report": "true",
+                "comparator_library": "true"}
+        step = "Leave out what that run already did"
+        for event, hit in (("push", "false"), ("push", ""), ("pull_request", "true"), ("schedule", "true"),
+                           ("workflow_dispatch", "true")):
+            with self.subTest(event=event, hit=hit):
+                self.assertEqual(self.outputs(step, EVENT=event, HIT=hit, LIBRARY_CHANGED="true", **plan), full)
+        for library in ("true", "false"):
+            self.assertEqual(self.outputs(step, EVENT="push", HIT="true", LIBRARY_CHANGED=library, **plan),
+                             {"same_tree": "true", "explorer": "false", "explorer_tests": "false", "report": "false",
+                              "comparator_library": library})
+
+    def test_only_a_complete_pull_request_run_is_stored(self):
+        run = {"KEY": "passed-tree-x", "RESULTS": "success skipped success", "CORPUS": "success",
+               "EXPLORER": "true", "EXPLORER_TESTS": "true", "TESTS": "success",
+               "BROWSER_ROOT": "success", "BROWSER_PAGES": "success"}
+
+        def complete(**changes):
+            return self.outputs("Check that this pull request ran everything its plan selected",
+                                **{**run, **changes})["complete"]
+
+        self.assertEqual(complete(), "true")
+        self.assertEqual(complete(EXPLORER="false", BROWSER_ROOT="skipped", BROWSER_PAGES="skipped"), "true")
+        self.assertEqual(complete(EXPLORER_TESTS="false", TESTS="skipped"), "true")
+        for change in ({"KEY": ""}, {"RESULTS": ""}, {"RESULTS": "success failure"}, {"RESULTS": "cancelled success"},
+                       *({job: result} for job in ("CORPUS", "TESTS", "BROWSER_ROOT", "BROWSER_PAGES")
+                         for result in ("skipped", "failure", "cancelled", "")),
+                       {"EXPLORER": "false"}, {"EXPLORER": ""}, {"EXPLORER_TESTS": "false"}, {"EXPLORER_TESTS": ""}):
+            with self.subTest(change=change):
+                self.assertEqual(complete(**change), "false")
+
+    def test_main_never_leaves_out_comparator_nanoda_or_the_cli_job(self):
+        """What a pull request selects more narrowly than main must not depend on its pass."""
+        workflow = (REPO / ".github/workflows/ci.yml").read_text()
+        jobs = dict(re.findall(r"^  ([a-z-]+):\n((?:(?:    .*)?\n)+)", workflow.split("\njobs:\n", 1)[1], re.M))
+        conditions = {name: (re.search(r"^    if: (.*)$", body, re.M) or [None, ""])[1] for name, body in jobs.items()}
+        self.assertEqual([name for name, text in conditions.items() if "same_tree" in text], ["corpus-and-lean"])
+        library = jobs["comparator-library"]
+        self.assertEqual(re.findall(r".*same_tree.*", library),
+                         ["          save: ${{ needs.comparator-plan.outputs.same_tree }}"])
+        self.assertEqual(conditions["truth-cli"], "needs.comparator-plan.outputs.truth_cli == 'true'")
+        for output in ("mode", "count", "library_changed", "truth_cli", "lean"):
+            self.assertIn(f"      {output}: ${{{{ steps.select.outputs.{output} }}}}\n", jobs["comparator-plan"])
+        # The aggregate is the last job, so the pass is stored before the pull request can merge.
+        needed = set(re.findall(r"^      - ([a-z-]+)$", jobs["comparator"], re.M))
+        self.assertEqual(needed, set(jobs) - {"comparator"})
+
+    def test_a_pull_request_and_main_agree_on_what_a_pass_covers(self):
+        """The key holds these outputs; if they differed by event, main would never skip."""
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            Fixture(root)
+            for paths in (["TruthCore/Base.lean"], ["results/RESULT-A/comparator.json"], ["docs/a.md"],
+                          ["truth/src/main.rs"], ["apps/corpus-explorer/a.ts"], [".github/workflows/ci.yml"], ["new"]):
+                plans = [ar.impact_plan(root, paths, main=main)["checks"] for main in (False, True)]
+                for name in ("lean", "explorer_tests", "explorer", "report"):
+                    self.assertEqual(plans[0][name], plans[1][name], (paths, name))
 
     def test_nanoda_full_mode_calls_full_verifier_even_with_empty_module_file(self):
         with tempfile.TemporaryDirectory() as directory:

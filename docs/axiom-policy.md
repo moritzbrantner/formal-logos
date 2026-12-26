@@ -159,6 +159,23 @@ is always verified. The rules around it:
 Check 2 is not reused: NanoDa still checks every `TruthCore` declaration of the
 actual build on each of those runs.
 
+A push to `main` does not repeat a job that the pull request already ran
+identically (owner decision, 2026-12-26). `comparator-plan` looks for a pull
+request's CI run that passed on the same Git tree (so the same sources, toolchain
+and package pins, scripts and workflow), against a base with the same tree, with
+the same selection of these jobs and on the same runner OS release. Only then
+`main` leaves out `corpus-and-lean`, `corpus-explorer`, both browser jobs and the
+configuration, structure and strength reports, which only the browser jobs read.
+
+- Such a pass is at most 7 days old and comes from a branch of this repository.
+  `comparator`, the last job of a run, stores it only when every selected job
+  succeeded. A run that failed, was cancelled or skipped a selected job leaves none.
+- Comparator, its random sample, NanoDa and the Rust corpus CLI job run on `main`
+  as before, because `main` selects more for them than a pull request does. The
+  ledger stays `main`'s own. `comparator-library` then writes the Lean caches.
+- Nightly runs, manual runs and "Re-run all jobs" never look for a pass. Without a
+  match, or when the lookup fails, everything runs.
+
 The existing `comparator-plan` computes all heavyweight decisions from the
 checked-out PR merge commit against its first parent, or a `main` push against
 its previous tip (#568). Nightly and manual runs always request full coverage.
