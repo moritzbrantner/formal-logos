@@ -758,6 +758,30 @@ The finite control interprets the two settled phases. `holds` calculates cohesio
 
 I favor the restricted production inference for genuine cases of constituting activity. Across all kinds of composition, `fbee7f15` (from uniter to giver of esse) remains an open bridge. For the simplicity argument `379399d1`, an immanent contributor can matter if it is a distinct actual being furnishing an edge in the root's excluded relation. The handoff model supplies no such edge for the ultimate source. The next discriminating question for a purported fundamental composite is which independently identified constituent or external activity can explain the **whole's own positive actuality**, and what evidence distinguishes that role from sustaining one of its derivative operations.
 
+## Immanent and final causes against the cause of esse (#1810)
+
+Two research leads copied from the text of [#1810](https://github.com/moritzbrantner/formal-logos/issues/1810), dated 2026-11-19 and 2026-11-20. They are analyst findings, not owner decisions, and change no premise status. In the first, "§§101–102" are the sections of Aquinas' [*De ente et essentia*](https://laydominicans.ca/aquinas/english/DeEnte&Essentia.htm) that say the substantial existence of a matter/form composite results from their conjunction; §§77–81 deny that an essence efficiently causes its own existence (see the [extrinsic-source note](de-ente-extrinsic-source-1629.md)). Both bear on the bridge `fbee7f15` (*a uniter causes the composite's esse*), which the [modal spine](modal-spine.md) locates in all five registered `ca07cae9` bundles; `58445bd6` supplies only a uniter of diverse components.
+
+### Spinoza as convergence and contrast (2026-11-19)
+
+A positive non-Thomistic comparison sharpens the causal-sense question:
+
+- Spinoza, [*Ethics* I, D1 and props. 20, 24–25](https://www.earlymoderntexts.com/assets/pdfs/spinoza1665part1.pdf): “cause of itself” means a substance whose **essence involves existence**, *not* a temporal self-producing efficient cause; the ultimate substance's essence/existence coincide (I.20); the essences of **produced** things do not involve existence (I.24), while God/Nature causes their essence and existence (I.25). This supports the shared **unreceived-root / derivative-effect** distinction across different metaphysical frameworks. It does **not** itself attribute Thomistic real essence–esse constituents to Spinoza's modes or prove `d1f3ffcc`.
+- Spinoza I.18 says the source is an **immanent**, not a transeunt cause. Distinguish a source **numerically distinct from this derivative x**, a source **outside x's essence**, and a source **outside the entire totality**; they are not equivalent spatial or ontological locations.
+- Test whether an internal formal source in §§101–102 is sufficient to **cause the bearer x's positive esse**, or whether it only accounts for x's substantial constitution while being itself dependent on a deeper actual source. Compare Aquinas [*ST* I q.3 a.4](https://www.newadvent.org/summa/1003.htm#article4), which explicitly distinguishes essence-principles causing a concomitant property from essence-principles efficiently causing their bearer's existence.
+
+This is cross-framework **cumulative context**, not two independent proofs or a settled historical equivalence. The strongest test remains an actual, really distinct essence–esse bearer with the same existence-fact explanandum; the necessary Spinozist substance itself has no such distinctness and cannot serve as a direct counterinstance.
+
+A further Spinoza connection, [*Ethics* I.24–25, I.28](https://www.dhspriory.org/kenny/PhilTexts/Spinoza/ethica1.html): an endless chain of finite conditioned causes can coexist with a necessary substance that causes the finite modes' existence. This illustrates the distinction between proximate serial explanation and a proposed ultimate causal ground; it is not an independent proof of P1.
+
+### A final explanation is not automatically a cause of esse (2026-11-20)
+
+The Fowler/Baddorf necessary-composite stress test in #1811 sharpens **the existing shared `fbee7f15`** rather than creating a second P1 premise. Baddorf (*Divine Simplicity, Aseity, and Sovereignty*, Sophia 56 (2017), §§2–3, DOI 10.1007/s11841-016-0549-6) grants that God cannot efficiently cause the tropes required for God's own existence without an explanatory circle, then appeals instead to the divine life as their **final cause** and proposed metaphysical ground. Final causality and efficient production answer distinct why-questions in Aristotle's *Parts of Animals* I.1 (639b–642a). The proposed final-to-ontic-ground inference is discussed by Baddorf as contentious, not automatically licensed.
+
+**Test:** For the same actual composite G, determine whether `Unites(c,parts,G)` or `FinalFor(t,G)` establishes `CausesIn(c,G,esse)`. The current `fbee7f15` says that a **uniter** causes **G's own being**, whereas a final account can instead explain the *part's function, individuation or existence* via G. Do not flip effect direction from `G → t` to `c → G`, and do not treat an intrinsic telic account as efficient self-production. Compare the positive Thomistic reading of `ST I q.3 a.4` with this mode-specific reply and the existing H.6 immanent-constitution account. The separate De ente causal-coverage premise `d1f3ffcc` remains OPEN; a valid conditional distinct-esse result does not by itself exclude the rival's account of a *necessary, unreceived* G.
+
+**Provisional consequence:** This adds an explicit, source-located **explanandum/causal-mode discriminator** for `fbee7f15`, not an independently refuted monist or established universal caused-composition rule. The next useful P1 result would specify the constructive causal mechanism connecting the **same positive esse of G**, rather than count final/functional dependence of G's tropes as a cause of G. No formal or premise-status change is claimed.
+
 ## Research attempts citing this note
 
 - [Inventoried the four composition senses and materialized/read full q3a5 and q3a7](../../corpus/attempts/composition-kinds-genus-cause.json)

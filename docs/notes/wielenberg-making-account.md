@@ -518,3 +518,67 @@ adds warrant concerning a creature's good and refines the B2-P test. It adds
 no registered inference, premise discharge or source attribution to the corpus.
 [Stage-one consumer and its premises](../../corpus/arguments/god-exists-from-maxime-ens-causing-all.json)
 · [Stage-two goodness result](../../corpus/arguments/CATHOLICISM-STAGE2-GOD-IS-SUPREMELY-GOOD.json)
+
+## The challenge to brute necessary moral laws (#1505, 2026-11-20 and 2026-11-21)
+
+Research findings carried over from three comments on [#1505](https://github.com/moritzbrantner/formal-logos/issues/1505): the [law dilemma](https://github.com/moritzbrantner/formal-logos/issues/1505#issuecomment-7027748619), the [faculty-free parity case](https://github.com/moritzbrantner/formal-logos/issues/1505#issuecomment-7033374658) and the [explanatory audit](https://github.com/moritzbrantner/formal-logos/issues/1505#issuecomment-7055617703). The question, the parody and the requirement of explanatory substance are the owner's; the analysis is an agent's reading of published texts and has had no independent semantic challenge. It defeats no rival, adds no theorem or root edge and changes no premise status. The full rival comparison stays with [#1748](https://github.com/moritzbrantner/formal-logos/issues/1748).
+
+**Owner question.** Why should allegedly fundamental, necessary, impersonal moral facts count as an adequate explanation of real duties, instead of being accepted because they are called "necessary"?
+
+### What is a bad objection
+
+A basic ethical fact is a necessarily true, synthetic, normative proposition. It does not appear when humanity evolves and is no observer waiting for people, so "how can an abstract law wait for humanity?" is not the decisive objection. The serious answer is that natural facts F *make* the moral fact M obtain, with a primitive law L explaining why. Necessity rules out variation **after** the law is selected. It does not establish the law's explanatory priority, its content or its categorical authority. The challenge is to that explanatory role, not a ban on primitive truths.
+
+### The law as ground or the law as irrelevant
+
+Source: Maarten Van Doorn, "A Tension in Some Non-Naturalistic Explanations of Moral Truths", *Croatian Journal of Philosophy* 23(68), 2023, 181–197, [DOI 10.52685/cjp.23.68.4](https://doi.org/10.52685/cjp.23.68.4), read in its open text and not pinned. Fix one conclusion M(a) (deliberate gratuitous cruelty to this child is categorically wrong) and an independently specified natural base F(a). A robust bridge-law non-naturalist often wants all three:
+
+1. **E, supervenience explanation:** F(a) together with L supplies the full metaphysical grounds of M(a).
+2. **J, no objectionable dependency:** the reason against cruelty is the child's suffering itself, and L adds no justificatory work.
+3. **G, the link:** when L is indispensable to the full explanation of an action-guiding M, it cannot be irrelevant to what makes M action-guiding, unless the theory defends a distinction between metaphysical grounding and justifying reasons.
+
+E, J and G cannot be sustained together **with the same meaning** of normative explanation. The conclusion is conditional on G, which is contested; it is not a theorem against non-naturalism. The strongest replies:
+
+- Separate the metaphysical grounds of the normative fact (F and L) from the first-order reason (the harm). This can be coherent. The question becomes whether L then explains moral authority or only keeps metaphysical books.
+- Hold that the grounded normative fact is itself the reason and that L is intrinsically authoritative. This keeps an open primitive and owes an account of categorical, directed or overriding duty beyond the adjective "normative".
+- Say that the natural facts fully ground wrongness and laws only express the connection. This moves toward ethical naturalism or quietist realism and gives up the law as explainer.
+
+A typed test must keep `Grounds(F,M)`, `FullGrounds(F,L,M)`, `JustifyingReason(F,a)`, `LawRelevantToAuthority(L,a)` and G apart. Two different fixed necessary laws in two "worlds" compare theories; they are no countermodel of L's necessity.
+
+### Practical authority and calibration
+
+- `MoralReason(a)` may follow from L's selected favoring relation as `EtiquetteReason(a)` follows from its code. What makes moral reasons decisive for an informed indifferent agent is a further claim, and any priority rule must be explicit (#1508). A patient's standing to demand non-harm is distinct again.
+- Wielenberg's third-factor reply (2014) uses evolved cognitive faculties to explain both certain rights and our belief in them. It is not "zero mechanism". The open pressure test is fine-grained priority and equal standing across infant, cognitively impaired and able adult subjects: which capacity matters, at what threshold, and why the rule is apt. Martin Jakobsen, "A Moral Fine-Tuning Argument" (2024), [DOI 10.3390/rel15010031](https://doi.org/10.3390/rel15010031), argues that third-factor replies can explain coarse matches and leave fine-grained calibration open.
+- The theist owes the same four interfaces: actual creaturely good or defect; why these natural features make this verdict true; unqualified and patient-directed standing for the indifferent agent; and why creaturely reason can discover enough of the order to be accountable. For the theist the contested arrows include due good to agent reason, perfection to moral authority, and actual source to rational ordering, intellect and will. An intelligent creator alone does not guarantee reliable moral cognition.
+
+### The faculty-free parity case
+
+Owner clarification, 2026-11-20: the "invisible angels" of the parody are deliberately **not** persons, conscious, intelligent, willing or perceptive. They are stipulated to deliver the right moral assignments without those faculties, as the target theory stipulates brute necessary making relations. An objection that angels add cognition misses this version.
+
+- **R:** F(s) and a primitive necessary moral relation L(F,O) give O(s).
+- **A:** F(s) and a primitive necessary "angelic" relation A(F,O), with the same extension and no faculties, give O(s).
+
+If a defense of R consists only of its necessity, fixed extension, unexplained making or the word "normative", the same defense is available to A. That *criterion of adequate explanation* then fails to discriminate between them. This is parity by renaming, not a claim of equally likely ontologies, and it does not show R false.
+
+Replies to grant. Moral facts are truth-apt states of affairs, not judgments, so no mind has to perform them, as with 2 + 2 = 4. Parsimony also defeats a literal extra angel. Neither reply answers the renaming variant, which asks what fixes that these descriptive features constitute this authoritative relation rather than a same-structure rival standard. Three claims have different burdens: truth without a thinker, which the parody does not refute; determinate evaluative content; and rationally authoritative, directed standing. A positive argument from a mind must be conditional and substantive, and must not define `IsNormative` as `IsUnderstoodByIntellect`.
+
+The pressure is the one Dasgupta (2017) develops through `should` and `schmould`, already recorded in #1508. Nedelisky, "No Authority Problem for Normative Non-Naturalism" (2022), [DOI 10.1007/s10790-020-09768-9](https://doi.org/10.1007/s10790-020-09768-9), disputes that it is decisive; his symmetry-breaker is still to be examined.
+
+### The audit of explanatory substance
+
+Owner priority, 2026-11-21: a theory must not look complete because it attaches sophisticated names to the inference it has to explain. This applies to theistic proposals as well. For each account of one specific verdict, record:
+
+1. **Input:** what is actually real, without an already moralized premise in F.
+2. **Connection:** which truthmaker, law, grounding or productive relation connects these features to this verdict.
+3. **Discrimination:** why this verdict rather than a rival or a "schmoral" one, on the same descriptive base.
+4. **Normative force:** whether the result is a pro tanto reason, a decisive obligation or a directed claim.
+5. **Epistemic access:** why fallible inquirers reliably recognize the relation.
+6. **Ultimate explanans:** which claims are primitive and what warrants them. "It is brute" or "it is necessary" is never an additional reason.
+
+Classify each arrow as (a) analytic or definition, (b) logical consequence of assumptions, (c) substantive bridge with independently assessed warrant, (d) grounded but primitive thesis with stated prima facie warrant, (e) unsupported stipulation, or (f) explanatory relabeling. A valid Lean proof certifies (b) under its exact premises, not (c) or (d). "God commands it", "God is Goodness" and "the source possesses intellect" need the same distinct bridges.
+
+### Provisional assessment and next test
+
+Wielenberg's view is an intelligible, internally defensible candidate at the level of basic necessary principles. It explains token verdicts conditionally and has a positive epistemology, and it still bears a burden of selection and authority. The dilemma and the parity case impose costs or interpretive revisions, **not refutations** of every non-theistic moral realism, and they do not derive `GOD_4`.
+
+Next: work through one fully specified cruel-harm case and one dependent-child directed-duty case in a side-by-side ledger of (i) necessary facts and making, (ii) the faculty-free parody, (iii) the strongest naturalistic or second-personal alternative and (iv) the actual Good as source. Hold the natural facts and each theory's own law fixed. For every contested edge, show what is explained, what is merely asserted, the positive warrant, the strongest reply and what would revise the judgment. The first comment's variant adds a contested case of a vulnerable patient with absent or altered cognitive capacities.

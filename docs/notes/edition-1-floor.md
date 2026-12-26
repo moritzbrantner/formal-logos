@@ -72,3 +72,13 @@ Twelve exact repairs are listed in the inventory. They fall into four kinds:
 3. **Check 3 has two readings.** No reasons, or no reliable process. They come apart.
 4. **A rival has to be worded as its defender words it, in the corpus's senses.** In three of four cases the recorded rival was weaker than the defended one.
 5. **Meaning comes before acceptance.** Where the Lean predicate is an open parameter and no definition is linked, a verdict has nothing fixed to be about.
+
+## Sources still wanted (#497)
+
+An agent's source requests from [2026-11-05](https://github.com/moritzbrantner/formal-logos/issues/497#issuecomment-6661410897) for the owner-approved floor items F1, F3 and F6 (#1007), and from the same day's [defence ranking](https://github.com/moritzbrantner/formal-logos/issues/497#issuecomment-6659812236). They are navigation for whoever selects these questions. No text below is pinned by this list, and the owner's approval of F3 and F6 does not depend on one (their records say so).
+
+- **F3, something changes (`bef22027`).** Wanted: a pinned assertion that something changes in the general sense of `DEF-CHANGE-GENERAL` (some characteristic, quality or relation, thoughts included). Aquinas' *aliqua moveri* states motion as reduction from potency to act, and Aristotle's κίνησις texts (*Phys.* I.2, 185a12-14; VIII.3) state motion. Candidates: Broad, *Examination of McTaggart's Philosophy* II (1938); Moore's replies on time; or a passage of McTaggart's own that grants change as appearing. The last would be a rival concession, not a stating claim.
+- **F3, the Parmenides rival.** Parmenides fr. 8 (DK 28 B8, 26-41, "unchanging"), so that the rival can be attributed.
+- **F6, there are epistemic reasons (`f56b2ee7`).** Cuneo, *The Normative Web* (OUP 2007), for the core parity argument (ch. 1 and chs. 3-6); a bibliographic span is enough. Streumer, *Unbelievable Errors* (OUP 2017), for the rival at full strength, with locators for two theses: (a) the global normative error theory, which covers epistemic reasons; (b) his claim that we cannot believe it, together with his denial that this makes it false.
+- **F1, the dialetheic rival (`e5097538`).** Hegel, *Wissenschaft der Logik* II, "Der Widerspruch", Anm. 3. The rival is recorded unattributed until a passage is pinned.
+- **Defence ranking.** To record open alternatives: Scotus, *QQ. Metaph.* IX q.14, on virtual act; Durandus, *In Sent.* II d.1 q.5, on mere conservation; and a text by a rival on divine simplicity stating that what has esse other than its essence is composite.
