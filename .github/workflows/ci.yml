@@ -8,7 +8,9 @@ on:
   # Nightly full verification of main, so that a regression nothing on a PR selected still
   # turns a run red (GitHub notifies the workflow's owner of failed scheduled runs).
   schedule:
-    - cron: "17 3 * * *"
+    - cron: "17 3 * * 1-6"
+    # Sunday's run verifies every result again and reuses nothing (comparator-reuse).
+    - cron: "17 3 * * 0"
   workflow_dispatch:
 
 permissions:
@@ -472,8 +474,6 @@ jobs:
     outputs:
       mode: ${{ steps.select.outputs.mode }}
       count: ${{ steps.select.outputs.count }}
-      shards: ${{ steps.select.outputs.shards }}
-      shard_count: ${{ steps.select.outputs.shard_count }}
       library_changed: ${{ steps.select.outputs.library_changed }}
       lean: ${{ steps.select.outputs.lean }}
       explorer: ${{ steps.select.outputs.explorer }}
@@ -517,32 +517,13 @@ jobs:
       - uses: ./.github/actions/lean-setup
         with:
           build: ${{ needs.comparator-plan.outputs.library_changed }}
-      # The pinned lean4export/landrun/nanoda builds and the comparator's Cargo target only change
-      # with their pins, so later runs restore them and the bootstrap's builds become no-ops.
-      # lean4export must be built for the exact Lean version pinned in lean-toolchain
-      # (a mismatch fails with "incompatible header"), so the key carries that version.
       - name: Resolve Lean version
         id: lean
         run: echo "version=$(lean --version | head -n 1 | tr -cs '[:alnum:].' '_')" >> "$GITHUB_OUTPUT"
-      - name: Cache Comparator toolchain
-        id: verifier
-        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6
-        with:
-          path: ~/.cache/truth-core-verifier
-          key: verifier-${{ runner.os }}-${{ steps.lean.outputs.version }}-${{ hashFiles('lean-toolchain', 'scripts/verifier-pins.env', 'scripts/bootstrap-verifier.sh', 'verifier/Cargo.lock', 'verifier/Cargo.toml', 'verifier/src/**') }}
-          restore-keys: verifier-${{ runner.os }}-${{ steps.lean.outputs.version }}-
-      # An exact hit restores binaries built from exactly these pins and sources, so the
-      # bootstrap (and the Go and Rust toolchains it needs) is skipped; `cargo test` below still
-      # needs Rust whenever the library changed.
-      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7
-        if: steps.verifier.outputs.cache-hit != 'true'
-        with:
-          go-version: stable
+      - uses: ./.github/actions/verifier-setup
+      # `cargo test` below needs Rust whenever the library changed.
       - uses: dtolnay/rust-toolchain@e3de266d830a87de7ef0d2a8fd0427848d6e58f1 # stable
-        if: steps.verifier.outputs.cache-hit != 'true' || needs.comparator-plan.outputs.library_changed == 'true'
-      - name: Build Comparator toolchain
-        if: steps.verifier.outputs.cache-hit != 'true'
-        run: scripts/bootstrap-verifier.sh
+        if: needs.comparator-plan.outputs.library_changed == 'true'
       # The Rust CLI orchestrates Lean, verify-result.sh and scripts/PropositionStructure.lean
       # (truth/README.md).
       - name: Build the truth CLI
@@ -642,15 +623,78 @@ jobs:
           mkdir -p ~/.cache/truth-core-nanoda-full
           echo "full NanoDa check passed at ${GITHUB_SHA}" > ~/.cache/truth-core-nanoda-full/passed
 
-  comparator-shard:
-    name: comparator (shard ${{ matrix.shard }})
+  # A verification counts again only for byte-identical inputs: scripts/verification_ledger.py
+  # keys each accepted result by its checker binaries, scripts, pins, toolchain, Lake manifest,
+  # config and every TruthCore source it can reach. main reads only the ledger that main runs
+  # wrote; a PR also reads its own. The Sunday run and manual runs reuse nothing, and every
+  # full selection verifies a random sample again.
+  comparator-reuse:
     needs: comparator-plan
     if: needs.comparator-plan.outputs.count != '0'
+    runs-on: ubuntu-latest
+    outputs:
+      pending: ${{ steps.plan.outputs.pending }}
+      reused: ${{ steps.plan.outputs.reused }}
+      shards: ${{ steps.plan.outputs.shards }}
+      shard_count: ${{ steps.plan.outputs.shard_count }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          fetch-depth: 2
+      # The keys name the checker binaries themselves; a cache miss builds them here once
+      # instead of once per shard.
+      - uses: ./.github/actions/verifier-setup
+      - name: Restore the ledger of verified results from main
+        uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6
+        with:
+          path: .cache/comparator-ledger/main
+          key: comparator-ledger-v1-main-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: comparator-ledger-v1-main-
+      - name: Restore this pull request's own ledger
+        if: github.event_name == 'pull_request'
+        uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6
+        with:
+          path: .cache/comparator-ledger/pr
+          key: comparator-ledger-v1-pr-${{ github.event.pull_request.number }}-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: comparator-ledger-v1-pr-${{ github.event.pull_request.number }}-
+      - name: Split the selected results into pending and already verified ones
+        id: plan
+        env:
+          EVENT: ${{ github.event_name }}
+          SCHEDULE: ${{ github.event.schedule }}
+          MODE: ${{ needs.comparator-plan.outputs.mode }}
+        run: |
+          mkdir -p .cache/comparator-ledger .cache/comparator-plan
+          if [[ "$EVENT" == pull_request ]]; then
+            python3 scripts/affected_results.py select --base HEAD^1 --head HEAD --output "$RUNNER_TEMP/results.txt"
+          else
+            # The plan verifies results on main only for the exhaustive formal/safety path.
+            python3 scripts/affected_results.py select --all --output "$RUNNER_TEMP/results.txt"
+          fi
+          fresh=()
+          if [[ "$EVENT" == workflow_dispatch || "$SCHEDULE" == "17 3 * * 0" ]]; then fresh=(--fresh); fi
+          python3 scripts/verification_ledger.py plan --mode "$MODE" --results-file "$RUNNER_TEMP/results.txt" \
+            --ledger .cache/comparator-ledger "${fresh[@]}" \
+            --pending .cache/comparator-plan/pending.txt --reused .cache/comparator-plan/reused.txt
+          python3 scripts/verification_ledger.py merge .cache/comparator-ledger > .cache/comparator-plan/ledger.txt
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with:
+          name: comparator-plan
+          path: .cache/comparator-plan
+          include-hidden-files: true
+          if-no-files-found: error
+          overwrite: true
+          retention-days: 7
+
+  comparator-shard:
+    name: comparator (shard ${{ matrix.shard }})
+    needs: comparator-reuse
+    if: needs.comparator-reuse.outputs.pending != '0'
     runs-on: ubuntu-latest
     strategy:
       fail-fast: false
       matrix:
-        shard: ${{ fromJSON(needs.comparator-plan.outputs.shards) }}
+        shard: ${{ fromJSON(needs.comparator-reuse.outputs.shards) }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
@@ -658,50 +702,37 @@ jobs:
       # verify-all.sh builds exactly the Challenge and Solution modules of its shard, incrementally
       # from the restored main build.
       - uses: ./.github/actions/lean-setup
-      - name: Resolve Lean version
-        id: lean
-        run: echo "version=$(lean --version | head -n 1 | tr -cs '[:alnum:].' '_')" >> "$GITHUB_OUTPUT"
-      - name: Cache Comparator toolchain
-        id: verifier
-        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6
+      - uses: ./.github/actions/verifier-setup
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8
         with:
-          path: ~/.cache/truth-core-verifier
-          key: verifier-${{ runner.os }}-${{ steps.lean.outputs.version }}-${{ hashFiles('lean-toolchain', 'scripts/verifier-pins.env', 'scripts/bootstrap-verifier.sh', 'verifier/Cargo.lock', 'verifier/Cargo.toml', 'verifier/src/**') }}
-          restore-keys: verifier-${{ runner.os }}-${{ steps.lean.outputs.version }}-
-      # Skipped on an exact hit, as in comparator-library.
-      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7
-        if: steps.verifier.outputs.cache-hit != 'true'
-        with:
-          go-version: stable
-      - uses: dtolnay/rust-toolchain@e3de266d830a87de7ef0d2a8fd0427848d6e58f1 # stable
-        if: steps.verifier.outputs.cache-hit != 'true'
-      - name: Build Comparator toolchain
-        if: steps.verifier.outputs.cache-hit != 'true'
-        run: scripts/bootstrap-verifier.sh
-      - name: Select results to verify
-        env:
-          EVENT: ${{ github.event_name }}
-        run: |
-          if [[ "$EVENT" == pull_request ]]; then
-            python3 scripts/affected_results.py select --base HEAD^1 --head HEAD --output "$RUNNER_TEMP/results.txt"
-          elif [[ "$EVENT" == push ]]; then
-            # The plan runs shards on main only for the exhaustive formal/safety path.
-            python3 scripts/affected_results.py select --all --output "$RUNNER_TEMP/results.txt"
-          else
-            python3 scripts/affected_results.py select --all --output "$RUNNER_TEMP/results.txt"
-          fi
-      - name: Verify this shard of the selected results
+          name: comparator-plan
+          path: .cache/comparator-plan
+      - name: Verify this shard of the pending results
         env:
           # One run per core. scripts/verify_results.py keeps the few that need up to 13 GB from
           # exhausting the runner: it stops the largest and repeats it alone.
           TRUTH_CORE_VERIFY_JOBS: "4"
-          SHARD: ${{ matrix.shard }}/${{ needs.comparator-plan.outputs.shard_count }}
-        run: scripts/verify-all.sh --results-file "$RUNNER_TEMP/results.txt" --shard "$SHARD"
+          SHARD: ${{ matrix.shard }}/${{ needs.comparator-reuse.outputs.shard_count }}
+        run: |
+          mkdir -p .cache/comparator-verified
+          scripts/verify-all.sh --results-file .cache/comparator-plan/pending.txt --shard "$SHARD" \
+            --record ".cache/comparator-verified/${SHARD%/*}.txt"
+      # Also after a failure or cancellation: each line is one complete, accepted verification.
+      - name: Keep the keys of the results this shard verified
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with:
+          name: comparator-verified-${{ matrix.shard }}
+          path: .cache/comparator-verified
+          include-hidden-files: true
+          if-no-files-found: ignore
+          overwrite: true
+          retention-days: 7
 
   # Stable aggregate: require exactly the work selected by the successful plan.
   # A skipped producer is accepted only for an explicit unaffected-input decision.
   comparator:
-    needs: [comparator-plan, comparator-library, comparator-shard]
+    needs: [comparator-plan, comparator-library, comparator-reuse, comparator-shard]
     if: always()
     runs-on: ubuntu-latest
     steps:
@@ -709,6 +740,9 @@ jobs:
         env:
           PLAN: ${{ needs.comparator-plan.result }}
           LIBRARY: ${{ needs.comparator-library.result }}
+          REUSE: ${{ needs.comparator-reuse.result }}
+          PENDING: ${{ needs.comparator-reuse.outputs.pending }}
+          REUSED: ${{ needs.comparator-reuse.outputs.reused }}
           SHARDS: ${{ needs.comparator-shard.result }}
           MODE: ${{ needs.comparator-plan.outputs.mode }}
           COUNT: ${{ needs.comparator-plan.outputs.count }}
@@ -716,7 +750,7 @@ jobs:
           EXPECT_REPORT: ${{ needs.comparator-plan.outputs.report }}
           EXPLORER: ${{ needs.comparator-plan.outputs.explorer }}
         run: |
-          echo "plan=$PLAN ($MODE, $COUNT results) library=$LIBRARY shards=$SHARDS"
+          echo "plan=$PLAN ($MODE, $COUNT results) library=$LIBRARY reuse=$REUSE ($PENDING pending, $REUSED reused) shards=$SHARDS"
           [[ "$PLAN" == success && "$COUNT" =~ ^[0-9]+$ ]] || exit 1
           [[ "$MODE" == full || "$MODE" == subset ]] || exit 1
           [[ "$EXPECT_REPORT" == true || "$EXPECT_REPORT" == false ]] || exit 1
@@ -730,9 +764,43 @@ jobs:
             exit 1
           fi
           if [[ "$COUNT" != 0 ]]; then
-            [[ "$SHARDS" == success ]] || exit 1
+            [[ "$REUSE" == success && "$PENDING" =~ ^[0-9]+$ && "$REUSED" =~ ^[0-9]+$ ]] || exit 1
+            (( PENDING + REUSED == COUNT )) || exit 1
+            if [[ "$PENDING" != 0 ]]; then
+              [[ "$SHARDS" == success ]] || exit 1
+            else
+              [[ "$SHARDS" == skipped ]] || exit 1
+            fi
           else
-            [[ "$SHARDS" == skipped ]] || exit 1
+            [[ "$REUSE" == skipped && "$SHARDS" == skipped ]] || exit 1
           fi
           [[ "$EXPLORER" != true || "$EXPECT_REPORT" == true ]] || exit 1
           [[ "$MODE" != full || ( "$EXPECT_LIBRARY" == true && "$EXPECT_REPORT" == true && "$SHARDS" == success ) ]] || exit 1
+
+  # Saves the keys of this run's accepted verifications, also those of a failed or superseded
+  # run. Caches written here are visible to main's later runs only when main wrote them.
+  comparator-ledger:
+    needs: [comparator-reuse, comparator-shard]
+    if: always() && needs.comparator-reuse.result == 'success' && needs.comparator-shard.result != 'skipped' && (github.ref == 'refs/heads/main' || github.event_name == 'pull_request')
+    runs-on: ubuntu-latest
+    env:
+      SCOPE: ${{ github.event_name == 'pull_request' && 'pr' || 'main' }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8
+        with:
+          pattern: comparator-*
+          path: .cache/comparator-artifacts
+      - name: Merge the ledger, newest keys first
+        run: |
+          cd .cache/comparator-artifacts
+          mkdir -p "../comparator-ledger/$SCOPE"
+          shopt -s nullglob
+          python3 "$GITHUB_WORKSPACE/scripts/verification_ledger.py" merge \
+            comparator-verified-* comparator-plan/reused.txt comparator-plan/ledger.txt \
+            > "../comparator-ledger/$SCOPE/keys.txt"
+          wc -l "../comparator-ledger/$SCOPE/keys.txt"
+      - uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6
+        with:
+          path: .cache/comparator-ledger/${{ env.SCOPE }}
+          key: comparator-ledger-v1-${{ github.event_name == 'pull_request' && format('pr-{0}', github.event.pull_request.number) || 'main' }}-${{ github.run_id }}-${{ github.run_attempt }}

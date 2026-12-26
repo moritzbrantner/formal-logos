@@ -1,0 +1,37 @@
+name: Comparator toolchain
+description: >-
+  Restore the Comparator, lean4export, landrun and NanoDa binaries, or build them when the cache
+  has none for exactly these pins and sources.
+runs:
+  using: composite
+  steps:
+    # The pinned lean4export/landrun/nanoda builds and the comparator's Cargo target only change
+    # with their pins, so later runs restore them and the bootstrap is skipped. lean4export must
+    # be built for the exact Lean version pinned in lean-toolchain (a mismatch fails with
+    # "incompatible header"), so every entry carries that pin.
+    - name: Cache Comparator toolchain
+      id: verifier
+      uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6
+      with:
+        path: ~/.cache/truth-core-verifier
+        key: verifier-v2-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('lean-toolchain') }}-${{ hashFiles('scripts/verifier-pins.env', 'scripts/bootstrap-verifier.sh', 'verifier/Cargo.lock', 'verifier/Cargo.toml', 'verifier/src/**') }}
+        restore-keys: verifier-v2-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('lean-toolchain') }}-
+    - name: Look for Lean
+      id: lean
+      if: steps.verifier.outputs.cache-hit != 'true'
+      shell: bash
+      run: echo "present=$(command -v lean >/dev/null && echo true || echo false)" >> "$GITHUB_OUTPUT"
+    - uses: ./.github/actions/release-setup
+      if: steps.verifier.outputs.cache-hit != 'true' && steps.lean.outputs.present == 'false'
+      with:
+        tool: lean
+    - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7
+      if: steps.verifier.outputs.cache-hit != 'true'
+      with:
+        go-version: stable
+    - uses: dtolnay/rust-toolchain@e3de266d830a87de7ef0d2a8fd0427848d6e58f1 # stable
+      if: steps.verifier.outputs.cache-hit != 'true'
+    - name: Build Comparator toolchain
+      if: steps.verifier.outputs.cache-hit != 'true'
+      shell: bash
+      run: scripts/bootstrap-verifier.sh

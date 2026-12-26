@@ -57,6 +57,14 @@ class VerifyResultsTest(unittest.TestCase):
         self.log.unlink()
         self.assertEqual(self.verify(["a", "b"], 2)[0], 0)
 
+    def test_only_accepted_results_are_recorded(self):
+        listed, record = self.root / "ids", self.root / "record"
+        listed.write_text("a\nbad\nunkeyed\n")
+        with mock.patch.object(verify_results.verification_ledger, "result_keys", lambda *_: {"a": "key-a", "bad": "key-bad"}), \
+                contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()):
+            status = verify_results.main(["--jobs", "2", "--results-file", str(listed), "--record", str(record)], self.script)
+        self.assertEqual((status, record.read_text()), (1, "key-a\n"))
+
     def test_low_memory_stops_the_largest_run_and_repeats_it_alone(self):
         self.stopped_once(reserve=1000)
 

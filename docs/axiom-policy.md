@@ -129,8 +129,35 @@ explorer, report and offline Python tests still run. The script/fixture exemptio
 are exact paths; new or renamed helpers and neighboring fixtures retain the full
 fallback. Mixed changes still select affected proofs and their NanoDa scope.
 Every formal/corpus change on `main`, a nightly
-scheduled run and any manual run verify every result, split across parallel
-shards (`scripts/verify-all.sh --shard INDEX/COUNT`).
+scheduled run and any manual run select every result. Selected results that need
+a Comparator run are split across parallel shards
+(`scripts/verify-all.sh --shard INDEX/COUNT`), each running several at a time.
+
+A selected result needs no new Comparator run when this checker already accepted
+it for byte-identical inputs (`scripts/verification_ledger.py`, job
+`comparator-reuse`). Its key is the SHA-256 of everything the verification reads:
+the four verifier binaries as built, `verifier/**`, every script on the
+verification path, the verifier pins, the actions that install the toolchain,
+`lean-toolchain`, `lakefile.toml`, `lake-manifest.json` (so Lean, Mathlib and every
+other package), the architecture and runner OS release, the result's ID, config
+path and config, and the source of the Challenge, the Solution and every
+`TruthCore` module either can reach. A change to any of them is a new key and so a
+new verification. A result whose inputs cannot be listed completely gets no key and
+is always verified. The rules around it:
+
+- A shard writes a key only after `verify-result.sh` accepted the result, so a
+  rejection is never recorded or reused.
+- `main` reads only the ledger that runs on `main` wrote. GitHub keeps a pull
+  request's cache out of reach of `main`; a pull request reads `main`'s ledger and
+  its own.
+- Whenever every result is selected, a random sample is verified again even when
+  its keys are known, so each such run exercises the checker.
+- Sunday's scheduled run and every manual run reuse nothing and verify every result.
+- The `comparator` aggregate fails unless pending and reused results add up to the
+  selection and the shards verified all pending ones. A lost ledger only costs time.
+
+Check 2 is not reused: NanoDa still checks every `TruthCore` declaration of the
+actual build on each of those runs.
 
 The existing `comparator-plan` computes all heavyweight decisions from the
 checked-out PR merge commit against its first parent, or a `main` push against

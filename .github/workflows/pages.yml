@@ -31,22 +31,9 @@ jobs:
         uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6
       # Pages is a separate workflow, so produce its own current-input report.
       # No previous CI run or cached pass marker stands in for this verification.
-      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7
-        with:
-          go-version: stable
       - uses: dtolnay/rust-toolchain@e3de266d830a87de7ef0d2a8fd0427848d6e58f1 # stable
       - uses: ./.github/actions/lean-setup
-      - name: Resolve Lean version
-        id: lean
-        run: echo "version=$(lean --version | head -n 1 | tr -cs '[:alnum:].' '_')" >> "$GITHUB_OUTPUT"
-      - name: Cache Comparator toolchain
-        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6
-        with:
-          path: ~/.cache/truth-core-verifier
-          key: verifier-${{ runner.os }}-${{ steps.lean.outputs.version }}-${{ hashFiles('lean-toolchain', 'scripts/verifier-pins.env', 'scripts/bootstrap-verifier.sh', 'verifier/Cargo.lock', 'verifier/Cargo.toml', 'verifier/src/**') }}
-          restore-keys: verifier-${{ runner.os }}-${{ steps.lean.outputs.version }}-
-      - name: Build Comparator toolchain
-        run: scripts/bootstrap-verifier.sh
+      - uses: ./.github/actions/verifier-setup
       # The explorer reads its frontier and dossiers from the Rust truth CLI, which also
       # produces the verified configuration report.
       - name: Build the truth CLI
